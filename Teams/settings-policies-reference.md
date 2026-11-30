@@ -12,7 +12,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: mabond
-ms.date: 2026-07-16T00:00:00.0000000Z
+ms.date: 2026-11-26T00:00:00.0000000Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -99,7 +99,7 @@ Teams settings are used to control notification, tagging, email integration, and
 | Setting | Default | Description |
 | --- | --- | --- |
 | Users can send emails to a channel email address | On | When **On**, users can send emails to a channel email address and the email appears in the channel. |
-| Accept channel email from these SMTP domains | (none) | Used to limit the domain from which channels can receive emails. |
+| Accept channel email from these SMTP domains | (none) | Specifies the domains that channels can receive email from. When you set this list, it overrides each channel's own domain list for channels set to accept email from **anyone** or from **specific domains**. These channels accept email only from domains on this list, even if a domain isn't on the channel's list, and reject email from every other domain. Channels set to accept email only from **team members** aren't affected. |
 
 #### Files
 
