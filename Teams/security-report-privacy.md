@@ -16,7 +16,7 @@ manager: charup
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.topic: how-to
-ms.date: 2026-09-17T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00.0000000Z
 ms.custom:
 - Security
 locale: en-us
@@ -35,29 +35,33 @@ moniker_range_name:
 monikers: []
 item_type: Content
 source_path: Teams/security-report-privacy.md
+cmProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
+spProducts:
+- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
 platformId: 5184dd56-8774-6a60-5085-af06d39d07f6
 ---
 
 # Privacy and data handling for security reports in Microsoft Teams - Microsoft Teams | Microsoft Learn
 
-When you report a security concern in Microsoft Teams, Microsoft processes information related to your report to investigate potentially malicious activity, improve security protections, and maintain the safety of Microsoft services.
+When users in your organization report a security concern in Microsoft Teams, Microsoft processes information related to the reports to investigate potentially malicious activity, improve security protections, and maintain the safety of Microsoft services.
 
-You might report security concerns that involve Teams communications, including messages, calls, meetings, or users. Microsoft might process this information to address your report.
+Users in your organization might report security concerns that involve Teams communications, including messages, calls, meetings, or users. Microsoft might process this information to address the reports.
 
 ## What information is collected?
 
-Depending on what you report, Microsoft might collect and process:
+Depending on what users report, Microsoft might collect and process:
 
-- Information you provide, such as the reason for the report and the user accounts you identify.
-- The reported content and its context, including the reported message, call, or meeting, and associated metadata, such as the time of the report, your identity as the reporter, and applicable identifiers.
+- Information users provide, such as the reason for the report and the user accounts they identify.
+- The reported content and its context, including the reported message, messages before and after the message, call, or meeting, and associated metadata, such as the time of the report, the reporter's identity, and applicable identifiers.
 - Information about the reported user and other participants, such as account details associated with the communication.
 - Technical and diagnostic information needed to investigate suspected spam, phishing, fraud, impersonation, or other malicious activity.
 
 ## Who can access report data?
 
-The person you report isn't informed that you submitted a report.
+The reported person isn't informed that a report was submitted.
 
-If your organization enables reporting, authorized administrators in your organization might access report information, including your identity as the reporter, to support security investigation and remediation.
+If your organization enables reporting, authorized administrators in your organization might access report information, including the reporter's identity, to support security investigation and remediation.
 
 Report data is also shared with Microsoft for threat analysis and service protection.
 

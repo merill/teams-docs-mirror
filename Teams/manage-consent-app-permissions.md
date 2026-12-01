@@ -46,8 +46,10 @@ item_type: Content
 source_path: Teams/manage-consent-app-permissions.md
 cmProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
+- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
 spProducts:
 - https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
+- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
 platformId: c86aba17-452e-4de2-e1e5-dc92a9e45fe3
 ---
 
@@ -140,3 +142,5 @@ Resource-specific consent (RSC) permissions let an app access and modify a team'
 You define RSC permissions in the app manifest, not in Microsoft Entra admin center. Team owners can grant consent for these permissions when they add the app to a team or a chat. For more information, see [Resource-specific consent (RSC)](/en-us/microsoftteams/platform/graph-api/rsc/resource-specific-consent).
 
 You can view RSC permissions for an app in the **Permissions** tab of the app details page. The RSC permissions are listed along with the other permissions under the sections of Application and Delegated permissions.
+
+To control which RSC permissions users can consent to when they install an app, see [Preapproval of RSC permissions](preapproval-rsc-permissions).
