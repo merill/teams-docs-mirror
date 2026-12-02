@@ -144,7 +144,7 @@ To access notes after the meeting, navigate to the Teams meeting chat titled “
 **Is this feature available in both Teams Rooms on Windows and Android?**
 
 > 
-> Facilitator is available on Teams Rooms on Windows and is projected to release on Teams Rooms on Android in a future release.
+> Facilitator is available on Teams Rooms on Windows and Teams Rooms on Android.
 
 **Where do I access the notes after the meeting?**
 

@@ -12,11 +12,13 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: xiale
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 audience: admin
+ms.collection:
+- magic-ai-copilot
 f1.keywords:
 - NOCSH
 description: Learn how to manage intelligent recap without transcript retention. This feature lets Copilot-licensed organizers generate AI meeting summaries without saving transcripts.
@@ -37,11 +39,11 @@ monikers: []
 item_type: Content
 source_path: Teams/intelligent-recap-without-saving-transcripts.md
 cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
+- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
 spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
 - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
+- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
 platformId: 885eedf8-382d-ed44-7ce9-c88126e433aa
 ---
 
@@ -53,63 +55,33 @@ platformId: 885eedf8-382d-ed44-7ce9-c88126e433aa
 
 Intelligent recap without saving transcripts provides AI-generated meeting summaries for organizations that don't allow meeting transcripts or recordings, or that need to limit transcript and recording retention for compliance reasons. Organizers with a Microsoft Copilot license can generate AI summaries of Teams meetings without saving a recording or persistent transcript.
 
-With this feature, an AI summary is generated even when recording and transcription aren't enabled. Organizers in your organization with a Copilot license can generate the summary, and attendees in your organization who have a Copilot license can view it on the **Recap** tab after the meeting. No meeting transcript or recording is saved as part of this experience. The AI summary is stored as a read-only Word document in the organizer's OneDrive. For more information about the user experience, see [Use intelligent recap in Microsoft Teams meetings without transcription](https://support.microsoft.com/teams/meetings/use-intelligent-recap-microsoft-teams-meetings-without-transcription).
-
-This feature is supported for scheduled meetings only.
-
-As an admin, you can manage whether this feature is available in meetings and how long AI summary documents are retained before they expire.
+When the prerequisites are met, an AI summary can be generated without saving a meeting recording or transcript. Organizers in your organization with a Copilot license can generate the summary, and attendees in your organization who have a Copilot license can view it on the **Recap** tab after the meeting. No meeting transcript or recording is saved as part of this experience. The AI summary is stored as a read-only Word document in the organizer's OneDrive. For more information about the user experience, see [Use intelligent recap in Microsoft Teams meetings without transcription](https://support.microsoft.com/teams/meetings/use-intelligent-recap-microsoft-teams-meetings-without-transcription).
 
 Note
 
 This article covers intelligent recap without transcript retention. For information about the full intelligent recap experience that includes transcription and recordings, see [Intelligent recap for Teams calls, meetings, and events](intelligent-recap-calls-meetings).
 
-## Manage intelligent recap without saving transcripts
+## Prerequisites
 
-### Enable intelligent recap without saving transcripts
+To use intelligent recap without saving a recording or transcript, all of the following conditions must be met:
 
-Intelligent recap without saving transcripts is automatically available to users who have a Microsoft Copilot license and are assigned a Teams meeting policy with Copilot enabled. For more information about enabling Copilot in Teams meetings for users, see [Manage Microsoft Copilot in Teams meetings and events](copilot-teams-transcription).
+- The meeting is a scheduled Teams meeting.
+- The meeting organizer has a Microsoft Copilot license.
+- The organizer's assigned Teams meeting policy allows Copilot without a saved transcript and intelligent recap for meetings without a saved transcript. For more information about recap policy controls, see [Manage intelligent recap for Teams meetings](manage-intelligent-recap-meetings).
+- In **Meeting options**, **Allow Copilot** is set to **Only during the meeting**.
+- Intelligent recap is turned on for the meeting.
+- Recording and transcription aren't started, either automatically or manually. In **Meeting options**, **Record and transcribe automatically** is turned off.
 
-When intelligent recap without saving transcripts is available:
+    **Only during the meeting** is required for this experience, but selecting it doesn't prevent a participant with permissions from starting recording or transcription. If transcription starts, a persistent transcript is saved rather than using only temporary transcription data. For organizations that need to prohibit saved recordings and transcripts, see Can I allow intelligent recap while keeping recording and transcription turned off?.
+
+## Default behavior
+
+When the prerequisites are met, intelligent recap without saving transcripts is available to eligible meeting organizers.
+
+When intelligent recap without saving transcripts is available and the meeting policy allows changes:
 
 - Organizers with a Copilot license can turn it on or off in **Meeting options** before the meeting.
 - Organizers, co-organizers, and presenters with a Copilot license can turn it on or off during the meeting by using the meeting controls.
-
-### Turn off intelligent recap
-
-There isn't a separate policy setting for intelligent recap without saving transcripts. To prevent users from using this feature while keeping Copilot enabled, turn off intelligent recap in the Teams meeting policy.
-
-Important
-
-Turning off intelligent recap disables intelligent recap for all meetings, regardless of whether transcripts are saved.
-
-To turn off intelligent recap, use the [Set-CsTeamsMeetingPolicy](/en-us/powershell/module/microsoftteams/set-csteamsmeetingpolicy) cmdlet and set the `-AllowIntelligentRecap` parameter to `$false`.
-
-Example:
-
-```powershell
-Set-CsTeamsMeetingPolicy -Identity <policyname> -AllowIntelligentRecap $false
-```
-
-## Configure expiration for AI summary documents
-
-AI summary documents are stored in the Meetings folder of the meeting organizer's OneDrive and, by default, expire after 120 days. You can configure a different expiration period in the Teams admin center or by using PowerShell.
-
-### Use the Teams admin center
-
-1. In the left navigation of the Teams admin center, go to **Meetings** &gt; **Meeting policies**.
-2. Select an existing policy or create a new one.
-3. Under **Copilot and other AI**, next to **Set a default expiration time for Intelligent Recap .docx files for non-transcribed meetings**, enter the number of days that documents are retained. You can specify a value from **1** to **9999** days, or **-1** for no expiration.
-4. Select **Save**.
-
-### Use PowerShell
-
-Use the [Set-CsTeamsMeetingPolicy](/en-us/powershell/module/microsoftteams/set-csteamsmeetingpolicy) cmdlet with the `-IntelligentRecapDocxFileExpirationDays` parameter.
-
-The following example sets the default expiration time to 180 days.
-
-```powershell
-Set-CsTeamsMeetingPolicy -Identity <policyname> -IntelligentRecapDocxFileExpirationDays 180
-```
 
 ## Compliance
 
@@ -120,8 +92,33 @@ Set-CsTeamsMeetingPolicy -Identity <policyname> -IntelligentRecapDocxFileExpirat
 
 ### How can I enable or disable this feature?
 
-- Enable: Intelligent recap without saving transcripts is automatically available to users who have a Copilot license and a meeting policy with Copilot enabled.
-- Disable: Use the [Set-CsTeamsMeetingPolicy](/en-us/powershell/module/microsoftteams/set-csteamsmeetingpolicy) cmdlet with the `-AllowIntelligentRecap` parameter to turn off intelligent recap while keeping Copilot enabled. Turning off intelligent recap disables intelligent recap for all meetings, regardless of whether transcripts are saved, and the related settings are unavailable in Teams.
+For more information about how to manage intelligent recap availability and default settings, see [Manage intelligent recap for Teams meetings](manage-intelligent-recap-meetings).
+
+### Can I allow intelligent recap while keeping recording and transcription turned off?
+
+Yes. First check the prerequisites, then configure the organizer's policy to prevent saved recordings and transcripts.
+
+1. In the Teams admin center:
+    1. Go to **Meetings** &gt; **Meeting policies**, and select the policy assigned to the organizer.
+    2. Set **Meeting recording** to **Off**, set **Transcription** to **Off**, and set **Copilot** to **On** (instead of **On with saved transcript required**).
+    3. Make sure the policy [allows intelligent recap](manage-intelligent-recap-meetings#enable-intelligent-recap), including for meetings without a saved transcript where the meeting type controls are available.
+2. In **Meeting options**, set **Allow Copilot** to **Only during the meeting**.
+
+These settings allow temporary speech-to-text processing for the AI summary without enabling a saved meeting recording or transcript. Verify that the meeting policy is assigned to the organizer, because changes to one policy don't affect other policies. For more information, see [Manage recording](meeting-recording#allow-or-prevent-users-from-recording), [Manage transcription](meeting-transcription-captions#live-transcription), and [Manage Copilot for Teams meetings and events](copilot-teams-transcription#manage-copilot-for-teams-meetings-and-events).
+
+### Why doesn't "During and after the meeting" work when transcription is turned off?
+
+**During and after the meeting** requires a saved transcript and doesn't meet the prerequisites for this experience. Selecting a meeting option doesn't override the transcription policy. For more information, see [Copilot and transcription](copilot-teams-transcription#transcription).
+
+### Can I turn off Copilot and keep intelligent recap without saving transcripts?
+
+This experience requires Copilot to be enabled. **Only during the meeting** limits when Copilot is available. It doesn't turn off in-meeting Copilot. The intelligent recap policy controls recap generation and doesn't independently block Copilot chat. For the supported Copilot settings, see [Manage Copilot for Teams meetings and events](copilot-teams-transcription#manage-copilot-for-teams-meetings-and-events).
+
+Intelligent recap also has its own meeting policy controls, which are separate from the **Copilot** setting. The meeting type controls are rolling out and might not be available in your tenant yet. Where available, admins can go to **Meetings** &gt; **Meeting policies** &gt; **Copilot and other AI** in the Teams admin center, and choose an **Intelligent recap** setting. The `-IntelligentRecapForEphemeralMeetings` PowerShell parameter configures recap for meetings without a saved transcript independently of recap for transcribed meetings. These controls don't remove the Copilot prerequisite for this experience. For more information, see [Configure intelligent recap by meeting type](manage-intelligent-recap-meetings#configure-intelligent-recap-by-meeting-type).
+
+### How can I set expiration for AI summary documents?
+
+To set when AI summary documents expire, see [Configure expiration for AI summary documents](manage-intelligent-recap-meetings#configure-expiration-for-ai-summary-documents).
 
 ### Is an AI summary generated for scheduled meetings, unscheduled meetings, and calls?
 
@@ -129,7 +126,15 @@ AI summaries are generated for scheduled meetings only.
 
 ### While a recap is being generated from live meeting data, where is the transcription data temporarily stored?
 
-During recap generation, transcription data is temporarily stored in a service-managed cache used by the recap service to generate the AI summary. Meeting participants don't have access to this temporary data. The cached data is automatically purged within one day. No meeting transcript is saved or retained after the meeting.
+The intelligent recap service uses temporary transcription data, also called an *ephemeral transcript*, to generate the AI summary. The data is held in a service-managed cache and automatically purged within 24 hours. Meeting participants can't access the cache, and no persistent meeting transcript is saved for viewing, downloading, or exporting.
+
+The AI summary is saved separately as a Word document in the organizer's OneDrive. The 24-hour limit applies to the temporary transcript cache, not the summary document. For more information about Microsoft Purview support, see Compliance.
+
+### Does not saving a transcript also anonymize the AI summary?
+
+No. Not saving a transcript is a retention choice, not an anonymization control. The AI summary can still contain participant names and identify who said or agreed to something. Turning off **Automatically identify me in live captions and live transcripts** doesn't guarantee that the AI summary will omit names, speaker labels, or other identifying details.
+
+If your organization requires summaries without participant attribution, assess that requirement separately from transcript retention before enabling this feature.
 
 ### Who can access the AI summary?
 

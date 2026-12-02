@@ -16,7 +16,7 @@ ms.service: msteams
 ms.subservice: teams-apps
 ms.custom: intro-get-started
 audience: admin
-ms.date: 2026-02-27T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00.0000000Z
 ms.collection:
 - M365-collaboration
 - tier2
@@ -110,6 +110,71 @@ To install apps using the app centric management UI, follow these steps:
         2. Select whom to install the app for and select **Apply**. The app is made available to the selected users and groups and there's no need to separately make the app available for the same users and groups.
 
         [![Screenshot showing app installation option for admins on the app details page.](media/app-install-app-details-page.png)](media/app-install-app-details-page.png#lightbox)
+
+## Install apps using Microsoft Graph
+
+You can use Microsoft Graph to check whether an app is installed and install it in a user's personal scope. This approach lets you automate installation of an existing app without requiring users to install it themselves.
+
+### App requirements and permissions
+
+Before you begin, ensure that:
+
+- The app is published to your organization's app store or the Teams Store. Microsoft Graph can't install an app that isn't published to either store.
+- The app supports personal scope and is [allowed for the target users](manage-apps#allow-or-block).
+- The Microsoft Entra application that calls Microsoft Graph has admin consent for the required permissions. These permissions authorize the calling application, not the users who receive the installed app.
+
+For unattended installation, use [app-only authentication](/en-us/graph/auth-v2-service). The requests in this section use the following application permissions:
+
+| Permission | Purpose |
+| --- | --- |
+| `AppCatalog.Read.All` | Look up an app in the Teams app catalog. |
+| `TeamsAppInstallation.ReadWriteForUser.All` | Check installation status and install an app for a user without a signed-in user. |
+
+Use permissions appropriate to the installation scenario. If a Teams app only needs to install itself, use `TeamsAppInstallation.ReadWriteSelfForUser.All` instead of permission to manage other apps. For self-installation, the app manifest must include `webApplicationInfo`, with an `id` that matches the Microsoft Entra application ID used to obtain the access token and a `resource` URL for the app. For other supported permissions, see [Install app for user](/en-us/graph/api/userteamwork-post-installedapps).
+
+### Get the app's catalog ID
+
+For an app published to your organization's app store, look up its catalog ID by using the `id` from its app manifest as the `externalId` filter:
+
+```http
+GET https://graph.microsoft.com/v1.0/appCatalogs/teamsApps?$filter=externalId eq '{IdFromManifest}'
+Authorization: Bearer {token}
+```
+
+Use the `id` of the returned `teamsApp` object as `{teamsAppId}` in subsequent requests. This catalog-generated ID differs from the app manifest ID. For an app published to the Teams Store, the catalog ID is the same as the app manifest ID; don't use the `externalId` filter for that app.
+
+The catalog ID identifies the Teams app, not the Microsoft Entra application used to authenticate requests. For more information, see [List apps in the Teams app catalog](/en-us/graph/api/appcatalogs-list-teamsapps).
+
+### Check whether the app is installed
+
+Replace `{user-id}` with the target user's Microsoft Entra object ID and `{teamsAppId}` with the app's catalog ID:
+
+```http
+GET https://graph.microsoft.com/v1.0/users/{user-id}/teamwork/installedApps?$expand=teamsApp&$filter=teamsApp/id eq '{teamsAppId}'
+Authorization: Bearer {token}
+```
+
+A successful request returns `200 OK`. An empty `value` array means the app isn't installed. If you use `TeamsAppInstallation.ReadWriteSelfForUser.All`, the request also returns an empty array when the `webApplicationInfo``id` doesn't match the Microsoft Entra application ID used to obtain the access token. Make sure these IDs match before you treat an empty result as not installed.
+
+If the array contains a `teamsAppInstallation` object, the app is already installed. An error response doesn't mean the app is absent. For more information, see [List apps installed for a user](/en-us/graph/api/userteamwork-list-installedapps).
+
+### Install the app for a user
+
+If the app isn't installed, send the following request:
+
+```http
+POST https://graph.microsoft.com/v1.0/users/{user-id}/teamwork/installedApps
+Authorization: Bearer {token}
+Content-Type: application/json
+
+{
+  "teamsApp@odata.bind": "https://graph.microsoft.com/v1.0/appCatalogs/teamsApps/{teamsAppId}"
+}
+```
+
+This example installs an app without granting resource-specific consent (RSC) application permissions. If the app requires those permissions, use an appropriate permission such as `TeamsAppInstallation.ReadWriteAndConsentForUser.All` and include the required `consentedPermissionSet` in the request. For the consent requirements and request body, see [Install an app and consent to its resource-specific permissions](/en-us/graph/api/userteamwork-post-installedapps#example-2-install-an-app-for-a-user-and-consent-to-the-resource-specific-permissions-required-by-the-app).
+
+A successful installation returns `201 Created` with no response body. Repeat the installation check to verify that the app is installed. A user might need to restart Teams to see the app.
 
 ## Install apps in an existing team
 

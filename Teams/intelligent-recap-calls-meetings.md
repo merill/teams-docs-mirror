@@ -8,10 +8,10 @@ ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: mabond
-author: mkbond007
-manager: pamgreen
-ms.reviewer: weizxue, nijait, benjamin.olson, harinlee, chenanqi
+ms.author: v-lanchin
+author: LanaChin8
+manager: v-jesserowe
+ms.reviewer: weizxue, nijait, benjamin.olson, harinlee, chenanqi, huhu
 ms.date: 2026-05-07T00:00:00.0000000Z
 ms.update-cycle: 180-days
 ms.topic: how-to
@@ -71,7 +71,9 @@ For scheduled meetings, intelligent recap is also available without saving meeti
 
 ## Prerequisites
 
-Intelligent recap is automatically available to users in your organization with the following required licenses and policies.
+Intelligent recap is available to users in your organization with the following required licenses and policies.
+
+For information about configuring intelligent recap for meetings, see [Manage intelligent recap for Teams meetings](manage-intelligent-recap-meetings).
 
 ### Licensing
 
@@ -83,7 +85,9 @@ Intelligent recap is automatically available to users in your organization with 
 
 #### Transcription
 
-To allow your users to use intelligent recap, you must turn on transcription:
+A saved transcript is required for intelligent recap in calls and events, and for the full intelligent recap experience in meetings. For scheduled meetings, organizers with a Microsoft Copilot license can generate AI summaries without saving a transcript. For more information, see [Intelligent recap in Teams meetings without saving transcripts](intelligent-recap-without-saving-transcripts).
+
+To enable transcription, see the following articles:
 
 - **PSTN, 1:1 peer-to-peer Voice over Internet Protocol (VoIP) calls:** To turn on transcription, see [Configure call recording, transcription, and captions in Teams](call-recording-transcription-captions#enable-call-transcription).
 - **Meetings, events, and group VoIP calls:** To turn on transcription, see [Admins - Manage transcription and captions for Teams meetings](meeting-transcription-captions#live-transcription).
