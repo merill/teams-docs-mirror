@@ -92,7 +92,7 @@ For more information about call control support with Teams, see [control calls u
 If you're a manufacturer and want to join the certification program, see [How to Join](certification-join) for requirements and available programs.
 
 # [Certified USB devices](#tab/usb)
-*Table Updated November 2026*
+*Table Updated December 2026*
 
 Note
 
@@ -119,6 +119,7 @@ The date format is MM/DD/YYYY.
 | HP Poly | Focus 620/625 Headset | 4/20/2026 | Certified for Microsoft Teams |
 | HP Poly | Focus 620/625 Fold Headset | 4/20/2026 | Certified for Microsoft Teams |
 | HP Poly | Mission 810/820 Headset | 4/15/2026 | Certified for Microsoft Teams |
+| Lenovo | ThinkPad Dual-Mode Wireless ANC Foldable Headset 8550 | 3/9/2026 | Certified for Microsoft Teams |
 | Dell | WB526 Webcam | 2/26/2026 | Certified for Microsoft Teams |
 | Dell | WB726 Webcam | 2/26/2026 | Certified for Microsoft Teams |
 | Yealink | UH44 Dual/Mono Headset | 2/20/2026 | Certified for Microsoft Teams |
