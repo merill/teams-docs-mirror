@@ -12,7 +12,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: mabond
-ms.date: 2026-11-26T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00.0000000Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -479,7 +479,7 @@ Meeting policies are used to control what features are available in meetings org
 | StreamingAttendeeMode | Disabled | This setting enables view-only mode for meetings that exceed the capacity of the main meeting. Read more about [Teams view-only meeting experience](view-only-meeting-experience). |
 | LimitPresenterRolePermissions | False | Reduces presenter role permissions for your tenant. To learn more, see [Limit presenter role permissions for your org](presenter-role-reduction). |
 | FeedbackSurveyforAnonymousUsers | Enabled | Determines if anonymous participants receive surveys to provide feedback about their meeting experience. To learn more, see [Manage feedback surveys for anonymous participants in Microsoft Teams meetings](meeting-surveys-anonymous-participants). |
-| AttendeeIdentityMasking | Enabled | This setting controls whether meeting organizers and organizers of events with up to 1,000 attendees can hide the names and photos of attendees from other attendees in the stage, roster, and chat. |
+| AttendeeIdentityMasking | DisabledUserOverride | This setting controls whether meeting organizers and organizers of events with up to 1,000 attendees can hide the names and photos of attendees from other attendees in the stage, roster, and chat. |
 
 ##### Related articles for meeting engagement policies
 

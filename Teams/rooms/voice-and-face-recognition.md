@@ -12,7 +12,7 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: elaineho
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00.0000000Z
 ms.update-cycle: 180-days
 ms.topic: concept-article
 audience: admin
@@ -138,7 +138,13 @@ The new policy includes three distinct settings which are enabled by default:
 | EnrollFace | Allows users to manually create and manage their face profiles via their Recognition settings for facial identification in meetings using supported cameras. |
 | PassiveVoiceEnrollment | Allows users to create their voice profiles via their voice data from Teams meetings for speaker identification, transcription, and voice isolation. |
 
-Enterprise administrators can turn on or off use of voice and face recognition and voice and face enrollment for specific users or groups using the Teams AI Policy. By default, voice and face recognition is available and enrollment is enabled for all users in the organization. Enterprise administrators can change the states of these parameters using PowerShell. Organizations with any of the preceding parameters enabled means the corresponding functionality is made accessible for the user. **Even if the feature is available, users still need to opt in to enroll their voice and face and create their voice and face profile before they can start using voice and face recognition**. See [Set-CsTeamsAIPolicy](/en-us/powershell/module/microsoftteams/set-csteamsaipolicy) and [New-CsTeamsAIPolicy](/en-us/powershell/module/microsoftteams/new-csteamsaipolicy) for specific guidance on policy creation and assignment.
+Enterprise administrators can turn on or off use of voice and face recognition and voice and face enrollment for specific users or groups using the Teams AI Policy. By default, voice and face recognition is available and enrollment is enabled for all users in the organization.
+
+Note
+
+Voice and face enrollment is disabled for all tenants with Education licenses. If your institution has questions about this or needs these features, contact Microsoft Support from the Microsoft 365 admin center. For steps, see [Get support for Microsoft 365 for business](/en-us/microsoft-365/admin/get-help-support).
+
+Enterprise administrators can change the states of these parameters using PowerShell. Organizations with any of the preceding parameters enabled means the corresponding functionality is made accessible for the user. **Even if the feature is available, users still need to opt in to enroll their voice and face and create their voice and face profile before they can start using voice and face recognition**. See [Set-CsTeamsAIPolicy](/en-us/powershell/module/microsoftteams/set-csteamsaipolicy) and [New-CsTeamsAIPolicy](/en-us/powershell/module/microsoftteams/new-csteamsaipolicy) for specific guidance on policy creation and assignment.
 
 To allow only active enrollment via manual submission of voice and face data from the Recognition settings for all users in your organization:
 
