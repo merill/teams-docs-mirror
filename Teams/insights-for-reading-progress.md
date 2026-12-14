@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Understand Insights for Reading Progress recommendations - Microsoft Teams | Microsoft Learn
+description: Learn how Insights data is used in Reading Progress to help improve students' reading proficiency.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/insights-for-reading-progress
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7af655be-9e7d-107b-59e6-f8fb4bb12eb7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,38 +18,30 @@ ms.topic: reference
 ms.service: msteams
 ms.subservice: teams-education
 audience: admin
-ms.reviewer: 
-ms.date: 2026-10-21T00:00:00.0000000Z
-description: Learn how Insights data is used in Reading Progress to help improve students' reading proficiency.
+ms.reviewer: ''
+ms.date: 2026-10-21T00:00:00Z
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-edu
 - tier2
-locale: en-us
 document_id: 27b694c2-cb44-5e20-265b-167f9d8b69ec
 document_version_independent_id: 27b694c2-cb44-5e20-265b-167f9d8b69ec
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/insights-for-reading-progress.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: insights-for-reading-progress
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/insights-for-reading-progress.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7e593268-8d01-46ef-aa78-9d1388e6a294
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/264d03ab-bab8-454b-a56c-0fedead7f602
-platformId: 7af655be-9e7d-107b-59e6-f8fb4bb12eb7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/insights-for-reading-progress.md
 ---
 
-# Understand Insights for Reading Progress recommendations - Microsoft Teams | Microsoft Learn
+# Understand Insights for Reading Progress recommendations - Microsoft Teams
 
 This article is for education IT admins who want to understand how Insights data is used for Reading Progress recommendations.
 

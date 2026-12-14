@@ -1,59 +1,52 @@
 ---
-layout: Conceptual
 title: Edge browser on Teams Rooms touch boards - Microsoft Teams | Microsoft Learn
+description: Microsoft Teams Rooms MTR touch board devices support a built-in Microsoft Edge browser running in private browsing Kiosk mode during a meeting or outside of one.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/edge-browser-for-touch-boards
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: df8eb32a-b8a3-f210-0593-5b283ec3f211
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Microsoft Teams Rooms MTR touch board devices support a built-in Microsoft Edge browser running in private browsing Kiosk mode during a meeting or outside of one.
-author: Yoojin-Jung
+author: officedocspr5
+ms.author: odocspr
 manager: sohailta
-ms.author: yoojinjung
 ms.service: msteams
 ms.subservice: itpro-rooms
 ms.topic: article
-ms.date: 2026-04-15T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-15T00:00:00Z
 document_id: c3c15e18-7e17-e4a8-7310-ab3acb2e260e
 document_version_independent_id: c3c15e18-7e17-e4a8-7310-ab3acb2e260e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/edge-browser-for-touch-boards.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/edge-browser-for-touch-boards
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/edge-browser-for-touch-boards.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: df8eb32a-b8a3-f210-0593-5b283ec3f211
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/edge-browser-for-touch-boards.md
 ---
 
-# Edge browser on Teams Rooms touch boards - Microsoft Teams | Microsoft Learn
+# Edge browser on Teams Rooms touch boards - Microsoft Teams
 
-Teams Rooms touch board devices, such as Surface Hub 3, support a built-in Microsoft Edge browser running in private browsing mode. This feature allows users in meeting rooms to securely access websites directly from the room system’s touch display, whether during a meeting or outside of one. Additionally, when a user shares the Edge browser window during a meeting (using the room system’s Share menu), a toggle is available to enable or disable sharing of the browser’s audio into the meeting. With the Edge browser enabled and configured, users in the room can tap the **Edge** icon on the Teams Rooms touch board device to launch a private browsing session. During meetings, users can use the **Share** tray to share the Edge browser content with meeting participants. 
+Teams Rooms touch board devices, such as Surface Hub 3, support a built-in Microsoft Edge browser running in private browsing mode. This feature allows users in meeting rooms to securely access websites directly from the room system’s touch display, whether during a meeting or outside of one. Additionally, when a user shares the Edge browser window during a meeting (using the room system’s Share menu), a toggle is available to enable or disable sharing of the browser’s audio into the meeting. With the Edge browser enabled and configured, users in the room can tap the **Edge** icon on the Teams Rooms touch board device to launch a private browsing session. During meetings, users can use the **Share** tray to share the Edge browser content with meeting participants.
 
 Note
 
-Edge browser on Teams Rooms devices is restricted from accessing the room’s camera and microphone directly through the browser. This limitation is in place to prevent conflicts with the Teams Rooms application, which manages AV hardware for meetings and collaboration. 
+Edge browser on Teams Rooms devices is restricted from accessing the room’s camera and microphone directly through the browser. This limitation is in place to prevent conflicts with the Teams Rooms application, which manages AV hardware for meetings and collaboration.
 
 Check out our video to learn more about using the Edge browser on Microsoft Teams Rooms touch board devices:
 
 ## Step 1: Confirm requirements
 
-1. Supported devices: A certified Teams Rooms on Windows touch board device
+1. Supported devices: A certified Teams Rooms on Windows touch board device.
 2. Teams Rooms Pro license assigned to resource account signed in to the device.
 3. Teams Rooms on Windows application version 5.4 or later installed on the device.
 
@@ -82,6 +75,6 @@ To apply Edge browser settings across multiple devices at once, use **Device Set
 
 ## Step 3: Review Microsoft 365 sign-in requirements
 
-When using the Edge browser on a touch board, end users may wish to login to their Microsoft 365 account to access files or collaborate on a document. It requires the end user to authenticate using their personal credentials that are subject to your organization’s conditional access policies. 
+When using the Edge browser on a touch board, end users may wish to login to their Microsoft 365 account to access files or collaborate on a document. It requires the end user to authenticate using their personal credentials that are subject to your organization’s conditional access policies.
 
 Depending on your organization’s conditional access design, users may be blocked due to the design of InPrivate mode in Microsoft Edge that prevents conditional access from getting device **or** user context information as part of the sign-in. This means that conditional access controls that grant access based on device compliance status or user account app protection policies may not work with the kiosk mode Edge browser provided as part of Teams Rooms on Windows. In this case, the conditional access administrator may need to create a policy excluding sign-in attempts from Teams Rooms Touch Board devices. It can be accomplished in several ways including [Compliant Network (via Global Secure Access)](/en-us/entra/global-secure-access/how-to-compliant-network) or [trusted network location](/en-us/entra/identity/conditional-access/concept-assignment-network).

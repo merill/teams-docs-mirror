@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Required mobile diagnostic data for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: A list of mobile properties and events for the policy controls for Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/privacy/policy-control-diagnostic-data-mobile
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 48de82b7-4b77-7580-f497-b87a7a3b206f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,42 +19,31 @@ ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: majaisin,stbyer
-ms.date: 2020-05-06T00:00:00.0000000Z
-description: A list of mobile properties and events for the policy controls for Microsoft Teams.
+ms.date: 2020-05-06T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - privacy-teams
 - must-keep
-locale: en-us
 document_id: de93ab5e-1886-4f35-7c22-1775ec5b9f17
 document_version_independent_id: 77205f7f-3bdf-77d8-0809-3d4835177fa6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/privacy/policy-control-diagnostic-data-mobile.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/policy-control-diagnostic-data-mobile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/privacy/policy-control-diagnostic-data-mobile.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 48de82b7-4b77-7580-f497-b87a7a3b206f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/privacy/policy-control-diagnostic-data-mobile.md
 ---
 
-# Required mobile diagnostic data for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Required mobile diagnostic data for Microsoft Teams - Microsoft Teams
 
 The following article contains a list of Microsoft Teams mobile events, and lists of properties each event collects.
 

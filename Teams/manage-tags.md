@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage tags in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn to manage how tags are used in your organization in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-tags
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c2996aea-c1bb-8fe7-26ab-e9dc6053d894
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: yinchang
-ms.date: 2026-10-01T00:00:00.0000000Z
+ms.date: 2026-10-01T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -26,31 +29,23 @@ ms.collection:
 - m365-frontline
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn to manage how tags are used in your organization in Microsoft Teams.
-locale: en-us
 document_id: b16e659e-cf07-268a-e224-fa444749ac29
 document_version_independent_id: ee822a8d-b331-998f-e336-b1fa510f35c0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-tags.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-tags
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-tags.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c2996aea-c1bb-8fe7-26ab-e9dc6053d894
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-tags.md
 ---
 
-# Manage tags in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage tags in Microsoft Teams - Microsoft Teams
 
 Tags in Microsoft Teams let users quickly and easily connect with a subset of people on a team. There are three kinds of tags in Teams.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Rooms on Windows and Teams Android device security - Microsoft Teams | Microsoft Learn
+description: Learn how to your Microsoft Teams Rooms on Windows and Teams Android devices are secure by default.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/security
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3be8604e-8fd4-61a2-5758-a4c9bdcb43b0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: kimmatlock
-ms.date: 2026-08-05T00:00:00.0000000Z
+ms.date: 2026-08-05T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -21,36 +24,25 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devicesf
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: Learn how to your Microsoft Teams Rooms on Windows and Teams Android devices are secure by default.
-locale: en-us
 document_id: 5b7aefa0-8fec-fc04-3493-f829e8eb92e3
 document_version_independent_id: 5b7aefa0-8fec-fc04-3493-f829e8eb92e3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/security.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3be8604e-8fd4-61a2-5758-a4c9bdcb43b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/security.md
 ---
 
-# Microsoft Teams Rooms on Windows and Teams Android device security - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Rooms on Windows and Teams Android device security - Microsoft Teams
 
 This article provides security guidance for Microsoft Teams Rooms devices on both Windows and Android as well as Teams panels, Teams Phone, and Teams Displays. This guidance includes information on hardware, software, network, and account security.
 

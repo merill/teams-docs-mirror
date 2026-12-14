@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Overview of dynamic membership for teams - Microsoft Teams | Microsoft Learn
+description: Learn how Microsoft Teams supports teams associated with Microsoft 365 groups by using dynamic membership.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/dynamic-memberships
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6a4b446f-2764-5f76-e50d-b7c690e829d7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: arnavgupta
-ms.date: 2026-06-15T00:00:00.0000000Z
+ms.date: 2026-06-15T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 search.appverid: MET150
-description: Learn how Microsoft Teams supports teams associated with Microsoft 365 groups by using dynamic membership.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.custom:
 - seo-marvel-apr2020
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 6a578ddb-6494-9bda-529e-0156e5ab7c30
 document_version_independent_id: 57d519c9-90f0-873d-ffef-589f0b3b3ac9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/dynamic-memberships.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dynamic-memberships
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/dynamic-memberships.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 6a4b446f-2764-5f76-e50d-b7c690e829d7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/dynamic-memberships.md
 ---
 
-# Overview of dynamic membership for teams - Microsoft Teams | Microsoft Learn
+# Overview of dynamic membership for teams - Microsoft Teams
 
 Microsoft Teams supports teams associated with Microsoft 365 groups by using *dynamic membership*. Dynamic membership defines membership of a team by one or more rules that check for certain user attributes in Microsoft Entra ID. Users are automatically added or removed to the correct teams as user attributes change or users join and leave the tenant.
 

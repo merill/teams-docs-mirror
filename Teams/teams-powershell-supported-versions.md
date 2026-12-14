@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams PowerShell Module - Supported Versions - Microsoft Teams | Microsoft Learn
+description: Learn about versions supported of the Teams PowerShell Module, used for administration of Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-powershell-supported-versions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: aadf6383-64da-270b-5dde-688f4e7bb5eb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,39 +14,30 @@ recommendations: true
 author: pbafna03
 ms.author: pbafna
 ms.reviewer: pbafna
-ms.date: 2022-01-08T00:00:00.0000000Z
+ms.date: 2022-01-08T00:00:00Z
 manager: sshastri
 ms.topic: reference
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.collection:
-- M365-collaboration
-description: Learn about versions supported of the Teams PowerShell Module, used for administration of Microsoft Teams.
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 8c413445-e3d6-d6b8-4671-bd737bbdf130
 document_version_independent_id: 8c413445-e3d6-d6b8-4671-bd737bbdf130
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-powershell-supported-versions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-powershell-supported-versions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-powershell-supported-versions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: aadf6383-64da-270b-5dde-688f4e7bb5eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-powershell-supported-versions.md
 ---
 
-# Teams PowerShell Module - Supported Versions - Microsoft Teams | Microsoft Learn
+# Teams PowerShell Module - Supported Versions - Microsoft Teams
 
 Microsoft Teams PowerShell Module (TPM) versions in the 4.x.x series or later are the only versions supported now. All earlier versions are fully retired.
 

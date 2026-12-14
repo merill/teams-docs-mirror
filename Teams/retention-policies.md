@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage retention policies for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Use retention policies for Microsoft Teams to keep messages that your organization needs to comply with internal policies, industry regulations, or legal requirements, and to delete messages that are considered a liability or has no legal business value.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/retention-policies
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f51b0f8b-0a17-520a-4927-bc00efcd9a26
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,46 +16,37 @@ ms.author: divyasrirk
 ms.reviewer:
 - anwara
 - prvijay
-ms.date: 2025-02-19T00:00:00.0000000Z
+ms.date: 2025-02-19T00:00:00Z
 manager: prgholve
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-description: Use retention policies for Microsoft Teams to keep messages that your organization needs to comply with internal policies, industry regulations, or legal requirements, and to delete messages that are considered a liability or has no legal business value.
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - tier1
 - purview-compliance
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: f55c52a5-5841-b9c9-1607-2013dc3f2e20
 document_version_independent_id: 16d93458-5e01-646f-dac5-31306cc7f3fb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/retention-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: retention-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/retention-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f51b0f8b-0a17-520a-4927-bc00efcd9a26
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/retention-policies.md
 ---
 
-# Manage retention policies for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage retention policies for Microsoft Teams - Microsoft Teams
 
 Note
 

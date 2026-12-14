@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Multi-line in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to configure multi-line for users in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/multi-line
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2a196786-4315-6e44-77b1-a059bb2aec37
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,41 +18,32 @@ ms.reviewer: mshaikh
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
-ms.date: 2026-03-27T00:00:00.0000000Z
+ms.date: 2026-03-27T00:00:00Z
 audience: admin
 search.appverid: MET150
-description: Learn how to configure multi-line for users in Microsoft Teams.
 ms.localizationpriority: medium
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- CSH
-locale: en-us
+f1.keywords: CSH
 document_id: 326fbba2-062a-c3d5-ac60-c5476f0eb59b
 document_version_independent_id: 326fbba2-062a-c3d5-ac60-c5476f0eb59b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/multi-line.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: multi-line
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/multi-line.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 2a196786-4315-6e44-77b1-a059bb2aec37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/multi-line.md
 ---
 
-# Configure Multi-line in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Configure Multi-line in Microsoft Teams - Microsoft Teams
 
 This article describes how to configure multi-line for users with Teams Phone in Microsoft Teams. Multi‑line gives callers more flexibility and control by allowing administrators to assign more than one phone number to a single user. With full support across Teams desktop, Teams web and Teams devices, users can seamlessly make and receive calls from multiple numbers without switching accounts or hardware. One person can present different outgoing caller IDs (or "lines") and receive calls on multiple business numbers — all integrated in Teams. This feature makes it easy to manage different roles, departments, or regional identities—all from one unified Teams experience.
 

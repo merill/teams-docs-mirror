@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up and manage Teams Rooms on Windows custom backgrounds - Microsoft Teams | Microsoft Learn
+description: Learn how to set up custom backgrounds on Teams Rooms front-of-room and touch console displays.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/custom-backgrounds
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 044cbb76-9c1f-727a-2d19-fc79e6fca835
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: henrikalim
-ms.date: 2026-01-07T00:00:00.0000000Z
+ms.date: 2026-01-07T00:00:00Z
 ms.topic: install-set-up-deploy
 audience: Admin
 ms.service: msteams
@@ -21,36 +24,27 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.custom: seo-marvel-apr2020
 ms.assetid: f09f4c2a-2608-473a-9a27-f94017d6e9dd
-description: Learn how to set up custom backgrounds on Teams Rooms front-of-room and touch console displays.
-locale: en-us
 document_id: 104c1570-b5b0-fe02-0d8c-c3d31518e8d7
 document_version_independent_id: 104c1570-b5b0-fe02-0d8c-c3d31518e8d7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/custom-backgrounds.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/custom-backgrounds
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/custom-backgrounds.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 044cbb76-9c1f-727a-2d19-fc79e6fca835
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/custom-backgrounds.md
 ---
 
-# Set up and manage Teams Rooms on Windows custom backgrounds - Microsoft Teams | Microsoft Learn
+# Set up and manage Teams Rooms on Windows custom backgrounds - Microsoft Teams
 
 You can create and deploy custom background images for your Teams Rooms on Windows devices to represent your brand or to provide instructions to Teams Rooms users. For example, you can add your company logo and include contact information for your organization's help desk to your custom background.
 
@@ -329,7 +323,8 @@ After you've copied your custom background to the device, you need to tell Teams
 
 ```xml
 <SkypeSettings>
-  <Theming><ThemeName>Custom</ThemeName>
+  <Theming>
+	<ThemeName>Custom</ThemeName>
     <CustomThemeImageUrl>ContosoBackground.png</CustomThemeImageUrl>
   </Theming>
 </SkypeSettings>

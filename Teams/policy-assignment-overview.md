@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Assign policies in Teams - Microsoft Teams | Microsoft Learn
+description: Learn the different ways to assign policies and policy packages to users and groups in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/policy-assignment-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 659b7554-3009-f2d9-5184-cf6ca0e07df7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: tomkau, ritikag, jastark
-ms.date: 2021-03-10T00:00:00.0000000Z
+ms.date: 2021-03-10T00:00:00Z
 ms.topic: get-started
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: Admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn the different ways to assign policies and policy packages to users and groups in Microsoft Teams.
 f1keywords:
 - ms.teamsadmincenter.bulkoperations.users.edit
 - ms.teamsadmincenter.bulkoperations.edit
-locale: en-us
 document_id: c9cdd2f0-86e0-6001-1600-e1617b14e338
 document_version_independent_id: c9cdd2f0-86e0-6001-1600-e1617b14e338
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/policy-assignment-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: policy-assignment-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/policy-assignment-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: 659b7554-3009-f2d9-5184-cf6ca0e07df7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/policy-assignment-overview.md
 ---
 
-# Assign policies in Teams - Microsoft Teams | Microsoft Learn
+# Assign policies in Teams - Microsoft Teams
 
 As an admin, you use policies to control the Teams features that are available to users in your organization. For example, there are calling policies, meeting policies, and messaging policies, to name just a few.
 

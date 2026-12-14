@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Create an inclusive Teams meeting experience for all participants - Microsoft Teams | Microsoft Learn
+description: Find out how to use Teams to create an inclusive meeting experience for your hybrid work force.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 48fe85ea-14ca-d5b6-1d78-1d9997620407
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: tonysmit
 author: MSTonySmith
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: solution-overview
 audience: Admin
 ms.service: msteams
@@ -27,31 +30,23 @@ f1.keywords:
 - remote work
 - Teams meetings
 ms.localizationpriority: high
-description: Find out how to use Teams to create an inclusive meeting experience for your hybrid work force.
-locale: en-us
 document_id: afa4e3e8-5dbd-7784-1f83-0610e7218d02
 document_version_independent_id: afa4e3e8-5dbd-7784-1f83-0610e7218d02
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/hybrid-meetings-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-meetings-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/hybrid-meetings-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 48fe85ea-14ca-d5b6-1d78-1d9997620407
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/hybrid-meetings-overview.md
 ---
 
-# Create an inclusive Teams meeting experience for all participants - Microsoft Teams | Microsoft Learn
+# Create an inclusive Teams meeting experience for all participants - Microsoft Teams
 
 Microsoft Teams meetings are a place where people come together to exchange ideas and work on hard problems. In a time when workplace environments are undergoing significant change, it can be challenging to bring people together and enable effective meetings. This solution shows you how can bring together Microsoft Teams, Teams Rooms devices, room design, meeting principles, and business practices, to create an inclusive meeting environment. An inclusive environment enables communication and collaboration between all recipients, regardless of whether they're in the room, remote, or have a disability.
 

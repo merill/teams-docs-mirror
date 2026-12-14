@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Remotely access a Teams Room on Windows console - Microsoft Teams | Microsoft Learn
+description: Set up remote access in Microsoft Teams Rooms Pro Management for troubleshooting and managing Teams Rooms consoles devices.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/remotely-access-teams-rooms
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 320d0034-4f36-4763-b11a-8fcd830b51ae
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: kimmatlock
-ms.date: 2025-04-02T00:00:00.0000000Z
+ms.date: 2025-04-02T00:00:00Z
 ms.topic: install-set-up-deploy
 audience: admin
 ms.service: msteams
@@ -21,36 +24,27 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-consoles
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
 ms.custom: QuickDraft
-description: Set up remote access in Microsoft Teams Rooms Pro Management for troubleshooting and managing Teams Rooms consoles devices.
-locale: en-us
 document_id: fd6eadf7-3f91-8003-fbce-5c68cdc2c4ae
 document_version_independent_id: fd6eadf7-3f91-8003-fbce-5c68cdc2c4ae
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/remotely-access-teams-rooms.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/remotely-access-teams-rooms
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/remotely-access-teams-rooms.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 320d0034-4f36-4763-b11a-8fcd830b51ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/remotely-access-teams-rooms.md
 ---
 
-# Remotely access a Teams Room on Windows console - Microsoft Teams | Microsoft Learn
+# Remotely access a Teams Room on Windows console - Microsoft Teams
 
 This article provides guidance on setting up remote access in Microsoft Teams Rooms Pro Management portal. Using remote access lets support staff securely troubleshoot hardware and software configuration issues on unattended Teams Rooms consoles without having the console next to them.
 

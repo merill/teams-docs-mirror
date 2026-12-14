@@ -1,57 +1,51 @@
 ---
-layout: Conceptual
 title: Microsoft 365 Government - GCC deployments - Microsoft Teams | Microsoft Learn
+description: Guidance for IT pros to drive Microsoft 365 deployments in entities that handle data subject to US government regulation
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/plan-for-government-gcc
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8825c50d-a279-4ec3-b9bb-790785c30f39
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: install-set-up-deploy
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: daro
-ms.date: 2018-07-16T00:00:00.0000000Z
+ms.date: 2018-07-16T00:00:00Z
 audience: admin
-description: Guidance for IT pros to drive Microsoft 365 deployments in entities that handle data subject to US government regulation
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Teams-upgrade-guidance
 - seo-marvel-mar2020
 ms.collection:
 - M365-collaboration
 - remotework
-locale: en-us
 document_id: e7faee29-6d56-f3bf-766c-6deaefe92e34
 document_version_independent_id: 6029b6f8-7d49-6474-fa40-2793000c74a4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/plan-for-government-gcc.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-for-government-gcc
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/plan-for-government-gcc.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 8825c50d-a279-4ec3-b9bb-790785c30f39
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/plan-for-government-gcc.md
 ---
 
-# Microsoft 365 Government - GCC deployments - Microsoft Teams | Microsoft Learn
+# Microsoft 365 Government - GCC deployments - Microsoft Teams
 
 This guidance is for IT pros who are driving deployments of Microsoft 365 in US federal, state, local, tribal, or territorial government entities or other entities that handle data that's subject to government regulations and requirements, where the use of Microsoft 365 Government - GCC is appropriate to meet these requirements. New March 26, 2020: Don't miss our downloadable [Quick Start guide for GCC](https://download.microsoft.com/download/a/7/3/a73633b9-9be8-42b2-adc3-7809ad924495/Quick-Start-Guide-for-GCC.pdf).
 

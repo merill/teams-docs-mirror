@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Understand partner apps in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about partner apps for Teams created by app developers and by Microsoft partners.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/overview-third-party-apps
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: aa05b02a-9517-bd75-c5cc-468eb220c30b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn about partner apps for Teams created by app developers and by Microsoft partners.
 ms.topic: concept-article
 author: vikasalmal0201
 ms.author: vikasalmal
@@ -16,38 +18,29 @@ manager: prkosh
 audience: admin
 ms.subservice: teams-apps
 ms.service: msteams
-ms.date: 2026-05-22T00:00:00.0000000Z
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
+ms.date: 2026-05-22T00:00:00Z
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: d944881a-6668-2883-4729-ec84bf1af7ca
 document_version_independent_id: d944881a-6668-2883-4729-ec84bf1af7ca
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/overview-third-party-apps.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: overview-third-party-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/overview-third-party-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: aa05b02a-9517-bd75-c5cc-468eb220c30b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/overview-third-party-apps.md
 ---
 
-# Understand partner apps in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Understand partner apps in Microsoft Teams - Microsoft Teams
 
 Teams Store provides many useful apps created by partner software developers, in addition to apps provided by Microsoft. To use these apps, as an admin, you set an app governance process that balances wide-ranging requirements of users along with your organization's IT policies, standards, and risk-profiles. While partner providers created these apps, Microsoft does rigorous validation of the functionality, usability, and security of these apps. Only after the validation, Microsoft makes the apps available in Teams store. For the users to benefit from the rich app ecosystem, app governance by admins is a key step.
 

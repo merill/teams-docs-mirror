@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Join meetings on Teams Rooms using a QR code - Microsoft Teams | Microsoft Learn
+description: 'Admins learn how to use and configure QR codes on Microsoft Teams Rooms on Windows and Microsoft Teams Rooms on Android to join a meeting. This is an alternative proximity join experience for easier ad-hoc usage of meeting rooms. '
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/teams-rooms-qr-codes
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e7dab3af-2e0a-e1dc-5a82-00793235fd05
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: leungsam
-ms.date: 2026-04-13T00:00:00.0000000Z
+ms.date: 2026-04-13T00:00:00Z
 ms.topic: how-to
 audience: admin
 ms.service: msteams
@@ -21,35 +24,26 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-consoles
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: 'Admins learn how to use and configure QR codes on Microsoft Teams Rooms on Windows and Microsoft Teams Rooms on Android to join a meeting. This is an alternative proximity join experience for easier ad-hoc usage of meeting rooms. '
-locale: en-us
 document_id: da00476e-2edb-5ae0-3236-57360fe65f78
 document_version_independent_id: da00476e-2edb-5ae0-3236-57360fe65f78
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/teams-rooms-qr-codes.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/teams-rooms-qr-codes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/teams-rooms-qr-codes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e7dab3af-2e0a-e1dc-5a82-00793235fd05
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/teams-rooms-qr-codes.md
 ---
 
-# Join meetings on Teams Rooms using a QR code - Microsoft Teams | Microsoft Learn
+# Join meetings on Teams Rooms using a QR code - Microsoft Teams
 
 **Teams Rooms on Windows** and **Teams Rooms on Android** let users scan a QR code on the home screen to join a meeting, start an ad hoc meeting, or cast content from a mobile device. QR code join is available with all Teams Rooms licenses.
 

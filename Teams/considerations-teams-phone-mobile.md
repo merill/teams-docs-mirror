@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Considerations for Teams Phone Mobile - Microsoft Teams | Microsoft Learn
+description: Learn about emergency calling considerations for Teams Phone Mobile.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/considerations-teams-phone-mobile
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e7767220-f693-e27f-720a-23aede317f8d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2024-05-08T00:00:00.0000000Z
+ms.date: 2024-05-08T00:00:00Z
 ms.topic: article
 ms.assetid: 589bf5f5-490a-4215-8588-99bab7d33e31
 ms.tgt.pltfrm: cloud
@@ -26,32 +29,24 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-ms.custom: 
-description: Learn about emergency calling considerations for Teams Phone Mobile.
-locale: en-us
+ms.custom: ''
 document_id: 115c3ed7-a914-61ac-b90d-c697ec6761b2
 document_version_independent_id: 115c3ed7-a914-61ac-b90d-c697ec6761b2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/considerations-teams-phone-mobile.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: considerations-teams-phone-mobile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/considerations-teams-phone-mobile.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e7767220-f693-e27f-720a-23aede317f8d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/considerations-teams-phone-mobile.md
 ---
 
-# Considerations for Teams Phone Mobile - Microsoft Teams | Microsoft Learn
+# Considerations for Teams Phone Mobile - Microsoft Teams
 
 This article describes considerations for emergency calling for Teams Phone Mobile users. Before reading this article, see emergency calling concepts and definitions in [Plan and manage emergency calling](what-are-emergency-locations-addresses-and-call-routing).
 

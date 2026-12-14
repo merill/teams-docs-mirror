@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: On-network Conferencing for Audio Conferencing - Microsoft Teams | Microsoft Learn
+description: This article describes On-network for Audio Conferencing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/audio-conferencing-on-network
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 491bd4c3-23f4-e216-d291-302b87eb07a7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2025-01-29T00:00:00.0000000Z
+ms.date: 2025-01-29T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 audience: admin
@@ -25,35 +28,25 @@ ms.collection:
 - Tier1
 - m365initiative-meetings
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-ms.custom:
-- Audio Conferencing
-description: This article describes On-network for Audio Conferencing.
-locale: en-us
+f1.keywords: NOCSH
+ms.custom: Audio Conferencing
 document_id: 0d4b1670-ab39-621e-025e-17d7d747cc09
 document_version_independent_id: dcdd8284-ad29-4e46-4731-63fbbce08fb0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/audio-conferencing-on-network.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: audio-conferencing-on-network
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/audio-conferencing-on-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 491bd4c3-23f4-e216-d291-302b87eb07a7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/audio-conferencing-on-network.md
 ---
 
-# On-network Conferencing for Audio Conferencing - Microsoft Teams | Microsoft Learn
+# On-network Conferencing for Audio Conferencing - Microsoft Teams
 
 On-network Conferencing allows your organization to send inbound and outbound Audio Conferencing calls to Microsoft dial-in numbers through Direct Routing. This capability isn't intended to extend the support of Audio Conferencing to non-Microsoft dial-in numbers. Using On-network Conferencing to route inbound calls through non-Microsoft dial-in numbers or outbound calls to the Public Switched Telephone Network (PSTN) from Microsoft Audio Conferencing Bridge isn't supported.
 

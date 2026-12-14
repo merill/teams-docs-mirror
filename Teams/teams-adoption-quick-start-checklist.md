@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams adoption quick start checklist - Microsoft Teams | Microsoft Learn
+description: Use this quick-start checklist to ensure success as your organization starts to adopt Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-quick-start-checklist
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c6072514-b6d2-72b8-84e1-596861c5928f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: jtremper
-ms.date: 2018-11-09T00:00:00.0000000Z
+ms.date: 2018-11-09T00:00:00Z
 audience: Admin
 ms.topic: checklist
 ms.service: msteams
@@ -19,39 +22,30 @@ ms.subservice: msteams-admin
 ms.reviewer: karuanag
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Use this quick-start checklist to ensure success as your organization starts to adopt Microsoft Teams.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adopt
 - seo-marvel-apr2020
 ms.collection:
 - Teams_ITAdmin_Adopt
 - M365-collaboration
-locale: en-us
 document_id: c465c60b-a9f9-0c83-90ed-9772ac0da85e
 document_version_independent_id: 084bcb58-91b3-8436-ec5a-1efd2b862e65
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-adoption-quick-start-checklist.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-adoption-quick-start-checklist
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-adoption-quick-start-checklist.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c6072514-b6d2-72b8-84e1-596861c5928f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-adoption-quick-start-checklist.md
 ---
 
-# Microsoft Teams adoption quick start checklist - Microsoft Teams | Microsoft Learn
+# Microsoft Teams adoption quick start checklist - Microsoft Teams
 
 ## Get started driving adoption of Microsoft Teams
 

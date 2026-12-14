@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure a custom banner for compliance recording in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to create and configure custom banner text that's displayed to participants in meetings and calls when compliance recording is enabled.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-compliance-recording-custom-banner
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7d975e27-743e-a3a5-0bd3-052e82187cb5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,39 +14,30 @@ recommendations: true
 ms.author: v-lanchin
 author: LanaChin8
 manager: anahitab
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 audience: admin
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: kkodali
-description: Learn how to create and configure custom banner text that's displayed to participants in meetings and calls when compliance recording is enabled.
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: c7fae4eb-c5a5-b313-59d5-aec1b362c266
 document_version_independent_id: c7fae4eb-c5a5-b313-59d5-aec1b362c266
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-compliance-recording-custom-banner.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-compliance-recording-custom-banner
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-compliance-recording-custom-banner.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7d975e27-743e-a3a5-0bd3-052e82187cb5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-compliance-recording-custom-banner.md
 ---
 
-# Configure a custom banner for compliance recording in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Configure a custom banner for compliance recording in Microsoft Teams - Microsoft Teams
 
 The Compliance Recording Custom Banner feature in Microsoft Teams enables admins to configure custom banner text that's displayed to participants in meetings, two-party calls, and group calls when compliance recording is enabled.
 

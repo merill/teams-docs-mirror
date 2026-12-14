@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Accessing the Pro Management portal - Microsoft Teams | Microsoft Learn
+description: Learn about how to access the Microsoft Teams Rooms Pro Management portal.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/enrolling-mtrp-managed-service
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ead2e6d3-99fa-3306-063d-83d3d5428766
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: ayerragangu
-ms.date: 2026-09-28T00:00:00.0000000Z
+ms.date: 2026-09-28T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -23,32 +26,24 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about how to access the Microsoft Teams Rooms Pro Management portal.
-f1keywords: 
-locale: en-us
+f1keywords: ''
 document_id: 5f92b3e4-3b95-271d-6926-f31704caae5f
 document_version_independent_id: 8089fb49-82fe-3e20-1ae6-6b98bf2b2516
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/enrolling-mtrp-managed-service.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/enrolling-mtrp-managed-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/enrolling-mtrp-managed-service.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ead2e6d3-99fa-3306-063d-83d3d5428766
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/enrolling-mtrp-managed-service.md
 ---
 
-# Accessing the Pro Management portal - Microsoft Teams | Microsoft Learn
+# Accessing the Pro Management portal - Microsoft Teams
 
 To access the Teams Rooms Pro Management portal, you need to assign one or more users to the below roles:
 

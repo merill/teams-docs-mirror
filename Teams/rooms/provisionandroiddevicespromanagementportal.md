@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Enroll and provision Teams Android devices in the Pro Management portal - Microsoft Teams | Microsoft Learn
+description: Enroll and provision Teams Android devices in the Pro Management portal
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/provisionandroiddevicespromanagementportal
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: fcade2b7-70b6-365f-6747-9c65914cfb1f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Enroll and provision Teams Android devices in the Pro Management portal
 author: ivlists
 ms.author: vapati
 ms.service: msteams
 ms.topic: how-to
-ms.date: 2026-11-01T00:00:00.0000000Z
+ms.date: 2026-11-01T00:00:00Z
 ms.subservice: itpro-devices
 ms.manager: srpall
 manager: srpall
-locale: en-us
 document_id: 405b8b21-f19e-d37a-3002-804303d88a1e
 document_version_independent_id: 405b8b21-f19e-d37a-3002-804303d88a1e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/provisionandroiddevicespromanagementportal.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/provisionandroiddevicespromanagementportal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/provisionandroiddevicespromanagementportal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: fcade2b7-70b6-365f-6747-9c65914cfb1f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/provisionandroiddevicespromanagementportal.md
 ---
 
-# Enroll and provision Teams Android devices in the Pro Management portal - Microsoft Teams | Microsoft Learn
+# Enroll and provision Teams Android devices in the Pro Management portal - Microsoft Teams
 
 Use the **Microsoft Teams Rooms Pro Management portal (PMP)** to enroll and provision Teams Android devices for your organization. You attest each device to your tenant with a verification code, activate it on-site, and then remotely sign in a device account — all from a single page.
 

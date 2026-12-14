@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams meeting recording and transcript storage and permissions in OneDrive and SharePoint - Microsoft Teams | Microsoft Learn
+description: Learn about how meeting recordings are stored in OneDrive and SharePoint, and permissions.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/tmr-meeting-recording-change
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 19d1c8af-e1af-cd4b-c635-0e2c9470a635
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,49 +14,36 @@ recommendations: true
 ms.author: wlibebe
 author: wlibebe
 ms.reviewer: yudma, yujin1, lisma, ritikag
-ms.date: 2026-09-23T00:00:00.0000000Z
+ms.date: 2026-09-23T00:00:00Z
 manager: pamgreen
 ms.topic: article
 audience: admin
 ms.service: msteams
 ms.subservice: meetings
 search.appverid: MET150
-description: Learn about how meeting recordings are stored in OneDrive and SharePoint, and permissions.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - highpri
-locale: en-us
 document_id: 05552174-1baa-6c4f-14fe-42b8ef1ff394
 document_version_independent_id: 05552174-1baa-6c4f-14fe-42b8ef1ff394
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/tmr-meeting-recording-change.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tmr-meeting-recording-change
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/tmr-meeting-recording-change.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 19d1c8af-e1af-cd4b-c635-0e2c9470a635
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/tmr-meeting-recording-change.md
 ---
 
-# Teams meeting recording and transcript storage and permissions in OneDrive and SharePoint - Microsoft Teams | Microsoft Learn
+# Teams meeting recording and transcript storage and permissions in OneDrive and SharePoint - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Calls
 

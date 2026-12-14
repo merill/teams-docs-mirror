@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Teams policy packages for frontline workers - Microsoft Teams | Microsoft Learn
+description: Learn how to use and manage Teams policy packages for frontline workers in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/policy-packages-flw
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a6bfaa48-a578-3f1e-2d0c-390afefa2e9a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.reviewer: 
-ms.date: 2024-07-25T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2024-07-25T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
@@ -21,35 +24,27 @@ ms.collection:
 - M365-collaboration
 - m365-frontline
 - highpri
-f1.keywords: 
-ms.custom: 
+f1.keywords: ''
+ms.custom: ''
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn how to use and manage Teams policy packages for frontline workers in your organization.
-locale: en-us
 document_id: 7d5d86f4-f446-26ba-3a05-bb692da3bc8e
 document_version_independent_id: 7d5d86f4-f446-26ba-3a05-bb692da3bc8e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/policy-packages-flw.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: policy-packages-flw
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/policy-packages-flw.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a6bfaa48-a578-3f1e-2d0c-390afefa2e9a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/policy-packages-flw.md
 ---
 
-# Teams policy packages for frontline workers - Microsoft Teams | Microsoft Learn
+# Teams policy packages for frontline workers - Microsoft Teams
 
 ## Overview
 

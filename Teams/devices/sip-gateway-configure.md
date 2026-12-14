@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure SIP Gateway - Microsoft Teams | Microsoft Learn
+description: Learn how to configure SIP Gateway.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/sip-gateway-configure
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f9142962-5126-f4d4-445d-e05665811ed5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: chasing
-ms.date: 2024-08-08T00:00:00.0000000Z
+ms.date: 2024-08-08T00:00:00Z
 ms.topic: how-to
 audience: admin
 ms.service: msteams
@@ -26,36 +29,26 @@ search.appverid: MET150
 f1.keywords:
 - NOCSH
 - ms.teamsadmincenter.directrouting.overview
-description: Learn how to configure SIP Gateway.
 ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-jun2020
-locale: en-us
 document_id: eec3c3ff-6656-7ead-aa0b-ba8f056021da
 document_version_independent_id: eec3c3ff-6656-7ead-aa0b-ba8f056021da
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/sip-gateway-configure.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/sip-gateway-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/sip-gateway-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: f9142962-5126-f4d4-445d-e05665811ed5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/sip-gateway-configure.md
 ---
 
-# Configure SIP Gateway - Microsoft Teams | Microsoft Learn
+# Configure SIP Gateway - Microsoft Teams
 
 This article explains how to configure SIP Gateway so that your organization can use compatible SIP devices with Microsoft Teams. To find out what SIP Gateway can do for your organization and what hardware, software, and licenses your organization needs for it, read [Plan for SIP Gateway](sip-gateway-plan).
 
@@ -303,14 +296,14 @@ Bulk sign-in is very helpful and can be used in these scenarios.
     Import-Module MicrosoftTeams
     $credential = Get-Credential   // Enter your admin’s email and password 
     Connect-MicrosoftTeams –Credential $credential
-    $newBatchResponse = New-CsSdgBulkSignInRequest  -DeviceDetailsFilePath  .\Example.csv  -Region APAC
+    $newBatchResponse = New-CsSdgBulkSignInRequest  -DeviceDetailsFilePath  .\Example.csv  -Region APAC
     ```
 
     The `DeviceDetailsFilePath` parameter specifies the location of the CSV you created and saved. The `Region` parameter specifies the SIP gateway provisioning region where the devices are being deployed. The values are: APAC, EMEA, NOAM.
 4. To check the status of a bulk sign-in batch, run the following:
 
     ```PowerShell
-    $newBatchResponse = New-CsSdgBulkSignInRequest  -DeviceDetailsFilePath  .\Example.csv  -Region APAC
+    $newBatchResponse = New-CsSdgBulkSignInRequest  -DeviceDetailsFilePath  .\Example.csv  -Region APAC
     $newBatchResponse.BatchId
     $getBatchStatusResponse = Get-CsSdgBulkSignInRequestStatus -Batchid $newBatchResponse.BatchId
     $getBatchStatusResponse | ft

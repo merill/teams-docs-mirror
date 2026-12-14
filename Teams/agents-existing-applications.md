@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Manage recommended agents for existing applications in Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to review agent recommendations based on application sign-in activity and manage user access to recommended agents in the Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/agents-existing-applications
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bfa4b772-c0d0-8256-811b-b89d1f5cd1fd
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how to review agent recommendations based on application sign-in activity and manage user access to recommended agents in the Teams admin center.
 ms.topic: how-to
 author: NickWalk
 ms.author: nickwalk
@@ -16,41 +18,28 @@ manager: prkosh
 ms.service: msteams
 ms.subservice: teams-apps
 audience: admin
-ms.date: 2026-11-19T00:00:00.0000000Z
-ms.collection:
-- M365-collaboration
+ms.date: 2026-11-19T00:00:00Z
+ms.collection: M365-collaboration
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: high
-locale: en-us
 document_id: cb3164ea-ca04-9336-234e-32ba33bf2dd5
 document_version_independent_id: cb3164ea-ca04-9336-234e-32ba33bf2dd5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/agents-existing-applications.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: agents-existing-applications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/agents-existing-applications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: bfa4b772-c0d0-8256-811b-b89d1f5cd1fd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/agents-existing-applications.md
 ---
 
-# Manage recommended agents for existing applications in Teams - Microsoft Teams | Microsoft Learn
+# Manage recommended agents for existing applications in Teams - Microsoft Teams
 
 Admins can now use agent recommendations in the Teams admin center to identify Teams apps associated with applications your users already access with their work accounts.
 

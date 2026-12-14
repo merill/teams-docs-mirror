@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Planning - Agents and Queues for Teams Phone Agent - Microsoft Teams | Microsoft Learn
+description: Learn how Agents and Queues connects Copilot Studio voice agents to Teams Phone Agent for workflows such as billing and order status.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-teams-phone-agent-agents-queues
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c04fd160-fd13-3b92-9ae7-46f63e514daa
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: concept-article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,41 +28,30 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn about the Agents and Queues option for Teams Phone Agent so I know when and how to use it within my organization.
-description: Learn how Agents and Queues connects Copilot Studio voice agents to Teams Phone Agent for workflows such as billing and order status.
-locale: en-us
 document_id: 26b5a65b-1b99-6e00-1242-d34e59575ae9
 document_version_independent_id: 26b5a65b-1b99-6e00-1242-d34e59575ae9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-plan-teams-phone-agent-agents-queues.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-plan-teams-phone-agent-agents-queues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-plan-teams-phone-agent-agents-queues.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c389ea6b-b6a0-46df-93a1-1e21f25e19e7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ada1b6-705b-4ed7-aad0-bffd1bd03dfa
-platformId: c04fd160-fd13-3b92-9ae7-46f63e514daa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-plan-teams-phone-agent-agents-queues.md
 ---
 
-# Planning - Agents and Queues for Teams Phone Agent - Microsoft Teams | Microsoft Learn
+# Planning - Agents and Queues for Teams Phone Agent - Microsoft Teams
 
 Important
 

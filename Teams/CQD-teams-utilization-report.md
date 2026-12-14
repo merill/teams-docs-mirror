@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: View Microsoft Teams utilization in Power BI using CQD data - Microsoft Teams | Microsoft Learn
+description: Use the Teams Usage Power BI reports to access Microsoft Teams Call Quality Dashboard (CQD) data to track Microsoft Teams usage in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/cqd-teams-utilization-report
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: dcb84b14-911f-175f-df11-a320c612ea1a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: siunies, jamp
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,33 +27,23 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-description: Use the Teams Usage Power BI reports to access Microsoft Teams Call Quality Dashboard (CQD) data to track Microsoft Teams usage in your organization.
-locale: en-us
 document_id: 9e657b86-072e-1dff-0e96-1ec0efa8e4d7
 document_version_independent_id: 81d2ec45-8c85-220c-760a-443971fd27f9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/CQD-teams-utilization-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cqd-teams-utilization-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/CQD-teams-utilization-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-platformId: dcb84b14-911f-175f-df11-a320c612ea1a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/CQD-teams-utilization-report.md
 ---
 
-# View Microsoft Teams utilization in Power BI using CQD data - Microsoft Teams | Microsoft Learn
+# View Microsoft Teams utilization in Power BI using CQD data - Microsoft Teams
 
 The Teams Usage report is available as part of our downloadable [Power BI query templates for CQD](https://www.microsoft.com/download/details.aspx?id=102291).
 

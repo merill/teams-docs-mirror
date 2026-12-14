@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the usage of a phone number - Microsoft Teams | Microsoft Learn
+description: Learn how to change the usage of a phone number to be used as either a service number or a user number.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-the-usage-of-a-phone-number
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3fe5fd1b-7109-271e-7fca-34510c37b184
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,48 +15,38 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: julienp
-ms.date: 2025-04-04T00:00:00.0000000Z
+ms.date: 2025-04-04T00:00:00Z
 ms.topic: how-to
-ms.assetid: 
+ms.assetid: ''
 ms.tgt.pltfrm: cloud
 audience: admin
 ms.service: msteams
 ms.subservice: teams-calling
-search.appverid: 
+search.appverid: ''
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Calling Plans
-description: Learn how to change the usage of a phone number to be used as either a service number or a user number.
-locale: en-us
+f1.keywords: CSH
+ms.custom: Calling Plans
 document_id: caf23f5e-0d33-ed26-50df-fef89bb0a0e4
 document_version_independent_id: caf23f5e-0d33-ed26-50df-fef89bb0a0e4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-the-usage-of-a-phone-number.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-the-usage-of-a-phone-number
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-the-usage-of-a-phone-number.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3fe5fd1b-7109-271e-7fca-34510c37b184
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-the-usage-of-a-phone-number.md
 ---
 
-# Manage the usage of a phone number - Microsoft Teams | Microsoft Learn
+# Manage the usage of a phone number - Microsoft Teams
 
 Microsoft Teams supports using telephone numbers for different purposes. A telephone number's purpose in Teams can be to support a single end user or shared device, or to support services that support your organization.
 

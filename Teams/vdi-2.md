@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: New VDI solution for Teams - Microsoft Teams | Microsoft Learn
+description: Learn about Teams for Virtualized Desktop Infrastructure (VDI) 2.0.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/vdi-2
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 87d808e6-cfe8-afa1-ec2d-0cbef385d637
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-12-14T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -21,38 +24,27 @@ ms.collection:
 - m365initiative-deployteams
 ms.reviewer: fklurfan
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn about Teams for Virtualized Desktop Infrastructure (VDI) 2.0.
+f1.keywords: NOCSH
 ms.localizationpriority: high
-locale: en-us
 document_id: cfb4a86b-81cb-9b5d-412e-bb76879ecd3b
 document_version_independent_id: cfb4a86b-81cb-9b5d-412e-bb76879ecd3b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/vdi-2.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: vdi-2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/vdi-2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 87d808e6-cfe8-afa1-ec2d-0cbef385d637
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/vdi-2.md
 ---
 
-# New VDI solution for Teams - Microsoft Teams | Microsoft Learn
+# New VDI solution for Teams - Microsoft Teams
 
-The new VDI solution for Teams is a new architecture for optimizing the delivery of multimedia workloads in virtual desktops.
+The new VDI solution for Teams is a new architecture for optimizing the delivery of multimedia workloads in virtual desktops via endpoint offloading. Calling and meeting features in Teams are supported only when the session is optimized. In non-optimized sessions, audio, video and screensharing continue to work, but they aren't supported. In these non-optimized sessions, media is processed in the virtual machine (also known as fallback mode), instead of being offloaded to the endpoint. Non-multimedia workloads (like chat and channels) are always supported.
 
 ## System requirements
 
@@ -129,6 +121,7 @@ The new VDI solution for Teams is a new architecture for optimizing the delivery
 
 | Release note version | Platform | Details |
 | --- | --- | --- |
+| 2026.46.1.1 | Windows | December 2026-This release removes the .msi installer's dependency on VBScript.-Improved connection reliability: fixed a Citrix communication issue that could cause optimization to disconnect unexpectedly or prevent a meeting join from completing. |
 | 2026.38.1.42026.38.1.3 | Windows | October 2026-Supports recovery to VDI optimization when SlimCore initialization completes after an initial timeout.-Improves resilience of SlimCore downloads during temporary interruptions or Windows-imposed background-transfer restrictions.-Reduces package-verification failures caused by concurrent readers, such as antivirus scanners.-Improves diagnostic accuracy for Error 3007 by reporting underlying download errors and avoiding misleading Host-deployment timeout reports. |
 | 2026.35.1.1 | Mac | September 2026-Multimonitor rendering fixes |
 | 2026.29.1.4 | Windows | July 2026-Fixed MSIX provisioning and registration issues for thin clients or kiosk devices that prevented new users from getting optimized with the new architecture.-Only [split MSIX packages](/en-us/microsoftteams/vdi-2#step-3-slimcore-msix-staging-and-registration-on-the-endpoint) are supported from this plugin version forward.-Security enhancements |

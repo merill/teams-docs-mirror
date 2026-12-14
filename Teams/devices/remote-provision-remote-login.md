@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Remote provisioning and sign in for Teams Android devices - Microsoft Teams | Microsoft Learn
+description: Learn how to remote provisioning and sign in for Teams Android devices
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/remote-provision-remote-login
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e943e8ce-bd5d-2270-ded3-d5c2ee17bb03
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: vapati
-ms.date: 2026-08-17T00:00:00.0000000Z
+ms.date: 2026-08-17T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to remote provisioning and sign in for Teams Android devices
-locale: en-us
 document_id: 344ac314-e98e-ab21-ef47-fb0da80ec884
 document_version_independent_id: 8f3d2fe8-5d96-4298-f875-fb3e64688afc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/remote-provision-remote-login.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/remote-provision-remote-login
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/remote-provision-remote-login.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e943e8ce-bd5d-2270-ded3-d5c2ee17bb03
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/remote-provision-remote-login.md
 ---
 
-# Remote provisioning and sign in for Teams Android devices - Microsoft Teams | Microsoft Learn
+# Remote provisioning and sign in for Teams Android devices - Microsoft Teams
 
 IT admins can remotely provision and sign in to a Teams Android device. To provision a device remotely an IT admin will: upload the MAC address or hardware ID of the device(s) being provisioned, create a verification code, enter that code into the Android device locally, and then the remote sign-in code appears within the Pro Management Portal. This allows the sign-in to be completed remotely and at a different time than the device is being physically installed to support IT administrators in different time zones.
 

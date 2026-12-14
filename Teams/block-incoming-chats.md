@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Allow users to block Microsoft Teams chat messages - Microsoft Teams | Microsoft Learn
+description: Learn how to allow users to block chats from people inside your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/block-incoming-chats
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ff25e005-c8b7-3ade-4cb1-41ece9177e09
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,43 +15,34 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: degoh
-ms.date: 2024-07-29T00:00:00.0000000Z
+ms.date: 2024-07-29T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-chat
 audience: Admin
 ms.custom: teams-chat-and-channels
-ms.collection: 
-f1.keywords:
-- NOCSH
+ms.collection: ''
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to allow users to block chats from people inside your organization.
-locale: en-us
 document_id: 2ad175ee-39b3-c33d-5c31-7496d349a24b
 document_version_independent_id: 2ad175ee-39b3-c33d-5c31-7496d349a24b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/block-incoming-chats.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: block-incoming-chats
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/block-incoming-chats.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ff25e005-c8b7-3ade-4cb1-41ece9177e09
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/block-incoming-chats.md
 ---
 
-# Allow users to block Microsoft Teams chat messages - Microsoft Teams | Microsoft Learn
+# Allow users to block Microsoft Teams chat messages - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

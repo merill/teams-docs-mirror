@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use supervised chats for non-educational tenants - Microsoft Teams | Microsoft Learn
+description: Learn about supervised chats for non-educational tenants in Microsoft Teams meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/supervised-chat-non-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3f8dfaf5-e524-8e0b-e240-c781f0878888
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: angch
-ms.date: 2025-03-13T00:00:00.0000000Z
+ms.date: 2025-03-13T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -21,37 +24,27 @@ audience: Admin
 ms.custom:
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about supervised chats for non-educational tenants in Microsoft Teams meetings.
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 82f0c686-160c-100f-6d37-55033048e8d1
 document_version_independent_id: 65b5b49b-5881-eb26-bfd0-4abb7eecb899
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/supervised-chat-non-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: supervised-chat-non-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/supervised-chat-non-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3f8dfaf5-e524-8e0b-e240-c781f0878888
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/supervised-chat-non-edu.md
 ---
 
-# Use supervised chats for non-educational tenants - Microsoft Teams | Microsoft Learn
+# Use supervised chats for non-educational tenants - Microsoft Teams
 
 Supervised chat allows designated supervisors to initiate chats with anyone in their organization and blocks restricted users from starting new chats unless an appropriate supervisor is present. When chat supervision is enabled, supervisors aren't allowed to leave chats and other participants aren't allowed to remove them, ensuring that chats involving restricted users are properly supervised.
 

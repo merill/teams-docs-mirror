@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Microsoft Teams policies and policy packages for education - Microsoft Teams | Microsoft Learn
+description: Learn about policies in an educational setting and how to use and manage policy packages in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/policy-packages-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: cfd72f77-6999-2c99-28f3-6e693750279a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,8 +14,8 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: jtremper
-ms.reviewer: 
-ms.date: 2019-10-02T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2019-10-02T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -22,38 +25,29 @@ ms.collection:
 - M365-collaboration
 - remotework
 - essentials-manage
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.policypackages.overview
 - admindeeplinkTEAMS
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn about policies in an educational setting and how to use and manage policy packages in Microsoft Teams.
-locale: en-us
 document_id: bcfef917-dc74-3fd7-eef8-5af66583a04d
 document_version_independent_id: 9d1958bc-e321-06b8-91d6-a0ec291190eb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/policy-packages-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: policy-packages-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/policy-packages-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: cfd72f77-6999-2c99-28f3-6e693750279a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/policy-packages-edu.md
 ---
 
-# Manage Microsoft Teams policies and policy packages for education - Microsoft Teams | Microsoft Learn
+# Manage Microsoft Teams policies and policy packages for education - Microsoft Teams
 
 This article is for IT admins who need to manage Microsoft Teams for Education policies and policy packages.
 

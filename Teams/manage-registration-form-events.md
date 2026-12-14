@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the registration form for Teams events - Microsoft Teams | Microsoft Learn
+description: Learn how to manage the registration form for Teams events in your organization. Admins can control whether organizers can require attendees to answer standard and custom questions on the form.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-registration-form-events
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3642b210-34d9-a0a0-a821-bb7329384477
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,38 +19,28 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-events
 ms.reviewer: justle, absri, chbalaki
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-description: Learn how to manage the registration form for Teams events in your organization. Admins can control whether organizers can require attendees to answer standard and custom questions on the form.
-locale: en-us
 document_id: d1cc4f03-68f6-833d-0ab5-f3cb7ee3b3e3
 document_version_independent_id: d1cc4f03-68f6-833d-0ab5-f3cb7ee3b3e3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-registration-form-events.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-registration-form-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-registration-form-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3642b210-34d9-a0a0-a821-bb7329384477
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-registration-form-events.md
 ---
 
-# Manage the registration form for Teams events - Microsoft Teams | Microsoft Learn
+# Manage the registration form for Teams events - Microsoft Teams
 
 **APPLIES TO:**![Image of a x for no](/en-us/office/media/icons/cancel-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up a Channel Agent for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to set up Channel Agents for Microsoft Teams for your organization in the Teams admin center. This article provides steps to allow the app, enable it for specific users or groups, and manage automatic agent creation in Teams channels.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/set-up-channel-agent-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 86fbf780-fb89-4733-738e-8ace204ed668
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,48 +15,39 @@ author: mkbond007
 ms.author: mabond
 manager: dansimp
 ms.reviewer: jeanniewang
-ms.date: 2025-09-17T00:00:00.0000000Z
+ms.date: 2025-09-17T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
-ms.subservice: 
+ms.subservice: ''
 audience: Admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
-ms.custom: 
+f1.keywords: CSH
+ms.custom: ''
 ms.collection:
 - M365-collaboration
 - Tier1
 - teams-copilot
 - magic-ai-copilot
-description: Learn how to set up Channel Agents for Microsoft Teams for your organization in the Teams admin center. This article provides steps to allow the app, enable it for specific users or groups, and manage automatic agent creation in Teams channels.
-locale: en-us
 document_id: 3e1fd684-ce86-40e9-6edf-1046cf1814b4
 document_version_independent_id: 3e1fd684-ce86-40e9-6edf-1046cf1814b4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/set-up-channel-agent-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-channel-agent-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/set-up-channel-agent-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 86fbf780-fb89-4733-738e-8ace204ed668
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/set-up-channel-agent-teams.md
 ---
 
-# Set up a Channel Agent for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Set up a Channel Agent for Microsoft Teams - Microsoft Teams
 
 ## Overview
 

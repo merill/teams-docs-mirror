@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Try or purchase Audio Conferencing in Microsoft 365 for Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to try or purchase Audio Conferencing (PSTN conferencing) licenses for Microsoft Teams with Microsoft 365 or Office 365 to set up conference calls that users can dial in to.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/try-or-purchase-audio-conferencing-in-office-365-for-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6f8fe8f8-bdff-1b31-07d1-34fdb018e7ca
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-11-02T00:00:00.0000000Z
+ms.date: 2026-11-02T00:00:00Z
 ms.topic: how-to
 ms.assetid: d080bb8c-3465-47bb-ad2b-9428f1a3fd24
 ms.tgt.pltfrm: cloud
@@ -25,39 +28,28 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - ms.lync.lac.CpcGettingStarted
 - seo-marvel-mar2020
-description: Learn how to try or purchase Audio Conferencing (PSTN conferencing) licenses for Microsoft Teams with Microsoft 365 or Office 365 to set up conference calls that users can dial in to.
-locale: en-us
 document_id: 41c6c2e6-a1c7-dd0c-dbe3-0072497282d5
 document_version_independent_id: 1b09ca3d-f45e-5540-40b4-8c3b7176fc81
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/try-or-purchase-audio-conferencing-in-office-365-for-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: try-or-purchase-audio-conferencing-in-office-365-for-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/try-or-purchase-audio-conferencing-in-office-365-for-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 6f8fe8f8-bdff-1b31-07d1-34fdb018e7ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/try-or-purchase-audio-conferencing-in-office-365-for-teams.md
 ---
 
-# Try or purchase Audio Conferencing in Microsoft 365 for Teams - Microsoft Teams | Microsoft Learn
+# Try or purchase Audio Conferencing in Microsoft 365 for Teams - Microsoft Teams
 
 Sometimes users in your organization need to use a phone to call in to a meeting. Microsoft Teams includes the Audio Conferencing feature for just this situation. Users can call in to Microsoft Teams meetings using a phone, instead of using the Microsoft Teams app on a mobile device or PC.
 

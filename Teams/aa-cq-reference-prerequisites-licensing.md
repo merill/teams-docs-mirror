@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Reference - Voice applications prerequisites and licensing - Microsoft Teams | Microsoft Learn
+description: Reference the licensing and technical prerequisites for voice applications, including outbound PSTN calling and Queues App.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-reference-prerequisites-licensing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 099ad31d-9e12-4b9b-1828-d23a3e00d5a9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,41 +28,30 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn about the prerequisites and licensing requirements for voice applications so I can plan my purchasing.
-description: Reference the licensing and technical prerequisites for voice applications, including outbound PSTN calling and Queues App.
-locale: en-us
 document_id: 5d110b99-f220-6b65-17e9-da82dac97051
 document_version_independent_id: 5d110b99-f220-6b65-17e9-da82dac97051
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-reference-prerequisites-licensing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-reference-prerequisites-licensing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-reference-prerequisites-licensing.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 099ad31d-9e12-4b9b-1828-d23a3e00d5a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-reference-prerequisites-licensing.md
 ---
 
-# Reference - Voice applications prerequisites and licensing - Microsoft Teams | Microsoft Learn
+# Reference - Voice applications prerequisites and licensing - Microsoft Teams
 
 This article is for IT pros and Teams administrators who want to understand the technical prerequisites and licensing requirements for Teams Phone Agent, Auto Attendant, and Call Queue features.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setup - Call Queue - Microsoft Teams | Microsoft Learn
+description: Learn how to set up call queues in Microsoft Teams. Call queues provide a greeting message, hold music, call redirecting, and other features.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-call-queue
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: afbce417-2a89-b490-fe1f-f63e7b3eebc2
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,38 +28,29 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to create and manage call queues.
-description: Learn how to set up call queues in Microsoft Teams. Call queues provide a greeting message, hold music, call redirecting, and other features.
-locale: en-us
 document_id: b755d9ae-13ac-019f-f5f4-a95b1eee2989
 document_version_independent_id: f7afd8ad-e6e0-6c79-aed1-4ee87d48ba12
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-setup-call-queue.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-setup-call-queue
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-setup-call-queue.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: afbce417-2a89-b490-fe1f-f63e7b3eebc2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-setup-call-queue.md
 ---
 
-# Setup - Call Queue - Microsoft Teams | Microsoft Learn
+# Setup - Call Queue - Microsoft Teams
 
 This article is for IT pros and Teams administrators who want to create call queues.
 

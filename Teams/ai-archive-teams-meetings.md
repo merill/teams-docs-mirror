@@ -1,50 +1,41 @@
 ---
-layout: Conceptual
 title: Memory for Microsoft Teams Meetings - Microsoft Teams | Microsoft Learn
+description: Memory for Teams Meetings is an AI-generated artifact that stores the essential knowledge from a meeting’s discussion and metadata.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/ai-archive-teams-meetings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 798c18b0-77c1-0935-05cc-3e8d83ef7186
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Memory for Teams Meetings is an AI-generated artifact that stores the essential knowledge from a meeting’s discussion and metadata.
-ms.date: 2026-10-26T00:00:00.0000000Z
-author: gracemaz
+ms.date: 2026-10-26T00:00:00Z
 manager: shaannarang
 ms.author: grculver
 ms.reviewer: grculver
 ms.topic: feature-guide
 ms.service: msteams
 ms.subservice: msteams-admin
-locale: en-us
+author: gracemaz
 document_id: 6a67c43a-d7e1-74ab-8d03-1ce1a3a6862d
 document_version_independent_id: 6a67c43a-d7e1-74ab-8d03-1ce1a3a6862d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/ai-archive-teams-meetings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ai-archive-teams-meetings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/ai-archive-teams-meetings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 798c18b0-77c1-0935-05cc-3e8d83ef7186
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/ai-archive-teams-meetings.md
 ---
 
-# Memory for Microsoft Teams Meetings - Microsoft Teams | Microsoft Learn
+# Memory for Microsoft Teams Meetings - Microsoft Teams
 
 Generating and storing memory for meetings is a powerful way to empower Microsoft’s AI tools like Copilot and Facilitator to be smarter and more useful in your organization, giving the tools durable knowledge and context from previous meetings. The meeting memory (formerly called AI meeting archive) is an AI-generated artifact that condenses and stores the essential knowledge from a meeting’s discussion and metadata so Facilitator, Copilot, and other downstream AI systems can ground their reasoning without storing raw user content. Copilot and Facilitator use meeting memory to answer questions about a meeting. The memory file is stored within a Teams-owned SharePoint Embedded container rather than a particular user's space and isn't visible or accessible by users in your organization. Meeting memory generation is default on for your organization.
 
@@ -95,7 +86,7 @@ A Microsoft Teams admin can also delete a meeting memory file through PowerShell
 
 1. Open PowerShell.
 2. Run Connect-MicrosoftTeams and sign in with your Teams admin account.
-3. Run the following command (ThreadId is required; CallId is optional)
+3. Run the following command (ThreadId is required; CallId is optional).
 
 > 
 > Remove-AIGeneratedKnowledge -ThreadId &lt;String&gt; -CallId &lt;String&gt;
@@ -136,7 +127,7 @@ In certain Purview tools, such as eDiscovery or Retention policies, you may need
 
 1. Open PowerShell.
 2. Run Connect-MicrosoftTeams and sign in with your Teams admin account.
-3. Run the following command (ThreadId is required; CallId is optional).
+3. Run the following command (ThreadId is required; CallId is optional). 
 
 > 
 > Get-AIGeneratedKnowledgeContainer -ThreadId &lt;String&gt; -CallId &lt;String&gt;

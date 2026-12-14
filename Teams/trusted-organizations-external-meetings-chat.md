@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: IT Admins - Manage external meetings and chat with people and organizations using Microsoft identities - Microsoft Teams | Microsoft Learn
+description: For IT admins - Learn how to configure chat and meetings with people outside your organization who use Microsoft Entra ID, Microsoft Teams Essentials, or Skype.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/trusted-organizations-external-meetings-chat
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 737b733e-cd99-50b4-37bb-e5e47834ef89
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: nigolc
-ms.date: 2025-11-19T00:00:00.0000000Z
+ms.date: 2025-11-19T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: meetings
@@ -23,38 +26,29 @@ ms.collection:
 - m365initiative-externalcollab
 - Tier1
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.externalaccess.overview
 - chat-teams-channels-revamp
 - guest-access-external-collab
 ms.localizationpriority: medium
-description: For IT admins - Learn how to configure chat and meetings with people outside your organization who use Microsoft Entra ID, Microsoft Teams Essentials, or Skype.
-locale: en-us
 document_id: 59900927-5e5f-77a4-04be-e05a91330fca
 document_version_independent_id: 1e4d6b87-f57c-fa45-1630-3c32b821d93c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/trusted-organizations-external-meetings-chat.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: trusted-organizations-external-meetings-chat
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/trusted-organizations-external-meetings-chat.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 737b733e-cd99-50b4-37bb-e5e47834ef89
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/trusted-organizations-external-meetings-chat.md
 ---
 
-# IT Admins - Manage external meetings and chat with people and organizations using Microsoft identities - Microsoft Teams | Microsoft Learn
+# IT Admins - Manage external meetings and chat with people and organizations using Microsoft identities - Microsoft Teams
 
 With the *external access* feature in Teams, you can allow users in your organization to chat and meet with people outside the organization who are using Microsoft as an identity provider. You can configure external access with:
 

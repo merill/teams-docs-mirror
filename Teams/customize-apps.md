@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use app customization to brand the apps for your organization's needs - Microsoft Teams | Microsoft Learn
+description: Learn how to change the metadata and appearance of an app to rebrand it for better adoption in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/customize-apps
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: cb91d5d2-e102-1fbf-f781-25587931fb14
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,39 +19,29 @@ ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-apps
 audience: Admin
-ms.date: 2026-02-27T00:00:00.0000000Z
+ms.date: 2026-02-27T00:00:00Z
 ms.reviewer: eddieqiao
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to change the metadata and appearance of an app to rebrand it for better adoption in your organization.
-locale: en-us
 document_id: 0cb13dd7-3253-5406-0738-8c53ffc47752
 document_version_independent_id: f843f426-6f77-691f-496a-e833efe7309e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/customize-apps.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: customize-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/customize-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: cb91d5d2-e102-1fbf-f781-25587931fb14
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/customize-apps.md
 ---
 
-# Use app customization to brand the apps for your organization's needs - Microsoft Teams | Microsoft Learn
+# Use app customization to brand the apps for your organization's needs - Microsoft Teams
 
 Microsoft Teams admins can modify the appearance of some Teams apps to provide a personalized branded experience to their organization's users. Such modifications can enhance Teams store experience for users and help adhere to organization's branding. For example, admins can modify the description and icon of an app. The customization makes it easy for users to identify the app as internal tooling, to understand its org-specific use case, and to use it with confidence. Admins make these updates by changing some metadata or properties of an app. The changes are available only within their organization. This functionality is called app customization.
 

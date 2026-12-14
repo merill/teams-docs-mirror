@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Standard channels in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage standard channels in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/standard-channels
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2e64e4ce-1005-8842-0785-401e072258eb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,7 +16,7 @@ manager: David-Rosenthal
 ms.author: majaisin
 ms.reviewer: mikeplum
 ms.topic: overview
-ms.date: 2024-01-19T00:00:00.0000000Z
+ms.date: 2024-01-19T00:00:00Z
 audience: Admin
 ms.service: msteams
 ms.subservice: teams-chat
@@ -21,33 +24,24 @@ ms.custom: chat-teams-channels-revamp
 ms.collection:
 - M365-collaboration
 - m365initiative-securecollab
-f1.keywords:
-- NOCSH
-description: Learn how to manage standard channels in Microsoft Teams.
-locale: en-us
+f1.keywords: NOCSH
 document_id: ecb3526b-cfd7-a61a-9576-94f765c1078a
 document_version_independent_id: ecb3526b-cfd7-a61a-9576-94f765c1078a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/standard-channels.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: standard-channels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/standard-channels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 2e64e4ce-1005-8842-0785-401e072258eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/standard-channels.md
 ---
 
-# Standard channels in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Standard channels in Microsoft Teams - Microsoft Teams
 
 A Teams channel is a dedicated space within a team where members can engage in conversations, share files and collaborate on projects.
 

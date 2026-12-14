@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Know about apps in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about apps and decide what apps to allow in Teams based on your organization's profile and business requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/apps-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bec34911-2fa1-ec3c-bc26-b8c3e28e4659
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn about apps and decide what apps to allow in Teams based on your organization's profile and business requirements.
 ms.topic: concept-article
 author: vikasalmal0201
 ms.author: vikasalmal
@@ -16,41 +18,33 @@ manager: prkosh
 audience: admin
 ms.service: msteams
 ms.subservice: teams-apps
-ms.date: 2026-05-29T00:00:00.0000000Z
+ms.date: 2026-05-29T00:00:00Z
 ms.reviewer: mhayrapetyan
 ms.collection:
 - M365-collaboration
 - tier2
 - highpri
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: high
 search.appverid: MET150
 ms.custom: seo-marvel-apr2020; intro-overview; intro-hub-or-landing
-locale: en-us
 document_id: 38b35508-2364-c08e-0f18-e5e973141e0e
 document_version_independent_id: 38b35508-2364-c08e-0f18-e5e973141e0e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/apps-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: apps-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/apps-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: bec34911-2fa1-ec3c-bc26-b8c3e28e4659
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/apps-in-teams.md
 ---
 
-# Know about apps in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Know about apps in Microsoft Teams - Microsoft Teams
 
 Apps in Teams help users bring together their workplace tools and services and collaborate with others. A few examples are:
 

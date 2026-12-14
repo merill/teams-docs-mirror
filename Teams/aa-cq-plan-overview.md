@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Planning - Overview of voice applications - Microsoft Teams | Microsoft Learn
+description: Learn what Teams Phone Agent, auto attendants, and call queues are, the features each offers, and how to plan the right call-routing experience.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ddc9922d-966d-5d10-0619-87306a2c8b8f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-12-08T00:00:00Z
 ms.topic: concept-article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,41 +28,30 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn about Teams Phone Agent, Auto Attendant, and Call Queues so I know when and how to use them within my organization.
-description: Learn what Teams Phone Agent, auto attendants, and call queues are, the features each offers, and how to plan the right call-routing experience.
-locale: en-us
 document_id: 16cb9db1-adf3-65fb-5d89-b2915730872b
 document_version_independent_id: 16cb9db1-adf3-65fb-5d89-b2915730872b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-plan-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-plan-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-plan-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ddc9922d-966d-5d10-0619-87306a2c8b8f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-plan-overview.md
 ---
 
-# Planning - Overview of voice applications - Microsoft Teams | Microsoft Learn
+# Planning - Overview of voice applications - Microsoft Teams
 
 Important
 
@@ -88,7 +80,15 @@ Teams Phone Agent automates workflows for answering common questions and managin
 Teams Phone Agent seamlessly integrates with [Microsoft Copilot Studio](/en-us/microsoft-copilot-studio/) to handle specialized workflows like billing, order status, or inventory checks. This unlocks deeper automation, tailored experiences, and extensibility across business scenarios.
 
 Together, Teams Phone Agent and Microsoft Copilot Studio offer a scalable, customizable voice solution that reduces operational overhead, improves customer experience, and supports end-to-end task completion across Teams Phone.
+
+### Teams Phone Agent demo
 [![Screenshot showing the Teams Phone Agent demo. Select to open the demo in a new tab.](media/aa-cq/teams-phone-agent-demo.png)](https://go.microsoft.com/fwlink/?LinkId=2373040)
+### Teams Phone Agent overview and use cases
+
+Explore how Microsoft Teams Phone Agent brings AI into business calls—answering common questions, routing callers by intent, booking appointments, and connecting people to a human when needed.
+
+[![Screenshot showing the Teams Phone Agent overview and use case video. Select to open the video in a new tab.](media/aa-cq/teams-phone-agent-overview-use-case.png)](https://go.microsoft.com/fwlink/?LinkId=2392015)
+
 ## What's new in Teams Phone Agent (last six months)
 
 - November 16, 2026
@@ -147,6 +147,8 @@ Internal callers, using their Teams client, can reach an auto attendant by calli
 
 ## What's new in Auto Attendant (last six months)
 
+- December 10, 2026
+    - Selecting a [male or female voice](aa-cq-setup-auto-attendant#voice) is now available through Teams admin center.
 - November 16, 2026
     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-auto-attendant#multiple-users-with-the-same-name)
 - September 29, 2026

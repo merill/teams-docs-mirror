@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: IT Admins - Manage lobby options in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how admins can configure the meeting lobby in Microsoft Teams to allow only certain meeting participants to join the meeting directly.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/who-can-bypass-meeting-lobby
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7e3ba7fe-7bdc-390b-8e00-72142c4f4bbe
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 ms.author: wlibebe
 author: wlibebe
 ms.reviewer: vivek.mohan
-ms.date: 2025-06-30T00:00:00.0000000Z
+ms.date: 2025-06-30T00:00:00Z
 manager: pamgreen
 ms.topic: article
 ms.service: msteams
@@ -22,33 +25,24 @@ search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-f1.keywords:
-- NOCSH
-description: Learn how admins can configure the meeting lobby in Microsoft Teams to allow only certain meeting participants to join the meeting directly.
-locale: en-us
+f1.keywords: NOCSH
 document_id: c4bb0dc0-e6fd-9da3-3fff-10c46601b8d9
 document_version_independent_id: c4bb0dc0-e6fd-9da3-3fff-10c46601b8d9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/who-can-bypass-meeting-lobby.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: who-can-bypass-meeting-lobby
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/who-can-bypass-meeting-lobby.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7e3ba7fe-7bdc-390b-8e00-72142c4f4bbe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/who-can-bypass-meeting-lobby.md
 ---
 
-# IT Admins - Manage lobby options in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# IT Admins - Manage lobby options in Microsoft Teams - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

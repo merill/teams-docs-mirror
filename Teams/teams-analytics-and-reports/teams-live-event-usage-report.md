@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams live event usage report - Microsoft Teams | Microsoft Learn
+description: Learn how to use the Teams live event usage report in the Microsoft Teams admin center to get an overview of Teams live events activity in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/teams-live-event-usage-report
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3a658f38-ab8f-c8a4-326d-c0d90cd87271
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,40 +19,31 @@ ms.topic: article
 ms.service: msteams
 ms.subservice: teams-events
 ms.reviewer: chbalaki, cmunden
-ms.date: 2024-09-18T00:00:00.0000000Z
-f1.keywords:
-- NOCSH
+ms.date: 2024-09-18T00:00:00Z
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-description: Learn how to use the Teams live event usage report in the Microsoft Teams admin center to get an overview of Teams live events activity in your organization.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: d5372edb-6ffe-34a3-0839-587e48f66f6b
 document_version_independent_id: 43903b13-37de-7dde-5b8c-739586cc2d87
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-analytics-and-reports/teams-live-event-usage-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-analytics-and-reports/teams-live-event-usage-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-analytics-and-reports/teams-live-event-usage-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3a658f38-ab8f-c8a4-326d-c0d90cd87271
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-analytics-and-reports/teams-live-event-usage-report.md
 ---
 
-# Microsoft Teams live event usage report - Microsoft Teams | Microsoft Learn
+# Microsoft Teams live event usage report - Microsoft Teams
 
 Important
 

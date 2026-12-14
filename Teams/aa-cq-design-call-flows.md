@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Design - Call flows for voice applications - Microsoft Teams | Microsoft Learn
+description: Learn how to design and diagram call flows for Teams Phone Agent, auto attendants, and call queues, including routing destinations and best practices.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-design-call-flows
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f9e59f5b-bf05-a7e9-be1e-60371165a541
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: concept-article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,43 +28,30 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn how I should design my call flows so I can easily provision them in Teams.
-description: Learn how to design and diagram call flows for Teams Phone Agent, auto attendants, and call queues, including routing destinations and best practices.
-locale: en-us
 document_id: ae20291d-bcd6-aab7-0810-7804a6fc426c
 document_version_independent_id: ae20291d-bcd6-aab7-0810-7804a6fc426c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-design-call-flows.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-design-call-flows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-design-call-flows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: f9e59f5b-bf05-a7e9-be1e-60371165a541
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-design-call-flows.md
 ---
 
-# Design - Call flows for voice applications - Microsoft Teams | Microsoft Learn
+# Design - Call flows for voice applications - Microsoft Teams
 
 As part of the planning process, we recommend that you work out the call routing for your organization in a diagram. The diagram helps determine the most efficient routing for people calling in to your organization. You can also use the diagram to determine the voice applications that you need to create, along with related requirements such as service numbers, licenses, and resource accounts.
 

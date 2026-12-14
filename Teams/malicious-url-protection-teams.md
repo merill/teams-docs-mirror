@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Malicious URL protection in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about malicious URL protection in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/malicious-url-protection-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c1bc8fad-bd4c-b5a3-6e58-de6ecbe9c0b2
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,48 +14,38 @@ recommendations: true
 author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
-ms.date: 2026-11-16T00:00:00.0000000Z
+ms.date: 2026-11-16T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-ms.reviewer: 
-description: Learn about malicious URL protection in Microsoft Teams.
+ms.reviewer: ''
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
 - teams-security
 - trust-pod
-ms.custom:
-- Security
-locale: en-us
+ms.custom: Security
 document_id: 6a097da4-3bb8-8f28-59dd-c2520a53cc3d
 document_version_independent_id: 6a097da4-3bb8-8f28-59dd-c2520a53cc3d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/malicious-url-protection-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: malicious-url-protection-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/malicious-url-protection-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c1bc8fad-bd4c-b5a3-6e58-de6ecbe9c0b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/malicious-url-protection-teams.md
 ---
 
-# Malicious URL protection in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Malicious URL protection in Microsoft Teams - Microsoft Teams
 
 Malicious URL protection helps safeguard users from malicious URLs shared in Teams chats, channels, and meeting messages, including URLs in QR codes. This feature helps protect your organization from phishing and other link-based threats by automatically displaying warnings when potentially harmful links are detected in Teams conversations.
 

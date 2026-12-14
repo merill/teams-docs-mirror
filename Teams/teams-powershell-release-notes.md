@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams PowerShell Release Notes - Microsoft Teams | Microsoft Learn
+description: Learn about the latest changes in Teams PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-powershell-release-notes
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d5b75bb3-7b5a-0a11-c714-22cc25855fb1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,40 +15,29 @@ ms.reviewer: avinsharma
 author: sumitb18
 ms.author: subadjat
 manager: avinsharma
-ms.date: 2026-08-24T00:00:00.0000000Z
+ms.date: 2026-08-24T00:00:00Z
 ms.topic: release-notes
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.collection:
-- M365-collaboration
-description: Learn about the latest changes in Teams PowerShell.
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 173b5929-529b-938b-b6ab-59f05a5d69a8
 document_version_independent_id: 0a3dfe5e-938f-933d-637e-b7449e3b8aa5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-powershell-release-notes.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-powershell-release-notes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-powershell-release-notes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: d5b75bb3-7b5a-0a11-c714-22cc25855fb1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-powershell-release-notes.md
 ---
 
-# Microsoft Teams PowerShell Release Notes - Microsoft Teams | Microsoft Learn
+# Microsoft Teams PowerShell Release Notes - Microsoft Teams
 
 This page provides the latest Teams PowerShell change log for both General Availability and Public Preview releases.
 

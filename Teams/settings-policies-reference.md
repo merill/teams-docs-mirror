@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams settings and policies reference - Microsoft Teams | Microsoft Learn
+description: This reference describes each of the settings and policies available in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/settings-policies-reference
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d3b5796c-a3cd-4da1-027e-e63c4c507490
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: mabond
-ms.date: 2026-12-02T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,35 +27,26 @@ ms.collection:
 - m365initiative-meetings
 - teams-rooms-devices
 - ContentFreshnessFY24
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: This reference describes each of the settings and policies available in Microsoft Teams.
-locale: en-us
 document_id: dc665475-f843-e4c1-0ca6-0b83873abb54
 document_version_independent_id: 95d32598-c920-ed5c-d665-69394528ca27
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/settings-policies-reference.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: settings-policies-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/settings-policies-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d3b5796c-a3cd-4da1-027e-e63c4c507490
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/settings-policies-reference.md
 ---
 
-# Teams settings and policies reference - Microsoft Teams | Microsoft Learn
+# Teams settings and policies reference - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

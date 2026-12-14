@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Voice applications historical reports for GCCH and DoD - Microsoft Teams | Microsoft Learn
+description: Use the Auto Attendant & Call Queue Historical Report to view historical data for GCCH and DoD customers.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-cqd-historical-reports-v164
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c1754ba7-01bb-150d-3ec7-01d647471bf4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,34 +28,29 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Reporting
 - ms.teamsadmincenter.directrouting.cqd
 - ms.lync.lac.ToolsCallQualityDashboard
 ROBOTS: NOINDEX, NOFOLLOW
-description: Use the Auto Attendant & Call Queue Historical Report to view historical data for GCCH and DoD customers.
-locale: en-us
 document_id: ea236a16-80c1-b835-94ea-a870ffa70d7c
 document_version_independent_id: ea236a16-80c1-b835-94ea-a870ffa70d7c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-cqd-historical-reports-v164.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-cqd-historical-reports-v164
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-cqd-historical-reports-v164.md
-platformId: c1754ba7-01bb-150d-3ec7-01d647471bf4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-cqd-historical-reports-v164.md
 ---
 
-# Voice applications historical reports for GCCH and DoD - Microsoft Teams | Microsoft Learn
+# Voice applications historical reports for GCCH and DoD - Microsoft Teams
 
 Caution
 

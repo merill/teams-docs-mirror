@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Customize meeting invitations (IT admins) - Microsoft Teams | Microsoft Learn
+description: Learn how to customize Teams meeting invitations for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/customize-meeting-invitations
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 292c9243-a824-e3f6-dda2-f266fc03dcdc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,8 +14,8 @@ recommendations: true
 ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
-ms.reviewer: 
-ms.date: 2024-10-14T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2024-10-14T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -20,8 +23,7 @@ ms.subservice: meetings
 audience: Admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom:
 - ms.teamsadmincenter.meetingsettings.invitationurls
 - ms.teamsadmincenter.meetingsettings.network.ports
@@ -30,31 +32,23 @@ ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - Tier2
-description: Learn how to customize Teams meeting invitations for your organization.
-locale: en-us
 document_id: 470478ed-3b4e-ced8-0e28-6cda545b8400
 document_version_independent_id: 95b4044b-3a47-a511-c726-b5ee75863441
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/customize-meeting-invitations.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: customize-meeting-invitations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/customize-meeting-invitations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 292c9243-a824-e3f6-dda2-f266fc03dcdc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/customize-meeting-invitations.md
 ---
 
-# Customize meeting invitations (IT admins) - Microsoft Teams | Microsoft Learn
+# Customize meeting invitations (IT admins) - Microsoft Teams
 
 You can customize Teams meeting invitations to meet your organization's needs. You can add your organization's logo and include helpful information, such as links to your support website and legal disclaimer, and a text-only footer.
 

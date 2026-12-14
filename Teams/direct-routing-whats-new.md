@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: What's New Direct Routing - Microsoft Teams | Microsoft Learn
+description: Article describes what's new in Direct Routing. Check back often for updates.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-whats-new
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 50cfef19-9e32-8491-41c7-cac1159a79ae
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: teddygyabaah
-ms.date: 2026-03-09T00:00:00.0000000Z
+ms.date: 2026-03-09T00:00:00Z
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
@@ -18,36 +21,28 @@ audience: admin
 ms.service: msteams
 ms.subservice: teams-calling
 search.appverid: MET150
-description: Article describes what's new in Direct Routing. Check back often for updates.
 ms.localizationpriority: medium
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-locale: en-us
 document_id: e18d7c72-cd78-c0fe-42d4-d08275b68793
 document_version_independent_id: e18d7c72-cd78-c0fe-42d4-d08275b68793
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-whats-new.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-whats-new.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 50cfef19-9e32-8491-41c7-cac1159a79ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-whats-new.md
 ---
 
-# What's New Direct Routing - Microsoft Teams | Microsoft Learn
+# What's New Direct Routing - Microsoft Teams
 
 Article describes what's new in Direct Routing. Check back often for updates.
 

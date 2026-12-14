@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Digital signage with Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Learn more about how
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/digital-signage
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1f1ddadc-8aed-db6d-b225-b7affe70bc9b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: altonk
-ms.date: 2026-08-24T00:00:00.0000000Z
+ms.date: 2026-08-24T00:00:00Z
 ms.topic: how-to
 audience: admin
 ms.service: msteams
@@ -21,35 +24,26 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-consoles
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: Learn more about how
-locale: en-us
 document_id: 425a16c7-3312-e233-17fa-1d9d22ba515f
 document_version_independent_id: 425a16c7-3312-e233-17fa-1d9d22ba515f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/digital-signage.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/digital-signage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/digital-signage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 1f1ddadc-8aed-db6d-b225-b7affe70bc9b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/digital-signage.md
 ---
 
-# Digital signage with Teams Rooms - Microsoft Teams | Microsoft Learn
+# Digital signage with Teams Rooms - Microsoft Teams
 
 Digital signage on Microsoft Teams Rooms expands organizational communications into your meeting spaces, enabling you to inform, connect, and engage your teams. When your Teams Rooms devices aren't used for meetings or presentations, they can be configured to display dynamic content and relevant information like how to guides, company or organizational news, upcoming events, and more in signage mode. You can adjust when signage mode is activated and deactivated, including whether signage mode will adhere to the operating system's screen time-out setting. When your Teams Rooms devices are in signage mode, signage content appears in full screen on the front-of-room displays. You can show the Teams Rooms banner so that users can see the room information and calendar preview alongside the signage content on the front-of-room displays. Tapping the touch console during signage mode seamlessly returns the user to the home screen. Teams panels outside rooms can also show signage with their own display behaviors.
 

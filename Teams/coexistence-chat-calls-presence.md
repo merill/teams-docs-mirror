@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Coexistence with Skype for Business - Microsoft Teams | Microsoft Learn
+description: Coexistence behavior between Teams & Skype for Business, including routing parameters, chat & call routing, chats & calls from preexisting threads, & presence.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/coexistence-chat-calls-presence
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 46adb45e-129f-5959-a89d-8cb825e85b11
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: odocspr
-author: officedocspr5
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: francoid
-ms.date: 2018-11-02T00:00:00.0000000Z
+ms.date: 2018-11-02T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
 ms.custom: seo-marvel-mar2020
-description: Coexistence behavior between Teams & Skype for Business, including routing parameters, chat & call routing, chats & calls from preexisting threads, & presence.
-locale: en-us
 document_id: 169a20a6-ebf7-1093-3cb1-fb438b9b7e13
 document_version_independent_id: b2074fd8-724e-75fa-bafb-a0f7966bf593
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/coexistence-chat-calls-presence.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: coexistence-chat-calls-presence
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/coexistence-chat-calls-presence.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 46adb45e-129f-5959-a89d-8cb825e85b11
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/coexistence-chat-calls-presence.md
 ---
 
-# Coexistence with Skype for Business - Microsoft Teams | Microsoft Learn
+# Coexistence with Skype for Business - Microsoft Teams
 
 Coexistence and interoperability between Skype for Business and Teams clients is controlled by coexistence modes. For more information, see [Migration and interoperability guidance for organizations using Teams together with Skype for Business](migration-interop-guidance-for-teams-with-skype). After the retirement of Skype for Business Online on July 31, 2021, users homed in the cloud are always TeamsOnly users. It's no longer possible to assign a coexistence mode other than TeamsOnly to an online user. Coexistence modes other than TeamsOnly are only relevant for organizations with on-premises deployments of Skype for Business Server or Lync Server 2013. In this article, any reference to "Skype for Business Server" also applies to Lync Server 2013.
 
@@ -245,9 +237,3 @@ Federation and interop between multitenant Office 365 and Office 365 operated by
 | Video Calls | Teams  Skype for Business | Skype for Business  Teams | Yes (1:1 only)Yes (1:1 only) |
 | Screen Sharing | Teams  Skype for Business | Skype for Business  Teams | Yes (through a promoted Teams meeting)Yes (through a promoted Skype for Business meeting) |
 |  |  |  |  |
-
-## Related Links
-
-[Migration and interoperability guidance for organizations using Teams together with Skype for Business](migration-interop-guidance-for-teams-with-skype)
-
-[Video: Manage Coexistence and Interoperability between Skype for Business and Teams](https://www.youtube.com/watch?v=wEc9u4S3GIA&amp;list=PLaSOUojkSiGnKuE30ckcjnDVkMNqDv0Vl&amp;index=11)

@@ -1,58 +1,50 @@
 ---
-layout: Conceptual
 title: Best practice configurations dashboard for Microsoft Teams meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to use the Teams Premium usage report in the Teams admin center to know how often users are using each Teams Premium feature.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/best-practice-dashboard
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 940691ab-554b-8805-e278-06814298b04b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: wlibebe
-ms.author: wlibebe
+author: DivySri-RK
+ms.author: divyasrirk
 manager: pamgreen
 audience: Admin
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: snigdha.chaturvedi
-ms.date: 2026-07-15T00:00:00.0000000Z
-f1.keywords:
-- NOCSH
+ms.date: 2026-07-15T00:00:00Z
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - Tier1
-description: Learn how to use the Teams Premium usage report in the Teams admin center to know how often users are using each Teams Premium feature.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: ad7ba228-5d15-4da0-b67b-c37d2b507ecd
 document_version_independent_id: ad7ba228-5d15-4da0-b67b-c37d2b507ecd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/best-practice-dashboard.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: best-practice-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/best-practice-dashboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 940691ab-554b-8805-e278-06814298b04b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/best-practice-dashboard.md
 ---
 
-# Best practice configurations dashboard for Microsoft Teams meetings - Microsoft Teams | Microsoft Learn
+# Best practice configurations dashboard for Microsoft Teams meetings - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a x for no](/en-us/office/media/icons/cancel-teams.png)Events
 
@@ -64,7 +56,7 @@ This dashboard provides you with best practice configurations, the effect of you
 
 In the left navigation of the Teams admin center, go to **Meetings** &gt; **Best practice configurations**.
 
-[![Screenshot that shows the overall Dashboard](media/best-practice-dashboard/dashboard.png)](media/best-practice-dashboard/dashboard.png#ligthbox)
+[![Screenshot that shows the overall Dashboard.](media/best-practice-dashboard/dashboard.png)](media/best-practice-dashboard/dashboard.png#ligthbox)
 
 The **Summary** widget displays the number of best practices that need action and the number without issues.
 
@@ -118,7 +110,7 @@ The following details are available:
 
 The media streams in this report reflect Teams media communications that connect over a virtual private network (VPN) without split tunnelling. Indirect connections introduce additional latency into media communications and can degrade a user’s media quality. [Learn more](/en-us/microsoft-365/enterprise/microsoft-365-vpn-implement-split-tunnel) about setting up split tunnelled connections for VPN users to optimize media quality in your organization. 
 
-[![Screenshot that shows SplitTunnelling](media/best-practice-dashboard/tunnelling.png)](media/best-practice-dashboard/tunnelling.png#ligthbox)
+[![Screenshot that shows SplitTunnelling.](media/best-practice-dashboard/tunnelling.png)](media/best-practice-dashboard/tunnelling.png#ligthbox)
 
 ### Enable the correct ports and protocols
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Step 4 - Select devices that enable your space for hybrid meetings - Microsoft Teams | Microsoft Learn
+description: Learn about the various that can be used to create an immersive Teams Rooms meeting experience.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-device-select
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 368b2022-cb77-f5a7-88b2-5e5edc206070
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -27,31 +30,23 @@ f1.keywords:
 - remote work
 - Teams meetings
 ms.localizationpriority: high
-description: Learn about the various that can be used to create an immersive Teams Rooms meeting experience.
-locale: en-us
 document_id: 3c7d65d2-3b46-3d0a-e22f-bd2340095e35
 document_version_independent_id: 3c7d65d2-3b46-3d0a-e22f-bd2340095e35
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/hybrid-meetings-device-select.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-meetings-device-select
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/hybrid-meetings-device-select.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 368b2022-cb77-f5a7-88b2-5e5edc206070
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/hybrid-meetings-device-select.md
 ---
 
-# Step 4 - Select devices that enable your space for hybrid meetings - Microsoft Teams | Microsoft Learn
+# Step 4 - Select devices that enable your space for hybrid meetings - Microsoft Teams
 
 ![Audio visual audience](media/hybrid-audience-audiovisual-small.png)![IT Pro audience](media/hybrid-audience-itpro-small.png)![Facilities audience](media/hybrid-audience-facilities-small.png)
 

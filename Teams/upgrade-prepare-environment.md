@@ -1,59 +1,51 @@
 ---
-layout: Conceptual
 title: Prepare your environment for upgrading to Teams - Microsoft Teams | Microsoft Learn
+description: Validate your environment and network readiness before beginning your upgrade from Skype for Business to Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/upgrade-prepare-environment
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d97f2ea0-5bb9-d094-9381-8240f44adf54
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: landerl
-ms.date: 2018-05-29T00:00:00.0000000Z
+ms.date: 2018-05-29T00:00:00Z
 audience: admin
-description: Validate your environment and network readiness before beginning your upgrade from Skype for Business to Teams.
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Teams-upgrade-guidance
 - seo-marvel-mar2020
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
-locale: en-us
 document_id: fd60a8c8-daa5-e605-70f0-4f83e29b5b8e
 document_version_independent_id: c3026cc2-f753-285f-4a36-55d8881900ae
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/upgrade-prepare-environment.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: upgrade-prepare-environment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/upgrade-prepare-environment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-platformId: d97f2ea0-5bb9-d094-9381-8240f44adf54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/upgrade-prepare-environment.md
 ---
 
-# Prepare your environment for upgrading to Teams - Microsoft Teams | Microsoft Learn
+# Prepare your environment for upgrading to Teams - Microsoft Teams
 
 ![Upgrade journey diagram, emphasizing the Technical Readiness stage.](media/upgrade-banner-tech-readiness.png)
 

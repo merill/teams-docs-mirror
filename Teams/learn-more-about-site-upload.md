@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Add and update reporting labels - Microsoft Teams | Microsoft Learn
+description: Learn how to add and update Call Analytics reporting labels by uploading a text file that contains a list of physical locations and associated subnets.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/learn-more-about-site-upload
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ce87748d-3732-78f7-b64d-019646ed4769
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,47 +19,36 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
 ms.reviewer: mamcgrath
-ms.date: 2025-09-15T00:00:00.0000000Z
+ms.date: 2025-09-15T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-voice
-description: Learn how to add and update Call Analytics reporting labels by uploading a text file that contains a list of physical locations and associated subnets.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - ms.teamsadmincenter.locations.reportinglabels.overview
 - ms.teamsadmincenter.voice.phonenumbers.searchacquire.tooltip.location
 - ms.teamsadmincenter.locations.overview
 - seo-marvel-mar2020
-locale: en-us
 document_id: 2f8119c9-61af-b469-af98-ddd37764c0ca
 document_version_independent_id: 7d829a74-9df7-5b6f-8e1c-44d3e5d38f75
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/learn-more-about-site-upload.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: learn-more-about-site-upload
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/learn-more-about-site-upload.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: ce87748d-3732-78f7-b64d-019646ed4769
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/learn-more-about-site-upload.md
 ---
 
-# Add and update reporting labels - Microsoft Teams | Microsoft Learn
+# Add and update reporting labels - Microsoft Teams
 
 Warning
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Emergency addresses for remote locations - Microsoft Teams | Microsoft Learn
+description: Learn how Microsoft supports dispatchable location information to support emergency calling.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/emergency-calling-dispatchable-location
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5fb1bf06-5d41-b518-9bd5-a708e928cf5e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2026-09-17T00:00:00.0000000Z
+ms.date: 2026-09-17T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,34 +28,25 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: Learn how Microsoft supports dispatchable location information to support emergency calling.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 961b5563-e3bd-cb77-e411-80958052e0d1
 document_version_independent_id: 961b5563-e3bd-cb77-e411-80958052e0d1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/emergency-calling-dispatchable-location.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: emergency-calling-dispatchable-location
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/emergency-calling-dispatchable-location.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5fb1bf06-5d41-b518-9bd5-a708e928cf5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/emergency-calling-dispatchable-location.md
 ---
 
-# Emergency addresses for remote locations - Microsoft Teams | Microsoft Learn
+# Emergency addresses for remote locations - Microsoft Teams
 
 This article describes Microsoft's support for 911 emergency calling location information in the United States. This support ensures that the most precise dispatchable location information possible is provided for Teams users making emergency calls. Regardless of the caller's location—onsite or working from home—a caller's location information sent to the Public Safety Answering Point (PSAP) must be accurate.
 

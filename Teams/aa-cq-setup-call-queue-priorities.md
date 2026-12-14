@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setup - Call Priorities for Call Queues - Microsoft Teams | Microsoft Learn
+description: Learn how to use PowerShell to set up call priorities for a call queue so higher-priority calls are answered before lower-priority calls.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-call-queue-priorities
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 34c62803-97de-4032-c93d-8aa513928c03
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -17,14 +20,13 @@ ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-calling
 audience: Admin
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - highpri
 - tier1
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
@@ -32,35 +34,23 @@ ms.custom:
 ms.localizationpriority: medium
 search.appverid: MET150
 customer-intent: As a Teams Administrator, I want to set up call priorities to ensure high-priority calls are answered first, while lower-priority calls are held in a queue until a representative (agent) is available.
-description: Learn how to use PowerShell to set up call priorities for a call queue so higher-priority calls are answered before lower-priority calls.
-locale: en-us
 document_id: 63bfbdea-2018-591c-ed13-66f567062634
 document_version_independent_id: 63bfbdea-2018-591c-ed13-66f567062634
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-setup-call-queue-priorities.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-setup-call-queue-priorities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-setup-call-queue-priorities.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 34c62803-97de-4032-c93d-8aa513928c03
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-setup-call-queue-priorities.md
 ---
 
-# Setup - Call Priorities for Call Queues - Microsoft Teams | Microsoft Learn
+# Setup - Call Priorities for Call Queues - Microsoft Teams
 
 This article is for IT pros and Teams administrators who want to use **Call Priority** to prioritize calls within a call queue.
 

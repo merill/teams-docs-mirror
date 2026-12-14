@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Accessibility solutions for Skype for Business Online and Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Fournir des expériences accessibles à tous est au cœur de la mission de Microsoft, qui consiste à  permettre à chaque personne et à chaque organisation de la planète d'accomplir davantage. Microsoft offre un certain nombre de fonctionnalités d'accessibilité pour Skype Entreprise et Microsoft Teams qui s'inscrivent dans son engagement fort en faveur de l'accessibilité et de l'inclusion.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/accessibility-solutions-in-france
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ad87baa9-2968-8d5d-3db2-890849ed461c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: jtremper
-author: jacktremper
+author: DivySri-RK
+ms.author: divyasrirk
 manager: serdars
 ms.reviewer: lshook
-ms.date: 2024-06-28T00:00:00.0000000Z
+ms.date: 2024-06-28T00:00:00Z
 ms.topic: article
 ms.assetid: 1094e7b0-eeb5-4fe4-b2c8-5fe6d80ce178
 ms.tgt.pltfrm: cloud
@@ -20,41 +23,29 @@ audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
 search.appverid: MET150
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.localizationpriority: Low
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Legal
 - seo-marvel-jul2020
-description: Fournir des expériences accessibles à tous est au cœur de la mission de Microsoft, qui consiste à  permettre à chaque personne et à chaque organisation de la planète d'accomplir davantage. Microsoft offre un certain nombre de fonctionnalités d'accessibilité pour Skype Entreprise et Microsoft Teams qui s'inscrivent dans son engagement fort en faveur de l'accessibilité et de l'inclusion.
-locale: en-us
 document_id: 78884968-d899-5744-dda1-b74276c33c07
 document_version_independent_id: b8d04634-e8f3-cdc4-6ad2-5b8a9a67982a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/accessibility-solutions-in-france.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: accessibility-solutions-in-france
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/accessibility-solutions-in-france.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/49ce37d9-33ea-421e-9eb9-c852f2d9c13f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d2e24716-af9a-48e2-bf0d-f248d9cc672a
-platformId: ad87baa9-2968-8d5d-3db2-890849ed461c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/accessibility-solutions-in-france.md
 ---
 
-# Accessibility solutions for Skype for Business Online and Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Accessibility solutions for Skype for Business Online and Microsoft Teams - Microsoft Teams
 
 Rapport sur les actions engagées par Microsoft pour favoriser l’accès des personnes en situation de handicap aux communications électroniques
 

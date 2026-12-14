@@ -1,42 +1,39 @@
 ---
-layout: Conceptual
 title: Device settings available for remote management - Microsoft Teams | Microsoft Learn
+description: 'This article provides guidance on what device settings are available for remote management from the Teams Rooms Pro Management portal.   '
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/device-settings-available
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b13452e4-214d-381a-c569-ceab9a30b466
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: 'This article provides guidance on what device settings are available for remote management from the Teams Rooms Pro Management portal.   '
 author: obahidika
 manager: srpall@microsoft.com
 ms.author: obahidika
 ms.service: microsoft-365-admin
 ms.topic: article
-ms.date: 2026-10-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-08T00:00:00Z
 document_id: b9ad7ef2-7410-be90-55ee-5132fd55929f
 document_version_independent_id: b9ad7ef2-7410-be90-55ee-5132fd55929f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/device-settings-available.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/device-settings-available
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/device-settings-available.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b13452e4-214d-381a-c569-ceab9a30b466
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/device-settings-available.md
 ---
+
+# Device settings available for remote management - Microsoft Teams
 
 # [Teams Rooms on Windows](#tab/WindowsSettings)
 Teams Rooms devices have settings that can either be applied on the device and synchronized with the Teams Rooms Pro management portal or from the Teams Rooms Pro management portal to the device. Here are the settings that are visible in the portal.

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Phone Know Your Customer overview - Microsoft Teams | Microsoft Learn
+description: Learn how Microsoft supports validation of your business with PSTN operators through the Know Your Customer process.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-phone-know-your-customer
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2b64dc52-c37f-249d-c920-d6faf0e49c7f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: garciadaniel
-ms.date: 2026-07-31T00:00:00.0000000Z
+ms.date: 2026-07-31T00:00:00Z
 ms.topic: article
 ms.assetid: 6b61cb3c-361c-48a8-a9ef-d81bddde27bb
 ms.tgt.pltfrm: cloud
@@ -26,38 +29,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: Medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Calling Plans
 - seo-marvel-apr2020
-description: Learn how Microsoft supports validation of your business with PSTN operators through the Know Your Customer process.
-locale: en-us
 document_id: a314361e-c474-41ae-ed9e-b978c8ae5e0c
 document_version_independent_id: a314361e-c474-41ae-ed9e-b978c8ae5e0c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-phone-know-your-customer.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-phone-know-your-customer
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-phone-know-your-customer.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 2b64dc52-c37f-249d-c920-d6faf0e49c7f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-phone-know-your-customer.md
 ---
 
-# Teams Phone Know Your Customer overview - Microsoft Teams | Microsoft Learn
+# Teams Phone Know Your Customer overview - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Microsoft Calling Plans
 

@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Update monitoring in the Teams admin center - Microsoft Teams | Microsoft Learn
+description: Monitoring for updates for the Teams client using the Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-client-health-update-monitoring
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 16a6798a-34f9-4cf3-a86d-1ce2f9700ef8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: odocspr
-author: officedocspr5
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
-ms.date: 2025-02-26T00:00:00.0000000Z
+ms.date: 2025-02-26T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -21,36 +24,25 @@ ms.collection:
 - m365initiative-deployteams
 ms.reviewer: shals
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Monitoring for updates for the Teams client using the Teams admin center.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: 702849c2-e4bf-2587-4488-7fdbffc5b562
 document_version_independent_id: 702849c2-e4bf-2587-4488-7fdbffc5b562
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-client-health-update-monitoring.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-client-health-update-monitoring
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-client-health-update-monitoring.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 16a6798a-34f9-4cf3-a86d-1ce2f9700ef8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-client-health-update-monitoring.md
 ---
 
-# Update monitoring in the Teams admin center - Microsoft Teams | Microsoft Learn
+# Update monitoring in the Teams admin center - Microsoft Teams
 
 Important
 

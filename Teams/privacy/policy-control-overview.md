@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Policy control overview for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: An overview of the policy controls for Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/privacy/policy-control-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c5231f04-53cd-8907-9084-e6dbf7791ece
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,40 +19,31 @@ ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: majaisin,stbyer
-ms.date: 2020-05-06T00:00:00.0000000Z
-description: An overview of the policy controls for Microsoft Teams.
+ms.date: 2020-05-06T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - privacy-teams
 - must-keep
-locale: en-us
 document_id: a4898302-208e-0d21-a17f-53e2a9506e21
 document_version_independent_id: 17d47df2-074b-071a-5179-9ebcc21b709e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/privacy/policy-control-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/policy-control-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/privacy/policy-control-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c5231f04-53cd-8907-9084-e6dbf7791ece
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/privacy/policy-control-overview.md
 ---
 
-# Policy control overview for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Policy control overview for Microsoft Teams - Microsoft Teams
 
 Microsoft is committed to providing you with the information and controls you need to make choices about how your data is collected and used when you’re using Microsoft Teams, a part of Microsoft 365.
 

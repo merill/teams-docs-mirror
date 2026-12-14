@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Team expiration and renewal in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about team expiration and renewal and how to use Microsoft 365 group expiration policy to automatically cleanup unused teams in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/team-expiration-renewal
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: fa4d8ced-e839-7546-df82-b4fcbe56b988
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,42 +18,32 @@ audience: Admin
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-chat
-ms.reviewer: 
-ms.date: 2026-10-01T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-10-01T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.custom:
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-ms.collection:
-- M365-collaboration
-description: Learn about team expiration and renewal and how to use Microsoft 365 group expiration policy to automatically cleanup unused teams in Microsoft Teams.
-f1.keywords:
-- NOCSH
-locale: en-us
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 document_id: b41d63bc-26f4-fd50-adc4-f665c1a4cd88
 document_version_independent_id: 24248b2d-79a1-98a7-86dd-f6dbcf9e2ab3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/team-expiration-renewal.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: team-expiration-renewal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/team-expiration-renewal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: fa4d8ced-e839-7546-df82-b4fcbe56b988
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/team-expiration-renewal.md
 ---
 
-# Team expiration and renewal in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Team expiration and renewal in Microsoft Teams - Microsoft Teams
 
 Organizations with a large number of teams often have teams that are never used. This can happen because of several reasons including product experimentation, short-term team collaboration, or team owners leaving the organization. Over time, such teams can accumulate and create a burden on tenant resources.
 

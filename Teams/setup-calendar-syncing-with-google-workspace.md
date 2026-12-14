@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Set up calendar syncing between Google Workspace and Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to enable bidirectional calendar syncing between Google Workspace and Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/setup-calendar-syncing-with-google-workspace
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: da0c28df-780b-5efb-07f9-3c1c17a88bf8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
-ms.date: 2025-03-03T00:00:00.0000000Z
+ms.date: 2025-03-03T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-ms.collection: 
-ms.reviewer: 
+ms.collection: ''
+ms.reviewer: ''
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to enable bidirectional calendar syncing between Google Workspace and Microsoft Teams.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: 861e3f81-2e2c-240f-43b8-2c539ea7ad27
 document_version_independent_id: 861e3f81-2e2c-240f-43b8-2c539ea7ad27
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/setup-calendar-syncing-with-google-workspace.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: setup-calendar-syncing-with-google-workspace
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/setup-calendar-syncing-with-google-workspace.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: da0c28df-780b-5efb-07f9-3c1c17a88bf8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/setup-calendar-syncing-with-google-workspace.md
 ---
 
-# Set up calendar syncing between Google Workspace and Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Set up calendar syncing between Google Workspace and Microsoft Teams - Microsoft Teams
 
 Important
 

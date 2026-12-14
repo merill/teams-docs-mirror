@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams hybrid meeting principles - Microsoft Teams | Microsoft Learn
+description: Learn about the guiding principles you should apply to create an inclusive Teams Rooms meeting experience.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-principles
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 377ad239-f2d3-3cc2-a1f6-a8bb58e29f2b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: tonysmit
 author: MSTonySmith
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -27,31 +30,23 @@ f1.keywords:
 - remote work
 - Teams meetings
 ms.localizationpriority: high
-description: Learn about the guiding principles you should apply to create an inclusive Teams Rooms meeting experience.
-locale: en-us
 document_id: 64163ae7-19d5-afb4-a7aa-77fad3fb5ba0
 document_version_independent_id: 64163ae7-19d5-afb4-a7aa-77fad3fb5ba0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/hybrid-meetings-principles.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-meetings-principles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/hybrid-meetings-principles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 377ad239-f2d3-3cc2-a1f6-a8bb58e29f2b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/hybrid-meetings-principles.md
 ---
 
-# Teams hybrid meeting principles - Microsoft Teams | Microsoft Learn
+# Teams hybrid meeting principles - Microsoft Teams
 
 ![IT Pro audience](media/hybrid-audience-itpro-small.png)
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Remotely manage Microsoft Teams Rooms device settings - Microsoft Teams | Microsoft Learn
+description: Remote management of the default settings used by a Microsoft Teams Rooms device and creating a master settings file.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/xml-config-file
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a7ef2a19-7de4-4888-b795-aae8dc45607d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: henrikalim
-ms.date: 2026-08-04T00:00:00.0000000Z
+ms.date: 2026-08-04T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -21,37 +24,27 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier2
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.assetid: df418e25-81fd-474d-be16-5cd1ac8145cc
-ms.custom:
-- seo-marvel-mar2020
-description: Remote management of the default settings used by a Microsoft Teams Rooms device and creating a master settings file.
-locale: en-us
+ms.custom: seo-marvel-mar2020
 document_id: 25a70665-5bf1-14f7-1df0-7596effcaf48
 document_version_independent_id: 813cf005-2777-9419-d1ce-3f9401ac267c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/xml-config-file.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/xml-config-file
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/xml-config-file.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a7ef2a19-7de4-4888-b795-aae8dc45607d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/xml-config-file.md
 ---
 
-# Remotely manage Microsoft Teams Rooms device settings - Microsoft Teams | Microsoft Learn
+# Remotely manage Microsoft Teams Rooms device settings - Microsoft Teams
 
 Important
 

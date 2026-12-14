@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Network roaming policy - Microsoft Teams | Microsoft Learn
+description: Learn how to manage settings for the Teams network roaming policy.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/network-roaming-policy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ac425207-d407-defc-7f4a-e75aa5f64cf8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2026-03-30T00:00:00.0000000Z
+ms.date: 2026-03-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,31 +27,23 @@ ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - highpri
-description: Learn how to manage settings for the Teams network roaming policy.
-locale: en-us
 document_id: 7379a119-c897-7808-5fe7-8e67ee43ba88
 document_version_independent_id: 7379a119-c897-7808-5fe7-8e67ee43ba88
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/network-roaming-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: network-roaming-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/network-roaming-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ac425207-d407-defc-7f4a-e75aa5f64cf8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/network-roaming-policy.md
 ---
 
-# Network roaming policy - Microsoft Teams | Microsoft Learn
+# Network roaming policy - Microsoft Teams
 
 In addition to managing video and media settings with meeting policies, you can dynamically control the use of the following attributes used by the Microsoft Teams client:
 

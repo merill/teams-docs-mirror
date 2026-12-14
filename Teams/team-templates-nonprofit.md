@@ -1,58 +1,51 @@
 ---
-layout: Conceptual
 title: Use nonprofit team templates - Microsoft Teams | Microsoft Learn
+description: Learn how to manage and use the Manage volunteers team template to easily and quickly create teams for staff in your nonprofit organization to communicate and collaborate on volunteer management activities.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/team-templates-nonprofit
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 82467a63-1ed3-2337-4dff-bdfc489cdb8b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: yinchang
-ms.date: 2025-08-08T00:00:00.0000000Z
-ms.collection:
-- M365-collaboration
+ms.date: 2025-08-08T00:00:00Z
+ms.collection: M365-collaboration
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn how to manage and use the Manage volunteers team template to easily and quickly create teams for staff in your nonprofit organization to communicate and collaborate on volunteer management activities.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - seo-marvel-apr2020
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-locale: en-us
 document_id: ac6f2c65-9f7f-8ec3-351a-f353c08d5e64
 document_version_independent_id: ac6f2c65-9f7f-8ec3-351a-f353c08d5e64
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/team-templates-nonprofit.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: team-templates-nonprofit
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/team-templates-nonprofit.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 82467a63-1ed3-2337-4dff-bdfc489cdb8b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/team-templates-nonprofit.md
 ---
 
-# Use nonprofit team templates - Microsoft Teams | Microsoft Learn
+# Use nonprofit team templates - Microsoft Teams
 
 Team templates in Microsoft Teams allow you to quickly and easily create teams by providing a predefined team structure of settings, channels, and preinstalled apps.
 
@@ -92,7 +85,7 @@ It takes only a few quick steps to create a team from the Manage volunteers temp
     - **Public**: Anyone in your organization can join the team.
 7. Select **Create**.
 
-To learn more, see [Create a team with a team template](https://support.microsoft.com/office/create-a-team-with-team-templates-702a2977-e662-4038-bef5-bdf8ee47b17b).
+To learn more, see [Create a team with a team template](https://support.microsoft.com/teams/teams-channels/create-a-team-from-a-template-in-microsoft-teams).
 
 ### Add the Volunteer Management app to the Power Apps tab
 

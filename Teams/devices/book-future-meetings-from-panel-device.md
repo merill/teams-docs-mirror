@@ -1,43 +1,39 @@
 ---
-layout: Conceptual
 title: Book future meetings directly from Teams panels - Microsoft Teams | Microsoft Learn
+description: 'Describing the Microsoft Teams panels feature: Book future meetings directly from Teams panels, where users can now book future room reservations directly from the panel device. '
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/book-future-meetings-from-panel-device
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f618064e-fb5d-0e9f-4fc4-329c63bfd4df
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: 'Describing the Microsoft Teams panels feature: Book future meetings directly from Teams panels, where users can now book future room reservations directly from the panel device. '
 author: l-birenboim
 ms.author: lbirenboim
+manager: jtremper
 ms.service: teams-powershell
 ms.topic: article
-ms.date: 2026-04-13T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-13T00:00:00Z
 document_id: 2ec46b35-2af0-77f2-0834-12c79fc4335f
 document_version_independent_id: 2ec46b35-2af0-77f2-0834-12c79fc4335f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/book-future-meetings-from-panel-device.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/book-future-meetings-from-panel-device
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/book-future-meetings-from-panel-device.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f618064e-fb5d-0e9f-4fc4-329c63bfd4df
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/book-future-meetings-from-panel-device.md
 ---
 
-# Book future meetings directly from Teams panels - Microsoft Teams | Microsoft Learn
+# Book future meetings directly from Teams panels - Microsoft Teams
 
 Applies to: Microsoft Teams
 

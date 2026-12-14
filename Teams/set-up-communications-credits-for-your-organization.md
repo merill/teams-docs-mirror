@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up Communication Credits for your organization - Microsoft Teams | Microsoft Learn
+description: Learn how to set up Communication Credits licenses for your users and organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/set-up-communications-credits-for-your-organization
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: cd0b8f1d-09d8-1121-715a-25b367e34d57
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: odocspr
 author: officedocspr5
 manager: jtremper
 ms.reviewer: dachocro
-ms.date: 2026-03-11T00:00:00.0000000Z
+ms.date: 2026-03-11T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.assetid: bb9f2a8d-f5be-41ed-9d19-25dea5ca9f52
 ms.tgt.pltfrm: cloud
@@ -26,37 +29,28 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Licensing
 - admindeeplinkMAC
 - admindeeplinkTEAMS
-description: Learn how to set up Communication Credits licenses for your users and organization.
-locale: en-us
 document_id: 277cf140-5c6c-82c7-cc56-490ef2188754
 document_version_independent_id: 72e7de29-fd71-23bf-15a7-172634c2a5fd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/set-up-communications-credits-for-your-organization.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-communications-credits-for-your-organization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/set-up-communications-credits-for-your-organization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: cd0b8f1d-09d8-1121-715a-25b367e34d57
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/set-up-communications-credits-for-your-organization.md
 ---
 
-# Set up Communication Credits for your organization - Microsoft Teams | Microsoft Learn
+# Set up Communication Credits for your organization - Microsoft Teams
 
 Set up Communication Credits for your **Microsoft Teams Calling Plan** (Domestic, International, or Pay-As-You-Go) and **Audio Conferencing** users who need to dial out to **any destination**.
 

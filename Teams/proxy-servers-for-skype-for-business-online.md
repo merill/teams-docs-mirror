@@ -1,58 +1,51 @@
 ---
-layout: Conceptual
 title: Proxy servers for Teams - Microsoft Teams | Microsoft Learn
+description: This article provides information about using a proxy server with Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/proxy-servers-for-skype-for-business-online
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7b373a9e-2215-ac74-3c40-9805c26d19c4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: jastark
-ms.date: 2026-05-25T00:00:00.0000000Z
+ms.date: 2026-05-25T00:00:00Z
 ms.topic: reference
 ms.assetid: 7acaf2c2-35fa-490f-84cd-822e446e0fc7
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: msteams-admin
 search.appverid: MET150
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Optimization
 - seo-marvel-apr2020
-description: This article provides information about using a proxy server with Microsoft Teams.
-locale: en-us
 document_id: 826084d1-06f7-e837-bcfc-d86d427288f6
 document_version_independent_id: 9b36168e-d398-0188-c510-4dc5dd5f9563
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/proxy-servers-for-skype-for-business-online.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: proxy-servers-for-skype-for-business-online
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/proxy-servers-for-skype-for-business-online.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7b373a9e-2215-ac74-3c40-9805c26d19c4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/proxy-servers-for-skype-for-business-online.md
 ---
 
-# Proxy servers for Teams - Microsoft Teams | Microsoft Learn
+# Proxy servers for Teams - Microsoft Teams
 
 This article provides guidance about using a proxy server with Microsoft Teams.
 

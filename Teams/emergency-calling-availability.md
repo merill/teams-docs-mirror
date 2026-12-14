@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Emergency call routing for Calling Plans - Microsoft Teams | Microsoft Learn
+description: Learn how emergency call routing is supported for Microsoft Calling Plans in different countries/regions.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/emergency-calling-availability
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1c94bce7-2dce-fbd2-e1db-e54052df18bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.date: 2026-09-17T00:00:00.0000000Z
+ms.date: 2026-09-17T00:00:00Z
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
@@ -25,34 +28,25 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: Learn how emergency call routing is supported for Microsoft Calling Plans in different countries/regions.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 9591d121-a800-7215-dcd7-f23ed031a8a7
 document_version_independent_id: 9591d121-a800-7215-dcd7-f23ed031a8a7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/emergency-calling-availability.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: emergency-calling-availability
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/emergency-calling-availability.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 1c94bce7-2dce-fbd2-e1db-e54052df18bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/emergency-calling-availability.md
 ---
 
-# Emergency call routing for Calling Plans - Microsoft Teams | Microsoft Learn
+# Emergency call routing for Calling Plans - Microsoft Teams
 
 This article describes how emergency call routing is supported for Microsoft Calling Plans in different countries/regions.
 

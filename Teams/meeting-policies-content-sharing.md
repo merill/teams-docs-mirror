@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage meeting policies for content sharing - Microsoft Teams | Microsoft Learn
+description: Learn to manage meeting policy settings in Teams for content sharing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/meeting-policies-content-sharing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bf1c4f2e-746a-797d-dad2-8a2d1bfd3bcb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,7 +18,7 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: kamila.korsec, mario.novoselec
-ms.date: 2025-05-29T00:00:00.0000000Z
+ms.date: 2025-05-29T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
 search.appverid: MET150
@@ -23,35 +26,25 @@ ms.collection:
 - M365-collaboration
 - Tier2
 - m365initiative-meetings
-f1.keywords:
-- NOCSH
-ms.custom:
-- ms.teamsadmincenter.meetingpolicies.contentsharing
-description: Learn to manage meeting policy settings in Teams for content sharing.
-locale: en-us
+f1.keywords: NOCSH
+ms.custom: ms.teamsadmincenter.meetingpolicies.contentsharing
 document_id: 9e8bc321-43b2-5155-536c-2be64e26e345
 document_version_independent_id: 625609b4-e633-7e26-367f-da17f3e4f54b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/meeting-policies-content-sharing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: meeting-policies-content-sharing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/meeting-policies-content-sharing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: bf1c4f2e-746a-797d-dad2-8a2d1bfd3bcb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/meeting-policies-content-sharing.md
 ---
 
-# Manage meeting policies for content sharing - Microsoft Teams | Microsoft Learn
+# Manage meeting policies for content sharing - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

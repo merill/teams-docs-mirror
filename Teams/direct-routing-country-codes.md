@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Direct Routing country/region codes - Microsoft Teams | Microsoft Learn
+description: Read this article to locate media path country/region codes for Direct Routing so you can select the optimal media path.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-country-codes
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f0685395-8ce3-97a9-4197-91df44d700db
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,8 +15,8 @@ ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
 audience: ITPro
-ms.reviewer: 
-ms.date: 2026-03-30T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-03-30T00:00:00Z
 ms.topic: reference
 ms.service: msteams
 ms.subservice: teams-calling
@@ -23,38 +26,25 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Read this article to locate media path country/region codes for Direct Routing so you can select the optimal media path.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 7a420204-479f-d8c9-ea30-9f07431b4b42
 document_version_independent_id: a67787ef-c6ac-74bb-baef-5835391b5949
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-country-codes.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-country-codes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-country-codes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/000aaee4-f890-4b0a-bd33-24fb2aefa882
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57828563-e363-48c1-ac42-c4d23fb7ba52
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: f0685395-8ce3-97a9-4197-91df44d700db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-country-codes.md
 ---
 
-# Direct Routing country/region codes - Microsoft Teams | Microsoft Learn
+# Direct Routing country/region codes - Microsoft Teams
 
 When you choose a routing path for media, Direct Routing, by default, always assigns a datacenter based on the public IP address of the Session Border Controller (SBC), and always selects the path closest to the SBC datacenter.
 

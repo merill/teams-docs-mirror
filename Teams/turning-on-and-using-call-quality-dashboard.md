@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Call Quality Dashboard (CQD) setup - Microsoft Teams | Microsoft Learn
+description: Learn about how to turn on and use the Call Quality Dashboard (CQD) and get summary reports of quality of calls.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/turning-on-and-using-call-quality-dashboard
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d976bb9d-6041-2d02-379a-3ae5a8021d8a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: dansimp
 ms.reviewer: mikedav, siunies, gageames, jamp
-ms.date: 2025-09-15T00:00:00.0000000Z
+ms.date: 2025-09-15T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,42 +27,29 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Reporting
 - ms.teamsadmincenter.directrouting.cqd
 - ms.lync.lac.ToolsCallQualityDashboard
 - seo-marvel-apr2020
-description: Learn about how to turn on and use the Call Quality Dashboard (CQD) and get summary reports of quality of calls.
-locale: en-us
 document_id: cb8d8b48-561b-6817-1ce0-4b2aedc261a8
 document_version_independent_id: dfd5cf4a-509a-3ed1-0267-6281c251fbef
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/turning-on-and-using-call-quality-dashboard.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: turning-on-and-using-call-quality-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/turning-on-and-using-call-quality-dashboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: d976bb9d-6041-2d02-379a-3ae5a8021d8a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/turning-on-and-using-call-quality-dashboard.md
 ---
 
-# Call Quality Dashboard (CQD) setup - Microsoft Teams | Microsoft Learn
+# Call Quality Dashboard (CQD) setup - Microsoft Teams
 
 Open the Microsoft Call Quality Dashboard (CQD) at https://cqd.teams.cloud.microsoft (sign in with your admin credentials). Or go to the Teams admin center and select **Analytics & reports** &gt; **Call Quality Dashboard**.
 

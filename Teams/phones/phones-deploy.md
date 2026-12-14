@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy Teams Phones using Conditional Access and Intune - Microsoft Teams | Microsoft Learn
+description: This article provides an overview of and features supported by Microsoft Teams Phones.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/phones-deploy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 99cdd742-3bba-aad6-e147-5703f08d674e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,14 +14,13 @@ recommendations: true
 author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
-ms.date: 2024-10-21T00:00:00.0000000Z
+ms.date: 2024-10-21T00:00:00Z
 ms.reviewer: prashibadkur
 ms.topic: install-set-up-deploy
 ms.service: msteams
 ms.subservice: itpro-devices
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - teams-rooms-devices
 - M365-voice
@@ -26,31 +28,23 @@ ms.collection:
 - Tier1
 search.appverid: MET150
 ms.localizationpriority: medium
-description: This article provides an overview of and features supported by Microsoft Teams Phones.
-locale: en-us
 document_id: df57a9d6-3fd9-4da4-efc1-03e982ab55cb
 document_version_independent_id: df57a9d6-3fd9-4da4-efc1-03e982ab55cb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/phones-deploy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/phones-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/phones-deploy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 99cdd742-3bba-aad6-e147-5703f08d674e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/phones-deploy.md
 ---
 
-# Deploy Teams Phones using Conditional Access and Intune - Microsoft Teams | Microsoft Learn
+# Deploy Teams Phones using Conditional Access and Intune - Microsoft Teams
 
 This article gives you an overview of how to deploy and configure Intune and Conditional Access to support Teams Phones.
 

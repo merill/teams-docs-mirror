@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: The Teams client health dashboard in the Teams admin center - Microsoft Teams | Microsoft Learn
+description: How to configure and use the health page in the Teams admin center to manage clients using monitoring and informational advice specific to situations.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-client-health
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7adce7e5-4505-69e4-89bb-a44bba73c76b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: odocspr
-author: officedocspr5
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
-ms.date: 2025-02-26T00:00:00.0000000Z
+ms.date: 2025-02-26T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -21,34 +24,25 @@ ms.collection:
 - m365initiative-deployteams
 ms.reviewer: shals
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: How to configure and use the health page in the Teams admin center to manage clients using monitoring and informational advice specific to situations.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: 279ca732-bf36-7d6e-f4a0-ae55f205db73
 document_version_independent_id: 279ca732-bf36-7d6e-f4a0-ae55f205db73
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-client-health.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-client-health
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-client-health.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7adce7e5-4505-69e4-89bb-a44bba73c76b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-client-health.md
 ---
 
-# The Teams client health dashboard in the Teams admin center - Microsoft Teams | Microsoft Learn
+# The Teams client health dashboard in the Teams admin center - Microsoft Teams
 
 Teams client health is an all-new page with a set of data, insights, and tools to help administrators troubleshoot and resolve issues. When a Teams application experiences an issue, end-users typically reach out to their admins. As an admin, you may have many requests from end-users. These requests can leave you in a reactive position with limited information to diagnose and resolve problems effectively.
 

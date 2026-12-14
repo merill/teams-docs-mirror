@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: How to join the Teams certification program - Microsoft Teams | Microsoft Learn
+description: Learn more about how to join the Teams certification program.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/certification-join
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 69abbdf7-3f82-b229-f215-a7536198e8bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: slamprianou
-ms.date: 2025-02-28T00:00:00.0000000Z
+ms.date: 2025-02-28T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -21,37 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: Learn more about how to join the Teams certification program.
-locale: en-us
 document_id: bf0b7d1b-ac62-2cc4-5ee9-8c63cfac8fe1
 document_version_independent_id: bf0b7d1b-ac62-2cc4-5ee9-8c63cfac8fe1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/certification-join.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/certification-join
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/certification-join.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c0439c36-80e3-415f-8e4c-6951e3f1b136
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2812d699-d85f-4a7f-839d-44e218b35d24
-platformId: 69abbdf7-3f82-b229-f215-a7536198e8bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/certification-join.md
 ---
 
-# How to join the Teams certification program - Microsoft Teams | Microsoft Learn
+# How to join the Teams certification program - Microsoft Teams
 
 ## Requirements and available programs
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage app permission policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to control availability of Teams apps for users by using permission policies and how to create, edit, assign, and unassign the policies.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-app-permission-policies
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2adf5f3a-11a5-641e-6236-20bcb1c9164f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,46 +19,34 @@ ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-apps
 audience: Admin
-ms.date: 2026-02-27T00:00:00.0000000Z
+ms.date: 2026-02-27T00:00:00Z
 ms.reviewer: mhayrapetyan
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn how to control availability of Teams apps for users by using permission policies and how to create, edit, assign, and unassign the policies.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.apppermspolicies.overview
 - ms.teamsadmincenter.appsetuppolicies.addpinnedapp.permissions
 - ms.teamsadmincenter.apppermspolicies.orgwideapps.customapps
 - ms.teamsadmincenter.appsetuppolicies.overview
-locale: en-us
 document_id: b51eda6c-168c-7d99-7cc1-992b3d8feef2
 document_version_independent_id: 118a1b8f-f4b7-a778-70b1-d3161fc548ab
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-app-permission-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-app-permission-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-app-permission-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 2adf5f3a-11a5-641e-6236-20bcb1c9164f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-app-permission-policies.md
 ---
 
-# Manage app permission policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage app permission policies in Microsoft Teams - Microsoft Teams
 
 Important
 

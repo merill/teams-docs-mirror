@@ -1,58 +1,47 @@
 ---
-layout: Conceptual
 title: Using administrative units in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use administrative units to manage groups of users or other entities in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-administrative-units
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6a7e130c-67fe-8b2a-10ff-cb7072a094b0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: andrewklutz
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: Admin
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to use administrative units to manage groups of users or other entities in Microsoft Teams.
-locale: en-us
 document_id: 038d1287-8fea-c3f7-5c33-35a6c7d62924
 document_version_independent_id: 038d1287-8fea-c3f7-5c33-35a6c7d62924
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-administrative-units.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-administrative-units
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-administrative-units.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 6a7e130c-67fe-8b2a-10ff-cb7072a094b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-administrative-units.md
 ---
 
-# Using administrative units in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Using administrative units in Microsoft Teams - Microsoft Teams
 
 This article describes the highlights of Administrative Units for Teams administration using the Teams admin center and the Teams PowerShell module. Administrative Units are a way to delegate administrative tasks to a subset of users, groups, or devices using the Microsoft Entra Admin Portal.
 

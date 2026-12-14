@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure call park and retrieve in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about how to configure call park and retrieve to place a call on hold in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/call-park-and-retrieve
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b8a9214a-b9fd-a557-65c0-177c0b79dd44
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2026-09-24T00:00:00.0000000Z
+ms.date: 2026-09-24T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,37 +27,28 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Phone System
 - ms.teamsadmincenter.callparkpolicies.overview
 - seo-marvel-apr2020
-description: Learn about how to configure call park and retrieve to place a call on hold in Microsoft Teams.
-locale: en-us
 document_id: 3e03ef3d-81d8-c98f-8427-fe7c008ea30f
 document_version_independent_id: 17af3418-b94d-f233-60c0-778b2e8dc02b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/call-park-and-retrieve.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: call-park-and-retrieve
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/call-park-and-retrieve.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b8a9214a-b9fd-a557-65c0-177c0b79dd44
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/call-park-and-retrieve.md
 ---
 
-# Configure call park and retrieve in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Configure call park and retrieve in Microsoft Teams - Microsoft Teams
 
 Call park and retrieve lets a user place a call on hold. When a call is parked, the service generates a unique code for call retrieval. The user who parked the call or someone else can then use that code with a supported app or device to retrieve the call. For more information on how your users can park a call, see [Park a call in Teams](https://support.microsoft.com/teams/calls-devices/park-a-call-in-microsoft-teams).
 

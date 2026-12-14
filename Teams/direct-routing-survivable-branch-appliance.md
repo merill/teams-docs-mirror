@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Direct Routing SBA - Microsoft Teams | Microsoft Learn
+description: Learn about Direct Routing Survivable Branch Appliance (SBA).
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-survivable-branch-appliance
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8bf9c553-3bc9-2f37-9b1c-3b5aca36856f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
-ms.date: 2026-09-23T00:00:00.0000000Z
+ms.date: 2026-09-23T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
@@ -25,34 +28,26 @@ search.appverid: MET150
 f1.keywords:
 - NOCSH
 - ms.teamsadmincenter.directrouting.overview
-description: Learn about Direct Routing Survivable Branch Appliance (SBA).
 ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-jun2020
-locale: en-us
 document_id: 183fc921-e9b1-cc74-2bcb-26d32b994919
 document_version_independent_id: 1765bda3-dd62-76d7-1e2d-9f5496ac9094
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-survivable-branch-appliance.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-survivable-branch-appliance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-survivable-branch-appliance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8bf9c553-3bc9-2f37-9b1c-3b5aca36856f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-survivable-branch-appliance.md
 ---
 
-# Direct Routing SBA - Microsoft Teams | Microsoft Learn
+# Direct Routing SBA - Microsoft Teams
 
 Occasionally, a customer site that uses Direct Routing to connect to Microsoft Teams Phone may experience an internet outage.
 

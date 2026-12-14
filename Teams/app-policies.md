@@ -1,51 +1,45 @@
 ---
-layout: Conceptual
 title: Overview of app policies to manage apps in Teams - Microsoft Teams | Microsoft Learn
+description: Learn about app permission policies and setup policies that are used to manage apps in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/app-policies
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ff5a0d1f-99b6-5386-f629-895353834980
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: SerdarSoysal
-ms.author: serdars
+author: officedocspr5
+ms.author: odocspr
 manager: prkosh
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: teams-apps
-ms.date: 2026-05-22T00:00:00.0000000Z
+ms.date: 2026-05-22T00:00:00Z
 ms.reviewer: mhayrapetyan
-search.appverid: 
-description: Learn about app permission policies and setup policies that are used to manage apps in Microsoft Teams.
+search.appverid: ''
 audience: admin
 ms.localizationpriority: high
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: dcb5cdf7-9a02-cdf2-e152-38db69f0ae79
 document_version_independent_id: d8e429a0-296d-1bf9-fb21-1ce13a6a59c3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/app-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/app-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ff5a0d1f-99b6-5386-f629-895353834980
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/app-policies.md
 ---
 
-# Overview of app policies to manage apps in Teams - Microsoft Teams | Microsoft Learn
+# Overview of app policies to manage apps in Teams - Microsoft Teams
 
 Microsoft Teams uses app policies to govern access to and use of all apps and upload of custom apps. App policies help Teams Administrator control the following app behavior:
 

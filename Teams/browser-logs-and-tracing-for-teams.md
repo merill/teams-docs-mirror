@@ -1,50 +1,44 @@
 ---
-layout: Conceptual
 title: Browser logs and tracing for Teams - Microsoft Teams | Microsoft Learn
+description: Learn about Browser and WebRTC logs produced by Microsoft Teams, where they can be found, how to collect logs with Microsoft Support, and how they can help with monitoring and troubleshooting.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/browser-logs-and-tracing-for-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 94fbbb88-ad24-2cd2-c730-d4a7a7913d9d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: wlibebe
-ms.author: wlibebe
+author: DivySri-RK
+ms.author: divyasrirk
 manager: serdars
 ms.reviewer: xiashi
-ms.date: 2023-10-10T00:00:00.0000000Z
+ms.date: 2023-10-10T00:00:00Z
 audience: admin
 ms.topic: troubleshooting
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 search.appverid: MET150
-description: Learn about Browser and WebRTC logs produced by Microsoft Teams, where they can be found, how to collect logs with Microsoft Support, and how they can help with monitoring and troubleshooting.
-locale: en-us
 document_id: ac117ef1-934d-2d7c-5311-5482f807f1b2
 document_version_independent_id: ac117ef1-934d-2d7c-5311-5482f807f1b2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/browser-logs-and-tracing-for-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: browser-logs-and-tracing-for-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/browser-logs-and-tracing-for-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 94fbbb88-ad24-2cd2-c730-d4a7a7913d9d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/browser-logs-and-tracing-for-teams.md
 ---
 
-# Browser logs and tracing for Teams - Microsoft Teams | Microsoft Learn
+# Browser logs and tracing for Teams - Microsoft Teams
 
 For some categories of errors, Microsoft Support might require you to collect a browser trace. A browser trace can provide important details about the state of the Teams client when the error occurs. This article describes how to collect browser and WebRTC logs for Teams.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Reference - Supported Configurations - Microsoft Teams | Microsoft Learn
+description: Reference the supported configurations and maximums for Teams Phone Agent, auto attendants, and call queues, including languages, voices, and queue limits.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-reference-limits-supported-configurations
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7a3f39c8-dc13-2bd1-b8f2-577007801d45
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -17,14 +20,13 @@ ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-calling
 audience: Admin
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - highpri
 - tier1
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - ms.teamsadmincenter.callqueues.overview
@@ -33,35 +35,23 @@ ms.custom:
 ms.localizationpriority: medium
 search.appverid: MET150
 customer-intent: As a Teams Administrator, I want to learn about Teams Phone Agent, Auto Attendant, and Call Queue supported configurations to ensure my organization stays within supported limits.
-description: Reference the supported configurations and maximums for Teams Phone Agent, auto attendants, and call queues, including languages, voices, and queue limits.
-locale: en-us
 document_id: a6b2b037-b72b-a477-04eb-848d423a0ab7
 document_version_independent_id: a6b2b037-b72b-a477-04eb-848d423a0ab7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-reference-limits-supported-configurations.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-reference-limits-supported-configurations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-reference-limits-supported-configurations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-platformId: 7a3f39c8-dc13-2bd1-b8f2-577007801d45
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-reference-limits-supported-configurations.md
 ---
 
-# Reference - Supported Configurations - Microsoft Teams | Microsoft Learn
+# Reference - Supported Configurations - Microsoft Teams
 
 This article is for IT pros and administrators who want to understand the supported configurations and limits.
 

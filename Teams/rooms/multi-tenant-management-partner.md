@@ -1,16 +1,19 @@
 ---
-layout: Conceptual
 title: Multitenant customer management for partners - Microsoft Teams | Microsoft Learn
+description: Mult-tenant customer management for partners.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/multi-tenant-management-partner
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 95b641f9-6104-0652-e4ec-5d52ad630671
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 author: MSTonySmith
 ms.author: tonysmit
-ms.date: 2025-01-27T00:00:00.0000000Z
+ms.date: 2025-01-27T00:00:00Z
 manager: pamgreen
 ms.reviewer: kimmatlock
 ms.topic: article
@@ -23,32 +26,24 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Mult-tenant customer management for partners.
-f1keywords: 
-locale: en-us
+f1keywords: ''
 document_id: f1d8c451-a643-1109-438c-f40b13ec5980
 document_version_independent_id: f1d8c451-a643-1109-438c-f40b13ec5980
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/multi-tenant-management-partner.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/multi-tenant-management-partner
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/multi-tenant-management-partner.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 95b641f9-6104-0652-e4ec-5d52ad630671
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/multi-tenant-management-partner.md
 ---
 
-# Multitenant customer management for partners - Microsoft Teams | Microsoft Learn
+# Multitenant customer management for partners - Microsoft Teams
 
 Multitenant management (MTM) in the Teams Rooms Pro Management helps partner organizations manage multiple customers in one place with their own domain credentials. Partner users will see only those customer rooms that they are assigned to manage. It's possible to apply custom roles for each customer in the MTM portal which will give partner organizations granular control of permissions to the customer’s resources. This feature is only available in public or commercial cloud. It's not available in GCC, GCC-H, or DoD government clouds.
 

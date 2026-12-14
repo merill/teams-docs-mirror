@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setting up Bookable Desks in Microsoft Teams  - Microsoft Teams | Microsoft Learn
+description: Helps admins set up Bookable Desks for their Microsoft Teams organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/bookable-desks
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ae4d2473-4d01-d233-15ad-ffcb8e7c14c1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: altonk
-ms.date: 2026-09-03T00:00:00.0000000Z
+ms.date: 2026-09-03T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -24,33 +27,24 @@ ms.collection:
 - Tier1
 ms.custom: QuickDraft
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Helps admins set up Bookable Desks for their Microsoft Teams organization.
-locale: en-us
+f1.keywords: NOCSH
 document_id: ed3355d3-8715-ecd6-fd77-fdf68a750442
 document_version_independent_id: ed3355d3-8715-ecd6-fd77-fdf68a750442
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/bookable-desks.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/bookable-desks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/bookable-desks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ae4d2473-4d01-d233-15ad-ffcb8e7c14c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/bookable-desks.md
 ---
 
-# Setting up Bookable Desks in Microsoft Teams  - Microsoft Teams | Microsoft Learn
+# Setting up Bookable Desks in Microsoft Teams  - Microsoft Teams
 
 Unlock the full potential of your desks with Microsoft Teams. Bookable desks in Microsoft Teams are designed to enhance the efficiency of your organization by enabling users to seamlessly reserve desks upon plug-in to peripherals. Bookable desks also provides you with the tools to understand and manage those spaces.
 

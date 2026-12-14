@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Cloud IntelliFrame - Microsoft Teams | Microsoft Learn
+description: This article describes the Cloud IntelliFrame feature for Teams Rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/cloud-intelliframe
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ce90e4b4-ce16-20c6-989d-5b7ef268821c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: suhailkhalid
-ms.date: 2026-01-06T00:00:00.0000000Z
+ms.date: 2026-01-06T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,34 +24,25 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
-description: This article describes the Cloud IntelliFrame feature for Teams Rooms.
-locale: en-us
 document_id: f9d86af0-5d7d-30cb-8bc9-679f22fc8c77
 document_version_independent_id: f9d86af0-5d7d-30cb-8bc9-679f22fc8c77
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/cloud-intelliframe.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/cloud-intelliframe
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/cloud-intelliframe.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ce90e4b4-ce16-20c6-989d-5b7ef268821c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/cloud-intelliframe.md
 ---
 
-# Cloud IntelliFrame - Microsoft Teams | Microsoft Learn
+# Cloud IntelliFrame - Microsoft Teams
 
 Cloud IntelliFrame is a new experience that allows online meeting attendees to see people in Teams Rooms more clearly through the smart video feeds of in-room participants. These smart video feeds are created by zooming into the faces of the in-room participants and by eliminating distractions, thereby enhancing the hybrid meeting experience. You can see the expressions and gestures of the people in the room more easily, which helps improve collaboration in hybrid meetings. It creates equity in hybrid meetings as everyone can be seen and heard.
 

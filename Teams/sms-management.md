@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Enable and manage SMS in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Enable and manage SMS in Microsoft Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/sms-management
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a93b1ff3-8d38-adab-b010-562271205df9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: nijait, julienp
-ms.date: 2026-05-29T00:00:00.0000000Z
+ms.date: 2026-05-29T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,33 +27,24 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-description: Enable and manage SMS in Microsoft Teams
-locale: en-us
+f1.keywords: CSH
 document_id: 7b8a6074-54d6-a284-89f6-870a842efb93
 document_version_independent_id: 7b8a6074-54d6-a284-89f6-870a842efb93
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/sms-management.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sms-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/sms-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a93b1ff3-8d38-adab-b010-562271205df9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/sms-management.md
 ---
 
-# Enable and manage SMS in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Enable and manage SMS in Microsoft Teams - Microsoft Teams
 
 This article is for IT administrators and IT professionals who are administering the Short Message Service (SMS) usage in Microsoft Teams. You can manage SMS for Teams through the Teams admin center.
 

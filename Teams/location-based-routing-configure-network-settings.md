@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure network settings - Location-Based Routing - Microsoft Teams | Microsoft Learn
+description: Learn how to create and set up network settings for Location-Based Routing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/location-based-routing-configure-network-settings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e88940c2-6038-5b84-32a9-3748c08847e6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,44 +16,35 @@ author: officedocspr5
 manager: pamgreen
 ms.topic: article
 ms.reviewer: filippse
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 audience: admin
 ms.service: msteams
 ms.subservice: teams-calling
 search.appverid: MET150
-description: Learn how to create and set up network settings for Location-Based Routing.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 7c64c973-c329-2cd4-d4c3-258f254fcccd
 document_version_independent_id: fb3f5ebd-9bab-0a02-ba1f-d30445450d87
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/location-based-routing-configure-network-settings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: location-based-routing-configure-network-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/location-based-routing-configure-network-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e88940c2-6038-5b84-32a9-3748c08847e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/location-based-routing-configure-network-settings.md
 ---
 
-# Configure network settings - Location-Based Routing - Microsoft Teams | Microsoft Learn
+# Configure network settings - Location-Based Routing - Microsoft Teams
 
 This article describes how to configure network settings for Location-Based Routing. This article applies to Direct Routing and Operator Connect for India.
 

@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Teams Phone licensing - Microsoft Teams | Microsoft Learn
+description: Applying Teams Phone licensing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-phone-licensing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8327f4a0-1752-3e69-73d2-4bfe39a0d9b6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: roykuntz
-ms.date: 2026-04-28T00:00:00.0000000Z
+ms.date: 2026-04-28T00:00:00Z
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
@@ -25,38 +28,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Phone System
 - intro-overview
-description: Applying Teams Phone licensing.
-locale: en-us
 document_id: f429f0d5-2bb7-88b3-6ed3-5fee734bd437
 document_version_independent_id: f429f0d5-2bb7-88b3-6ed3-5fee734bd437
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-phone-licensing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-phone-licensing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-phone-licensing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 8327f4a0-1752-3e69-73d2-4bfe39a0d9b6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-phone-licensing.md
 ---
 
-# Teams Phone licensing - Microsoft Teams | Microsoft Learn
+# Teams Phone licensing - Microsoft Teams
 
 This article is for IT administrators and IT professionals who are managing Teams Phone workloads for an organization and want to understand the scenarios of assigning licenses to user and resource accounts.
 

@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Manage policy packages in Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use, manage, and customize policy packages in Microsoft Teams to simplify, streamline, and help provide consistency when managing policies for groups of users.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-policy-packages
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a2f6d8aa-188c-4245-18e4-4c71ce503965
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: siddamsettys
-ms.date: 2026-08-03T00:00:00.0000000Z
+ms.date: 2026-08-03T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -22,38 +25,29 @@ ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - highpri
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.policypackages.overview
 - seo-marvel-apr2020
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to use, manage, and customize policy packages in Microsoft Teams to simplify, streamline, and help provide consistency when managing policies for groups of users.
-locale: en-us
 document_id: b82e9b2e-7c84-2eba-d076-b7da2eb12d24
 document_version_independent_id: c4637901-50e6-0151-52f5-566eaeadd4d1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-policy-packages.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-policy-packages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-policy-packages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a2f6d8aa-188c-4245-18e4-4c71ce503965
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-policy-packages.md
 ---
 
-# Manage policy packages in Teams - Microsoft Teams | Microsoft Learn
+# Manage policy packages in Teams - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

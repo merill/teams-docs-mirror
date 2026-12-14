@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Operator Connect for India - Microsoft Teams | Microsoft Learn
+description: Learn more about how to configure Operator Connect for India.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/operator-connect-india-configure
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 39b9840b-75d4-63c5-0098-263a71767fa7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
-ms.date: 2026-09-23T00:00:00.0000000Z
+ms.date: 2026-09-23T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
@@ -23,38 +26,27 @@ ms.collection:
 - Tier1
 ms.reviewer: roykuntz
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn more about how to configure Operator Connect for India.
+f1.keywords: NOCSH
 ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-jun2020
-locale: en-us
 document_id: 2d63e016-70e8-e23d-f3c5-19eeeaa99de8
 document_version_independent_id: 2d63e016-70e8-e23d-f3c5-19eeeaa99de8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/operator-connect-india-configure.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: operator-connect-india-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/operator-connect-india-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 39b9840b-75d4-63c5-0098-263a71767fa7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/operator-connect-india-configure.md
 ---
 
-# Configure Operator Connect for India - Microsoft Teams | Microsoft Learn
+# Configure Operator Connect for India - Microsoft Teams
 
 This article describes how to configure Operator Connect for India. Before configuring Operator Connect for India, be sure to read [Plan for Operator Connect for India](operator-connect-india-plan) for information about prerequisites and licensing. You need to acquire the appropriate Teams license from a licensed telecom operator in India (that is, your carrier). This requirement must be met whether or not you have an existing Teams Phone license.
 

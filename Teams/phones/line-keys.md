@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage line keys for speed dial on Teams phones - Microsoft Teams | Microsoft Learn
+description: Learn how to set up and manage line or speed dial keys on Microsoft Teams certified phones for quick access to custom contacts and speed dial.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/line-keys
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 538acccf-23a7-b433-140d-b527c17481e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: prashibadkur
-ms.date: 2024-11-04T00:00:00.0000000Z
+ms.date: 2024-11-04T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -21,37 +24,30 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: Learn how to set up and manage line or speed dial keys on Microsoft Teams certified phones for quick access to custom contacts and speed dial.
-locale: en-us
 document_id: 9af9991d-7546-5404-25e9-00f91b25d2fc
 document_version_independent_id: 9af9991d-7546-5404-25e9-00f91b25d2fc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/line-keys.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/line-keys
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/line-keys.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 538acccf-23a7-b433-140d-b527c17481e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/line-keys.md
 ---
 
-# Manage line keys for speed dial on Teams phones - Microsoft Teams | Microsoft Learn
+# Manage line keys for speed dial on Teams phones - Microsoft Teams
 
 This article provides you with guidance on setting up and managing line keys on Microsoft Teams certified phones. This feature allows your users to use a phone line key to set up line keys for quick access using buttons on touch, nontouch, and sidecar devices. These keys allow users to quickly access key calling features such as speed dial, shared lines, call queues, and collaborative delegation.
+
+For the private preview of call delegation on resource accounts (also known as office main line), see [Use shared line keys on Teams phones](shared-line-keys-resource-accounts).
 
 ## Supported Devices
 

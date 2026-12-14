@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Conditional Access and compliance best practices for Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Learn about recommended Conditional Access and Intune device compliance policies and best practices for Microsoft Teams Rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/conditional-access-and-compliance-for-devices
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 972e4272-39bd-3afa-1eb6-dd8cf6929b9f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: dimehta
-ms.date: 2026-10-19T00:00:00.0000000Z
+ms.date: 2026-10-19T00:00:00Z
 ms.topic: best-practice
 audience: Admin
 ms.service: msteams
@@ -21,35 +24,24 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn about recommended Conditional Access and Intune device compliance policies and best practices for Microsoft Teams Rooms.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 27c7b5b4-963e-265b-decf-57fe4a614905
 document_version_independent_id: 27c7b5b4-963e-265b-decf-57fe4a614905
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/conditional-access-and-compliance-for-devices.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/conditional-access-and-compliance-for-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/conditional-access-and-compliance-for-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 972e4272-39bd-3afa-1eb6-dd8cf6929b9f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/conditional-access-and-compliance-for-devices.md
 ---
 
-# Conditional Access and compliance best practices for Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+# Conditional Access and compliance best practices for Microsoft Teams Rooms - Microsoft Teams
 
 This article provides requirements and best practices for Conditional Access and Intune device compliance policies for Microsoft Teams Rooms on Windows, Teams Rooms on Android, and Teams panel devices.
 

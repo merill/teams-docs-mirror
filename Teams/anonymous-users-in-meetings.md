@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage anonymous participant access to Teams meetings and events (IT admins) - Microsoft Teams | Microsoft Learn
+description: Learn how to manage anonymous participant access to Teams meetings and events hosted by your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/anonymous-users-in-meetings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ba8e3364-c6de-4424-993e-cb5c091c1501
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: jaydenlee, chbalaki
-ms.date: 2026-07-06T00:00:00.0000000Z
+ms.date: 2026-07-06T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
@@ -24,35 +27,24 @@ ms.collection:
 - Tier1
 - m365initiative-meetings
 ms.custom: guest-access-external-collab
-f1.keywords:
-- NOCSH
-description: Learn how to manage anonymous participant access to Teams meetings and events hosted by your organization.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 605b38b9-4b1c-567d-81e9-9480d7850daa
 document_version_independent_id: 605b38b9-4b1c-567d-81e9-9480d7850daa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/anonymous-users-in-meetings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: anonymous-users-in-meetings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/anonymous-users-in-meetings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: ba8e3364-c6de-4424-993e-cb5c091c1501
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/anonymous-users-in-meetings.md
 ---
 
-# Manage anonymous participant access to Teams meetings and events (IT admins) - Microsoft Teams | Microsoft Learn
+# Manage anonymous participant access to Teams meetings and events (IT admins) - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

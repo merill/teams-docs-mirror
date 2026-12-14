@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Planning - Business decisions for voice applications - Microsoft Teams | Microsoft Learn
+description: Learn the business decisions to make before configuring voice applications, including languages, hours, agents, and compliance.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-business-decisions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1333a596-cb86-083a-1d2f-1e3cc32fe456
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -17,14 +20,13 @@ ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-calling
 audience: Admin
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - highpri
 - tier1
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - ms.teamsadmincenter.callqueues.overview
@@ -33,35 +35,23 @@ ms.custom:
 ms.localizationpriority: medium
 search.appverid: MET150
 customer-intent: As a Teams Administrator, I want to learn about the decisions I need to make to determine how and when to use Teams Phone Agents, Auto Attendants, or Call Queues and their various features within my organization.
-description: Learn the business decisions to make before configuring voice applications, including languages, hours, agents, and compliance.
-locale: en-us
 document_id: 3504c3e2-6c61-d376-f295-aeb5bb301327
 document_version_independent_id: 3504c3e2-6c61-d376-f295-aeb5bb301327
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-plan-business-decisions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-plan-business-decisions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-plan-business-decisions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 1333a596-cb86-083a-1d2f-1e3cc32fe456
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-plan-business-decisions.md
 ---
 
-# Planning - Business decisions for voice applications - Microsoft Teams | Microsoft Learn
+# Planning - Business decisions for voice applications - Microsoft Teams
 
 This article is for IT pros and Teams administrators who want to understand the business decisions to make before you configure Teams Phone Agents, Auto Attendants, and Call Queues.
 

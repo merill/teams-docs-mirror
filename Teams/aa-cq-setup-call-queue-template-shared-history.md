@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setup - Shared Call History template for Call Queue - Microsoft Teams | Microsoft Learn
+description: Learn how to set up Shared Call History for a call queue so representatives and authorized users can view missed, answered, and outbound call activity.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-call-queue-template-shared-history
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7c67d5b3-6c3d-24f8-2ab9-f95aead4d734
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,42 +28,29 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn how to set up a shared call queue history template and apply it to call queues so representatives and authorized users can view missed, answred, and outbound call activity.
-description: Learn how to set up Shared Call History for a call queue so representatives and authorized users can view missed, answered, and outbound call activity.
-locale: en-us
 document_id: 0aac0b6b-2a0b-af50-5fe4-f02b4674b8cc
 document_version_independent_id: 0aac0b6b-2a0b-af50-5fe4-f02b4674b8cc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-setup-call-queue-template-shared-history.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-setup-call-queue-template-shared-history
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-setup-call-queue-template-shared-history.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 7c67d5b3-6c3d-24f8-2ab9-f95aead4d734
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-setup-call-queue-template-shared-history.md
 ---
 
-# Setup - Shared Call History template for Call Queue - Microsoft Teams | Microsoft Learn
+# Setup - Shared Call History template for Call Queue - Microsoft Teams
 
 This article is for IT pros and Teams administrators who want to use **Shared Call History** to show missed, answered, and outbound call activity.
 

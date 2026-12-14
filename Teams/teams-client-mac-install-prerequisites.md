@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Deploy the Microsoft Teams client for Mac - Microsoft Teams | Microsoft Learn
+description: Learn about deploying the Microsoft Teams desktop client for the Mac.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-client-mac-install-prerequisites
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 38e27f8b-95e7-1fea-064d-738daf584d9d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
-ms.date: 2025-06-30T00:00:00.0000000Z
+ms.date: 2025-06-30T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -22,34 +25,25 @@ ms.collection:
 - m365initiative-deployteams
 ms.reviewer: smylavarapu
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn about deploying the Microsoft Teams desktop client for the Mac.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: 4a3ddf0e-9cf4-3186-599d-0f1ce15b3eaf
 document_version_independent_id: 4a3ddf0e-9cf4-3186-599d-0f1ce15b3eaf
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-client-mac-install-prerequisites.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-client-mac-install-prerequisites
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-client-mac-install-prerequisites.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 38e27f8b-95e7-1fea-064d-738daf584d9d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-client-mac-install-prerequisites.md
 ---
 
-# Deploy the Microsoft Teams client for Mac - Microsoft Teams | Microsoft Learn
+# Deploy the Microsoft Teams client for Mac - Microsoft Teams
 
 The Teams for Mac client is designed with performance in mind, providing a fast, simple, and flexible experience. The Teams client installs and loads quickly, letting you launch the app and join meetings with ease, giving you more time to focus on the business tasks.
 

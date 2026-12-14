@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage chat for Teams events - Microsoft Teams | Microsoft Learn
+description: Learn how to manage the chat experience for Teams events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-event-chat
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 44e66ca7-b712-6bac-26bc-45294e923ba9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: v-lanchin
 author: LanaChin8
 manager: v-jesserowe
 ms.reviewer: chbalaki
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -20,39 +23,30 @@ ms.subservice: teams-events
 audience: admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
-ms.custom: 
+f1.keywords: CSH
+ms.custom: ''
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - highpri
 - Tier1
-description: Learn how to manage the chat experience for Teams events.
-locale: en-us
 document_id: a1d99d87-552d-632a-ecb5-fcf77e009528
 document_version_independent_id: a1d99d87-552d-632a-ecb5-fcf77e009528
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-event-chat.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-event-chat
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-event-chat.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 44e66ca7-b712-6bac-26bc-45294e923ba9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-event-chat.md
 ---
 
-# Manage chat for Teams events - Microsoft Teams | Microsoft Learn
+# Manage chat for Teams events - Microsoft Teams
 
 **APPLIES TO:**![Image of a x for no](/en-us/office/media/icons/cancel-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

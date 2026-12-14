@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams apps/Line of Business (LOB) app support on Teams panels - Microsoft Teams | Microsoft Learn
+description: Describes the support for Teams apps/LOB apps.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/app-support-on-teams-panels
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b2835494-4ea3-53d2-030f-1fa7fbea963c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: eviegrimshaw
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -22,34 +25,25 @@ ms.collection:
 - teams-rooms-devices
 - Tier1
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: Describes the support for Teams apps/LOB apps.
-locale: en-us
 document_id: 558d6f47-4ed9-9667-14cb-9aa038f0ebb5
 document_version_independent_id: 626710b8-543b-2bf9-47a5-c1d368fab5c0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/app-support-on-Teams-panels.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-support-on-teams-panels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/app-support-on-Teams-panels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b2835494-4ea3-53d2-030f-1fa7fbea963c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/app-support-on-Teams-panels.md
 ---
 
-# Microsoft Teams apps/Line of Business (LOB) app support on Teams panels - Microsoft Teams | Microsoft Learn
+# Microsoft Teams apps/Line of Business (LOB) app support on Teams panels - Microsoft Teams
 
 Teams panels support [Teams apps/Line of Business (LOB) apps](/en-us/microsoftteams/platform/overview). This enables enterprises to add more experiences on the panels to meet your organization's needs. This release supports static web content.
 

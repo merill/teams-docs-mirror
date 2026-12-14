@@ -1,51 +1,46 @@
 ---
-layout: Conceptual
 title: Admin settings for file drag-drop to third-party storage - Microsoft Teams | Microsoft Learn
+description: Learn how to change the default storage backend of Teams (for OneDrive and SharePoint).
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/admin-settings-for-file-drag-drop-to-third-party-storage
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0977565b-e2cf-be23-c754-fb28db87e9d5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 ms.reviewer: shkarri,sasood
-ms.date: 2024-04-18T00:00:00.0000000Z
+ms.date: 2024-04-18T00:00:00Z
 manager: odocspr
 ms.topic: article
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
-search.appverid: 
-description: Learn how to change the default storage backend of Teams (for OneDrive and SharePoint).
+search.appverid: ''
 ms.localizationpriority: medium
-f1.keywords: 
-ms.collection: 
-locale: en-us
+f1.keywords: ''
+ms.collection: ''
 document_id: 9564b8e4-0997-73a5-9ce5-f2aa397f696b
 document_version_independent_id: 9564b8e4-0997-73a5-9ce5-f2aa397f696b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/admin-settings-for-file-drag-drop-to-third-party-storage.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: admin-settings-for-file-drag-drop-to-third-party-storage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/admin-settings-for-file-drag-drop-to-third-party-storage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0977565b-e2cf-be23-c754-fb28db87e9d5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/admin-settings-for-file-drag-drop-to-third-party-storage.md
 ---
 
-# Admin settings for file drag-drop to third-party storage - Microsoft Teams | Microsoft Learn
+# Admin settings for file drag-drop to third-party storage - Microsoft Teams
 
 To help Teams become an open platform, Teams admins can change the default storage backend of Teams (for OneDrive and SharePoint) to a third-party storage-provider app of their choice. This change gives you:
 
@@ -88,8 +83,8 @@ Remove-CsTeamsFilesPolicy -Identity Global
 
 A user side error could occur due to the following reasons:
 
-- The app is configured but not installed
-- The configured app doesn't support drag-drop
+- The app is configured but not installed.
+- The configured app doesn't support drag-drop.
 
 ### Remove the policy for the complete list of users
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Praise app in the Teams admin center - Microsoft Teams | Microsoft Learn
+description: Learn how to manage the Praise app in the Microsoft Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-praise-app
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c963ae2a-2500-58b2-5323-d55bf842f12a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,44 +15,34 @@ author: vikasalmal0201
 ms.author: vikasalmal
 manager: jtremper
 ms.reviewer: rjam
-ms.date: 2026-05-22T00:00:00.0000000Z
+ms.date: 2026-05-22T00:00:00Z
 audience: admin
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-apps
 ms.localizationpriority: medium
-description: Learn how to manage the Praise app in the Microsoft Teams admin center.
 ms.collection:
 - M365-collaboration
 - m365-frontline
 - teams-1p-app-admin
 - highpri
-locale: en-us
 document_id: 4a2033a3-a651-78f3-90c2-ad582e182731
 document_version_independent_id: 057e7da2-4e65-7f8d-5843-b15d92ffff02
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-praise-app.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-praise-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-praise-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: c963ae2a-2500-58b2-5323-d55bf842f12a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-praise-app.md
 ---
 
-# Manage the Praise app in the Teams admin center - Microsoft Teams | Microsoft Learn
+# Manage the Praise app in the Teams admin center - Microsoft Teams
 
 ## Overview of Praise
 

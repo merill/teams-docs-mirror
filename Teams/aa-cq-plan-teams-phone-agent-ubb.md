@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Planning - Teams Phone Agent - Usage-based-billing - Microsoft Teams | Microsoft Learn
+description: Learn how usage-based billing applies to Teams Phone Agent.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-teams-phone-agent-ubb
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9ab966d6-02b6-1f4c-03d9-3350d0445ac5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: concept-article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,41 +28,30 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams administrator, I want to learn about usage-based billing and how it applies to Teams Phone Agent so I can configure spending policies.
-description: Learn how usage-based billing applies to Teams Phone Agent.
-locale: en-us
 document_id: c075dc4f-c237-1c24-0e3f-6ffef400b873
 document_version_independent_id: c075dc4f-c237-1c24-0e3f-6ffef400b873
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-plan-teams-phone-agent-ubb.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-plan-teams-phone-agent-ubb
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-plan-teams-phone-agent-ubb.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 9ab966d6-02b6-1f4c-03d9-3350d0445ac5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-plan-teams-phone-agent-ubb.md
 ---
 
-# Planning - Teams Phone Agent - Usage-based-billing - Microsoft Teams | Microsoft Learn
+# Planning - Teams Phone Agent - Usage-based-billing - Microsoft Teams
 
 Important
 

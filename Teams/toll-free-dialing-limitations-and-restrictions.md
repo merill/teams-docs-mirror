@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Toll-free dialing limitations and restrictions - Microsoft Teams | Microsoft Learn
+description: Learn about dialing toll-free numbers in a country/region, including availability, wired and fixed-line number, and mobile network availability, and restrictions.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/toll-free-dialing-limitations-and-restrictions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 14b2dcdd-9442-e6e7-3e20-0034ca840aa0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
 ms.reviewer: mikedav, roykuntz, jastark, oscarr
-ms.date: 2026-03-04T00:00:00.0000000Z
+ms.date: 2026-03-04T00:00:00Z
 ms.topic: reference
 ms.assetid: 6b8d5ddb-59c1-4ee7-b171-18e5ace2dcd6
 ms.tgt.pltfrm: cloud
@@ -25,37 +28,28 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Calling Plans
 - Strat_SB_PSTN
 - seo-marvel-mar2020
-description: Learn about dialing toll-free numbers in a country/region, including availability, wired and fixed-line number, and mobile network availability, and restrictions.
-locale: en-us
 document_id: d47590c8-7358-e8f2-0b45-1d3ebd21f515
 document_version_independent_id: a69f969c-230e-ff7a-03bc-33d36f39a880
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/toll-free-dialing-limitations-and-restrictions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: toll-free-dialing-limitations-and-restrictions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/toll-free-dialing-limitations-and-restrictions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 14b2dcdd-9442-e6e7-3e20-0034ca840aa0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/toll-free-dialing-limitations-and-restrictions.md
 ---
 
-# Toll-free dialing limitations and restrictions - Microsoft Teams | Microsoft Learn
+# Toll-free dialing limitations and restrictions - Microsoft Teams
 
 This article describes how to dial toll free numbers in each country or region. After you select the country/region, it will take you to a page that lists where toll free service is available including specific details, restrictions, and limits. The dialing format or formats show you the required access codes within each country/region to dial the toll-free number.
 

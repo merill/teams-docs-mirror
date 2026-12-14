@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Shifts data FAQ - Microsoft Teams | Microsoft Learn
+description: Get answers to frequently asked questions about Shifts data, including data storage location, security and compliance, and access control.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/expand-teams-across-your-org/shifts/shifts-data-faq
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 728b1088-fabb-4417-b800-94e16da0246a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -17,9 +20,7 @@ audience: admin
 ms.service: msteams
 ms.subservice: teams-apps
 search.appverid: MET150
-description: Get answers to frequently asked questions about Shifts data, including data storage location, security and compliance, and access control.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: Medium
 ms.collection:
 - M365-collaboration
@@ -28,37 +29,32 @@ ms.collection:
 - teams-1p-app-admin
 - highpri
 ms.custom: seo-marvel-mar2020
-ms.date: 2026-05-22T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-22T00:00:00Z
 document_id: 33b647b9-d6fb-7712-6b3b-f36c197b4b1d
 document_version_independent_id: 33b647b9-d6fb-7712-6b3b-f36c197b4b1d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/expand-teams-across-your-org/shifts/shifts-data-faq.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: expand-teams-across-your-org/shifts/shifts-data-faq
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/expand-teams-across-your-org/shifts/shifts-data-faq.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
 2PlusCloud:
 - Azure
 - M365
 - Power
-__autotagging_hash:
-- 9CD4CD458196BF2456D39FD5347ED82A89A9F67D12BDE445165D5213CDB52BE2
-platformId: 728b1088-fabb-4417-b800-94e16da0246a
+- Azure
+- M365
+- Power
+__autotagging_hash: 9CD4CD458196BF2456D39FD5347ED82A89A9F67D12BDE445165D5213CDB52BE2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/expand-teams-across-your-org/shifts/shifts-data-faq.md
 ---
 
-# Shifts data FAQ - Microsoft Teams | Microsoft Learn
+# Shifts data FAQ - Microsoft Teams
 
 This article covers frequently asked questions about Shifts data.
 

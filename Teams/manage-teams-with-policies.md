@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Manage Teams with policies - Microsoft Teams | Microsoft Learn
+description: Lean about Teams policies.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-teams-with-policies
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4aa29ebc-2e63-7ca8-7674-540bb6fe7bc0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.date: 2026-08-03T00:00:00.0000000Z
-description: Lean about Teams policies.
+ms.date: 2026-08-03T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - essentials-manage
-ms.custom:
-- teams-chat-and-channels
-locale: en-us
+ms.custom: teams-chat-and-channels
 document_id: c6c42acc-76a1-25fc-0ead-8b6dc73648a2
 document_version_independent_id: 908b483c-3c88-b384-5cd5-7ab9d14e4b70
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-teams-with-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-teams-with-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-teams-with-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4aa29ebc-2e63-7ca8-7674-540bb6fe7bc0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-teams-with-policies.md
 ---
 
-# Manage Teams with policies - Microsoft Teams | Microsoft Learn
+# Manage Teams with policies - Microsoft Teams
 
 Policies are an important part of managing Teams. Use this article to navigate how to use policies to benefit your organization.
 

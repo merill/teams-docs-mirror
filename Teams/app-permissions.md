@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams apps permissions and consent - Microsoft Teams | Microsoft Learn
+description: Understand permissions that Teams apps request to access your organization and user information.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/app-permissions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b11ca56e-ed42-291f-271b-1f8d59bf90bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -21,39 +24,28 @@ ms.collection:
 - M365-collaboration
 - Tier1
 search.appverid: MET150
-ms.date: 2026-05-22T00:00:00.0000000Z
+ms.date: 2026-05-22T00:00:00Z
 ms.reviewer: Orion.OMalley
-description: Understand permissions that Teams apps request to access your organization and user information.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: cd0f81b0-eb71-1c7c-aa8c-25f114e57fd0
 document_version_independent_id: 9103c060-c536-b3cc-170a-10c2fbfbc834
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/app-permissions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/app-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: b11ca56e-ed42-291f-271b-1f8d59bf90bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/app-permissions.md
 ---
 
-# Microsoft Teams apps permissions and consent - Microsoft Teams | Microsoft Learn
+# Microsoft Teams apps permissions and consent - Microsoft Teams
 
 Depending on their functionality, Teams apps might access your user's or your organization's information to work as intended.
 

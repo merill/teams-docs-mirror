@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Navigate through Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: This article describes how Kaizala users can navigate through Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/navigate-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 93bc5f90-2034-0908-2367-04835d843efb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -14,39 +17,30 @@ manager: jtremper
 ms.topic: reference
 ms.service: msteams
 audience: admin
-ms.reviewer: 
-ms.date: 2021-03-24T00:00:00.0000000Z
-description: This article describes how Kaizala users can navigate through Microsoft Teams.
-f1.keywords: 
+ms.reviewer: ''
+ms.date: 2021-03-24T00:00:00Z
+f1.keywords: ''
 ms.localizationpriority: medium
-search.appverid: 
-ms.collection:
-- M365-collaboration
-ms.custom: 
-locale: en-us
+search.appverid: ''
+ms.collection: M365-collaboration
+ms.custom: ''
 document_id: 5d2d3822-bb59-1858-7e53-01cc66a25cf6
 document_version_independent_id: 254a65d0-a0fd-2ad7-1005-dbd54ec5d20b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/navigate-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: navigate-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/navigate-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 93bc5f90-2034-0908-2367-04835d843efb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/navigate-teams.md
 ---
 
-# Navigate through Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Navigate through Microsoft Teams - Microsoft Teams
 
 Now that you have a clear understanding of your organization's unique path and needs, it's time to get started on your journey to powerful collaboration with Microsoft Teams. Use the following section to learn how to navigate Kaizala's capabilities complimented within Teams.
 
@@ -290,11 +284,11 @@ Use Teams to make training easy for your organization. Training is a custom [Tea
 
 ![Screenshot that show a page that describes how to create Training in Teams view.](media/training-app-template-compose-view.gif)
 
-You can simplify onboarding by offering access to contextual information. Make employee guides, training, and more such articles easily available and up to date to empower your organization through skilling. For more information about training scenarios, see [Onboard new employees](https://support.microsoft.com/office/effectively-onboard-new-employees-691faccd-1d1a-4f47-99ac-b6c82973f5ee).
+You can simplify onboarding by offering access to contextual information. Make employee guides, training, and more such articles easily available and up to date to empower your organization through skilling. For more information about training scenarios, see [Onboard new employees](https://support.microsoft.com/sharepoint/sites-pages/use-the-sharepoint-new-employee-onboarding-template).
 
 ## Moving Kaizala Custom Solutions to Microsoft Teams
 
-![Screenshot that show a page that describes the process of moving Kaizala to Teams.](media/kaizala-to-teams-image1.png)
+![Screenshot that shows a page that describes the process of moving Kaizala to Teams.](media/kaizala-to-teams-image1.png)
 
 Follow this three-step approach to get your solutions to Microsoft Teams:
 

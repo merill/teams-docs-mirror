@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Reset the Audio Conferencing PIN in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to reset a user's Audio Conferencing PIN in Microsoft Teams, and learn important facts about PINs.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/reset-the-audio-conferencing-pin-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 03fd0904-4b0b-b900-519f-babcaa6e6fc6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ms.topic: how-to
 ms.assetid: 67866a47-89c1-4593-8766-3a68777e2be6
 ms.tgt.pltfrm: cloud
@@ -25,36 +28,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - seo-marvel-apr2020
-description: Learn how to reset a user's Audio Conferencing PIN in Microsoft Teams, and learn important facts about PINs.
-locale: en-us
 document_id: 401f39f3-f614-6d63-adbd-1ed78ed804f0
 document_version_independent_id: 26b45c86-8f6f-8704-d95a-f8c341e569ad
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/reset-the-audio-conferencing-pin-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reset-the-audio-conferencing-pin-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/reset-the-audio-conferencing-pin-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 03fd0904-4b0b-b900-519f-babcaa6e6fc6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/reset-the-audio-conferencing-pin-in-teams.md
 ---
 
-# Reset the Audio Conferencing PIN in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Reset the Audio Conferencing PIN in Microsoft Teams - Microsoft Teams
 
 A PIN is a code made up of numbers that's created for each Microsoft Teams Audio Conferencing user. Meeting organizers use Audio Conferencing PINs to start meetings over the phone. If organizers use the Microsoft Teams app to start the meeting, a PIN isn't required. If users forget their PIN and can't locate it in their activation email, as an admin, you can reset it. Your users can also reset their own PIN.
 

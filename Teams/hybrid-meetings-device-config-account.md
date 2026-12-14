@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Step 2 - Create a resource account - Microsoft Teams | Microsoft Learn
+description: Create a resource account for use with Teams Rooms devices.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-device-config-account
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 003b8b31-e535-0fa4-f10a-131763f9afb4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -27,31 +30,23 @@ f1.keywords:
 - Teams hybrid
 - remote work
 - Teams meetings
-description: Create a resource account for use with Teams Rooms devices.
-locale: en-us
 document_id: 8ccc5e95-049b-4132-3353-85804949edeb
 document_version_independent_id: 8ccc5e95-049b-4132-3353-85804949edeb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/hybrid-meetings-device-config-account.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-meetings-device-config-account
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/hybrid-meetings-device-config-account.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 003b8b31-e535-0fa4-f10a-131763f9afb4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/hybrid-meetings-device-config-account.md
 ---
 
-# Step 2 - Create a resource account - Microsoft Teams | Microsoft Learn
+# Step 2 - Create a resource account - Microsoft Teams
 
 ![IT Pro audience](media/hybrid-audience-itpro-small.png)
 
@@ -68,23 +63,84 @@ When naming your resource accounts, we recommend using a standard naming convent
 Create a resource account using a method from one of the following tabs:
 
 # [In Microsoft 365 admin center](#tab/m365-admin-center)
+Use the following guided procedure to create a resource account, configure its sign-in credentials, and assign a Microsoft Teams Rooms license.
+
+##### Step 1: Open Rooms & equipment
+
 1. Sign in to the Microsoft 365 admin center with administrative credentials for your Microsoft 365 tenant.
-2. Go to **Resources** in the left panel, and then select **Rooms & equipment**. (If these options aren't available in the panel, you may need to select **Show all** first.)
-3. Select **Add resource** to create a new resource account. Enter a name, email address, and capacity for the account, then select **Save**.
-4. By default, resource accounts are configured with the following settings:
+2. In the left navigation pane, select **Show all** if the complete navigation menu isn't displayed.
+3. Select **Resources**, and then select **Rooms & equipment**.
 
-    - Allow repeat meetings
-    - Automatically decline meetings outside of the following limits
-        - Booking window (days): 180
-        - Maximum duration (hours): 24
-    - Auto accept meeting requests
+- **Complete:** The **Rooms & equipment** page appears and **Add resource** is available.
 
-    If you want to change them, select **Edit booking options** before you select **Close**. If you want to change them later, go to **Resources** &gt; **Rooms & equipment**, select the resource account. Then under **Booking options**, select **Edit**.
-5. Go to **Users** &gt; **Active users**, and select the room you created to open the properties panel.
-6. Next, assign a password to the resource account. In the panel, select **Reset password**.
-7. Requiring a password change on first login for a Teams Rooms device causes sign in problems. Uncheck **Require this user to change their password when they first sign in**, and select **Reset password**.
-8. Assign the Teams Rooms license, purchased in the earlier step. In the panel, select **Licenses and apps**.
-9. Check the box next to **Microsoft Teams Rooms Pro** or **Microsoft Teams Rooms Basic**, and select **Save changes**
+##### Step 2: Add the room resource
+
+1. On the **Rooms & equipment** page, select **Add resource**.
+2. Enter a recognizable room name, email address, and capacity.
+3. Select **Save**.
+
+Important
+
+For a Teams Rooms resource account, the account's user principal name must match its SMTP email address.
+
+- **Complete:** The new room appears on the **Rooms & equipment** page.
+
+##### Step 3: Review the booking options
+
+By default, a newly created room resource allows recurring meetings, automatically accepts eligible meeting requests, declines meetings outside the configured limits, uses a 180-day booking window, and allows a maximum meeting duration of 24 hours.
+
+1. Select the newly created room resource.
+2. Under **Booking options**, select **Edit**.
+3. Review the available booking settings and make any required changes.
+4. Select **Save**.
+
+You can also review these settings immediately after creating the resource by selecting **Edit booking options** before closing the resource-creation pane.
+
+- **Complete:** The room's booking options match the intended scheduling behavior for the physical space.
+
+##### Step 4: Open the room account
+
+1. In the Microsoft 365 admin center, select **Users**, and then select **Active users**.
+2. Search for the room resource account you created.
+3. Select the account to open its properties pane.
+
+- **Complete:** The room resource account properties appear.
+
+##### Step 5: Set the room account password
+
+1. In the room account properties pane, select **Reset password**.
+2. Create a password or allow the Microsoft 365 admin center to generate one.
+3. Clear **Require this user to change their password when they first sign in**.
+4. Select **Reset password**.
+5. Store the password using your organization's approved credential-management process.
+
+Important
+
+Requiring a password change during the first sign-in causes sign-in problems on Teams Rooms devices. The resource account must be able to sign in without an interactive password-change prompt.
+
+- **Complete:** The account has a known password and doesn't require a password change during its first sign-in.
+
+##### Step 6: Assign the Teams Rooms license
+
+1. In the room account properties pane, select **Licenses and apps**.
+2. Confirm that the correct **Usage location** is assigned to the account.
+3. Select **Microsoft Teams Rooms Basic** or **Microsoft Teams Rooms Pro**.
+4. Select **Save changes**.
+
+- **Complete:** The selected Teams Rooms license appears as assigned to the resource account.
+
+##### Step 7: Confirm the account configuration
+
+- The account represents the correct physical room.
+- The display name and email address follow your naming convention.
+- The user principal name matches the SMTP email address.
+- The correct usage location and Teams Rooms license are assigned.
+- The password is securely recorded and doesn't require a change at first sign-in.
+- The account is assigned to the required deployment and management groups.
+
+##### Next steps
+
+After creating and licensing the resource account, configure its Exchange mailbox properties and time zone, turn off password expiration, apply the approved security configuration, and validate the account before using it to sign in to the Teams Rooms device.
 
 # [With Exchange Online PowerShell](#tab/exchange-online)
 1. Connect to [Exchange Online PowerShell](/en-us/powershell/exchange/connect-to-exchange-online-powershell).

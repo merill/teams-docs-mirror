@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Emails sent to users when their settings change - Microsoft Teams | Microsoft Learn
+description: 'Learn about what information is sent automatically to users by email when their dial-in conferencing settings change in Microsoft Teams. '
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/emails-sent-to-users-when-their-settings-change-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c4b5a86b-37ff-17c8-0a09-9260bfc5ec41
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2025-01-29T00:00:00.0000000Z
+ms.date: 2025-01-29T00:00:00Z
 ms.topic: article
 ms.assetid: 1b46da6d-f93a-4cc0-9ae8-af765935b007
 ms.tgt.pltfrm: cloud
@@ -24,36 +27,27 @@ ms.collection:
 - m365initiative-meetings
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - seo-marvel-mar2020
-description: 'Learn about what information is sent automatically to users by email when their dial-in conferencing settings change in Microsoft Teams. '
-locale: en-us
 document_id: b0cd207e-eec4-11a5-9037-5d72a9ad5044
 document_version_independent_id: b3757462-ceca-36ab-1b7a-8568a7481743
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/emails-sent-to-users-when-their-settings-change-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: emails-sent-to-users-when-their-settings-change-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/emails-sent-to-users-when-their-settings-change-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c4b5a86b-37ff-17c8-0a09-9260bfc5ec41
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/emails-sent-to-users-when-their-settings-change-in-teams.md
 ---
 
-# Emails sent to users when their settings change - Microsoft Teams | Microsoft Learn
+# Emails sent to users when their settings change - Microsoft Teams
 
 Emails are automatically sent to users who are [enabled for Audio Conferencing](set-up-audio-conferencing-in-teams) using Microsoft as the audio conferencing provider.
 

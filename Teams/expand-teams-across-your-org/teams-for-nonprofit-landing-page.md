@@ -1,52 +1,45 @@
 ---
-layout: Conceptual
 title: Teams for Nonprofit organizations - Microsoft Teams | Microsoft Learn
+description: Learn about the admin resources available to manage and get the most out of Teams for your nonprofit organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/expand-teams-across-your-org/teams-for-nonprofit-landing-page
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 15b171f4-94be-19a4-b89e-60b3c1e1b1d6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn about the admin resources available to manage and get the most out of Teams for your nonprofit organization.
 ms.topic: article
 author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 audience: admin
-ms.date: 2021-10-20T00:00:00.0000000Z
-f1.keywords:
-- NOCSH
+ms.date: 2021-10-20T00:00:00Z
+f1.keywords: NOCSH
 ms.localizationpriority: high
 ms.service: msteams
 ms.subservice: msteams-admin
 search.appverid: MET150
-ms.collection:
-- microsoftcloud-nonprofit
-locale: en-us
+ms.collection: microsoftcloud-nonprofit
 document_id: b5aab5de-a2fc-ac9c-5f9b-60f698fa4249
 document_version_independent_id: b5aab5de-a2fc-ac9c-5f9b-60f698fa4249
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/expand-teams-across-your-org/teams-for-nonprofit-landing-page.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: expand-teams-across-your-org/teams-for-nonprofit-landing-page
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/expand-teams-across-your-org/teams-for-nonprofit-landing-page.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 15b171f4-94be-19a4-b89e-60b3c1e1b1d6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/expand-teams-across-your-org/teams-for-nonprofit-landing-page.md
 ---
 
-# Teams for Nonprofit organizations - Microsoft Teams | Microsoft Learn
+# Teams for Nonprofit organizations - Microsoft Teams
 
 Nonprofit organizations have many unique business needs that Microsoft Teams and Microsoft 365 can help with. In particular, nonprofits often rely on a large volume of volunteers to help achieve their mission outcomes. So coordinating and communicating with internal staff and volunteers is key.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage meeting templates in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how Microsoft Teams Administrators can specify which meeting templates are available to their users.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-meeting-templates
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0ac557a9-6662-ca92-1c97-643539796a25
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,39 +18,30 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: idilates
-ms.date: 2024-11-19T00:00:00.0000000Z
+ms.date: 2024-11-19T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - m365solution-compliantmeetings
 - m365initiative-meetings
-description: Learn how Microsoft Teams Administrators can specify which meeting templates are available to their users.
-locale: en-us
 document_id: c5f2f82e-38d0-a35c-67a8-81c843de760a
 document_version_independent_id: c5f2f82e-38d0-a35c-67a8-81c843de760a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-meeting-templates.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-meeting-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-meeting-templates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0ac557a9-6662-ca92-1c97-643539796a25
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-meeting-templates.md
 ---
 
-# Manage meeting templates in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage meeting templates in Microsoft Teams - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan for a successful move from Kaizala to Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: This article describes how to plan for a successful move from Kaizala to Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/plan-your-move-kaizala
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4f338135-c0e2-2d4b-aaf7-1332bfded7f0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -14,39 +17,30 @@ manager: jtremper
 ms.topic: reference
 ms.service: msteams
 audience: admin
-ms.reviewer: 
-ms.date: 2022-01-28T00:00:00.0000000Z
-description: This article describes how to plan for a successful move from Kaizala to Microsoft Teams.
-f1.keywords: 
+ms.reviewer: ''
+ms.date: 2022-01-28T00:00:00Z
+f1.keywords: ''
 ms.localizationpriority: medium
-search.appverid: 
-ms.collection:
-- M365-collaboration
-ms.custom: 
-locale: en-us
+search.appverid: ''
+ms.collection: M365-collaboration
+ms.custom: ''
 document_id: 2c8aab5b-1413-e3ae-26e2-276ca99929d2
 document_version_independent_id: 2c8aab5b-1413-e3ae-26e2-276ca99929d2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/plan-your-move-kaizala.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-your-move-kaizala
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/plan-your-move-kaizala.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4f338135-c0e2-2d4b-aaf7-1332bfded7f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/plan-your-move-kaizala.md
 ---
 
-# Plan for a successful move from Kaizala to Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Plan for a successful move from Kaizala to Microsoft Teams - Microsoft Teams
 
 Important
 

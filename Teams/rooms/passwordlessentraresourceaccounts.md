@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Transition to Password-less Teams Shared Device Resource Accounts - Microsoft Teams | Microsoft Learn
+description: Enable Password-less Entra Resource Accounts for your Microsoft Teams Shared Space Devices to enhance their reliability, security, and reduce management overhead.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/passwordlessentraresourceaccounts
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 70ed0775-939e-bcb6-9cee-bebac0b5f968
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Enable Password-less Entra Resource Accounts for your Microsoft Teams Shared Space Devices to enhance their reliability, security, and reduce management overhead.
 author: Dimehta
 manager: Srpall
 ms.author: dimehta
 ms.service: msteams
 ms.topic: article
-ms.date: 2026-11-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-11T00:00:00Z
 document_id: 3e84d2c2-41bb-a546-51b4-247537d7cd12
 document_version_independent_id: 3e84d2c2-41bb-a546-51b4-247537d7cd12
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/passwordlessentraresourceaccounts.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/passwordlessentraresourceaccounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/passwordlessentraresourceaccounts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 70ed0775-939e-bcb6-9cee-bebac0b5f968
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/passwordlessentraresourceaccounts.md
 ---
 
-# Transition to Password-less Teams Shared Device Resource Accounts - Microsoft Teams | Microsoft Learn
+# Transition to Password-less Teams Shared Device Resource Accounts - Microsoft Teams
 
 Password-less Teams Shared Space device Resource Accounts enable a Teams device to sign in using a secure device bound resource account credential instead of relying on stored username and password credentials. This new authentication methodology is intended to reduce dependencies on password-based authentication, improve sign-in resilience, and ensure a secure by default device deployment mechanism. This new methodology builds on the existing Teams Resource Account creation and device deployment process while adding a step post deployment to switch the device authentication method from password based to a secure device bound credential.
 

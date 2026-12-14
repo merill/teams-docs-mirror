@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: ServiceNow Incident Integration for Pro Management Portal - Microsoft Teams | Microsoft Learn
+description: Learn about configuring the ServiceNow Incident integration from the Teams Rooms Pro Management portal
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/microsoft-teams-rooms-configure-servicenow
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e033873b-994d-5929-a58b-4f03dbf09f72
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: kimmatlock
-ms.date: 2026-06-05T00:00:00.0000000Z
+ms.date: 2026-06-05T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -22,34 +25,24 @@ ms.collection:
 - teams-rooms-devices
 - Tier1
 ms.localizationpriority: Medium
-description: Learn about configuring the ServiceNow Incident integration from the Teams Rooms Pro Management portal
-f1keywords: 
-locale: en-us
+f1keywords: ''
 document_id: 99171a71-5bc9-731e-fbd2-2234bc0c68c5
 document_version_independent_id: 3a0b7200-97ba-9467-97b7-bac6ca16e9fa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/microsoft-teams-rooms-configure-servicenow.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/microsoft-teams-rooms-configure-servicenow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/microsoft-teams-rooms-configure-servicenow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: e033873b-994d-5929-a58b-4f03dbf09f72
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/microsoft-teams-rooms-configure-servicenow.md
 ---
 
-# ServiceNow Incident Integration for Pro Management Portal - Microsoft Teams | Microsoft Learn
+# ServiceNow Incident Integration for Pro Management Portal - Microsoft Teams
 
 This article describes the prerequisites and steps to configure your ServiceNow environment to accept incident notifications from the Teams Rooms Pro Management portal.
 

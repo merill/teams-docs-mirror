@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: How different technologies affect Microsoft Teams sign-in, including restricting sign-in, and sign-in behaviors. - Microsoft Teams | Microsoft Learn
+description: Learn how technologies like single sign-on, and Modern Authentication affects your sign-in behavior on iOS, Android, macOS, and PC, how to use Teams with many accounts, and restrict sign in. Includes how to tell Teams to ignore the prefill of the user's name (UPN) at sign-in.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/sign-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bbbe2d22-0cca-07fd-cf78-eb09dd822b6b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,40 +19,31 @@ ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 search.appverid: MET150
-ms.reviewer: 
-ms.date: 2018-03-26T00:00:00.0000000Z
-description: Learn how technologies like single sign-on, and Modern Authentication affects your sign-in behavior on iOS, Android, macOS, and PC, how to use Teams with many accounts, and restrict sign in. Includes how to tell Teams to ignore the prefill of the user's name (UPN) at sign-in.
+ms.reviewer: ''
+ms.date: 2018-03-26T00:00:00Z
 ms.custom: seo-marvel-apr2020
 ms.localizationpriority: high
 ms.collection:
 - M365-collaboration
 - trust-pod
-f1.keywords:
-- NOCSH
-locale: en-us
+f1.keywords: NOCSH
 document_id: cf54bf5d-1748-46bf-a503-5e978f56126c
 document_version_independent_id: 5976a1df-52e9-eb19-fd41-c7b04fce74f8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/sign-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sign-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/sign-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: bbbe2d22-0cca-07fd-cf78-eb09dd822b6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/sign-in-teams.md
 ---
 
-# How different technologies affect Microsoft Teams sign-in, including restricting sign-in, and sign-in behaviors. - Microsoft Teams | Microsoft Learn
+# How different technologies affect Microsoft Teams sign-in, including restricting sign-in, and sign-in behaviors. - Microsoft Teams
 
 If you need to understand how technologies like single sign-on (SSO), modern authentication (MS), and multifactor authentication (MA) affect users' experience of sign-in, this article helps clarify what users and admins can expect to see. It also outlines the sign-in behavior for macOS, Android, and iOS devices, how sign-in works using multiple accounts, how to remove automatically filled credentials or "prefill" at the sign-in screen, how to restrict sign-in, and how to simplify the sign-in experience with domain-less sign-in on shared and managed mobile devices.
 

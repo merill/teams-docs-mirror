@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams devices for Education - Microsoft Teams | Microsoft Learn
+description: Outlines the potential uses and benefits of Teams Rooms systems and devices in various spaces and setups for educators.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices-for-education
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 25387600-d8d6-6792-573d-d6834e09872b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: elaineho
-ms.date: 2024-02-27T00:00:00.0000000Z
+ms.date: 2024-02-27T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -22,34 +25,25 @@ ms.collection:
 - teams-rooms-devices
 - Tier1
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: Outlines the potential uses and benefits of Teams Rooms systems and devices in various spaces and setups for educators.
-locale: en-us
 document_id: 0803d4ed-8790-00f7-d9a1-eefbcf43a4fb
 document_version_independent_id: a3d0768b-bd89-5e83-bc9f-1259f9ac6b9a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices-for-education.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices-for-education
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices-for-education.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 25387600-d8d6-6792-573d-d6834e09872b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices-for-education.md
 ---
 
-# Teams devices for Education - Microsoft Teams | Microsoft Learn
+# Teams devices for Education - Microsoft Teams
 
 ## Overview
 

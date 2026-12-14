@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: 'Zero-trust security guide for Microsoft Teams: Use Teams securely on shared computers - Microsoft Teams | Microsoft Learn'
+description: Zero Trust guidance for using Microsoft Teams securely from a shared computer in the workplace.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/shared-device-security-for-microsoft-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4370e00e-3f35-cd33-c199-40d36bb6b6a9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,41 +19,31 @@ ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: pawa
-ms.date: 2024-10-30T00:00:00.0000000Z
-description: Zero Trust guidance for using Microsoft Teams securely from a shared computer in the workplace.
+ms.date: 2024-10-30T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
-ms.custom:
-- Security
-locale: en-us
+ms.custom: Security
 document_id: 925d2c84-739d-d669-dd70-f80e52b78efd
 document_version_independent_id: 5ed29f12-8c1b-ad9e-9d3f-5d82cb40ad58
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/shared-device-security-for-microsoft-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: shared-device-security-for-microsoft-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/shared-device-security-for-microsoft-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4370e00e-3f35-cd33-c199-40d36bb6b6a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/shared-device-security-for-microsoft-teams.md
 ---
 
-# Zero-trust security guide for Microsoft Teams: Use Teams securely on shared computers - Microsoft Teams | Microsoft Learn
+# Zero-trust security guide for Microsoft Teams: Use Teams securely on shared computers - Microsoft Teams
 
 When possible, we *recommend* Enterprises take a Zero Trust approach to client devices using device management capabilities, device health checks and policy enforcement, device-level encryption, and other security features.
 

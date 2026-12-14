@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Planning - Templates and resources - Microsoft Teams | Microsoft Learn
+description: Learn how templates and resources let you define shared configurations, such as recording and Shared Call History, and reuse them across voice applications.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-templates-resources
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ae92aa38-ad01-8044-c9eb-df4238c11ff5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: concept-article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,41 +28,30 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn about templates and resources so I can reuse configurations across multiple Teams Phone Agents, Auto Attendants, and Call Queues, and save time when making changes.
-description: Learn how templates and resources let you define shared configurations, such as recording and Shared Call History, and reuse them across voice applications.
-locale: en-us
 document_id: 4c871e71-2d73-81b9-ef90-88eadf1171cb
 document_version_independent_id: 4c871e71-2d73-81b9-ef90-88eadf1171cb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-plan-templates-resources.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-plan-templates-resources
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-plan-templates-resources.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ae92aa38-ad01-8044-c9eb-df4238c11ff5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-plan-templates-resources.md
 ---
 
-# Planning - Templates and resources - Microsoft Teams | Microsoft Learn
+# Planning - Templates and resources - Microsoft Teams
 
 Important
 
@@ -147,7 +139,15 @@ With Shared Call History for call queues, representatives can:
 
 ### Spam detection templates
 
-**SPAM DETECTION TEMPLATE**
+The Spam Detection Template let's you determine how Teams Phone Agent deals with spam calls.
+
+Teams Phone Agent spam detection is enabled by default. If Teams Phone Agent determines the call is spam, the default action is to disconnect the call.
+
+The Spam Detection template let's you:
+
+- Disable spam detection.
+- Route the call to the operator or some other destination.
+- Add a list of phone numbers that should always or never be treated as spam.
 
 ### Tags
 

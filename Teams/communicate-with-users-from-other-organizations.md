@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Use guest access and external access to collaborate with people outside your organization - Microsoft Teams | Microsoft Learn
+description: Learn how to call, chat, find, and add users from outside the organization in Microsoft Teams using external access and guest access.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/communicate-with-users-from-other-organizations
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e7517d04-0721-f2da-589b-75d787c59e77
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: majaisin
-ms.date: 2026-07-10T00:00:00.0000000Z
+ms.date: 2026-07-10T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: msteams-admin
@@ -27,34 +30,25 @@ ms.collection:
 - Tier2
 - essentials-manage
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: Medium
-description: Learn how to call, chat, find, and add users from outside the organization in Microsoft Teams using external access and guest access.
-locale: en-us
 document_id: 5f080a5c-4268-1db4-566f-f1edc27920b5
 document_version_independent_id: ac556a92-58af-3e05-f53b-0fc00afc96c0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/communicate-with-users-from-other-organizations.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: communicate-with-users-from-other-organizations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/communicate-with-users-from-other-organizations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e7517d04-0721-f2da-589b-75d787c59e77
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/communicate-with-users-from-other-organizations.md
 ---
 
-# Use guest access and external access to collaborate with people outside your organization - Microsoft Teams | Microsoft Learn
+# Use guest access and external access to collaborate with people outside your organization - Microsoft Teams
 
 This article describes two of the options for collaborating with people outside your organization:
 

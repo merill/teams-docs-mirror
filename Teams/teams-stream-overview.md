@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Live events in Microsoft Teams overview - Microsoft Teams | Microsoft Learn
+description: This article gives an overview of encoder-based RTMP configuration for Microsoft Teams streaming events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-stream-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e47aa476-0700-472c-b409-dad2b2bba649
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -19,37 +22,28 @@ ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 ms.reviewer: christi.balaki,cmunden
-ms.date: 2026-06-11T00:00:00.0000000Z
+ms.date: 2026-06-11T00:00:00Z
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: This article gives an overview of encoder-based RTMP configuration for Microsoft Teams streaming events.
+f1.keywords: NOCSH
 ms.localizationpriority: Medium
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: c236d9c5-e50e-a62b-1719-824b4299c3d9
 document_version_independent_id: c236d9c5-e50e-a62b-1719-824b4299c3d9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-stream-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-stream-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-stream-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e47aa476-0700-472c-b409-dad2b2bba649
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-stream-overview.md
 ---
 
-# Live events in Microsoft Teams overview - Microsoft Teams | Microsoft Learn
+# Live events in Microsoft Teams overview - Microsoft Teams
 
 Important
 

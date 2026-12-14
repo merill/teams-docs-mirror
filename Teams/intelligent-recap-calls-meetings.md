@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Intelligent recap for Teams calls, meetings, and events - Microsoft Teams | Microsoft Learn
+description: Learn how to manage intelligent recap for Teams calls, meetings, and events. Understand the licenses your users need to use intelligent recap for VoIP and PSTN calls and audio recap.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/intelligent-recap-calls-meetings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 56c0ce21-d20f-fd02-96cc-d543878e7779
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: v-lanchin
 author: LanaChin8
 manager: v-jesserowe
 ms.reviewer: weizxue, nijait, benjamin.olson, harinlee, chenanqi, huhu
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
@@ -21,9 +24,8 @@ ms.subservice: meetings
 audience: Admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
-ms.custom: 
+f1.keywords: CSH
+ms.custom: ''
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
@@ -31,31 +33,23 @@ ms.collection:
 - Tier1
 - magic-ai-copilot
 - m365initiative-voice
-description: Learn how to manage intelligent recap for Teams calls, meetings, and events. Understand the licenses your users need to use intelligent recap for VoIP and PSTN calls and audio recap.
-locale: en-us
 document_id: a11c126d-7350-3c68-22b3-d19f55898869
 document_version_independent_id: a11c126d-7350-3c68-22b3-d19f55898869
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/intelligent-recap-calls-meetings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: intelligent-recap-calls-meetings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/intelligent-recap-calls-meetings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 56c0ce21-d20f-fd02-96cc-d543878e7779
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/intelligent-recap-calls-meetings.md
 ---
 
-# Intelligent recap for Teams calls, meetings, and events - Microsoft Teams | Microsoft Learn
+# Intelligent recap for Teams calls, meetings, and events - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Calls
 

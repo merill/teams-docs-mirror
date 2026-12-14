@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Configure call routing for Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn how to configure call routing with Microsoft Direct Routing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-voice-routing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0dcbb4ea-c1ca-0909-4641-f3025c86165f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: filippse
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
@@ -23,35 +26,24 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn how to configure call routing with Microsoft Direct Routing.
-locale: en-us
+f1.keywords: NOCSH
 document_id: d277994f-f0bb-ed3b-a94c-460c7f033abf
 document_version_independent_id: 7a2b1511-a35a-18e4-611a-db0093d034b4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-voice-routing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-voice-routing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-voice-routing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 0dcbb4ea-c1ca-0909-4641-f3025c86165f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-voice-routing.md
 ---
 
-# Configure call routing for Direct Routing - Microsoft Teams | Microsoft Learn
+# Configure call routing for Direct Routing - Microsoft Teams
 
 This article describes how to configure call routing for Direct Routing. This is step 3 of the following steps for configuring Direct Routing:
 

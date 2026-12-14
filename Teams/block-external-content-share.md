@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Prevent users from sharing content in external Teams meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to control whether users in your org with a Teams Premium license can share content when attending external Teams meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/block-external-content-share
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 47d2b95b-7168-7c4f-69a0-d4989f283e8d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,37 +19,29 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: maahma
-ms.date: 2025-05-29T00:00:00.0000000Z
+ms.date: 2025-05-29T00:00:00Z
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - Tier1
-description: Learn how to control whether users in your org with a Teams Premium license can share content when attending external Teams meetings.
-locale: en-us
 document_id: dd19efe5-4e71-9fe3-3ee7-6e945e43f2d7
 document_version_independent_id: dd19efe5-4e71-9fe3-3ee7-6e945e43f2d7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/block-external-content-share.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: block-external-content-share
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/block-external-content-share.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 47d2b95b-7168-7c4f-69a0-d4989f283e8d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/block-external-content-share.md
 ---
 
-# Prevent users from sharing content in external Teams meetings - Microsoft Teams | Microsoft Learn
+# Prevent users from sharing content in external Teams meetings - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

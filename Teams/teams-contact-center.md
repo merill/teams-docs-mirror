@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Contact Center - Microsoft Teams | Microsoft Learn
+description: An overview of the integrated contact center as a service (CCaaS) solution for Microsoft Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-contact-center
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 61e52c01-b275-1feb-719b-3bd74a7c4e7c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,43 +19,37 @@ ms.service: msteams
 ms.subservice: teams-calling
 audience: admin
 ms.reviewer: jessiewa
-ms.date: 2026-04-26T00:00:00.0000000Z
+ms.date: 2026-04-26T00:00:00Z
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: An overview of the integrated contact center as a service (CCaaS) solution for Microsoft Teams
+f1.keywords: NOCSH
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-locale: en-us
 document_id: fb24d873-4507-3a2f-1d0f-a38a305b8ff5
 document_version_independent_id: 6a927fb3-5cc9-91de-b9ce-d057156d3523
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-contact-center.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-contact-center
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-contact-center.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
 2PlusCloud:
 - M365
 - Azure
 - Power
-platformId: 61e52c01-b275-1feb-719b-3bd74a7c4e7c
+- M365
+- Azure
+- Power
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-contact-center.md
 ---
 
-# Teams Contact Center - Microsoft Teams | Microsoft Learn
+# Teams Contact Center - Microsoft Teams
 
 This article provides an overview of how contact center solutions can be integrated with Microsoft Teams and the solution providers participating in the Microsoft Teams contact center certification program.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Approvals app in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage the Approvals app for your organization in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/approval-admin
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 831416da-72bd-1b70-9ae8-40479f756dc2
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,53 +15,43 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: corod
-ms.date: 2026-04-14T00:00:00.0000000Z
+ms.date: 2026-04-14T00:00:00Z
 ms.topic: how-to
 audience: admin
 ms.service: msteams
 ms.subservice: teams-apps
 search.appverid: MET150
-description: Learn how to manage the Approvals app for your organization in Microsoft Teams.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365-frontline
 - teams-1p-app-admin
 - highpri
-locale: en-us
 document_id: 055b01ff-ee6c-7d5a-74bd-0e8eed7ee6b5
 document_version_independent_id: 13c4174f-2a2a-2ef9-14c5-2f10817cc66a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/approval-admin.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: approval-admin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/approval-admin.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0ceb3227-2ff7-4d97-8e75-3d7b9ccc937a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4d680e1a-c470-4772-a236-5c714bd09be0
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
 2PlusCloud:
 - Power
 - Azure
 - M365
-platformId: 831416da-72bd-1b70-9ae8-40479f756dc2
+- Power
+- Azure
+- M365
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/approval-admin.md
 ---
 
-# Manage the Approvals app in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage the Approvals app in Microsoft Teams - Microsoft Teams
 
 ## Overview of Approvals
 

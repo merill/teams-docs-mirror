@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Interpreter agent for your organization - Microsoft Teams | Microsoft Learn
+description: Learn how to manage Interpreter agent in Microsoft Teams to provide translation during meetings and calls.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/interpreter-agent-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 971b2bc9-bb26-c979-e087-967a597e9066
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: harinlee, chenanqi
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
@@ -22,41 +25,27 @@ audience: Admin
 ms.collection:
 - m365initiative-meetings
 - magic-ai-copilot
-ms.custom:
-- admindeeplinkTEAMS
-f1.keywords:
-- NOCSH
+ms.custom: admindeeplinkTEAMS
+f1.keywords: NOCSH
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn how to manage Interpreter agent in Microsoft Teams to provide translation during meetings and calls.
-locale: en-us
 document_id: 2c2cd421-990d-1226-5e07-8ccece067f33
 document_version_independent_id: 2c2cd421-990d-1226-5e07-8ccece067f33
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/interpreter-agent-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: interpreter-agent-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/interpreter-agent-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 971b2bc9-bb26-c979-e087-967a597e9066
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/interpreter-agent-teams.md
 ---
 
-# Manage Interpreter agent for your organization - Microsoft Teams | Microsoft Learn
+# Manage Interpreter agent for your organization - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Calls ![Image of a x for no](/en-us/office/media/icons/cancel-teams.png) Events
 

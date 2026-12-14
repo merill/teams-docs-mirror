@@ -1,55 +1,46 @@
 ---
-layout: Conceptual
 title: Accessibility guide for Microsoft Teams Admins - Microsoft Teams | Microsoft Learn
+description: Improve accessibility in Microsoft Teams by turning on captions and transcription, giving meeting access to sign language interpreters and CART captioners, reducing distractions, improving participation, and sharing resources.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/accessibility-guide-admin
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3786bfe2-baed-c0b6-cff2-7ca01d3dd09a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: serdars
-author: SerdarSoysal
+author: DivySri-RK
+ms.author: divyasrirk
 ms.reviewer: eljones
-ms.date: 2026-07-08T00:00:00.0000000Z
+ms.date: 2026-07-08T00:00:00Z
 manager: serdars
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 search.appverid: MET150
-description: Improve accessibility in Microsoft Teams by turning on captions and transcription, giving meeting access to sign language interpreters and CART captioners, reducing distractions, improving participation, and sharing resources.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-ms.collection:
-- M365-collaboration
-locale: en-us
+f1.keywords: NOCSH
+ms.collection: M365-collaboration
 document_id: 3af116e1-4697-0047-e900-05f6bce6361f
 document_version_independent_id: 3af116e1-4697-0047-e900-05f6bce6361f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/accessibility-guide-admin.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: accessibility-guide-admin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/accessibility-guide-admin.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 3786bfe2-baed-c0b6-cff2-7ca01d3dd09a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/accessibility-guide-admin.md
 ---
 
-# Accessibility guide for Microsoft Teams Admins - Microsoft Teams | Microsoft Learn
+# Accessibility guide for Microsoft Teams Admins - Microsoft Teams
 
 As the Microsoft Teams administrator for your organization, you can help make your Teams environment as inclusive and accessible as possible for all your users. Follow the guides and resources below to configure Microsoft Teams for optimal accessibility.
 

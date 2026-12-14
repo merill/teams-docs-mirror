@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Overview and configuration of voice and face enrollment - Microsoft Teams | Microsoft Learn
+description: Learn how admins can manage and control voice and face enrollment in Microsoft Teams to ensure data privacy and a better user experience.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/voice-and-face-recognition
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 477c5075-7f37-ef8d-366f-0d28a5eebf92
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: elaineho
-ms.date: 2026-12-03T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: concept-article
 audience: admin
@@ -23,38 +26,27 @@ ms.collection:
 - teams-rooms-consoles
 - Tier1
 - magic-ai-copilot
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
 ms.custom: QuickDraft
-description: Learn how admins can manage and control voice and face enrollment in Microsoft Teams to ensure data privacy and a better user experience.
-locale: en-us
 document_id: 1fc69e68-81e9-cd96-b6b2-a34d54e2b333
 document_version_independent_id: 1fc69e68-81e9-cd96-b6b2-a34d54e2b333
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/voice-and-face-recognition.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/voice-and-face-recognition
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/voice-and-face-recognition.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2624a017-7337-44fa-9494-a407bb0e59fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a438284e-c3c3-4c36-ab0b-aa7c244b912c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 477c5075-7f37-ef8d-366f-0d28a5eebf92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/voice-and-face-recognition.md
 ---
 
-# Overview and configuration of voice and face enrollment - Microsoft Teams | Microsoft Learn
+# Overview and configuration of voice and face enrollment - Microsoft Teams
 
 Voice and face recognition is a feature in Microsoft Teams Enterprise that allows users to create a voice and face profile that enables them to be identified during certain Teams meetings. Depending on their Enterprise administrator settings, a user can create their voice and face profile by "express enrollment" using their voice and images and videos of their face from Teams meetings or by "active enrollment" of their voice and face via a manual experience in their Recognition settings.
 

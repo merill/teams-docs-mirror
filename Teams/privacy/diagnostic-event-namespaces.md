@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Diagnostic event namespaces for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about event namespaces and review a list of event namespaces for Microsoft Teams, including a description of each event namespace.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/privacy/diagnostic-event-namespaces
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a76ca0e2-0dc8-ec8b-befe-80587b617ad0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn about event namespaces and review a list of event namespaces for Microsoft Teams, including a description of each event namespace.
 ms.author: divyasrirk
 author: DivySri-RK
 manager: prgholve
@@ -21,31 +23,24 @@ ms.collection:
 - privacy-teams
 - must-keep
 ms.localizationpriority: high
-ms.date: 2026-04-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-04-20T00:00:00Z
 document_id: c6afa9b7-1f9c-c609-35ca-d67816bbf3ba
 document_version_independent_id: c6afa9b7-1f9c-c609-35ca-d67816bbf3ba
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/privacy/diagnostic-event-namespaces.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/diagnostic-event-namespaces
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/privacy/diagnostic-event-namespaces.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a76ca0e2-0dc8-ec8b-befe-80587b617ad0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/privacy/diagnostic-event-namespaces.md
 ---
 
-# Diagnostic event namespaces for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Diagnostic event namespaces for Microsoft Teams - Microsoft Teams
 
 Microsoft collects diagnostic events from your use of Microsoft 365 products, including Microsoft Teams. Diagnostic events can be collected through client-related diagnostic data (from [required diagnostic data](/en-us/microsoft-365-apps/privacy/required-diagnostic-data) and [optional diagnostic data](/en-us/microsoft-365-apps/privacy/optional-diagnostic-data)) and service-related diagnostic data (from [required service data](/en-us/microsoft-365-apps/privacy/required-service-data#service-calls-content-and-service-related-diagnostic-data)). We collect these events to make sure our apps and services are secure and up to date, to detect, diagnose and remediate problems, and to make product improvements. Events can be viewed in the Diagnostic Data Viewer, network protocol analyzers, and data subject rights (DSR) exports.
 

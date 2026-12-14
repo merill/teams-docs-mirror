@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use the Teams App Submission API to submit and approve your custom apps - Microsoft Teams | Microsoft Learn
+description: Learn how to approve your custom apps that are submitted using the Teams App Submission API in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/submit-approve-custom-apps
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2d7569e0-1f50-67e3-7b72-b505e58fb3dd
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,39 +19,29 @@ ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-apps
 audience: Admin
-ms.date: 2026-06-01T00:00:00.0000000Z
+ms.date: 2026-06-01T00:00:00Z
 ms.reviewer: mhayrapetyan
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn how to approve your custom apps that are submitted using the Teams App Submission API in Microsoft Teams.
-locale: en-us
 document_id: 1869cfc3-db39-95c3-1509-141224197bf3
 document_version_independent_id: 7e6b4267-b1c3-4616-d44d-2b0def64b65b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/submit-approve-custom-apps.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: submit-approve-custom-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/submit-approve-custom-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 2d7569e0-1f50-67e3-7b72-b505e58fb3dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/submit-approve-custom-apps.md
 ---
 
-# Use the Teams App Submission API to submit and approve your custom apps - Microsoft Teams | Microsoft Learn
+# Use the Teams App Submission API to submit and approve your custom apps - Microsoft Teams
 
 This article provides end-to-end guidance for how to take your Teams app from development to deployment to discovery. You'll get an overview of the connected experiences that Teams provides across the app lifecycle to streamline how to develop, deploy, and manage custom apps in your organization's app store.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setup - Create an Auto attendant via PowerShell - Microsoft Teams | Microsoft Learn
+description: Learn how to configure auto attendants via PowerShell
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-auto-attendant-cmdlets
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6f60655a-7fdc-2c52-f6fd-408450643669
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,76 +28,35 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Phone System
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
 - ms.teamsadmincenter.autoattendants.overview
 - seo-marvel-apr2020
-description: Learn how to configure auto attendants via PowerShell
-locale: en-us
 document_id: 6ad1c0f2-1ddc-5c9c-8eec-1d0c90f5d48f
 document_version_independent_id: 6ad1c0f2-1ddc-5c9c-8eec-1d0c90f5d48f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-setup-auto-attendant-cmdlets.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-setup-auto-attendant-cmdlets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-setup-auto-attendant-cmdlets.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6f60655a-7fdc-2c52-f6fd-408450643669
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-setup-auto-attendant-cmdlets.md
 ---
 
-# Setup - Create an Auto attendant via PowerShell - Microsoft Teams | Microsoft Learn
-
-Caution
-
-**Daylight Savings Time changes – Manual changes to auto attendant time zones required by some customers.**
-
-On November 1, 2026, Daylight Savings Time will end in North America.
-
-In Canada, the provinces of Alberta, British Columbia, and Manitoba will remain on Daylight Savings Time and will not move the clocks back one hour.
-
-Customers with auto attendants serving these provinces that have time zone configurations that reference **(UTC-7:00) Mountain Time (US & Canada)**, **(UTC-8:00) Pacific Time (US & Canada)**, or **(UTC-05:00) Eastern Time (US & Canada)** must be updated as follows:
-
-- Alberta: Permanently moves to UTC-6:00.
-
-    - Change the auto attendant time zone selection from **(UTC-7:00) Mountain Time (US & Canada)** to **(UTC-6:00) Saskatchewan** as DST is not observed in Saskatchewan.
-- British Columbia: Permanently moves to UTC-7:00.
-
-    - Change the auto attendant time zone selection from **(UTC-8:00) Pacific Time (US & Canada)** to **(UTC-7:00) Arizona** as DST is not observed in Arizona.
-- Manitoba: Permanently moves to UTC-5:00.
-
-    - Change the auto attendant time zone selection from **(UTC-05:00) Eastern Time (US & Canada)** to **(UTC-05:00) Bogota, Lima, Quito, Rio Branco** or **(UTC-05:00) Chetumal** as DST is not observed in these areas.
-
-In Ontario, the following communities and areas will not turn clocks back and will remain on Central Daylight Time year‑round:
-
-- Kenora
-- Dryden
-- Fort Frances
-- Sioux Lookout
-- Red Lake
-- Rainy River
-- Other communities west of the 90th meridian that currently follow Central Time and change clocks seasonally
-
-Customers with auto attendants serving these areas that have time zone configurations that reference **(UTC-05:00) Eastern Time (US & Canada)** should change the time zone selection to **(UTC-05:00) Bogota, Lima, Quito, Rio Branco** or **(UTC-05:00) Chetumal** as DST is not observed in these areas.
+# Setup - Create an Auto attendant via PowerShell - Microsoft Teams
 
 ## What's new in Auto Attendant (last six months)
 
+- December 10, 2026
+    - Selecting a [male or female voice](aa-cq-setup-auto-attendant#voice) is now available through Teams admin center.
 - November 16, 2026
     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-auto-attendant#multiple-users-with-the-same-name)
 - September 29, 2026

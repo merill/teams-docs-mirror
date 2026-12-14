@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: IP Relay in Canada - sign up - Microsoft Teams | Microsoft Learn
+description: Learn how to get an IP Relay set up for Canada.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/ip-relay-canada-email-signup
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 26ed43ec-d047-f0d4-0559-576f2e7a2e16
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,9 +15,9 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: mshaikh
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 ms.topic: article
-ms.assetid: 
+ms.assetid: ''
 ms.service: msteams
 ms.subservice: teams-calling
 ms.collection:
@@ -24,38 +27,25 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords: 
-ms.custom:
-- Calling Plans
-description: Learn how to get an IP Relay set up for Canada.
-locale: en-us
+f1.keywords: ''
+ms.custom: Calling Plans
 document_id: d3e2a756-41ac-c198-b0e4-54a7196b8451
 document_version_independent_id: d3e2a756-41ac-c198-b0e4-54a7196b8451
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/ip-relay-canada-email-signup.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ip-relay-canada-email-signup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/ip-relay-canada-email-signup.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 26ed43ec-d047-f0d4-0559-576f2e7a2e16
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/ip-relay-canada-email-signup.md
 ---
 
-# IP Relay in Canada - sign up - Microsoft Teams | Microsoft Learn
+# IP Relay in Canada - sign up - Microsoft Teams
 
 Internet Protocol Relay Service, also known as IP Relay, is a service that supports people with hearing or speech disabilities, using an operator as an intermediary.
 

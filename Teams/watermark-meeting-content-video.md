@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Require a watermark for sensitive Teams meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to enable or require watermarks on attendee video and shared content in sensitive Teams meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/watermark-meeting-content-video
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 92eb8a27-e40c-98e7-7daa-4fae6dbc8ff0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,41 +18,32 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: maahma
-ms.date: 2025-01-16T00:00:00.0000000Z
+ms.date: 2025-01-16T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - m365solution-compliantmeetings
 - m365initiative-meetings
 - highpri
 - Tier1
-description: Learn how to enable or require watermarks on attendee video and shared content in sensitive Teams meetings.
-locale: en-us
 document_id: e59935c0-1654-e630-41f0-8c42ba9c0464
 document_version_independent_id: e59935c0-1654-e630-41f0-8c42ba9c0464
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/watermark-meeting-content-video.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: watermark-meeting-content-video
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/watermark-meeting-content-video.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 92eb8a27-e40c-98e7-7daa-4fae6dbc8ff0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/watermark-meeting-content-video.md
 ---
 
-# Require a watermark for sensitive Teams meetings - Microsoft Teams | Microsoft Learn
+# Require a watermark for sensitive Teams meetings - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

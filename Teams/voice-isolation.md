@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage voice isolation for your users' Microsoft Teams calls and meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to manage whether users can use voice isolation for IT Admins in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/voice-isolation
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d4daa8f7-4c1d-719e-5e32-cfc5935b21ac
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: tonysmit
 author: MSTonySmith
 manager: pamgreen
 ms.reviewer: elaineho
-ms.date: 2026-04-16T00:00:00.0000000Z
+ms.date: 2026-04-16T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
@@ -21,9 +24,8 @@ ms.subservice: msteams-admin
 audience: Admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
-ms.custom: 
+f1.keywords: CSH
+ms.custom: ''
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
@@ -31,31 +33,23 @@ ms.collection:
 - highpri
 - Tier1
 - magic-ai-copilot
-description: Learn how to manage whether users can use voice isolation for IT Admins in Microsoft Teams.
-locale: en-us
 document_id: 842c9bfa-1282-e6c8-3f2f-c9cbcf517d6a
 document_version_independent_id: 842c9bfa-1282-e6c8-3f2f-c9cbcf517d6a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/voice-isolation.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: voice-isolation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/voice-isolation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d4daa8f7-4c1d-719e-5e32-cfc5935b21ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/voice-isolation.md
 ---
 
-# Manage voice isolation for your users' Microsoft Teams calls and meetings - Microsoft Teams | Microsoft Learn
+# Manage voice isolation for your users' Microsoft Teams calls and meetings - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Events ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Calls
 

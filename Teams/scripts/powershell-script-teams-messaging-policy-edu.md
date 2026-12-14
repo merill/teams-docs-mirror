@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: PowerShell script sample - Create & assign messaging policy - Microsoft Teams | Microsoft Learn
+description: Use this PowerShell script to create a messaging policy in Teams and assign it to users in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/scripts/powershell-script-teams-messaging-policy-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 43abf41d-c36d-8280-2c0e-6c1ecd1b87de
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.reviewer: ritikag
-ms.date: 2018-09-11T00:00:00.0000000Z
+ms.date: 2018-09-11T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-description: Use this PowerShell script to create a messaging policy in Teams and assign it to users in your organization.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 5dfe01e2-b14d-226d-de27-40cb2733a65d
 document_version_independent_id: 09477e15-46e1-1a9a-def6-93ef73f24e24
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/scripts/powershell-script-teams-messaging-policy-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: scripts/powershell-script-teams-messaging-policy-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/scripts/powershell-script-teams-messaging-policy-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 43abf41d-c36d-8280-2c0e-6c1ecd1b87de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/scripts/powershell-script-teams-messaging-policy-edu.md
 ---
 
-# PowerShell script sample - Create & assign messaging policy - Microsoft Teams | Microsoft Learn
+# PowerShell script sample - Create & assign messaging policy - Microsoft Teams
 
 Use this PowerShell script to create a messaging policy in Microsoft Teams and assign it to users.
 

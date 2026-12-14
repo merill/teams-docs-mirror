@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Route inbound calls in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to route inbound PSTN & federated calls in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/inbound-call-routing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6da32fc7-78ed-c3de-19f7-f1a7572552a6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,44 +18,33 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
 ms.reviewer: roykuntz, pavellatif
-ms.date: 2026-08-24T00:00:00.0000000Z
+ms.date: 2026-08-24T00:00:00Z
 audience: admin
 search.appverid: MET150
-description: Learn how to route inbound PSTN & federated calls in Microsoft Teams.
 ms.localizationpriority: medium
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
 - ContentFreshnessFY24
-f1.keywords:
-- CSH
-locale: en-us
+f1.keywords: CSH
 document_id: 59aa10d1-7929-4621-b44a-75b33e47a6b9
 document_version_independent_id: 59aa10d1-7929-4621-b44a-75b33e47a6b9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/inbound-call-routing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: inbound-call-routing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/inbound-call-routing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 6da32fc7-78ed-c3de-19f7-f1a7572552a6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/inbound-call-routing.md
 ---
 
-# Route inbound calls in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Route inbound calls in Microsoft Teams - Microsoft Teams
 
 This article describes how to route incoming calls that come from the Public Switched Telephone Network (PSTN) or calls that are federated.
 

@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Create a new template from an existing team template in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use an existing team template to create a new team template in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/create-template-from-existing-template
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 451c2355-ec3b-5aa8-6a11-e020aae9fa7a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: aaglick
-ms.date: 2025-03-13T00:00:00.0000000Z
+ms.date: 2025-03-13T00:00:00Z
 ms.topic: how-to
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
 search.appverid: MET150
-description: Learn how to use an existing team template to create a new team template in Microsoft Teams.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom:
 - chat-teams-channels-revamp
 - admindeeplinkTEAMS
 - teams-chat-and-channels
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 0b6139ba-63a6-485c-e0b3-aab1efa3bb2e
 document_version_independent_id: 5f7077a9-d16b-c935-760b-406e7542e84b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/create-template-from-existing-template.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-template-from-existing-template
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/create-template-from-existing-template.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 451c2355-ec3b-5aa8-6a11-e020aae9fa7a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/create-template-from-existing-template.md
 ---
 
-# Create a new template from an existing team template in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Create a new template from an existing team template in Microsoft Teams - Microsoft Teams
 
 Microsoft Teams provides prebuilt templates that can be saved and modified to meet your particular organizational needs.
 

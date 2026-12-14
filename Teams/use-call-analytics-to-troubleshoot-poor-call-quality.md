@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use Call Analytics to troubleshoot poor call quality - Microsoft Teams | Microsoft Learn
+description: Use per-user Call Analytics details about devices, networks, and connectivity to troubleshoot user problems with Microsoft Teams calls and meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/use-call-analytics-to-troubleshoot-poor-call-quality
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 292978a1-4bc1-edb1-add7-01c2c1c14f99
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: dansimp
 ms.reviewer: jamp, mamcgrath
-ms.date: 2025-09-15T00:00:00.0000000Z
+ms.date: 2025-09-15T00:00:00Z
 ms.topic: troubleshooting-general
 ms.assetid: 66945036-ae87-4c08-a0bb-984e50d6b009
 ms.tgt.pltfrm: cloud
@@ -26,37 +29,28 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.directrouting.callanalytics
 - ms.teamsadmincenter.users.activity.audioqualitycolumn
 - Reporting
-description: Use per-user Call Analytics details about devices, networks, and connectivity to troubleshoot user problems with Microsoft Teams calls and meetings.
-locale: en-us
 document_id: ea52e6be-e0ae-4941-7bab-aeea5c5fc708
 document_version_independent_id: a38a6f0c-cb99-ea4d-e406-968fd07ec0c2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/use-call-analytics-to-troubleshoot-poor-call-quality.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: use-call-analytics-to-troubleshoot-poor-call-quality
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/use-call-analytics-to-troubleshoot-poor-call-quality.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 292978a1-4bc1-edb1-add7-01c2c1c14f99
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/use-call-analytics-to-troubleshoot-poor-call-quality.md
 ---
 
-# Use Call Analytics to troubleshoot poor call quality - Microsoft Teams | Microsoft Learn
+# Use Call Analytics to troubleshoot poor call quality - Microsoft Teams
 
 Note
 

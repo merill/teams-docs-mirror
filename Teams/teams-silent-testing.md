@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Silent Testing - Microsoft Teams | Microsoft Learn
+description: Learn about Teams Silent Testing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-silent-testing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 880bff2b-a2cb-a7de-3c4e-e2bd531dc608
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,8 +15,7 @@ ms.author: guypaskar
 author: PeerDiego
 manager: hadarweiss
 ms.reviewer: badarsadaf
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 audience: Admin
 ms.topic: article
 ms.service: msteams
@@ -23,32 +25,24 @@ ms.collection:
 - Ent_O365_Hybrid
 - Hybrid
 - M365-email-calendar
-ms.date: 2026-11-23T00:00:00.0000000Z
-description: Learn about Teams Silent Testing.
-locale: en-us
+ms.date: 2026-11-23T00:00:00Z
 document_id: 493603ae-dce3-4aa6-6ad1-2c596a17a399
 document_version_independent_id: 493603ae-dce3-4aa6-6ad1-2c596a17a399
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-silent-testing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-silent-testing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-silent-testing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 880bff2b-a2cb-a7de-3c4e-e2bd531dc608
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-silent-testing.md
 ---
 
-# Teams Silent Testing - Microsoft Teams | Microsoft Learn
+# Teams Silent Testing - Microsoft Teams
 
 ## Overview
 

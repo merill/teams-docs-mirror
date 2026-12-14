@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Manage immersive collections in Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage immersive collections in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-immersive-collections
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4bd7237a-092b-e520-1f52-b5c3fda9a9c1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how to manage immersive collections in Microsoft Teams.
 author: Sean-Kerawala
 ms.author: sekerawa
 manager: tyadams
 ms.service: msteams
 ms.subservice: teams-events
 ms.topic: concept-article
-ms.date: 2026-03-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-03-18T00:00:00Z
 document_id: 92b4c509-d9fe-4aa3-a47e-edc77f849185
 document_version_independent_id: 92b4c509-d9fe-4aa3-a47e-edc77f849185
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-immersive-collections.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-immersive-collections
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-immersive-collections.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4bd7237a-092b-e520-1f52-b5c3fda9a9c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-immersive-collections.md
 ---
 
-# Manage immersive collections in Teams - Microsoft Teams | Microsoft Learn
+# Manage immersive collections in Teams - Microsoft Teams
 
 Immersive Collections are a way to store, organize, and share templates for Teams immersive events. This article explains what Collections are, how to create and configure one, and how to manage the environments, templates, and members inside it.
 

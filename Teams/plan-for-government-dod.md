@@ -1,56 +1,49 @@
 ---
-layout: Conceptual
 title: Office 365 Government - DoD deployments - Microsoft Teams | Microsoft Learn
+description: Guidance for IT pros to drive Office 365 deployments in entities that handle data subject to US government DoD regulation.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/plan-for-government-dod
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 870a3c31-934d-a4f3-73ba-2ce00727ee8e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: install-set-up-deploy
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: daro
-ms.date: 2018-11-01T00:00:00.0000000Z
+ms.date: 2018-11-01T00:00:00Z
 audience: admin
-description: Guidance for IT pros to drive Office 365 deployments in entities that handle data subject to US government DoD regulation.
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Teams-upgrade-guidance
 - seo-marvel-mar2020
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 969aa656-226d-2b21-6e4c-9a8b7585228f
 document_version_independent_id: 17413c2f-a100-74c8-bc15-7053022e26f7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/plan-for-government-dod.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-for-government-dod
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/plan-for-government-dod.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 870a3c31-934d-a4f3-73ba-2ce00727ee8e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/plan-for-government-dod.md
 ---
 
-# Office 365 Government - DoD deployments - Microsoft Teams | Microsoft Learn
+# Office 365 Government - DoD deployments - Microsoft Teams
 
 This guidance is for IT pros who are driving deployments of Office 365 in US federal government entities or other entities that handle data that's subject to government regulations and requirements, where the use of Office 365 Government – DoD is appropriate to meet these requirements.
 

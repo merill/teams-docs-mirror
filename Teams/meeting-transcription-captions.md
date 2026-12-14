@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Admins- Manage transcription and captions for Teams meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to configure transcription and caption policies for Teams meetings and events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/meeting-transcription-captions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3edf6620-75ad-4589-28cb-706f3ece7cf7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -22,39 +25,28 @@ ms.collection:
 - Tier1
 - magic-ai-copilot
 ms.reviewer: harinlee, fezuo
-ms.date: 2026-07-06T00:00:00.0000000Z
+ms.date: 2026-07-06T00:00:00Z
 ms.update-cycle: 180-days
 search.appverid: MET150
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: Learn how to configure transcription and caption policies for Teams meetings and events.
-locale: en-us
+f1.keywords: NOCSH
 document_id: a8e28688-73cd-6845-3fcf-a1e8ee9ea188
 document_version_independent_id: a8e28688-73cd-6845-3fcf-a1e8ee9ea188
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/meeting-transcription-captions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: meeting-transcription-captions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/meeting-transcription-captions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 3edf6620-75ad-4589-28cb-706f3ece7cf7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/meeting-transcription-captions.md
 ---
 
-# Admins- Manage transcription and captions for Teams meetings - Microsoft Teams | Microsoft Learn
+# Admins- Manage transcription and captions for Teams meetings - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

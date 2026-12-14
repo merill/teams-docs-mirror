@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Change the default language for greetings and emails - Microsoft Teams | Microsoft Learn
+description: Learn how to set up Microsoft Teams and Skype for Business to use another language for your organization's default voicemail greeting.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/change-the-default-language-for-greetings-and-emails
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 207fc04c-85de-4c63-7dc9-e45bba13906c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: vijurtse, colongma
-ms.date: 2024-12-13T00:00:00.0000000Z
+ms.date: 2024-12-13T00:00:00Z
 ms.topic: how-to
 ms.assetid: 820c3892-1b7e-47d3-ae8d-6e27e7cbcf38
 ms.tgt.pltfrm: cloud
@@ -26,36 +29,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Phone System
 - seo-marvel-mar2020
-description: Learn how to set up Microsoft Teams and Skype for Business to use another language for your organization's default voicemail greeting.
-locale: en-us
 document_id: 5586a3f7-0a24-3720-1ad5-336737c44275
 document_version_independent_id: c5800980-2d9f-ee75-4193-bc5e8e9a68b9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/change-the-default-language-for-greetings-and-emails.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: change-the-default-language-for-greetings-and-emails
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/change-the-default-language-for-greetings-and-emails.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 207fc04c-85de-4c63-7dc9-e45bba13906c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/change-the-default-language-for-greetings-and-emails.md
 ---
 
-# Change the default language for greetings and emails - Microsoft Teams | Microsoft Learn
+# Change the default language for greetings and emails - Microsoft Teams
 
 Cloud Voicemail uses various language settings to play greetings, generate transcription translations, and generate voicemail messages. The language settings can be specified by default on the tenant level, by policy, or individually on a given user.
 

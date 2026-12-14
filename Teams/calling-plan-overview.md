@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Country/region availability - Audio Conferencing, Calling Plans - Microsoft Teams | Microsoft Learn
+description: Learn if Audio Conferencing, Teams Phone, Calling Plans, Communications Credits, and toll and toll-free phone numbers are available in a country or region.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/calling-plan-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bc30ce67-b9df-d738-f42d-1bb99e5bc36b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
 ms.reviewer: mikedav, jastark, oscarr
-ms.date: 2026-08-18T00:00:00.0000000Z
+ms.date: 2026-08-18T00:00:00Z
 ms.topic: reference
 ms.assetid: 95893973-f90d-44d7-ba86-72712f031817
 ms.tgt.pltfrm: cloud
@@ -24,39 +27,30 @@ ms.collection:
 - m365initiative-meetings
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom:
 - Audio Conferencing
 - Phone System
 - Calling Plans
 - LIL_Placement
 - seo-marvel-mar2020
-description: Learn if Audio Conferencing, Teams Phone, Calling Plans, Communications Credits, and toll and toll-free phone numbers are available in a country or region.
-locale: en-us
 document_id: 2c3c28e5-f52e-259b-e01d-fb88f23778ed
 document_version_independent_id: 2c3c28e5-f52e-259b-e01d-fb88f23778ed
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/calling-plan-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: calling-plan-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/calling-plan-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: bc30ce67-b9df-d738-f42d-1bb99e5bc36b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/calling-plan-overview.md
 ---
 
-# Country/region availability - Audio Conferencing, Calling Plans - Microsoft Teams | Microsoft Learn
+# Country/region availability - Audio Conferencing, Calling Plans - Microsoft Teams
 
 You can select a country or region to see what cloud voice features are available to your organization.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up compliance recording in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to set up compliance recording for calling, meetings, events in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-compliance-recording-setup
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 790acbab-1432-3cf8-9ad0-bacb2d36613c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,39 +14,30 @@ recommendations: true
 ms.author: v-lanchin
 author: LanaChin8
 manager: yasmineh
-ms.date: 2026-07-20T00:00:00.0000000Z
+ms.date: 2026-07-20T00:00:00Z
 audience: admin
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: kkodali
-description: Learn how to set up compliance recording for calling, meetings, events in Microsoft Teams.
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: d29260e5-a358-863b-1880-6bdec5e293fa
 document_version_independent_id: d29260e5-a358-863b-1880-6bdec5e293fa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-compliance-recording-setup.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-compliance-recording-setup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-compliance-recording-setup.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 790acbab-1432-3cf8-9ad0-bacb2d36613c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-compliance-recording-setup.md
 ---
 
-# Set up compliance recording in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Set up compliance recording in Microsoft Teams - Microsoft Teams
 
 To use a compliance recording solution with Microsoft Teams, admins must create a compliance recording application instance and configure compliance recording policies. These policies determine which users are recorded and which recorder is used for their communications in Teams calls, meetings, and events.
 

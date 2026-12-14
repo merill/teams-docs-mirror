@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Get started driving adoption of Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: In this article, you learn about the startup, experiment, and enable phases of Microsoft Teams adoption.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-get-started
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d7c3b539-066a-f67c-c255-eb2efd254ba6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2018-11-01T00:00:00.0000000Z
+ms.date: 2018-11-01T00:00:00Z
 audience: Admin
 ms.topic: get-started
 ms.service: msteams
@@ -19,39 +22,30 @@ ms.subservice: msteams-admin
 ms.reviewer: karuanag
 ms.localizationpriority: medium
 search.appverid: MET150
-description: In this article, you learn about the startup, experiment, and enable phases of Microsoft Teams adoption.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adopt
 - seo-marvel-apr2020
 ms.collection:
 - Teams_ITAdmin_Adopt
 - M365-collaboration
-locale: en-us
 document_id: de56e8b3-29c9-afea-201f-3706b657d845
 document_version_independent_id: f4286bfe-1e50-a5e1-14ea-15f90a6e3f0b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-adoption-get-started.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-adoption-get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-adoption-get-started.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d7c3b539-066a-f67c-c255-eb2efd254ba6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-adoption-get-started.md
 ---
 
-# Get started driving adoption of Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Get started driving adoption of Microsoft Teams - Microsoft Teams
 
 By driving adoption of Microsoft Teams, you can deliver an excellent user experience and increased business value inside your company. Our goal is to get you up and running quickly so that you can begin your journey with Teams. This guide focuses on user adoption of Teams and has dependencies on your environment's technical readiness, which is addressed in other sections of our documentation.
 

@@ -1,59 +1,51 @@
 ---
-layout: Conceptual
 title: Understand Microsoft Teams and Skype for Business coexistence and interoperability - Microsoft Teams | Microsoft Learn
+description: Details of Skype for Business and Microsoft Teams coexistence options, and the resulting interoperability between Skype for Business and Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-and-skypeforbusiness-coexistence-and-interoperability
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ae3ceb7d-8b8d-6ec3-1c44-86b2f1d29c0d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: landerl
-ms.date: 2025-05-19T00:00:00.0000000Z
-description: Details of Skype for Business and Microsoft Teams coexistence options, and the resulting interoperability between Skype for Business and Teams.
+ms.date: 2025-05-19T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Teams-upgrade-guidance
 - seo-marvel-mar2020
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
-locale: en-us
 document_id: d53d0cb0-90a6-5932-f78e-7de6fcc4d481
 document_version_independent_id: 3d468027-cc37-5199-32ec-819bf62b2caa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-and-skypeforbusiness-coexistence-and-interoperability.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-and-skypeforbusiness-coexistence-and-interoperability
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-and-skypeforbusiness-coexistence-and-interoperability.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-platformId: ae3ceb7d-8b8d-6ec3-1c44-86b2f1d29c0d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-and-skypeforbusiness-coexistence-and-interoperability.md
 ---
 
-# Understand Microsoft Teams and Skype for Business coexistence and interoperability - Microsoft Teams | Microsoft Learn
+# Understand Microsoft Teams and Skype for Business coexistence and interoperability - Microsoft Teams
 
 ![Upgrade journey diagram, emphasizing the Project Definition stage.](media/upgrade-banner-project-definition.png)
 

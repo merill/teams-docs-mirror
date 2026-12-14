@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Step 7 - Configure calendar options - Microsoft Teams | Microsoft Learn
+description: Configure how a resource account responds to meeting invites.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-device-config-calendar
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b2fee468-b855-d2f2-b475-4d6f82ec5795
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -27,33 +30,23 @@ f1.keywords:
 - Teams hybrid
 - remote work
 - Teams meetings
-description: Configure how a resource account responds to meeting invites.
-locale: en-us
 document_id: 477e3f23-97b0-1c62-549a-c1618449ba10
 document_version_independent_id: 477e3f23-97b0-1c62-549a-c1618449ba10
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/hybrid-meetings-device-config-calendar.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-meetings-device-config-calendar
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/hybrid-meetings-device-config-calendar.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: b2fee468-b855-d2f2-b475-4d6f82ec5795
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/hybrid-meetings-device-config-calendar.md
 ---
 
-# Step 7 - Configure calendar options - Microsoft Teams | Microsoft Learn
+# Step 7 - Configure calendar options - Microsoft Teams
 
 ![IT Pro audience](media/hybrid-audience-itpro-small.png)
 

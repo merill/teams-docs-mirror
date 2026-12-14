@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Step 1 - Get familiar with Teams meeting features - Microsoft Teams | Microsoft Learn
+description: Learn which features can help you create an immersive and inclusive Teams Rooms meeting experience.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-features
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e0c6406d-2662-ef0c-b3f1-a80ce7b6dc1d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: tonysmit
 author: MSTonySmith
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -27,31 +30,23 @@ f1.keywords:
 - remote work
 - Teams meetings
 ms.localizationpriority: high
-description: Learn which features can help you create an immersive and inclusive Teams Rooms meeting experience.
-locale: en-us
 document_id: 08a5a1b0-7df2-1045-0da8-73014a7c23fa
 document_version_independent_id: 08a5a1b0-7df2-1045-0da8-73014a7c23fa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/hybrid-meetings-features.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-meetings-features
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/hybrid-meetings-features.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e0c6406d-2662-ef0c-b3f1-a80ce7b6dc1d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/hybrid-meetings-features.md
 ---
 
-# Step 1 - Get familiar with Teams meeting features - Microsoft Teams | Microsoft Learn
+# Step 1 - Get familiar with Teams meeting features - Microsoft Teams
 
 ![IT Pro audience](media/hybrid-audience-itpro-small.png)
 

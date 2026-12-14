@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Planner app for your organization in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage the Planner app for users in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-planner-app
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a262e34a-2322-ce0b-dfbf-9ed3a4616036
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,40 +18,32 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-apps
 ms.reviewer: asobhan, andfried
-ms.date: 2026-05-22T00:00:00.0000000Z
+ms.date: 2026-05-22T00:00:00Z
 search.appverid: MET150
 audience: admin
-description: Learn how to manage the Planner app for users in your organization.
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - m365-frontline
 - teams-1p-app-admin
 - highpri
-locale: en-us
 document_id: 27c4aab7-6115-ff27-5538-0a0bf73755de
 document_version_independent_id: 3ff038fc-da4d-fdf4-7b5b-071bd25e3047
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-planner-app.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-planner-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-planner-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a262e34a-2322-ce0b-dfbf-9ed3a4616036
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-planner-app.md
 ---
 
-# Manage the Planner app for your organization in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage the Planner app for your organization in Microsoft Teams - Microsoft Teams
 
 ## Overview of Planner
 

@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Team templates for small and medium businesses built with Microsoft Graph - Microsoft Teams | Microsoft Learn
+description: Use Microsoft Teams predefined templates built in Microsoft Graph to quickly and easily create teams for small and medium businesses.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/smb-templates
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 393ea751-a95a-bb26-bda8-7924ed037447
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: ITPro
 ms.topic: how-to
@@ -17,41 +20,31 @@ ms.service: msteams
 ms.subservice: msteams-admin
 search.appverid: MET150
 ms.localizationpriority: medium
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 ms.reviewer: lavenkat
-ms.date: 2025-03-13T00:00:00.0000000Z
-description: Use Microsoft Teams predefined templates built in Microsoft Graph to quickly and easily create teams for small and medium businesses.
+ms.date: 2025-03-13T00:00:00Z
 ms.custom:
 - seo-marvel-mar2020
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-locale: en-us
 document_id: 54d947da-be38-b17b-760f-7b06c56d6cb5
 document_version_independent_id: e2ef3064-4d6d-9d38-d298-c8d0528b14a6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/smb-templates.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: smb-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/smb-templates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 393ea751-a95a-bb26-bda8-7924ed037447
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/smb-templates.md
 ---
 
-# Team templates for small and medium businesses built with Microsoft Graph - Microsoft Teams | Microsoft Learn
+# Team templates for small and medium businesses built with Microsoft Graph - Microsoft Teams
 
 Team templates in Microsoft Teams allow you to quickly and easily create teams by providing a predefined team structure of settings, channels, and preinstalled apps.
 

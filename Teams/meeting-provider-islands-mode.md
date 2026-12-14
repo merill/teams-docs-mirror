@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Meeting provider for Islands mode - Microsoft Teams | Microsoft Learn
+description: Learn to use the Teams Meeting add-in or both the Teams Meeting and Skype for Business Meeting add-ins to schedule meetings in Outlook.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/meeting-provider-islands-mode
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 43246a14-bed8-8754-0c88-ea9966e4e3bf
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,7 +18,7 @@ ms.topic: article
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: lsomi
-ms.date: 2025-03-28T00:00:00.0000000Z
+ms.date: 2025-03-28T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
 search.appverid: MET150
@@ -23,39 +26,25 @@ ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - Tier2
-f1.keywords:
-- NOCSH
-ms.custom:
-- ms.teamsadmincenter.meetingpolicies.general
-description: Learn to use the Teams Meeting add-in or both the Teams Meeting and Skype for Business Meeting add-ins to schedule meetings in Outlook.
-locale: en-us
+f1.keywords: NOCSH
+ms.custom: ms.teamsadmincenter.meetingpolicies.general
 document_id: 569ed341-2518-19bd-063d-4e204327c538
 document_version_independent_id: 569ed341-2518-19bd-063d-4e204327c538
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/meeting-provider-islands-mode.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: meeting-provider-islands-mode
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/meeting-provider-islands-mode.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-platformId: 43246a14-bed8-8754-0c88-ea9966e4e3bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/meeting-provider-islands-mode.md
 ---
 
-# Meeting provider for Islands mode - Microsoft Teams | Microsoft Learn
+# Meeting provider for Islands mode - Microsoft Teams
 
 Islands mode allows users to run Teams alongside Skype for Business with similar functionality available in both clients.
 

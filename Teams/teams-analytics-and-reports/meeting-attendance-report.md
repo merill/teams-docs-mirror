@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the attendance and engagement report for meetings and events in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Collect meeting and event attendance and engagement information from the attendance report in Microsoft Teams. The attendance report shows join times, leave times, and in-meeting duration by attendee. The engagement report shows how attendees reacted and interacted during the meeting or event.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9d1e4bc8-0cb3-548c-1808-251f66cdb5a3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,40 +19,31 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: richardzhang
-ms.date: 2026-10-06T00:00:00.0000000Z
-f1.keywords:
-- NOCSH
+ms.date: 2026-10-06T00:00:00Z
+f1.keywords: NOCSH
 ms.localizationpriority: high
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - Tier1
-description: Collect meeting and event attendance and engagement information from the attendance report in Microsoft Teams. The attendance report shows join times, leave times, and in-meeting duration by attendee. The engagement report shows how attendees reacted and interacted during the meeting or event.
-locale: en-us
 document_id: 9a8b1087-ae40-6813-16bc-a69c90e50d19
 document_version_independent_id: b808e843-80d8-4a96-c6ed-e8175968eb73
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-analytics-and-reports/meeting-attendance-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-analytics-and-reports/meeting-attendance-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-analytics-and-reports/meeting-attendance-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 9d1e4bc8-0cb3-548c-1808-251f66cdb5a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-analytics-and-reports/meeting-attendance-report.md
 ---
 
-# Manage the attendance and engagement report for meetings and events in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage the attendance and engagement report for meetings and events in Microsoft Teams - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Events
 

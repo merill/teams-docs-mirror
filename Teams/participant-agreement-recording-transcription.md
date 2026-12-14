@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Manage participant agreement for recording and transcription - Microsoft Teams | Microsoft Learn
+description: Manage participant agreement for recording and transcription
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/participant-agreement-recording-transcription
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 06bb1c15-c2d6-7806-f5c7-9ce2e4210e71
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Manage participant agreement for recording and transcription
 author: dj1298
 manager: adam
 ms.author: djball
 ms.service: msteams
 ms.topic: article
-ms.date: 2026-05-05T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-05T00:00:00Z
 document_id: 09df1b58-170b-1686-9325-9350e6b0d208
 document_version_independent_id: 09df1b58-170b-1686-9325-9350e6b0d208
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/participant-agreement-recording-transcription.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: participant-agreement-recording-transcription
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/participant-agreement-recording-transcription.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 06bb1c15-c2d6-7806-f5c7-9ce2e4210e71
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/participant-agreement-recording-transcription.md
 ---
 
-# Manage participant agreement for recording and transcription - Microsoft Teams | Microsoft Learn
+# Manage participant agreement for recording and transcription - Microsoft Teams
 
 You can use the Teams admin center or PowerShell to manage whether meetings created by organizers with this assigned policy can require participants to provide explicit consent to be recorded and transcribed. This policy also applies to channel meetings.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Export options for switching from Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Guidance on exporting data when migrating from Microsoft Teams to a third-party application.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/migration-from-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1e132066-3bc6-9f66-6ef1-3aca8aa0d9a1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: heidip
 author: MicrosoftHeidi
 manager: dansimp
 ms.topic: upgrade-and-migration-article
-ms.date: 2025-12-01T00:00:00.0000000Z
+ms.date: 2025-12-01T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -21,36 +24,25 @@ ms.collection:
 - m365initiative-deployteams
 ms.reviewer: freda.li
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Guidance on exporting data when migrating from Microsoft Teams to a third-party application.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: 96b712cf-e660-aae2-eb37-a2347583ca66
 document_version_independent_id: 96b712cf-e660-aae2-eb37-a2347583ca66
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/migration-from-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: migration-from-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/migration-from-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 1e132066-3bc6-9f66-6ef1-3aca8aa0d9a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/migration-from-teams.md
 ---
 
-# Export options for switching from Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Export options for switching from Microsoft Teams - Microsoft Teams
 
 Microsoft supports customer choice, including enabling the export of data at no charge when switching from Teams to another provider. For any customer who prefers to use Teams Export APIs, refer to Access the Teams Export APIs.
 

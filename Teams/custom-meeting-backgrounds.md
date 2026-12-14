@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: IT Admins- Manage and create custom meeting backgrounds for Teams meetings - Microsoft Teams | Microsoft Learn
+description: Using approved corporate assets like backgrounds to create custom backgrounds for Teams meetings within your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/custom-meeting-backgrounds
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d694d25b-9314-6385-920f-ce62a67d08a3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: wlibebe
 ms.author: wlibebe
 manager: pamgreen
-ms.date: 2025-04-30T00:00:00.0000000Z
+ms.date: 2025-04-30T00:00:00Z
 ms.reviewer: margidesai
 ms.topic: article
 ms.tgt.pltfrm: cloud
@@ -22,35 +25,26 @@ ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - highpri
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Using approved corporate assets like backgrounds to create custom backgrounds for Teams meetings within your organization.
-locale: en-us
 document_id: 1c3d5c2e-7936-6966-078f-304b628c9b74
 document_version_independent_id: 1c3d5c2e-7936-6966-078f-304b628c9b74
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/custom-meeting-backgrounds.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: custom-meeting-backgrounds
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/custom-meeting-backgrounds.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d694d25b-9314-6385-920f-ce62a67d08a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/custom-meeting-backgrounds.md
 ---
 
-# IT Admins- Manage and create custom meeting backgrounds for Teams meetings - Microsoft Teams | Microsoft Learn
+# IT Admins- Manage and create custom meeting backgrounds for Teams meetings - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

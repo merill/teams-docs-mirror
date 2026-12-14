@@ -1,57 +1,47 @@
 ---
-layout: Conceptual
 title: Limit who users can see when searching the directory in Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to limit who users can see when searching the directory in Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-scoped-directory-search
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2b51c8fd-6c40-2152-980a-a68b9afa58d0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.reviewer: 
-ms.date: 2024-12-12T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2024-12-12T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-ms.collection:
-- M365-collaboration
-description: Learn how to limit who users can see when searching the directory in Teams.
-f1.keywords:
-- CSH
-ms.custom:
-- NewAdminCenter_Update
-locale: en-us
+ms.collection: M365-collaboration
+f1.keywords: CSH
+ms.custom: NewAdminCenter_Update
 document_id: 84066c98-38a4-e59a-893f-da38a4a11bf3
 document_version_independent_id: 890a4978-0e9b-2691-a2ab-8b5512e5e76f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-scoped-directory-search.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-scoped-directory-search
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-scoped-directory-search.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 2b51c8fd-6c40-2152-980a-a68b9afa58d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-scoped-directory-search.md
 ---
 
-# Limit who users can see when searching the directory in Teams - Microsoft Teams | Microsoft Learn
+# Limit who users can see when searching the directory in Teams - Microsoft Teams
 
 Microsoft Teams lets organizations provide custom views of the directory to their users. These views can be useful if:
 

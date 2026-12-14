@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Transfer phone numbers to Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Submitting a port request. Learn how to transfer telephone numbers to Microsoft for Calling Plans in Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phone-number-calling-plans/transfer-phone-numbers-to-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e4b6d3b6-9d66-eba1-4b53-94f64336002e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,14 +15,13 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: leiaglezer
-ms.date: 2026-05-28T00:00:00.0000000Z
+ms.date: 2026-05-28T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-calling
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-voice
 - m365initiative-voice
@@ -27,34 +29,24 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Submitting a port request. Learn how to transfer telephone numbers to Microsoft for Calling Plans in Teams.
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 07fd02a2-78ae-519f-ec11-f337debcaf9a
 document_version_independent_id: a2a489c3-9204-2b63-85fa-ba9e535fdc94
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phone-number-calling-plans/transfer-phone-numbers-to-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phone-number-calling-plans/transfer-phone-numbers-to-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phone-number-calling-plans/transfer-phone-numbers-to-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: e4b6d3b6-9d66-eba1-4b53-94f64336002e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phone-number-calling-plans/transfer-phone-numbers-to-teams.md
 ---
 
-# Transfer phone numbers to Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Transfer phone numbers to Microsoft Teams - Microsoft Teams
 
 This article is an accompaniment for IT professionals and Teams Phone administrators in the process of porting phone numbers to Microsoft Teams Calling Plans.
 

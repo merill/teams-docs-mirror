@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Planning for SMS in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Plan for SMS in Teams for the United States, Puerto Rico, and Canada
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/sms-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 960f110e-dbf0-cf16-6573-3499e3def846
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: nijait, julienp
-ms.date: 2026-05-29T00:00:00.0000000Z
+ms.date: 2026-05-29T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,33 +27,24 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-description: Plan for SMS in Teams for the United States, Puerto Rico, and Canada
-locale: en-us
+f1.keywords: CSH
 document_id: 7d185c2b-1011-08d1-bf62-c291c6192b18
 document_version_independent_id: 7d185c2b-1011-08d1-bf62-c291c6192b18
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/sms-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sms-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/sms-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 960f110e-dbf0-cf16-6573-3499e3def846
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/sms-overview.md
 ---
 
-# Planning for SMS in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Planning for SMS in Microsoft Teams - Microsoft Teams
 
 Note
 

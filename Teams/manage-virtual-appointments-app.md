@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Virtual Appointments app in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage the Virtual Appointments app which provides business-to-customer engagements, including scheduling, analytics, and management options.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-virtual-appointments-app
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3f867465-8893-c42d-fa7a-0ab3bc8a6319
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,10 +18,9 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-apps
 ms.reviewer: danewman
-ms.date: 2023-09-18T00:00:00.0000000Z
+ms.date: 2023-09-18T00:00:00Z
 search.appverid: MET150
 audience: admin
-description: Learn how to manage the Virtual Appointments app which provides business-to-customer engagements, including scheduling, analytics, and management options.
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
@@ -26,30 +28,23 @@ ms.collection:
 - teams-1p-app-admin
 - highpri
 - m365-virtual-appointments
-locale: en-us
 document_id: f66075e7-20b8-84fa-6d22-92ab181e7d9a
 document_version_independent_id: f66075e7-20b8-84fa-6d22-92ab181e7d9a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-virtual-appointments-app.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-virtual-appointments-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-virtual-appointments-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3f867465-8893-c42d-fa7a-0ab3bc8a6319
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-virtual-appointments-app.md
 ---
 
-# Manage the Virtual Appointments app in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage the Virtual Appointments app in Microsoft Teams - Microsoft Teams
 
 Important
 

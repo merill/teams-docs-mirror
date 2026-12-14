@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the meeting presentation experience for sensitive Teams meetings - Microsoft Teams | Microsoft Learn
+description: Learn about admin options for managing who can present, how content is shared, and how attendees collaborate in sensitive Teams meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-meeting-presentation-experience
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3c8b284a-0983-617c-2322-625ecab3101c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,39 +18,30 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: nakulm, bryannyce
-ms.date: 2024-11-12T00:00:00.0000000Z
+ms.date: 2024-11-12T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - m365solution-compliantmeetings
 - m365initiative-meetings
-description: Learn about admin options for managing who can present, how content is shared, and how attendees collaborate in sensitive Teams meetings.
-locale: en-us
 document_id: a8c32284-e372-2f27-a8d9-aead9aa6c767
 document_version_independent_id: a8c32284-e372-2f27-a8d9-aead9aa6c767
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-meeting-presentation-experience.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-meeting-presentation-experience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-meeting-presentation-experience.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3c8b284a-0983-617c-2322-625ecab3101c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-meeting-presentation-experience.md
 ---
 
-# Manage the meeting presentation experience for sensitive Teams meetings - Microsoft Teams | Microsoft Learn
+# Manage the meeting presentation experience for sensitive Teams meetings - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

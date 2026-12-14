@@ -1,62 +1,51 @@
 ---
-layout: Conceptual
 title: Teams meeting add-in security in Outlook - Microsoft Teams | Microsoft Learn
+description: Protect your Teams meeting add-in in the Outlook desktop client on Windows. Use Outlook's Trust-Center to load signed DLLs from only trusted publishers, group policies to trust a publisher, or AppLocker to prevent untrusted DLLs from being loaded.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-meeting-addin-security-with-outlook
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 877ffc3c-6693-90a6-5fe2-773a4528d24d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 author: DivySri-RK
 ms.author: divyasrirk
-ms.date: 2025-03-12T00:00:00.0000000Z
+ms.date: 2025-03-12T00:00:00Z
 manager: prgholve
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-ms.reviewer: 
-description: Protect your Teams meeting add-in in the Outlook desktop client on Windows. Use Outlook's Trust-Center to load signed DLLs from only trusted publishers, group policies to trust a publisher, or AppLocker to prevent untrusted DLLs from being loaded.
+ms.reviewer: ''
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
 - teams-security
 - trust-pod
-ms.custom:
-- Security
-locale: en-us
+ms.custom: Security
 document_id: 4eb41223-50b9-b2a7-baa3-ae5b84891564
 document_version_independent_id: 4eb41223-50b9-b2a7-baa3-ae5b84891564
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-meeting-addin-security-with-outlook.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-meeting-addin-security-with-outlook
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-meeting-addin-security-with-outlook.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 877ffc3c-6693-90a6-5fe2-773a4528d24d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-meeting-addin-security-with-outlook.md
 ---
 
-# Teams meeting add-in security in Outlook - Microsoft Teams | Microsoft Learn
+# Teams meeting add-in security in Outlook - Microsoft Teams
 
 The Teams meeting add-in (or TMA) is used to schedule meetings in Teams from the Outlook desktop client on Windows.
 

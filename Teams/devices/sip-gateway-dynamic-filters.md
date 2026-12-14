@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up dynamic filters for SIP Gateway - Microsoft Teams | Microsoft Learn
+description: Learn how to create and set up dynamic filters and exclusions for SIP gateway to control access to your organization's resources.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/sip-gateway-dynamic-filters
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b31d942b-f3b1-1094-53a2-036a503d3fdd
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: chasing
-ms.date: 2024-08-20T00:00:00.0000000Z
+ms.date: 2024-08-20T00:00:00Z
 ms.topic: install-set-up-deploy
 audience: admin
 ms.service: msteams
@@ -21,39 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: Learn how to create and set up dynamic filters and exclusions for SIP gateway to control access to your organization's resources.
-locale: en-us
 document_id: 7aed77ca-bff7-6dca-fc04-429c94b796ed
 document_version_independent_id: 7aed77ca-bff7-6dca-fc04-429c94b796ed
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/sip-gateway-dynamic-filters.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/sip-gateway-dynamic-filters
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/sip-gateway-dynamic-filters.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: b31d942b-f3b1-1094-53a2-036a503d3fdd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/sip-gateway-dynamic-filters.md
 ---
 
-# Set up dynamic filters for SIP Gateway - Microsoft Teams | Microsoft Learn
+# Set up dynamic filters for SIP Gateway - Microsoft Teams
 
 This article explains how to exclude SIP Gateway from Conditional Access Policy, which is a feature that allows you to control access to your organization's resources based on certain conditions. You can exclude SIP Gateway from conditional access if you use it for voice and don't want to enforce extra security requirements on those users. In this article, you'll find the steps to create an exclusion group and assign it to the policy along with the prerequisites.
 

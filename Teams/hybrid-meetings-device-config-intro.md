@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Step 5 - Overview - Microsoft Teams | Microsoft Learn
+description: Step through the complete process of setting up a new Teams Rooms device in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-device-config-intro
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 99ccdc9f-18ba-3ad1-756c-65790d1d59a9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -27,31 +30,23 @@ f1.keywords:
 - remote work
 - Teams meetings
 ms.localizationpriority: high
-description: Step through the complete process of setting up a new Teams Rooms device in your organization.
-locale: en-us
 document_id: 9afc8e69-fae1-fc05-b967-884c2943030e
 document_version_independent_id: 9afc8e69-fae1-fc05-b967-884c2943030e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/hybrid-meetings-device-config-intro.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-meetings-device-config-intro
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/hybrid-meetings-device-config-intro.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 99ccdc9f-18ba-3ad1-756c-65790d1d59a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/hybrid-meetings-device-config-intro.md
 ---
 
-# Step 5 - Overview - Microsoft Teams | Microsoft Learn
+# Step 5 - Overview - Microsoft Teams
 
 ![IT Pro audience](media/hybrid-audience-itpro-small.png)
 

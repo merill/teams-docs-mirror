@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Overview of custom meeting templates in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about custom meeting templates in Microsoft Teams Premium.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/custom-meeting-templates-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4fa2239b-ed21-0c4e-b098-a299f8ad96d8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,39 +18,30 @@ ms.topic: concept-article
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: idilates
-ms.date: 2024-12-06T00:00:00.0000000Z
+ms.date: 2024-12-06T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - m365solution-compliantmeetings
 - m365initiative-meetings
-description: Learn about custom meeting templates in Microsoft Teams Premium.
-locale: en-us
 document_id: 4e36bdfd-96f6-a3b4-6ae4-23a103321c03
 document_version_independent_id: 4e36bdfd-96f6-a3b4-6ae4-23a103321c03
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/custom-meeting-templates-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: custom-meeting-templates-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/custom-meeting-templates-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4fa2239b-ed21-0c4e-b098-a299f8ad96d8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/custom-meeting-templates-overview.md
 ---
 
-# Overview of custom meeting templates in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Overview of custom meeting templates in Microsoft Teams - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

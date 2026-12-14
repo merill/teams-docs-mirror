@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Inventory management for resource accounts and devices in Teams Rooms Pro Management portal - Microsoft Teams | Microsoft Learn
+description: Learn how to manage your resource account inventory in the Teams Room Pro Management portal.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/inventory
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e8b93797-aff0-d078-bfcc-fc2d5bdaec91
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: srpall
-ms.date: 2026-04-28T00:00:00.0000000Z
+ms.date: 2026-04-28T00:00:00Z
 ms.topic: how-to
 audience: admin
 ms.service: msteams
@@ -21,37 +24,28 @@ ms.collection:
 - teams-rooms-devices
 - teams-rooms-consoles
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: Learn how to manage your resource account inventory in the Teams Room Pro Management portal.
 ai-usage: ai-assisted
 ms.custom: QuickDraft
-locale: en-us
 document_id: 284bed9f-a55f-b2d0-466f-7e8150df30bb
 document_version_independent_id: 284bed9f-a55f-b2d0-466f-7e8150df30bb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/inventory.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/inventory.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e8b93797-aff0-d078-bfcc-fc2d5bdaec91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/inventory.md
 ---
 
-# Inventory management for resource accounts and devices in Teams Rooms Pro Management portal - Microsoft Teams | Microsoft Learn
+# Inventory management for resource accounts and devices in Teams Rooms Pro Management portal - Microsoft Teams
 
 Manage your organization's meeting rooms and device inventory using the inventory management features in Microsoft Teams Rooms. This guide covers how to onboard your organization, manage your location directory, search for meeting rooms, and update meeting room information.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use Conditional Access to protect Microsoft Teams meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to set up and configure Granular Conditinal Access to protect Microsoft Teams meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/granular-conditional-access-meetings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0cdfdd10-e870-b27f-7cc0-84616150001b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,44 +15,30 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: smahadevan
-ms.date: 2026-11-25T00:00:00.0000000Z
+ms.date: 2026-11-25T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 audience: admin
-f1.keywords:
-- NOCSH
-ms.custom:
-- security
-description: Learn how to set up and configure Granular Conditinal Access to protect Microsoft Teams meetings.
-locale: en-us
+f1.keywords: NOCSH
+ms.custom: security
 document_id: 7737df91-f58b-f881-6d37-9cb18ad7d0b8
 document_version_independent_id: 7737df91-f58b-f881-6d37-9cb18ad7d0b8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/granular-conditional-access-meetings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: granular-conditional-access-meetings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/granular-conditional-access-meetings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 0cdfdd10-e870-b27f-7cc0-84616150001b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/granular-conditional-access-meetings.md
 ---
 
-# Use Conditional Access to protect Microsoft Teams meetings - Microsoft Teams | Microsoft Learn
+# Use Conditional Access to protect Microsoft Teams meetings - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Events ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Calls
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use PowerShell to set live events policies - Microsoft Teams | Microsoft Learn
+description: Examples of how to use PowerShell to set policies in Teams to control who can hold live events in your organization and the features available in the events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-live-events/set-teams-live-events-policies-using-powershell
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bc35c950-4790-2581-0eb4-31ee17682d0c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,45 +14,36 @@ recommendations: true
 ms.author: v-lanchin
 author: LanaChin8
 manager: anahitab
-ms.date: 2026-06-11T00:00:00.0000000Z
+ms.date: 2026-06-11T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-events
 ms.reviewer: christi.balaki,cmunden
 audience: admin
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-description: Examples of how to use PowerShell to set policies in Teams to control who can hold live events in your organization and the features available in the events.
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 8cb395f1-fce4-2d64-c66e-36a6cd818ca6
 document_version_independent_id: 79bf1d7e-8cbc-5146-dfda-a6ae38d49be7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-live-events/set-teams-live-events-policies-using-powershell.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-live-events/set-teams-live-events-policies-using-powershell
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-live-events/set-teams-live-events-policies-using-powershell.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: bc35c950-4790-2581-0eb4-31ee17682d0c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-live-events/set-teams-live-events-policies-using-powershell.md
 ---
 
-# Use PowerShell to set live events policies - Microsoft Teams | Microsoft Learn
+# Use PowerShell to set live events policies - Microsoft Teams
 
 Important
 

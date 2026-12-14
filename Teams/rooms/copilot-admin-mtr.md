@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Admin guide to Copilot in Teams - Microsoft Teams | Microsoft Learn
+description: Learn more about how to set up Copilot and AI-based features in Microsoft Teams Rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/copilot-admin-mtr
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: df7908dd-3c74-ddca-a1f0-482623c544dc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: elaineho
-ms.date: 2025-12-12T00:00:00.0000000Z
+ms.date: 2025-12-12T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: article
 audience: admin
@@ -23,37 +26,26 @@ ms.collection:
 - teams-rooms-consoles
 - Tier1
 - magic-ai-copilot
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: Learn more about how to set up Copilot and AI-based features in Microsoft Teams Rooms.
-locale: en-us
 document_id: f6adf7ec-7c4b-10b1-bf4a-7b67c8e8971d
 document_version_independent_id: f6adf7ec-7c4b-10b1-bf4a-7b67c8e8971d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/copilot-admin-mtr.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/copilot-admin-mtr
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/copilot-admin-mtr.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: df7908dd-3c74-ddca-a1f0-482623c544dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/copilot-admin-mtr.md
 ---
 
-# Admin guide to Copilot in Teams - Microsoft Teams | Microsoft Learn
+# Admin guide to Copilot in Teams - Microsoft Teams
 
 When you're considering deploying Copilot and AI-based features for your Teams users, there are many things to consider. The number and type of AI-based features is dependent on the type of license you assign to your Teams users, the devices you're using for Teams Rooms, and the type of license assigned to your Microsoft Teams Rooms resource account.
 

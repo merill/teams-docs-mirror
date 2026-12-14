@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Monitor and improve call quality for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Use Quality of Service (QoS) settings and then Call Analytics and Call Quality Dashboard in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/monitor-call-quality-qos
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c268d4b5-6b1f-ba2a-2dab-c5fc123426a9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,8 +19,7 @@ ms.service: msteams
 ms.subservice: meetings
 audience: admin
 ms.reviewer: siunies
-ms.date: 2024-06-17T00:00:00.0000000Z
-description: Use Quality of Service (QoS) settings and then Call Analytics and Call Quality Dashboard in Microsoft Teams.
+ms.date: 2024-06-17T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
@@ -25,37 +27,25 @@ ms.collection:
 - m365initiative-voice
 - Tier1
 - ContentFreshnessFY24
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 5450e8d0-4188-456c-1a1f-64aaa92517a7
 document_version_independent_id: 383fbbc0-c5eb-6a61-6082-ff3020ad05fc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/monitor-call-quality-qos.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: monitor-call-quality-qos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/monitor-call-quality-qos.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: c268d4b5-6b1f-ba2a-2dab-c5fc123426a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/monitor-call-quality-qos.md
 ---
 
-# Monitor and improve call quality for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Monitor and improve call quality for Microsoft Teams - Microsoft Teams
 
 This article introduces three key tools you can use to monitor, troubleshoot, manage, and improve call quality in Microsoft Teams.
 

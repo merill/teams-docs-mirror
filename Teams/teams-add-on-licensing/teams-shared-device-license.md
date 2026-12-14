@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Shared Space licensing - Microsoft Teams | Microsoft Learn
+description: Learn about the Microsoft Teams Shared Space licensing for common area phones, Teams panels, and desk docks, as well as Shared Space - Single Space licensing for bookable desks and BYOD rooms
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-add-on-licensing/teams-shared-device-license
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 44efe795-ac62-0a69-e0a9-7c4830907c37
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: altonk
 manager: sohailta
 ms. reviewer: benconlin, drewblundell
-ms.date: 2026-07-08T00:00:00.0000000Z
+ms.date: 2026-07-08T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
@@ -23,37 +26,28 @@ ms.collection:
 - highpri
 - tier1
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.custom:
 - Licensing
 - admindeeplinkMAC
-description: Learn about the Microsoft Teams Shared Space licensing for common area phones, Teams panels, and desk docks, as well as Shared Space - Single Space licensing for bookable desks and BYOD rooms
-locale: en-us
 document_id: f9a9a9e9-73ee-8b05-9086-3d4b3116eb4e
 document_version_independent_id: f9a9a9e9-73ee-8b05-9086-3d4b3116eb4e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-add-on-licensing/teams-shared-device-license.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-add-on-licensing/teams-shared-device-license
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-add-on-licensing/teams-shared-device-license.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 44efe795-ac62-0a69-e0a9-7c4830907c37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-add-on-licensing/teams-shared-device-license.md
 ---
 
-# Microsoft Teams Shared Space licensing - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Shared Space licensing - Microsoft Teams
 
 Microsoft Teams supports hybrid work scenarios and enables users to work in flexible spaces. The **Microsoft Teams Shared Space** license designate certain devices including Teams Phone devices deployed in common areas, Teams panels, desk docks, and Android mobile phones as shared devices and license the extra software running on them with a shared use model. Prior to April 2026, this license was called **Microsoft Teams Shared Devices** license.
 

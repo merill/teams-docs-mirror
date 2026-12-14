@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Required desktop client diagnostic data for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: A list of desktop properties and events for the policy controls for Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/privacy/policy-control-diagnostic-data-desktop
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 454e8842-2e68-19dd-834d-9de00e6a083a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,44 +19,31 @@ ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: majaisin,stbyer
-ms.date: 2020-08-13T00:00:00.0000000Z
-description: A list of desktop properties and events for the policy controls for Microsoft Teams.
+ms.date: 2020-08-13T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - privacy-teams
 - must-keep
-locale: en-us
 document_id: ce04d066-1080-7102-4caa-9568857e061a
 document_version_independent_id: 484b9ad8-1ce4-9d8d-64ca-23007cf02dd9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/privacy/policy-control-diagnostic-data-desktop.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/policy-control-diagnostic-data-desktop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/privacy/policy-control-diagnostic-data-desktop.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 454e8842-2e68-19dd-834d-9de00e6a083a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/privacy/policy-control-diagnostic-data-desktop.md
 ---
 
-# Required desktop client diagnostic data for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Required desktop client diagnostic data for Microsoft Teams - Microsoft Teams
 
 The following article contains a list of Microsoft Teams desktop events, and lists of properties each event collects.
 

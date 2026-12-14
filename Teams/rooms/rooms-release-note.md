@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Release notes for Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Admin can read the release notes for Microsoft Teams Rooms, which list cumulative improvements in Microsoft Teams Rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 183d26ce-b005-a762-a363-d3f556de7de6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: henrikalim
-ms.date: 2026-10-13T00:00:00.0000000Z
+ms.date: 2026-12-11T00:00:00Z
 ms.topic: release-notes
 audience: Admin
 ms.service: msteams
@@ -21,32 +24,24 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-description: Admin can read the release notes for Microsoft Teams Rooms, which list cumulative improvements in Microsoft Teams Rooms.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 1365f9b8-001c-daa7-592e-d88b9bb3a10e
 document_version_independent_id: ffba1b4d-1f19-4dac-0b55-053d98fe26b7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/rooms-release-note.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/rooms-release-note
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/rooms-release-note.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 183d26ce-b005-a762-a363-d3f556de7de6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/rooms-release-note.md
 ---
 
-# Release notes for Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+# Release notes for Microsoft Teams Rooms - Microsoft Teams
 
 This article discusses cumulative improvements in Microsoft Teams Rooms on Windows and Android devices.
 
@@ -65,6 +60,7 @@ Teams Rooms align to the Modern Lifecycle Policy. For more information, see [Tea
 
 | Release | Published date |
 | --- | --- |
+| 5.7.208.0 | 12/10/2026 |
 | 5.7.112.0 | 9/28/2026 |
 | 5.6.301.0 | 10/21/2026 |
 | 5.6.210.0 | 8/3/2026 |
@@ -83,6 +79,13 @@ Teams Rooms align to the Modern Lifecycle Policy. For more information, see [Tea
 Teams Rooms app updates happen using the [Pro Management Portal](/en-us/microsoftteams/rooms/update-management) or [manually](manual-update). Updates are applied to the Teams Room application that is installed locally on the device.
 
 Features with the ![](../media/mtr-pro-icon.png) icon are available only with Teams Rooms Pro license.
+
+### 5.7.208.0 (12/10/2026)
+
+Resolved issues:
+
+- Resolved an issue which restricted configuring multiple startup pages on Edge browser.
+- Resolved an issue which impacted reliability of Autologin credential retrieval for Autopilot + Autologin.
 
 ### 5.7.112.0 (9/28/2026)
 

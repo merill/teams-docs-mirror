@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Public preview in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use public preview in Microsoft Teams to try out new features and provide feedback.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/public-preview-doc-updates
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 27ab2226-ef09-d6e6-0300-f8210c222304
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.service: msteams
@@ -20,36 +23,27 @@ ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
 ms.reviewer: shvarshney
-ms.date: 2026-09-01T00:00:00.0000000Z
+ms.date: 2026-09-01T00:00:00Z
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to use public preview in Microsoft Teams to try out new features and provide feedback.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: e5f1cdd1-09ff-f95d-6d50-e7880d34020f
 document_version_independent_id: 59219640-305b-30c1-bc10-87e2633d95db
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/public-preview-doc-updates.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: public-preview-doc-updates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/public-preview-doc-updates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 27ab2226-ef09-d6e6-0300-f8210c222304
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/public-preview-doc-updates.md
 ---
 
-# Public preview in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Public preview in Microsoft Teams - Microsoft Teams
 
 Note
 

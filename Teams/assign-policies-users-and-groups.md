@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Assign policies to users and groups - Microsoft Teams | Microsoft Learn
+description: Learn the different ways to assign policies to users and groups in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/assign-policies-users-and-groups
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 964e4b96-874b-ed9f-b5fa-cb464da43c50
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: siddamsettys, tomkau, ritikag, jastark
-ms.date: 2026-08-03T00:00:00.0000000Z
+ms.date: 2026-08-03T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: Admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref, azure-ad-ref-level-one-done
+ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done
 search.appverid: MET150
-description: Learn the different ways to assign policies to users and groups in Microsoft Teams.
 f1keywords:
 - ms.teamsadmincenter.bulkoperations.users.edit
 - ms.teamsadmincenter.bulkoperations.edit
-locale: en-us
 document_id: 888fe05b-1160-452f-90ba-deb19adb740f
 document_version_independent_id: 4091c5e4-7a90-7fe4-2741-16bbb1f297c1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/assign-policies-users-and-groups.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: assign-policies-users-and-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/assign-policies-users-and-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 964e4b96-874b-ed9f-b5fa-cb464da43c50
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/assign-policies-users-and-groups.md
 ---
 
-# Assign policies to users and groups - Microsoft Teams | Microsoft Learn
+# Assign policies to users and groups - Microsoft Teams
 
 This article reviews the different ways to assign policies to users and groups in Microsoft Teams.
 
@@ -411,7 +402,7 @@ You can unassign policies in bulk from the [Microsoft Teams admin center](https:
     You can also unassign policies from the individual policy pages by choosing a policy and selecting **Manage users**.
 3. Select a policy type.
 
-    ![Unassign policies in bulk page in the Teams admin center.](media/unassign-policies-page.png)
+    ![Screenshot of the unassign policies in bulk page in the Teams admin center message prompt.](media/unassign-policies-page.png)
 4. Choose the policy that you want to reassign and select **Load data** to get the number of users who are currently assigned to that policy.
 
     Important

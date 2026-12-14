@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Conduct a user pilot to evaluate and test how Microsoft Teams will work in your organization - Microsoft Teams | Microsoft Learn
+description: Guidance for starting a Microsoft Teams pilot to explore all that Teams can offer your organization, while you continue to use Skype for Business
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/pilot-essentials
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bdd2400d-2525-3c93-3da3-f6cd835a46b0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: landerl
-ms.date: 2017-09-14T00:00:00.0000000Z
+ms.date: 2017-09-14T00:00:00Z
 audience: admin
-description: Guidance for starting a Microsoft Teams pilot to explore all that Teams can offer your organization, while you continue to use Skype for Business
 ms.localizationpriority: medium
 ms.custom: Teams-upgrade-guidance
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
-locale: en-us
 document_id: 6226bed1-d37e-03a6-7e15-6fd5dadd57c5
 document_version_independent_id: a43365f4-d1a4-f855-e687-7cb494340e49
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/pilot-essentials.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: pilot-essentials
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/pilot-essentials.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-platformId: bdd2400d-2525-3c93-3da3-f6cd835a46b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/pilot-essentials.md
 ---
 
-# Conduct a user pilot to evaluate and test how Microsoft Teams will work in your organization - Microsoft Teams | Microsoft Learn
+# Conduct a user pilot to evaluate and test how Microsoft Teams will work in your organization - Microsoft Teams
 
 ![Upgrade journey diagram, highlighting Deployment and Implementation.](media/upgrade-banner-deployment.png)
 

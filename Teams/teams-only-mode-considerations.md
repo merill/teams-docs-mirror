@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Only mode considerations - Microsoft Teams | Microsoft Learn
+description: Admin can learn about how to prepare for an upgrade to Microsoft Teams Only mode in the Microsoft Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-only-mode-considerations
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5f9436f4-5f1a-00d4-2374-12266dd35729
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,17 +14,15 @@ recommendations: true
 ms.author: jtremper
 author: jacktremper
 manager: serdars
-ms.date: 2019-01-09T00:00:00.0000000Z
+ms.date: 2019-01-09T00:00:00Z
 ms.topic: concept-article
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: landerl
-description: Admin can learn about how to prepare for an upgrade to Microsoft Teams Only mode in the Microsoft Teams admin center.
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Teams-upgrade-guidance
 - ms.teamsadmincenter.orgwidesettings.teamsupgrade.upgradetoteams
@@ -29,30 +30,23 @@ ms.custom:
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
-locale: en-us
 document_id: 1a2fc46c-d6fb-fd8b-e2aa-fdee7c742230
 document_version_independent_id: e0d36a99-2823-68a2-7e97-0c1ba66efd51
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-only-mode-considerations.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-only-mode-considerations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-only-mode-considerations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5f9436f4-5f1a-00d4-2374-12266dd35729
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-only-mode-considerations.md
 ---
 
-# Teams Only mode considerations - Microsoft Teams | Microsoft Learn
+# Teams Only mode considerations - Microsoft Teams
 
 Administrators of Microsoft 365 or Office 365 organizations can upgrade either individual users or the entire tenant to Teams Only mode.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage call routing policies for Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn how to create and manage call routing policies for Microsoft Teams Direct Routing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-voice-routing-policies
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ffe852aa-dc4a-a440-f6ea-0e9418b5fcc4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,47 +15,36 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: filippse
-ms.date: 2026-09-28T00:00:00.0000000Z
+ms.date: 2026-09-28T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-calling
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to create and manage call routing policies for Microsoft Teams Direct Routing.
-locale: en-us
 document_id: 65db142a-ac56-3cdb-91db-6f74d6244b7a
 document_version_independent_id: c65c99d6-e940-381b-e248-d2c82d07670a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-voice-routing-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-voice-routing-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-voice-routing-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: ffe852aa-dc4a-a440-f6ea-0e9418b5fcc4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-voice-routing-policies.md
 ---
 
-# Manage call routing policies for Direct Routing - Microsoft Teams | Microsoft Learn
+# Manage call routing policies for Direct Routing - Microsoft Teams
 
 If you've deployed [Direct Routing](direct-routing-landing-page) in your organization, you use call routing policies to allow Teams users to receive and make phone calls to the Public Switched Telephone Network (PSTN) using your on-premises telephony infrastructure.
 

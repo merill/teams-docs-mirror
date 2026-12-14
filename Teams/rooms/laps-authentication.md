@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: LAPS authentication on Teams Rooms on Windows - Microsoft Teams | Microsoft Learn
+description: This article provides an overview of LAPS, its architecture, and the steps to configure LAPS for Teams Rooms on Windows.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/laps-authentication
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 392ef692-5b08-1dc8-9cc7-ef6398bee1bd
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: anwoodru
-ms.date: 2025-01-27T00:00:00.0000000Z
+ms.date: 2025-01-27T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-rooms
@@ -21,39 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: This article provides an overview of LAPS, its architecture, and the steps to configure LAPS for Teams Rooms on Windows.
-locale: en-us
 document_id: 20328951-3741-ddd8-5667-e1adbc35c58a
 document_version_independent_id: 20328951-3741-ddd8-5667-e1adbc35c58a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/laps-authentication.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/laps-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/laps-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 392ef692-5b08-1dc8-9cc7-ef6398bee1bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/laps-authentication.md
 ---
 
-# LAPS authentication on Teams Rooms on Windows - Microsoft Teams | Microsoft Learn
+# LAPS authentication on Teams Rooms on Windows - Microsoft Teams
 
 This article provides an overview of LAPS, its architecture, and the steps to configure LAPS for Teams Rooms on Windows.
 

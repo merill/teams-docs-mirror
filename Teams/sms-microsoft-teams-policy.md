@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsofts SMS Messaging Policy - Microsoft Teams | Microsoft Learn
+description: Microsofts policy for SMS messaging in Microsoft Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/sms-microsoft-teams-policy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d2c5f0eb-e546-32ac-ef1a-a44292eeaeac
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: annagentry, julienp
-ms.date: 2026-05-29T00:00:00.0000000Z
+ms.date: 2026-05-29T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,35 +27,25 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Reporting
-description: Microsofts policy for SMS messaging in Microsoft Teams
-locale: en-us
+f1.keywords: CSH
+ms.custom: Reporting
 document_id: 922b936d-5b0f-d5ef-e67a-fe872b8bc2d9
 document_version_independent_id: 922b936d-5b0f-d5ef-e67a-fe872b8bc2d9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/sms-microsoft-teams-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sms-microsoft-teams-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/sms-microsoft-teams-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d2c5f0eb-e546-32ac-ef1a-a44292eeaeac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/sms-microsoft-teams-policy.md
 ---
 
-# Microsofts SMS Messaging Policy - Microsoft Teams | Microsoft Learn
+# Microsofts SMS Messaging Policy - Microsoft Teams
 
 Teams Short Message Service (SMS) Messaging Policy
 

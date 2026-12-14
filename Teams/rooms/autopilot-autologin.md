@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use Windows Autopilot and Autologin to easily deploy Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Learn how to set up and use the Windows Autopilot and Autologin features to deploy and provisioning Microsoft Teams Rooms on Windows devices in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/autopilot-autologin
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 459bfe3c-0682-6b8d-62f7-88650cb189a8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: mattslomka
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,33 +27,23 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to set up and use the Windows Autopilot and Autologin features to deploy and provisioning Microsoft Teams Rooms on Windows devices in your organization.
-locale: en-us
 document_id: ad7e2686-992e-5994-6bcf-4d74adba85b8
 document_version_independent_id: ad7e2686-992e-5994-6bcf-4d74adba85b8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/autopilot-autologin.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/autopilot-autologin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/autopilot-autologin.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: 459bfe3c-0682-6b8d-62f7-88650cb189a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/autopilot-autologin.md
 ---
 
-# Use Windows Autopilot and Autologin to easily deploy Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+# Use Windows Autopilot and Autologin to easily deploy Microsoft Teams Rooms - Microsoft Teams
 
 You can use Windows Autopilot and Autologin to deploy, provision, reset, redeploy, and recover Microsoft Teams Rooms on Windows in your organization.
 

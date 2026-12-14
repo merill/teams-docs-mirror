@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Monitor Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn how to monitor and troubleshoot Direct Routing configuration, including Session Border Controllers, Direct Routing components, and Telecom trunks.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-monitor-and-troubleshoot
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3c23638a-6188-ecde-eb0e-e91d30e01cb3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: filippse
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
@@ -23,34 +26,25 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn how to monitor and troubleshoot Direct Routing configuration, including Session Border Controllers, Direct Routing components, and Telecom trunks.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 99036b5e-f358-fda3-d9b1-1279952b59a5
 document_version_independent_id: 9ea42c59-7db5-9c66-ef58-98b4909ccd10
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-monitor-and-troubleshoot.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-monitor-and-troubleshoot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-monitor-and-troubleshoot.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 3c23638a-6188-ecde-eb0e-e91d30e01cb3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-monitor-and-troubleshoot.md
 ---
 
-# Monitor Direct Routing - Microsoft Teams | Microsoft Learn
+# Monitor Direct Routing - Microsoft Teams
 
 This article describes how to monitor and troubleshoot your Direct Routing configuration.
 

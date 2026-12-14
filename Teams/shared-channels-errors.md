@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Shared channels errors in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use fix errors in shared channels in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/shared-channels-errors
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d3e845b8-5b16-ab08-96e6-917dfbc78eb1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: jasonlewis
-ms.date: 2024-06-28T00:00:00.0000000Z
+ms.date: 2024-06-28T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -21,37 +24,26 @@ audience: Admin
 ms.collection:
 - M365-collaboration
 - Teams_ITAdmin_Help
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: Medium
 search.appverid: MET150
-description: Learn how to use fix errors in shared channels in Microsoft Teams.
-locale: en-us
 document_id: 138ac890-8786-c6e6-db7e-1e90a94e6c9b
 document_version_independent_id: 138ac890-8786-c6e6-db7e-1e90a94e6c9b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/shared-channels-errors.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: shared-channels-errors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/shared-channels-errors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: d3e845b8-5b16-ab08-96e6-917dfbc78eb1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/shared-channels-errors.md
 ---
 
-# Shared channels errors in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Shared channels errors in Microsoft Teams - Microsoft Teams
 
 If your users see error messages when trying to add people from outside your organization to shared channels, check the settings in this article.
 

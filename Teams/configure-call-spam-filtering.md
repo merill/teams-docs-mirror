@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure spam filtering for calls in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to configure spam filtering for calls in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/configure-call-spam-filtering
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e846c3fb-ff35-4019-efa0-03ff2fab43f3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,41 +18,32 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
 ms.reviewer: ddobrzanski
-ms.date: 2026-04-26T00:00:00.0000000Z
+ms.date: 2026-04-26T00:00:00Z
 audience: admin
 search.appverid: MET150
-description: Learn how to configure spam filtering for calls in Microsoft Teams.
 ms.localizationpriority: medium
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- CSH
-locale: en-us
+f1.keywords: CSH
 document_id: cfb986eb-c5ef-2eb9-ec38-5a124d26ba5f
 document_version_independent_id: cfb986eb-c5ef-2eb9-ec38-5a124d26ba5f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/configure-call-spam-filtering.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-call-spam-filtering
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/configure-call-spam-filtering.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e846c3fb-ff35-4019-efa0-03ff2fab43f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/configure-call-spam-filtering.md
 ---
 
-# Configure spam filtering for calls in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Configure spam filtering for calls in Microsoft Teams - Microsoft Teams
 
 In Microsoft Teams, admins can configure spam filtering for inbound calls from the Public Switched Telephone Network (PSTN). Teams can detect potential spam calls and notify users with a "Spam Likely" notification.
 

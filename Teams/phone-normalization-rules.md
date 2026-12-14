@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Normalization rules for Microsoft Teams dial plans - Microsoft Teams | Microsoft Learn
+description: 'Learn normalization rules for Microsoft Teams user dial plans and trunk dial plans. '
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phone-normalization-rules
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: cf5a7883-c8a6-c408-04b3-01bda034773e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2025-04-25T00:00:00.0000000Z
+ms.date: 2025-04-25T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,40 +28,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.voice.dialplans.overview
 - Calling Plans
-description: 'Learn normalization rules for Microsoft Teams user dial plans and trunk dial plans. '
-locale: en-us
 document_id: 54b587fc-17f7-e3d9-463e-e618d2e67f96
 document_version_independent_id: 54b587fc-17f7-e3d9-463e-e618d2e67f96
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phone-normalization-rules.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phone-normalization-rules
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phone-normalization-rules.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8b896464-3b7d-4e1f-84b0-9bb45aeb5f64
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1d2d671-9549-46e8-918c-24349120dbf5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
-platformId: cf5a7883-c8a6-c408-04b3-01bda034773e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phone-normalization-rules.md
 ---
 
-# Normalization rules for Microsoft Teams dial plans - Microsoft Teams | Microsoft Learn
+# Normalization rules for Microsoft Teams dial plans - Microsoft Teams
 
 This article is for IT Admins and IT Pros who are applying normalization rules to Teams dial plans.
 

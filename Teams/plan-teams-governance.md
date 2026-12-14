@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Plan for governance in Teams - Microsoft Teams | Microsoft Learn
+description: In this article, you will learn about how to plan for implementing governance capabilities in Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/plan-teams-governance
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1d77889b-7182-c615-3c0d-37096f2a2772
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: reference
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: rowille
-ms.date: 2018-07-27T00:00:00.0000000Z
+ms.date: 2018-07-27T00:00:00Z
 audience: admin
-description: In this article, you will learn about how to plan for implementing governance capabilities in Teams.
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-ms.collection:
-- M365-collaboration
+f1.keywords: NOCSH
+ms.collection: M365-collaboration
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 20c43928-84c0-0a75-9354-66aef3b83e46
 document_version_independent_id: f95298ae-de58-02eb-0b49-8390ab161d4c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/plan-teams-governance.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-teams-governance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/plan-teams-governance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 1d77889b-7182-c615-3c0d-37096f2a2772
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/plan-teams-governance.md
 ---
 
-# Plan for governance in Teams - Microsoft Teams | Microsoft Learn
+# Plan for governance in Teams - Microsoft Teams
 
 Teams provides a rich set of tools to implement any governance capabilities your organization might require. This article guides IT pros to ask the right questions to determine their requirements for governance, and how to meet them.
 

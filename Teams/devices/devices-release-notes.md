@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Release notes for devices in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about what's new in Microsoft Teams devices.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/devices-release-notes
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e0e858ae-b4d1-3ab7-acb6-58c69cb531cc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: altonk
-ms.date: 2026-08-27T00:00:00.0000000Z
+ms.date: 2026-12-14T00:00:00Z
 ms.topic: release-notes
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about what's new in Microsoft Teams devices.
-locale: en-us
 document_id: b1d4e0b9-3418-a92d-433a-3867eee582e5
 document_version_independent_id: b1d4e0b9-3418-a92d-433a-3867eee582e5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/devices-release-notes.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/devices-release-notes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/devices-release-notes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e0e858ae-b4d1-3ab7-acb6-58c69cb531cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/devices-release-notes.md
 ---
 
-# Release notes for devices in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Release notes for devices in Microsoft Teams - Microsoft Teams
 
 This article contains updates for Microsoft Teams devices. To view feature updates for Microsoft Teams desktop, web, or mobile, go to [What's new in Microsoft Teams](https://support.microsoft.com/office/what-s-new-in-microsoft-teams-d7092a6d-c896-424c-b362-a472d5f105de).
 
@@ -59,6 +53,12 @@ To view feature updates for Microsoft Teams Rooms, go to:
 - [Release notes for Microsoft Teams Rooms on Android](../rooms/rooms-release-note)
 
 # [Teams panels](#tab/panels)
+## December 7, 2026
+
+**Applies to:***Teams app version* *1449/1.0.97.2026382710*
+
+- Includes security and reliability fixes.
+
 ## October 2026
 
 **Applies to:***Teams app version 1449/1.0.97.2026369007*
@@ -321,6 +321,12 @@ To add a mobile system OS scanner:
 - Hide meeting names for sensitive spaces. This setting is off by default (the **Show meeting names** setting is on). The tenant admin can enable it through **Settings** &gt; **Device settings** &gt; **Admin Settings** &gt; **Panels App Settings** &gt; **Meetings** &gt; **Show meeting names**. When meeting names is turned off, the meeting name is replaced with the meeting organizer's name.
 
 # [Teams phones](#tab/phones)
+## December 11, 2026
+
+**Applies to**: *Teams app version*: 1449/1.0.94.2026384112 (Poly, Yealink, Audiocodes)
+
+- Includes security and reliability fixes.
+
 ## November 19, 2026
 
 **Applies to**: *Teams app version*: 1449/1.0.94.2026381202 (Poly, Yealink, Audiocodes)
@@ -333,6 +339,10 @@ To add a mobile system OS scanner:
 - **Call queue context on incoming call banners**: When you're already on a call and a call queue call arrives, the incoming call banner now shows that the call is for the call queue, while still showing the caller's name or number.
 - **Let users manage line keys on common area phones**: A new setting lets you allow users to manage line keys on common area phones. Turn it on in line key settings: go to **Settings &gt; Line key settings** and turn on **Allow User Override.** Once enabled, users can do a long-press a line key to assign, edit or remove it, or to set a custom ringtone. When the setting is off, line keys on common area phones stay locked to how the admin set them up.
 - App also includes multiple bug fixes and improvements
+
+    - Fixed the font size setting behavior to apply to only Main screen.
+    - Fixed the delay to see the pressed numbers while transferring a call.
+    - Fixed the delays in shifting the sidecar pages
 
 ## September 30, 2026
 

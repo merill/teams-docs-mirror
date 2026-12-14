@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Tenant Administration control for voice recognition (voice profile) in Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Learn about how admins can control for voice recognition (voice profile) in Teams meeting rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/voice-recognition
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f0cfe3b0-611e-d7de-a994-7a648be3e7ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: parisataheri
-ms.date: 2026-08-27T00:00:00.0000000Z
+ms.date: 2026-08-27T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: article
 audience: Admin
@@ -25,35 +28,23 @@ ms.collection:
 - magic-ai-copilot
 search.appverid: MET150
 ms.localizationpriority: medium
-description: Learn about how admins can control for voice recognition (voice profile) in Teams meeting rooms.
-locale: en-us
 document_id: 9ec8f04d-0386-3141-ff03-0149589fe876
 document_version_independent_id: 2dd04344-50a7-7214-fc5f-0f92eafcf8ac
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/voice-recognition.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/voice-recognition
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/voice-recognition.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a8711e05-df51-442a-970f-935304535b39
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3d3c20d8-79ed-4203-aee0-ffb9c9bafe72
-platformId: f0cfe3b0-611e-d7de-a994-7a648be3e7ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/voice-recognition.md
 ---
 
-# Tenant Administration control for voice recognition (voice profile) in Teams Rooms - Microsoft Teams | Microsoft Learn
+# Tenant Administration control for voice recognition (voice profile) in Teams Rooms - Microsoft Teams
 
 This article provides guidance on how admins can enable voice recognition and live transcription for meetings that are held. As an admin, you have the ability to adjust the extent to which your organization lets users utilize voice recognition and Intelligent Speakers capabilities.
 

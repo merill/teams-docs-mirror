@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: What is Call Quality Dashboard (CQD)? - Microsoft Teams | Microsoft Learn
+description: Learn about Call Quality Dashboard (CQD) and how to use it to see reports on meeting and call quality in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/cqd-what-is-call-quality-dashboard
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a376d363-ee71-0236-e662-3767146d2b77
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: dansimp
 ms.reviewer: mikedav, siunies, gageames, jamp
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.topic: concept-article
 ms.assetid: 553fa13c-92d2-4d5c-a3d5-41a073cb047c
 ms.tgt.pltfrm: cloud
@@ -25,39 +28,28 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Reporting
 - ms.lync.lac.ToolsCallQualityDashboard
 - seo-marvel-apr2020
-description: Learn about Call Quality Dashboard (CQD) and how to use it to see reports on meeting and call quality in Microsoft Teams.
-locale: en-us
 document_id: d2651812-1f09-bb31-92f3-82c53eb05fc4
 document_version_independent_id: ea2cf1a2-d045-53e6-4066-051726fd4600
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/CQD-what-is-call-quality-dashboard.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cqd-what-is-call-quality-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/CQD-what-is-call-quality-dashboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-platformId: a376d363-ee71-0236-e662-3767146d2b77
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/CQD-what-is-call-quality-dashboard.md
 ---
 
-# What is Call Quality Dashboard (CQD)? - Microsoft Teams | Microsoft Learn
+# What is Call Quality Dashboard (CQD)? - Microsoft Teams
 
 The Microsoft Call Quality Dashboard (CQD) - https://cqd.teams.cloud.microsoft - shows call and meeting quality, at an **org-wide level**, for Microsoft Teams, and Skype for Business Server.
 
@@ -78,6 +70,10 @@ Don't miss our [Manage call and meeting quality](quality-of-experience-review-gu
 ## What's New
 
 This section summarizes recent minor changes to the Call Quality Dashboard schema and logic.
+
+### November 2026
+
+- Revised logic for **First/Second Client VDI Connected State** to exclude values of "CONSOLE\_SESSION." These sessions are no longer categorized as VDI starting on November 23.
 
 ### September 2026
 

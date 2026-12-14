@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Meeting room guidance for Teams - Microsoft Teams | Microsoft Learn
+description: A lookbook and guide for meeting room optimization with Teams Rooms solutions and devices.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/room-planning-guidance
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4cd169aa-c3fd-5830-d044-d174fb2b0003
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
-ms.date: 2026-07-10T00:00:00.0000000Z
+ms.date: 2026-07-10T00:00:00Z
 ms.reviewer: sohailta
 ms.topic: article
 audience: Admin
@@ -21,35 +24,26 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: Medium
 search.appverid: MET150
-description: A lookbook and guide for meeting room optimization with Teams Rooms solutions and devices.
-locale: en-us
 document_id: f3e16a13-c655-a78d-cdf5-8395bcfe54d6
 document_version_independent_id: f06b064f-a9f2-8ed7-48f7-8d4e21934e6a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/room-planning-guidance.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/room-planning-guidance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/room-planning-guidance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4cd169aa-c3fd-5830-d044-d174fb2b0003
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/room-planning-guidance.md
 ---
 
-# Meeting room guidance for Teams - Microsoft Teams | Microsoft Learn
+# Meeting room guidance for Teams - Microsoft Teams
 
 This article is intended to guide users on how to optimize meeting spaces with Microsoft Teams Rooms solutions and devices. It includes information on Teams Rooms device and solution uses, layouts, and specifications.
 

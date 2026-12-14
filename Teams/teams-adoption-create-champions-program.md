@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Create your champions program for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to train a team of champions to promote Teams adoption by driving awareness, adoption, and education in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-create-champions-program
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3fa438f4-3491-e4cb-180c-fd3227395677
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2018-10-30T00:00:00.0000000Z
+ms.date: 2018-10-30T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ms.service: msteams
@@ -25,33 +28,24 @@ ms.collection:
 ms.reviewer: karuanag
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to train a team of champions to promote Teams adoption by driving awareness, adoption, and education in your organization.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 67a07193-29b0-359b-1104-aed6077360cd
 document_version_independent_id: 1a8e42ef-8d23-f9d6-f5ec-2324f5a250f0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-adoption-create-champions-program.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-adoption-create-champions-program
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-adoption-create-champions-program.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3fa438f4-3491-e4cb-180c-fd3227395677
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-adoption-create-champions-program.md
 ---
 
-# Create your champions program for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Create your champions program for Microsoft Teams - Microsoft Teams
 
 Champions are essential to driving awareness, adoption, and education in your organization. A champion is a person, primarily motivated by helping others, who is interested in new technology (specifically Teams) and helping other employees use it in alignment with your best practices. Depending on the size of your organization, you might have this as a formal part of the person's role, but often employees take on this role themselves because of their core motivation to help others.
 

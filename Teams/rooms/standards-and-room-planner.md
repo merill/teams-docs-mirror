@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Rooms Standards and Room planning - Microsoft Teams | Microsoft Learn
+description: Build and curate standards based on smart recommendations from your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/standards-and-room-planner
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 76871f9d-2efe-0f02-ce8a-1f6736b9128a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: srpall
-ms.date: 2025-05-05T00:00:00.0000000Z
+ms.date: 2025-05-05T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -23,32 +26,24 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Build and curate standards based on smart recommendations from your environment.
-f1keywords: 
-locale: en-us
+f1keywords: ''
 document_id: afdb6904-06f9-cd93-790d-98d5030f3f7c
 document_version_independent_id: afdb6904-06f9-cd93-790d-98d5030f3f7c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/standards-and-room-planner.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/standards-and-room-planner
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/standards-and-room-planner.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 76871f9d-2efe-0f02-ce8a-1f6736b9128a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/standards-and-room-planner.md
 ---
 
-# Microsoft Teams Rooms Standards and Room planning - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Rooms Standards and Room planning - Microsoft Teams
 
 Using smart recommendations from your environment, you can build and curate standards. You can then publish your standards to a region, site, building, or a specific meeting room to share planned rooms with partners to track room deployments.
 

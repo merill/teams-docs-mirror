@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Remote provisioning and sign in for Teams phones - Microsoft Teams | Microsoft Learn
+description: Learn how to remotely provision and sign in to Teams phones that are deployed in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/remote-provision-remote-login-phones
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2997daae-00e7-6ea4-e424-b63115565d39
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: vapati
-ms.date: 2026-09-30T00:00:00.0000000Z
+ms.date: 2026-09-30T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,37 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to remotely provision and sign in to Teams phones that are deployed in your organization.
-locale: en-us
 document_id: 18954a67-13dc-744a-c89d-73304ab11c1d
 document_version_independent_id: 18954a67-13dc-744a-c89d-73304ab11c1d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/remote-provision-remote-login-phones.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/remote-provision-remote-login-phones
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/remote-provision-remote-login-phones.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 2997daae-00e7-6ea4-e424-b63115565d39
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/remote-provision-remote-login-phones.md
 ---
 
-# Remote provisioning and sign in for Teams phones - Microsoft Teams | Microsoft Learn
+# Remote provisioning and sign in for Teams phones - Microsoft Teams
 
 IT admins can remotely provision and sign in to Teams phone devices. To provision a Teams phone remotely, the admin needs to upload the MAC addresses of the devices being provisioned and create a verification code. The entire process can be completed remotely from Teams admin center.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage - Resource accounts for voice applications - Microsoft Teams | Microsoft Learn
+description: Learn how to manage resource accounts for voice applications, including licensing changes, deletion, and hiding accounts from Teams users.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-manage-resource-accounts
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f97e19fb-5f9d-47d0-0beb-0af3f1218e4f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,8 +28,7 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.orgwidesettings.resourceaccounts.overview
 - ms.teamsadmincenter.autoattendants.overview
@@ -34,35 +36,24 @@ ms.custom:
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn how to manage resource accounts.
-description: Learn how to manage resource accounts for voice applications, including licensing changes, deletion, and hiding accounts from Teams users.
-locale: en-us
+ai-usage: ai-assisted
 document_id: 81fa6268-92b2-546f-9200-f323bb48e90e
 document_version_independent_id: 6ce89bc0-ae69-b6f1-df50-532e46b2e67b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-manage-resource-accounts.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-manage-resource-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-manage-resource-accounts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: f97e19fb-5f9d-47d0-0beb-0af3f1218e4f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-manage-resource-accounts.md
 ---
 
-# Manage - Resource accounts for voice applications - Microsoft Teams | Microsoft Learn
+# Manage - Resource accounts for voice applications - Microsoft Teams
 
 In Microsoft Teams, a resource account is required for each auto attendant or call queue. Resource accounts may also be assigned telephone numbers. This article describes how you assign phone numbers to auto attendants and call queues allowing callers from outside Teams to reach the auto attendant or call queue.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage emergency calling policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use and manage emergency calling policies in Microsoft Teams to define what happens when a Teams user in your organization makes an emergency call.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-emergency-calling-policies
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6583acda-4781-2b52-5820-254d50fcd3c7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: pavellatif
 manager: roykuntz
 ms.reviewer: pavellatif
-ms.date: 2026-10-20T00:00:00.0000000Z
+ms.date: 2026-10-20T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -22,38 +25,29 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to use and manage emergency calling policies in Microsoft Teams to define what happens when a Teams user in your organization makes an emergency call.
 ms.custom:
 - seo-marvel-apr2020
 - ms.teamsadmincenter.voice.emergencycallingpolicies.overview
-locale: en-us
 document_id: 66544770-c56b-ad8a-5b67-9e20cbc945f1
 document_version_independent_id: d69667d5-d486-4b99-5e07-edb2fda7f5c7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-emergency-calling-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-emergency-calling-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-emergency-calling-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6583acda-4781-2b52-5820-254d50fcd3c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-emergency-calling-policies.md
 ---
 
-# Manage emergency calling policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage emergency calling policies in Microsoft Teams - Microsoft Teams
 
 If your organization uses Microsoft Calling Plans, Operator Connect, Teams Phone Mobile, or Direct Routing as your [PSTN connectivity option](pstn-connectivity), you can use emergency calling policies in Microsoft Teams to define what happens when a Teams user in your organization makes an emergency call.
 

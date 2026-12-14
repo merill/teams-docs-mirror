@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Rooms app and Windows versioning support - Microsoft Teams | Microsoft Learn
+description: Learn about lifecycle support for Microsoft Teams Rooms, including the dynamic support structure and its phases.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-lifecycle-support
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3a39012e-0067-5786-4578-c303b12fa4d7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: raginis
-ms.date: 2026-08-10T00:00:00.0000000Z
+ms.date: 2026-08-10T00:00:00Z
 ms.topic: concept-article
 audience: Admin
 ms.service: msteams
@@ -21,37 +24,26 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier2
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: Learn about lifecycle support for Microsoft Teams Rooms, including the dynamic support structure and its phases.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 7ecd6ee6-8850-f346-5684-9c5d2444789f
 document_version_independent_id: a55a7a01-211d-147a-5332-b68e1051a2a1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/rooms-lifecycle-support.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/rooms-lifecycle-support
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/rooms-lifecycle-support.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3a39012e-0067-5786-4578-c303b12fa4d7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/rooms-lifecycle-support.md
 ---
 
-# Teams Rooms app and Windows versioning support - Microsoft Teams | Microsoft Learn
+# Teams Rooms app and Windows versioning support - Microsoft Teams
 
 By default, the Microsoft Teams Rooms application receives updates through the Microsoft Teams Rooms Pro Management Portal. The app uses an evergreen product lifecycle and only the current and the next most recent major version of the app is supported at any given time. The app bundles a specific version of the Teams desktop app that is modified for room use. The Teams desktop app updates frequently while the Teams Rooms app updates less frequently. This means Teams Rooms app current-1 version can be several Teams desktop app updates behind, so it's recommended to keep the Teams Rooms app updated to the latest version always. Learn more about the [Teams update process](../teams-client-update).
 

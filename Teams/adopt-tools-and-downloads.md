@@ -1,58 +1,48 @@
 ---
-layout: Conceptual
 title: Tools and Downloads for Adoption - Microsoft Teams | Microsoft Learn
+description: Use these adoption resources to help you drive adoption of Microsoft Teams and other Microsoft 365 or Office 365 services.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/adopt-tools-and-downloads
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c6a30512-de2d-7fa4-def7-7bc6f93bb14e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: karuanag
-ms.date: 2018-11-06T00:00:00.0000000Z
-description: Use these adoption resources to help you drive adoption of Microsoft Teams and other Microsoft 365 or Office 365 services.
-author: officedocspr5
-ms.author: odocspr
+ms.date: 2018-11-06T00:00:00Z
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Adopt
 ms.collection:
 - Teams_ITAdmin_Adopt
 - M365-collaboration
 search.appverid: MET150
-locale: en-us
 document_id: 3e8b47aa-e7a9-7744-4344-23830ca3178a
 document_version_independent_id: ddfc4477-255f-dbff-cae2-ff01b74f969c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/adopt-tools-and-downloads.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: adopt-tools-and-downloads
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/adopt-tools-and-downloads.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: c6a30512-de2d-7fa4-def7-7bc6f93bb14e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/adopt-tools-and-downloads.md
 ---
 
-# Tools and Downloads for Adoption - Microsoft Teams | Microsoft Learn
+# Tools and Downloads for Adoption - Microsoft Teams
 
 Use the tools below to support each phase of your service adoption plan.
 

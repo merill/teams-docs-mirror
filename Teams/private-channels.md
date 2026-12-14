@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: IT Admins - Private channels in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use and manage private channels in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/private-channels
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: acc345c6-ea15-a0b3-411c-6b6bf2306d3f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: jasonlewis
-ms.date: 2026-10-01T00:00:00.0000000Z
+ms.date: 2026-10-01T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-chat
@@ -23,35 +26,26 @@ ms.custom:
 ms.collection:
 - M365-collaboration
 - m365initiative-securecollab
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to use and manage private channels in Microsoft Teams.
-locale: en-us
 document_id: ce34b12b-aa50-608b-bbfa-a1fb4bb79f8d
 document_version_independent_id: 9ddeb6f4-f30a-1e72-fc94-ae66def91f40
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/private-channels.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: private-channels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/private-channels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: acc345c6-ea15-a0b3-411c-6b6bf2306d3f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/private-channels.md
 ---
 
-# IT Admins - Private channels in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# IT Admins - Private channels in Microsoft Teams - Microsoft Teams
 
 Private channels in Microsoft Teams create focused spaces for collaboration within your teams. Only the users on the team who are owners or members of the private channel can access the channel. Anyone, including guests, can be added as a member of a private channel as long as they're existing members of the team.
 

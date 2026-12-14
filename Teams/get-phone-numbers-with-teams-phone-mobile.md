@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Get Teams Phone Mobile phone numbers for your organization. - Microsoft Teams | Microsoft Learn
+description: Learn about acquiring new telephone numbers for your tenant with Teams Phone Mobile partners.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/get-phone-numbers-with-teams-phone-mobile
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8951b97c-ba5e-3d6c-502d-1e320438423a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: julienp
-ms.date: 2025-05-05T00:00:00.0000000Z
+ms.date: 2025-05-05T00:00:00Z
 ms.topic: how-to
 ms.assetid: aa2ec464-3481-4bbb-8c14-e13e18093df5
 ms.tgt.pltfrm: cloud
@@ -26,35 +29,25 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Calling Plans
-description: Learn about acquiring new telephone numbers for your tenant with Teams Phone Mobile partners.
-locale: en-us
+f1.keywords: CSH
+ms.custom: Calling Plans
 document_id: 9d8d250c-d9ae-7c5a-b5a8-8a97819a51fb
 document_version_independent_id: 9d8d250c-d9ae-7c5a-b5a8-8a97819a51fb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/get-phone-numbers-with-teams-phone-mobile.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-phone-numbers-with-teams-phone-mobile
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/get-phone-numbers-with-teams-phone-mobile.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8951b97c-ba5e-3d6c-502d-1e320438423a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/get-phone-numbers-with-teams-phone-mobile.md
 ---
 
-# Get Teams Phone Mobile phone numbers for your organization. - Microsoft Teams | Microsoft Learn
+# Get Teams Phone Mobile phone numbers for your organization. - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Teams Phone Mobile
 

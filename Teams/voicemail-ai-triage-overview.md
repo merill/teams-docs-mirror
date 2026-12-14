@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Automatic voicemail triage with AI - Microsoft Teams | Microsoft Learn
+description: Overview of automatic voicemail triage with AI, including behavior, requirements, processing flow, and billing for personal and shared voicemail.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/voicemail-ai-triage-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9d563e90-314b-4b6a-bfdb-59396fa96493
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Overview of automatic voicemail triage with AI, including behavior, requirements, processing flow, and billing for personal and shared voicemail.
 author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.topic: overview
 ms.service: msteams
 ms.subservice: teams-calling
 audience: Admin
-locale: en-us
 document_id: 8ec398df-2713-6ce4-334e-3ccd4d401d55
 document_version_independent_id: 8ec398df-2713-6ce4-334e-3ccd4d401d55
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/voicemail-ai-triage-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: voicemail-ai-triage-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/voicemail-ai-triage-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 9d563e90-314b-4b6a-bfdb-59396fa96493
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/voicemail-ai-triage-overview.md
 ---
 
-# Automatic voicemail triage with AI - Microsoft Teams | Microsoft Learn
+# Automatic voicemail triage with AI - Microsoft Teams
 
 Automatic voicemail triage uses a compliant and secure Large Language Model (LLM) to help users interpret and prioritize voicemail messages through transcript analysis.
 

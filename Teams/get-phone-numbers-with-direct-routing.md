@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Get Direct Routing phone numbers in your Teams tenant - Microsoft Teams | Microsoft Learn
+description: Learn how to upload Direct Routing telephone numbers to your Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/get-phone-numbers-with-direct-routing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 289afec2-3a16-c6ff-4c00-95bbcbdf30e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: pavellatif
-ms.date: 2025-05-05T00:00:00.0000000Z
+ms.date: 2025-05-05T00:00:00Z
 ms.topic: how-to
 ms.assetid: aa2ec464-3481-4bbb-8c14-e13e18093df5
 ms.tgt.pltfrm: cloud
@@ -26,39 +29,25 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Calling Plans
-description: Learn how to upload Direct Routing telephone numbers to your Teams admin center.
-locale: en-us
+f1.keywords: CSH
+ms.custom: Calling Plans
 document_id: 02709975-2966-7770-6909-3c0c8c73b10e
 document_version_independent_id: 02709975-2966-7770-6909-3c0c8c73b10e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/get-phone-numbers-with-direct-routing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-phone-numbers-with-direct-routing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/get-phone-numbers-with-direct-routing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 289afec2-3a16-c6ff-4c00-95bbcbdf30e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/get-phone-numbers-with-direct-routing.md
 ---
 
-# Get Direct Routing phone numbers in your Teams tenant - Microsoft Teams | Microsoft Learn
+# Get Direct Routing phone numbers in your Teams tenant - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Direct Routing
 

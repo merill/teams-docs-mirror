@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: User location consent experience in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about an updated user location consent experience in Microsoft Teams, including what dialogs and settings are available to Teams users and effect.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/privacy/user-location-data
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4f189e50-ed4e-26b1-3045-cc5fa4019bb3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -19,33 +22,25 @@ audience: ITPro
 ms.collection:
 - privacy-teams
 - must-keep
-description: Learn about an updated user location consent experience in Microsoft Teams, including what dialogs and settings are available to Teams users and effect.
 ms.localizationpriority: medium
-ms.date: 2025-04-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-04-24T00:00:00Z
 document_id: 83415bb3-999a-0036-c27b-f376fcddf11f
 document_version_independent_id: 83415bb3-999a-0036-c27b-f376fcddf11f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/privacy/user-location-data.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/user-location-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/privacy/user-location-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4f189e50-ed4e-26b1-3045-cc5fa4019bb3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/privacy/user-location-data.md
 ---
 
-# User location consent experience in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# User location consent experience in Microsoft Teams - Microsoft Teams
 
 Microsoft is updating its policies regarding the sharing of user location data to enhance privacy, improve data security, and ensure compliance with evolving regulatory standards.
 

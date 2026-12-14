@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Teams Premium for your organization - Microsoft Teams | Microsoft Learn
+description: Learn how to use the Teams Premium dashboard in the Teams admin center to manage licenses and know how often users are using each Teams Premium feature.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-premium-dashboard
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7302bea9-e8ac-c067-d252-35e62a4255e3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,41 +19,32 @@ ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: riagrawal
-ms.date: 2026-07-01T00:00:00.0000000Z
-f1.keywords:
-- NOCSH
+ms.date: 2026-07-01T00:00:00Z
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - Tier1
-description: Learn how to use the Teams Premium dashboard in the Teams admin center to manage licenses and know how often users are using each Teams Premium feature.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 840cd4d4-8291-9f83-c7fe-f1e4e38d60f2
 document_version_independent_id: 840cd4d4-8291-9f83-c7fe-f1e4e38d60f2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-premium-dashboard.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-premium-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-premium-dashboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7302bea9-e8ac-c067-d252-35e62a4255e3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-premium-dashboard.md
 ---
 
-# Manage Teams Premium for your organization - Microsoft Teams | Microsoft Learn
+# Manage Teams Premium for your organization - Microsoft Teams
 
 Important
 

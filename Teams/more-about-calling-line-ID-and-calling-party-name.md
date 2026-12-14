@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: More about Calling Line ID and Calling Party Name - Microsoft Teams | Microsoft Learn
+description: Learn about Calling Line ID and Calling Party Name.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/more-about-calling-line-id-and-calling-party-name
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 44149453-1696-80f1-d413-142cffeb69a1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2026-09-21T00:00:00.0000000Z
+ms.date: 2026-09-21T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 search.appverid: MET150
@@ -22,37 +25,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Calling Plans
+f1.keywords: CSH
+ms.custom: Calling Plans
 ms.service: msteams
 ms.subservice: teams-calling
-description: Learn about Calling Line ID and Calling Party Name.
-locale: en-us
 document_id: 460aeaa2-0475-1a17-a9b1-d8e44f7f6e21
 document_version_independent_id: 3c47839b-40f4-f94d-0eef-1d9ff7c9402b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/more-about-calling-line-ID-and-calling-party-name.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: more-about-calling-line-id-and-calling-party-name
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/more-about-calling-line-ID-and-calling-party-name.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 44149453-1696-80f1-d413-142cffeb69a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/more-about-calling-line-ID-and-calling-party-name.md
 ---
 
-# More about Calling Line ID and Calling Party Name - Microsoft Teams | Microsoft Learn
+# More about Calling Line ID and Calling Party Name - Microsoft Teams
 
 Caller ID consists of two user-facing pieces of information:
 

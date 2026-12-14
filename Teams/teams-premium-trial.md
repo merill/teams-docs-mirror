@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Roll out a Teams Premium trial - Microsoft Teams | Microsoft Learn
+description: Learn how to set up a Teams Premium trial to understand and test premium capabilities in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-premium-trial
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0f66fb7d-5679-9b9d-7da8-8f32eaf8ff21
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,39 +19,30 @@ ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: margidesai
 audience: admin
-ms.date: 2026-04-01T00:00:00.0000000Z
+ms.date: 2026-04-01T00:00:00Z
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - m365initiative-meetings
 - highpri
 - Tier1
-description: Learn how to set up a Teams Premium trial to understand and test premium capabilities in your organization.
-locale: en-us
 document_id: 89daab79-5c8a-4693-2218-50027e1249b2
 document_version_independent_id: 89daab79-5c8a-4693-2218-50027e1249b2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-premium-trial.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-premium-trial
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-premium-trial.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0f66fb7d-5679-9b9d-7da8-8f32eaf8ff21
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-premium-trial.md
 ---
 
-# Roll out a Teams Premium trial - Microsoft Teams | Microsoft Learn
+# Roll out a Teams Premium trial - Microsoft Teams
 
 Important
 

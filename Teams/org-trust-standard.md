@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Evaluate third-party apps using security and compliance requirements - Microsoft Teams | Microsoft Learn
+description: Understand how admins can configure evaluation score settings and assess third-party apps using tenant-defined security and compliance requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/org-trust-standard
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: caaf76c7-8c47-bdaf-ee5c-e24f1e5f5158
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -21,39 +24,28 @@ ms.collection:
 - M365-collaboration
 - Tier1
 search.appverid: MET150
-ms.date: 2026-10-14T00:00:00.0000000Z
+ms.date: 2026-10-14T00:00:00Z
 ms.reviewer: Orion.OMalley
-description: Understand how admins can configure evaluation score settings and assess third-party apps using tenant-defined security and compliance requirements.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: b8eaaf0e-b610-6af0-4542-0b282edfecab
 document_version_independent_id: b8eaaf0e-b610-6af0-4542-0b282edfecab
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/org-trust-standard.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: org-trust-standard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/org-trust-standard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: caaf76c7-8c47-bdaf-ee5c-e24f1e5f5158
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/org-trust-standard.md
 ---
 
-# Evaluate third-party apps using security and compliance requirements - Microsoft Teams | Microsoft Learn
+# Evaluate third-party apps using security and compliance requirements - Microsoft Teams
 
 Microsoft Teams admin center provides admins with security, compliance, permission related information for third-party apps to help assess whether an app or agent meets organizational requirements. To make this evaluation easier and more consistent, admins can define an organization’s app approval criteria and use it to evaluate apps or agents before allowing them in their tenant.
 

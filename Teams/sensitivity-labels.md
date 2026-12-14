@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Sensitivity labels for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use sensitivity labels to protect your teams in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/sensitivity-labels
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4ea1de01-062c-21d3-eb70-0105dcff1546
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: divyasrirk
 author: DivySri-RK
 manager: prgholve
 ms.reviewer: shubjain
-ms.date: 2026-07-20T00:00:00.0000000Z
+ms.date: 2026-07-20T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -22,35 +25,26 @@ ms.collection:
 - M365-collaboration
 - tier1
 - purview-compliance
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to use sensitivity labels to protect your teams in Microsoft Teams.
-locale: en-us
 document_id: ede6de99-ead2-fdb1-22f4-8b8240829732
 document_version_independent_id: ed36687a-c091-44e3-1d8e-1025d1209fec
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/sensitivity-labels.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sensitivity-labels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/sensitivity-labels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4ea1de01-062c-21d3-eb70-0105dcff1546
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/sensitivity-labels.md
 ---
 
-# Sensitivity labels for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Sensitivity labels for Microsoft Teams - Microsoft Teams
 
 [Sensitivity labels](/en-us/microsoft-365/compliance/sensitivity-labels) allow Teams admins to protect and regulate access to sensitive organizational content created during collaboration within teams. After you configure sensitivity labels with their associated policies in the [Microsoft Purview portal](/en-us/purview/purview-portal), these labels can be applied to teams in your organization.
 

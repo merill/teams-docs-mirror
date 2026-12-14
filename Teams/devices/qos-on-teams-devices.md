@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Quality of service (QoS) configuration on Teams Rooms devices - Microsoft Teams | Microsoft Learn
+description: Learn about the key considerations for deploying Teams Rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/qos-on-teams-devices
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 98014162-2f53-a1e5-7d10-3812a174cf5e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: mattslomka
-ms.date: 2026-09-29T00:00:00.0000000Z
+ms.date: 2026-09-29T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about the key considerations for deploying Teams Rooms.
-locale: en-us
 document_id: a70e52d2-9592-42e7-880a-9c549e496637
 document_version_independent_id: a70e52d2-9592-42e7-880a-9c549e496637
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/qos-on-teams-devices.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/qos-on-teams-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/qos-on-teams-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 98014162-2f53-a1e5-7d10-3812a174cf5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/qos-on-teams-devices.md
 ---
 
-# Quality of service (QoS) configuration on Teams Rooms devices - Microsoft Teams | Microsoft Learn
+# Quality of service (QoS) configuration on Teams Rooms devices - Microsoft Teams
 
 Deploying one or many Microsoft Teams Rooms devices requires planning. One of the key considerations is your organization's network capacity and quality of service (QoS) configuration.
 

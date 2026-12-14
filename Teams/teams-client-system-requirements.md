@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: System requirements for the Teams client - Microsoft Teams | Microsoft Learn
+description: Information about the system requirements, minimum hardware requirements, for the Teams client, what customers need to be able to install and use the Teams client.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-client-system-requirements
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 24759465-3c9e-4a3d-a79d-34e944fef046
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: odocspr
-author: officedocspr5
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
-ms.date: 2026-07-16T00:00:00.0000000Z
+ms.date: 2026-07-16T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -21,34 +24,25 @@ ms.collection:
 - m365initiative-deployteams
 ms.reviewer: daro
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Information about the system requirements, minimum hardware requirements, for the Teams client, what customers need to be able to install and use the Teams client.
+f1.keywords: NOCSH
 ms.localizationpriority: high
-locale: en-us
 document_id: 53978403-6544-5ef3-eb91-7586a0a74396
 document_version_independent_id: 53978403-6544-5ef3-eb91-7586a0a74396
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-client-system-requirements.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-client-system-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-client-system-requirements.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 24759465-3c9e-4a3d-a79d-34e944fef046
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-client-system-requirements.md
 ---
 
-# System requirements for the Teams client - Microsoft Teams | Microsoft Learn
+# System requirements for the Teams client - Microsoft Teams
 
 Microsoft Teams can be installed on PCs, Macs, and mobile devices, and can also be accessed via a web browser. Most end users can start using Teams by [installing the client](https://www.microsoft.com/microsoft-teams/download-app). After they install the Teams client, all they need to do is sign in with their username and password.
 

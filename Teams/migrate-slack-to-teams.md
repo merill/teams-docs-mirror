@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Migrate from Slack to Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Complete guidance for migrating from Slack to Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/migrate-slack-to-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4ef17d1f-c7e8-1ea3-6529-58cb418adf0f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MicrosoftHeidi
 ms.author: heidip
 manager: jtremper
 ms.reviewer: brandber
-ms.date: 2019-10-14T00:00:00.0000000Z
+ms.date: 2019-10-14T00:00:00Z
 ms.topic: upgrade-and-migration-article
 ms.service: msteams
 ms.subservice: msteams-admin
@@ -25,33 +28,24 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: high
-f1.keywords:
-- NOCSH
-description: Complete guidance for migrating from Slack to Microsoft Teams.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 7a81e1e5-3fd5-ff19-4f13-30bc2dd4389e
 document_version_independent_id: e90e3618-95e7-7dc6-d020-2d0f75fcb6ff
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/migrate-slack-to-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: migrate-slack-to-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/migrate-slack-to-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4ef17d1f-c7e8-1ea3-6529-58cb418adf0f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/migrate-slack-to-teams.md
 ---
 
-# Migrate from Slack to Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Migrate from Slack to Microsoft Teams - Microsoft Teams
 
 This article walks you through the journey of moving to Microsoft Teams from Slack.
 
@@ -59,7 +53,7 @@ When planning your organization’s move to Teams from Slack, it's important to 
 
 The following diagram shows the Slack architecture at a high level:
 
-![Image that shows Slack architecture at a high level.](media/migrate-slack-to-teams-image1.png)
+![Screenshot of the Slack architecture at a high level.](media/migrate-slack-to-teams-image1.png)
 
 ## Plan your migration from Slack
 
@@ -375,7 +369,7 @@ Below are examples of Slack solutions where a Microsoft 365 Connector was used i
 - Ansible
     - Alerts can be sent to Teams via [Ansible webhook](https://docs.ansible.com/ansible-tower/latest/html/userguide/notifications.html#webhook)
 - New Relic
-    - Check out this user solution for [sending New Relic alerts to Teams](https://discuss.newrelic.com/t/new-relic-alerts-not-working-with-microsoft-teams/48609/3)
+    - Check out this user solution for [sending New Relic alerts to Teams](https://docs.newrelic.com/docs/alerts/get-notified/microsoft-teams-integrations/)
 - Nagios
     - Alerts can be integrated today via Connectors. https://github.com/isaac-galvan/nagios-teams-notify
 - Zendesk

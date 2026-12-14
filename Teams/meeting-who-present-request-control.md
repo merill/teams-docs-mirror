@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage who can present and request control in Teams meetings and events - Microsoft Teams | Microsoft Learn
+description: Learn to manage who can present and take control in Teams meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/meeting-who-present-request-control
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 83c5a04f-1229-e7e1-5694-6199caf9d13c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,7 +18,7 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: nakulm, bryannyce
-ms.date: 2025-04-30T00:00:00.0000000Z
+ms.date: 2025-04-30T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
 search.appverid: MET150
@@ -23,35 +26,25 @@ ms.collection:
 - M365-collaboration
 - Tier2
 - m365initiative-meetings
-f1.keywords:
-- NOCSH
-ms.custom:
-- ms.teamsadmincenter.meetingpolicies.participantandguests
-description: Learn to manage who can present and take control in Teams meetings.
-locale: en-us
+f1.keywords: NOCSH
+ms.custom: ms.teamsadmincenter.meetingpolicies.participantandguests
 document_id: c84fd97b-30f5-a80a-7d09-5691928d46b6
 document_version_independent_id: c84fd97b-30f5-a80a-7d09-5691928d46b6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/meeting-who-present-request-control.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: meeting-who-present-request-control
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/meeting-who-present-request-control.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 83c5a04f-1229-e7e1-5694-6199caf9d13c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/meeting-who-present-request-control.md
 ---
 
-# Manage who can present and request control in Teams meetings and events - Microsoft Teams | Microsoft Learn
+# Manage who can present and request control in Teams meetings and events - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

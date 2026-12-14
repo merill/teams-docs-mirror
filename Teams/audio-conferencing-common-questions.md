@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Audio Conferencing common questions - Microsoft Teams | Microsoft Learn
+description: The following are some of the top questions we get from our customers who want to use Audio Conferencing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/audio-conferencing-common-questions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8f607191-a30c-af88-9f5f-93319d9e88f5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-29T00:00:00.0000000Z
+ms.date: 2026-10-29T00:00:00Z
 ms.topic: faq
 ms.assetid: a90ea695-aabf-4f10-ae92-24b3f6b27c56
 ms.tgt.pltfrm: cloud
@@ -26,35 +29,25 @@ ms.collection:
 - Tier1
 - m365initiative-meetings
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Audio Conferencing
-description: The following are some of the top questions we get from our customers who want to use Audio Conferencing.
-locale: en-us
+f1.keywords: CSH
+ms.custom: Audio Conferencing
 document_id: ad892c60-f7e4-0790-66f7-219d28f44ee6
 document_version_independent_id: 36e86cca-c5a3-eb4d-477e-1fb7b0b5d7f1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/audio-conferencing-common-questions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: audio-conferencing-common-questions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/audio-conferencing-common-questions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8f607191-a30c-af88-9f5f-93319d9e88f5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/audio-conferencing-common-questions.md
 ---
 
-# Audio Conferencing common questions - Microsoft Teams | Microsoft Learn
+# Audio Conferencing common questions - Microsoft Teams
 
 This article lists some of the top questions we get from our customers who want to use Audio Conferencing.
 

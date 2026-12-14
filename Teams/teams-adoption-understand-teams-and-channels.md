@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Understand teams and channels in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn more about structuring teams and channels in Microsoft Teams and how to use Teams to drive cross-organization collaboration.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-understand-teams-and-channels
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c1cf09c8-ef66-5f48-51a0-5f594fb57be4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: jtremper
-ms.date: 2024-11-04T00:00:00.0000000Z
+ms.date: 2024-11-04T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ms.service: msteams
@@ -19,39 +22,30 @@ ms.subservice: msteams-admin
 ms.reviewer: karuanag
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn more about structuring teams and channels in Microsoft Teams and how to use Teams to drive cross-organization collaboration.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adopt
 - seo-marvel-apr2020
 ms.collection:
 - Teams_ITAdmin_Adopt
 - M365-collaboration
-locale: en-us
 document_id: eba12367-7fe2-b316-3049-48aec995e112
 document_version_independent_id: acca35eb-c728-a728-b731-eada916c43a2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-adoption-understand-teams-and-channels.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-adoption-understand-teams-and-channels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-adoption-understand-teams-and-channels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c1cf09c8-ef66-5f48-51a0-5f594fb57be4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-adoption-understand-teams-and-channels.md
 ---
 
-# Understand teams and channels in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Understand teams and channels in Microsoft Teams - Microsoft Teams
 
 The concepts of teams and channels are fundamental to a healthy, productive implementation of Microsoft Teams.
 

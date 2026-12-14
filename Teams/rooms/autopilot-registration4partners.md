@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Teams Rooms Autopilot Registration for Partners - Microsoft Teams | Microsoft Learn
+description: Learn how integration and OEM partners can automatically complete the Autopilot registration for Teams Rooms devices
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/autopilot-registration4partners
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 05a331b4-f4a5-0c16-9143-c4e8a041f9a7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how integration and OEM partners can automatically complete the Autopilot registration for Teams Rooms devices
 author: MattSlomka
 manager: srpall
 ms.author: mattslomka
 ms.service: msteams
 ms.topic: how-to
-ms.date: 2025-12-02T00:00:00.0000000Z
+ms.date: 2025-12-02T00:00:00Z
 ms.subservice: itpro-rooms
-locale: en-us
 document_id: c6942647-2441-c17b-bc66-3ff3135b7913
 document_version_independent_id: c6942647-2441-c17b-bc66-3ff3135b7913
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/autopilot-registration4partners.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/autopilot-registration4partners
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/autopilot-registration4partners.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: 05a331b4-f4a5-0c16-9143-c4e8a041f9a7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/autopilot-registration4partners.md
 ---
 
-# Teams Rooms Autopilot Registration for Partners - Microsoft Teams | Microsoft Learn
+# Teams Rooms Autopilot Registration for Partners - Microsoft Teams
 
 Teams Rooms on Windows devices support Intune Autopilot, which enables a zero-touch deployment, to learn more about the overall process see: [Windows Autopilot and Autologin for Teams Rooms on Windows](/en-us/microsoftteams/rooms/autopilot-autologin).
 

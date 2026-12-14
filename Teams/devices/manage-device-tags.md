@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage and filter Microsoft Teams device tags - Microsoft Teams | Microsoft Learn
+description: Learn how to manage and filter tags on your Microsoft Teams devices.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/manage-device-tags
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0490e5a5-3c76-58f7-6cf4-11fa623ed6b2
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: ayerragangu
-ms.date: 2026-07-15T00:00:00.0000000Z
+ms.date: 2026-07-15T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- CSH
-description: Learn how to manage and filter tags on your Microsoft Teams devices.
+f1.keywords: CSH
 ms.localizationpriority: medium
 search.appverid: MET150
-locale: en-us
 document_id: 587de5aa-32b6-6c93-7939-4a38dd07e858
 document_version_independent_id: 57dcb5bd-45c1-cd8b-334f-2b4e00aee69d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/manage-device-tags.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/manage-device-tags
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/manage-device-tags.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0490e5a5-3c76-58f7-6cf4-11fa623ed6b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/manage-device-tags.md
 ---
 
-# Manage and filter Microsoft Teams device tags - Microsoft Teams | Microsoft Learn
+# Manage and filter Microsoft Teams device tags - Microsoft Teams
 
 Important
 

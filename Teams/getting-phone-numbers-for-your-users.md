@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Get Microsoft Calling Plan telephone numbers for your organization - Microsoft Teams | Microsoft Learn
+description: Learn about acquiring new telephone numbers for your tenant with Microsoft Teams Calling Plans.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/getting-phone-numbers-for-your-users
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e284ba11-c403-33a7-c849-99e2ae89d6de
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: mikedav, roykuntz, jastark
-ms.date: 2026-03-11T00:00:00.0000000Z
+ms.date: 2026-03-11T00:00:00Z
 ms.topic: how-to
 ms.assetid: aa2ec464-3481-4bbb-8c14-e13e18093df5
 ms.tgt.pltfrm: cloud
@@ -26,35 +29,25 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Calling Plans
-description: Learn about acquiring new telephone numbers for your tenant with Microsoft Teams Calling Plans.
-locale: en-us
+f1.keywords: CSH
+ms.custom: Calling Plans
 document_id: 1c3e921c-6601-c176-b177-74e30b8960f4
 document_version_independent_id: b0d962c3-e102-1ec0-78dc-36e418be2f29
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/getting-phone-numbers-for-your-users.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: getting-phone-numbers-for-your-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/getting-phone-numbers-for-your-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e284ba11-c403-33a7-c849-99e2ae89d6de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/getting-phone-numbers-for-your-users.md
 ---
 
-# Get Microsoft Calling Plan telephone numbers for your organization - Microsoft Teams | Microsoft Learn
+# Get Microsoft Calling Plan telephone numbers for your organization - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Microsoft Teams Calling Plans
 

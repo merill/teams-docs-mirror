@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: User presence in Teams - Microsoft Teams | Microsoft Learn
+description: Learn the Presence states in Teams and the administrative settings for the Presence feature.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/presence-admins
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d2e63e05-f5a7-3bb0-b313-1e20ecb37362
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: petrhudecek
-ms.date: 2026-07-16T00:00:00.0000000Z
-description: Learn the Presence states in Teams and the administrative settings for the Presence feature.
+ms.date: 2026-07-16T00:00:00Z
 ms.custom:
 - seo-marvel-apr2020
 - chat-teams-channels-revamp
 - teams-chat-and-channels
 ms.localizationpriority: medium
 search.appverid: MET150
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
-locale: en-us
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 document_id: a162ef5c-3099-7f58-4178-d29e3ec2b5a7
 document_version_independent_id: 6ca31e56-052d-6c62-1323-b5aaaae1f04a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/presence-admins.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: presence-admins
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/presence-admins.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d2e63e05-f5a7-3bb0-b313-1e20ecb37362
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/presence-admins.md
 ---
 
-# User presence in Teams - Microsoft Teams | Microsoft Learn
+# User presence in Teams - Microsoft Teams
 
 Presence is part of a user's profile in Microsoft Teams (and throughout Microsoft 365). Presence indicates the user's current availability and status to other users. By default, anyone in any organization using Teams can see (in nearly real time) if other users are available online.
 

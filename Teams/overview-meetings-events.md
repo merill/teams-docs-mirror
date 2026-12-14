@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Overview of meetings and events in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: A guide for administrators to roll out and configure meetings and events in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/overview-meetings-events
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 594c8375-5214-856c-8a94-97aaaa0c553c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: chbalaki
-ms.date: 2026-07-16T00:00:00.0000000Z
+ms.date: 2026-07-16T00:00:00Z
 ms.topic: concept-article
 ms.author: v-lanchin
 author: LanaChin8
@@ -18,8 +21,7 @@ ms.service: msteams
 ms.subservice: meetings
 ms.custom: intro-overview
 audience: admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
@@ -29,31 +31,23 @@ ms.collection:
 - highpri
 ms.localizationpriority: medium
 search.appverid: MET150
-description: A guide for administrators to roll out and configure meetings and events in Microsoft Teams.
-locale: en-us
 document_id: 0ca30045-cd94-22d1-7796-b3d0feed275b
 document_version_independent_id: 0ca30045-cd94-22d1-7796-b3d0feed275b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/overview-meetings-events.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: overview-meetings-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/overview-meetings-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 594c8375-5214-856c-8a94-97aaaa0c553c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/overview-meetings-events.md
 ---
 
-# Overview of meetings and events in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Overview of meetings and events in Microsoft Teams - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: What's a port order? - Microsoft Teams | Microsoft Learn
+description: Overview of port orders and planning for the transfer phone numbers from your service provider to Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phone-number-calling-plans/port-order-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 639656fa-de38-9992-4fc0-d326baa386d1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: mikedav, roykuntz, jastark, leiaglezer
-ms.date: 2026-05-28T00:00:00.0000000Z
+ms.date: 2026-05-28T00:00:00Z
 ms.topic: concept-article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -20,41 +23,32 @@ ms.subservice: teams-calling
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.voice.phonenumbers.porting.overview
 - Calling Plans
-description: Overview of port orders and planning for the transfer phone numbers from your service provider to Teams.
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - highpri
 - Tier1
-locale: en-us
 document_id: ca4cd82c-d4e0-fd46-a9d6-19c46e217b7a
 document_version_independent_id: d4a536ae-1f0d-fab5-4617-a414b829374a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phone-number-calling-plans/port-order-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phone-number-calling-plans/port-order-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phone-number-calling-plans/port-order-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 639656fa-de38-9992-4fc0-d326baa386d1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phone-number-calling-plans/port-order-overview.md
 ---
 
-# What's a port order? - Microsoft Teams | Microsoft Learn
+# What's a port order? - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Microsoft Calling Plans
 

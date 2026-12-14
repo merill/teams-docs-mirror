@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure media bypass with Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn how to configure media bypass with Direct Routing for Teams Phone.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-configure-media-bypass
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 51264f02-a284-8cfa-61a3-cabdc117ed75
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,8 +15,8 @@ ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
 audience: ITPro
-ms.reviewer: 
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-09-10T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
@@ -23,34 +26,25 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn how to configure media bypass with Direct Routing for Teams Phone.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: a65beb81-260d-8b98-b3c3-32e93b728e69
 document_version_independent_id: 13c7c654-5182-eaf6-2d66-66b1b5e943ca
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-configure-media-bypass.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-configure-media-bypass
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-configure-media-bypass.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 51264f02-a284-8cfa-61a3-cabdc117ed75
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-configure-media-bypass.md
 ---
 
-# Configure media bypass with Direct Routing - Microsoft Teams | Microsoft Learn
+# Configure media bypass with Direct Routing - Microsoft Teams
 
 Before configuring media bypass with Direct Routing, be sure you read [Plan for media bypass with Direct Routing](direct-routing-plan-media-bypass).
 

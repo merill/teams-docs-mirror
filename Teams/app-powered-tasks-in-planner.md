@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage app-powered tasks in Planner for tailored task experiences - Microsoft Teams | Microsoft Learn
+description: Learn how to create and manage app-powered tasks in the Planner app in Teams to provide tailored task experiences.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/app-powered-tasks-in-planner
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d191e75b-e2c8-b745-c059-6f1dc2db1652
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,40 +18,32 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-apps
 ms.reviewer: andfried
-ms.date: 2026-02-06T00:00:00.0000000Z
+ms.date: 2026-02-06T00:00:00Z
 search.appverid: MET150
 audience: admin
-description: Learn how to create and manage app-powered tasks in the Planner app in Teams to provide tailored task experiences.
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - m365-frontline
 - teams-1p-app-admin
 - highpri
-locale: en-us
 document_id: ed6ac0bb-5cf9-0cea-969c-ca9d237e37b6
 document_version_independent_id: ed6ac0bb-5cf9-0cea-969c-ca9d237e37b6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/app-powered-tasks-in-planner.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-powered-tasks-in-planner
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/app-powered-tasks-in-planner.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d191e75b-e2c8-b745-c059-6f1dc2db1652
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/app-powered-tasks-in-planner.md
 ---
 
-# Manage app-powered tasks in Planner for tailored task experiences - Microsoft Teams | Microsoft Learn
+# Manage app-powered tasks in Planner for tailored task experiences - Microsoft Teams
 
 Note
 

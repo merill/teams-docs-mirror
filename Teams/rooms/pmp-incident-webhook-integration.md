@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Teams Rooms Pro Management Portal Incident Notification Webhook Integration - Microsoft Teams | Microsoft Learn
+description: This article explains how the incident notification webhook integration from the Teams Rooms Pro Management Portal functions.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/pmp-incident-webhook-integration
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b9a87543-d505-a2ee-e389-e56b9dfdea4b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: This article explains how the incident notification webhook integration from the Teams Rooms Pro Management Portal functions.
 author: MattSlomka
 ms.author: mattslomka
 manager: kimmatlock
 ms.service: msteams
 ms.topic: feature-guide
-ms.date: 2026-08-06T00:00:00.0000000Z
+ms.date: 2026-08-06T00:00:00Z
 ms.subservice: itpro-rooms
-locale: en-us
 document_id: c175467f-940a-a1e6-3e12-229b33ca518b
 document_version_independent_id: c175467f-940a-a1e6-3e12-229b33ca518b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/pmp-incident-webhook-integration.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/pmp-incident-webhook-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/pmp-incident-webhook-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b9a87543-d505-a2ee-e389-e56b9dfdea4b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/pmp-incident-webhook-integration.md
 ---
 
-# Teams Rooms Pro Management Portal Incident Notification Webhook Integration - Microsoft Teams | Microsoft Learn
+# Teams Rooms Pro Management Portal Incident Notification Webhook Integration - Microsoft Teams
 
 ## Overview
 
@@ -119,15 +114,46 @@ See webhook authentication guide.
 
 ```json
 {
-    "ID": "db5tadj8-8c7e-4dd9-9be8-a44f77c3217e",
-    "eventType": "Incident",
-    "data": "{\"ID\":\"BCDEFG-U73655\",	\"signal\":\"History of Poor Call Quality\",	\"category\":\"Connectivity\",	\"deviceType\":\"Mtr\",	\"description\":null,	\"severity\":\"Recommendation\",	\"state\":\"New\",	\"waitingOn\":\"Customer\",	\"createdAt\":\"2025-09-04T14:46:08Z\",	\"updatedAt\":\"2025-09-11T14:21:09Z\",	\"resolvedAt\":null,	\"closedAt\":null,	\"assignedTo\":{\"ID\":\"ba3d1d4f-5e9c-427d-9cae-83b0221b50e2\",	\"name\":\"Managed Rooms Service\",	\"email\":\"mgrooms@microsoft.com\"},	\"createdBy\":{\"ID\":\"ba3d1d4f-5e9c-427d-9cae-83b0221b50e2\",	\"name\":\"Managed Rooms Service\",	\"email\":\"mgrooms@microsoft.com\"},	\"devices\":[{\"ID\":\"fj2e6p-bd155b483c3a123c07502d5e163b5662ead5639fb270eaccaea9fc6bb9fa788d\",	\"displayName\":\"MTR VM - Dev Lab 37\",	\"hostname\":\"WPAD\",	\"roomAccount\":\"lab37_dev@devtest1234567890.onmicrosoft.com\",	\"deviceType\":\"CollabBar\"}],	\"linkedIncidents\":[],	\"conversation\":[{\"message\":\"A significant number of calls/meetings have been reported as Poor Call Quality events. Common causes include recurring transient network issues on media streams (audio, video or screen sharing), Firmware/driver issues in audio devices (audio frame capture/render), unexpected restarts/crashes of the MTR app mid-call.\\u003Cbr /\\u003EReview the \\u0027Call Quality\\u0027 section of the room for more details about the specific poor call issues.\\u003Cbr /\\u003E\\u003Cbr /\\u003EMore information how call records are classified can be found at \\u003Ca href=\\u0022https://learn.microsoft.com/en-us/microsoftteams/stream-classification-in-call-quality-dashboard\\u0022 target=\\u0022_blank\\u0022\\u003Ehttps://learn.microsoft.com/en-us/microsoftteams/stream-classification-in-call-quality-dashboard\\u003C/a\\u003E.\",	\"author\":{\"ID\":\"ba3d1d4f-5e9c-427d-9cae-83b0221b50e2\",	\"name\":\"Managed Rooms Service\",	\"email\":\"mgrooms@microsoft.com\"},	\"timestamp\":\"2025-09-04T14:46:08Z\"}],	\"closureSummary\":null,	\"@odata.type\":\"#teams.devicemgmt.incident\"	}",
-    "timestamp": "2025-09-11T14:22:47.7740395Z",
-    "_rid": "uXR2APCgu6sJAAAAAAAAAA==",
-    "_self": "dbs/uXR2AA==/colls/uXR2APCgu6s=/docs/uXR2APCgu6sJAAAAAAAAAA==/",
-    "_etag": "\"2600d368-0000-0800-0000-68c2db380000\"",
-    "_attachments": "attachments/",
-    "_ts": 1757600568
+    "ID": "db5tadj8-8c7e-4dd9-9be8-a44f77c3217e",
+    "eventType": "Incident",
+    "data": "{\"ID\":\"BCDEFG-U73655\",
+		\"signal\":\"History of Poor Call Quality\",
+		\"category\":\"Connectivity\",
+		\"deviceType\":\"Mtr\",
+		\"description\":null,
+		\"severity\":\"Recommendation\",
+		\"state\":\"New\",
+		\"waitingOn\":\"Customer\",
+		\"createdAt\":\"2025-09-04T14:46:08Z\",
+		\"updatedAt\":\"2025-09-11T14:21:09Z\",
+		\"resolvedAt\":null,
+		\"closedAt\":null,
+		\"assignedTo\":{\"ID\":\"ba3d1d4f-5e9c-427d-9cae-83b0221b50e2\",
+		\"name\":\"Managed Rooms Service\",
+		\"email\":\"mgrooms@microsoft.com\"},
+		\"createdBy\":{\"ID\":\"ba3d1d4f-5e9c-427d-9cae-83b0221b50e2\",
+		\"name\":\"Managed Rooms Service\",
+		\"email\":\"mgrooms@microsoft.com\"},
+		\"devices\":[{\"ID\":\"fj2e6p-bd155b483c3a123c07502d5e163b5662ead5639fb270eaccaea9fc6bb9fa788d\",
+		\"displayName\":\"MTR VM - Dev Lab 37\",
+		\"hostname\":\"WPAD\",
+		\"roomAccount\":\"lab37_dev@devtest1234567890.onmicrosoft.com\",
+		\"deviceType\":\"CollabBar\"}],
+		\"linkedIncidents\":[],
+		\"conversation\":[{\"message\":\"A significant number of calls/meetings have been reported as Poor Call Quality events. Common causes include recurring transient network issues on media streams (audio, video or screen sharing), Firmware/driver issues in audio devices (audio frame capture/render), unexpected restarts/crashes of the MTR app mid-call.\\u003Cbr /\\u003EReview the \\u0027Call Quality\\u0027 section of the room for more details about the specific poor call issues.\\u003Cbr /\\u003E\\u003Cbr /\\u003EMore information how call records are classified can be found at \\u003Ca href=\\u0022https://learn.microsoft.com/en-us/microsoftteams/stream-classification-in-call-quality-dashboard\\u0022 target=\\u0022_blank\\u0022\\u003Ehttps://learn.microsoft.com/en-us/microsoftteams/stream-classification-in-call-quality-dashboard\\u003C/a\\u003E.\",
+		\"author\":{\"ID\":\"ba3d1d4f-5e9c-427d-9cae-83b0221b50e2\",
+		\"name\":\"Managed Rooms Service\",
+		\"email\":\"mgrooms@microsoft.com\"},
+		\"timestamp\":\"2025-09-04T14:46:08Z\"}],
+		\"closureSummary\":null,
+		\"@odata.type\":\"#teams.devicemgmt.incident\"
+		}",
+    "timestamp": "2025-09-11T14:22:47.7740395Z",
+    "_rid": "uXR2APCgu6sJAAAAAAAAAA==",
+    "_self": "dbs/uXR2AA==/colls/uXR2APCgu6s=/docs/uXR2APCgu6sJAAAAAAAAAA==/",
+    "_etag": "\"2600d368-0000-0800-0000-68c2db380000\"",
+    "_attachments": "attachments/",
+    "_ts": 1757600568
 }
 ```
 

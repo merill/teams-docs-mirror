@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage caller ID for users - Microsoft Teams | Microsoft Learn
+description: Learn how to manage caller ID in Microsoft Teams to change or block the caller ID of Teams users in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/caller-id-policies
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 044175a8-af7f-2403-a002-71ed15737ca0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
 ms.reviewer: jastark
-ms.date: 2026-03-30T00:00:00.0000000Z
+ms.date: 2026-03-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -22,36 +25,27 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: ms.teamsadmincenter.voice.callinglineid.overview
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to manage caller ID in Microsoft Teams to change or block the caller ID of Teams users in your organization.
-locale: en-us
 document_id: e17b0038-cb49-d3f3-0a12-a32a89074de0
 document_version_independent_id: fa8af6a7-9469-fa82-5f81-3bd6c810a2af
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/caller-id-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: caller-id-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/caller-id-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 044175a8-af7f-2403-a002-71ed15737ca0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/caller-id-policies.md
 ---
 
-# Manage caller ID for users - Microsoft Teams | Microsoft Learn
+# Manage caller ID for users - Microsoft Teams
 
 This article is for administrators and IT professionals who support Teams end user calling experiences for inbound and outbound caller ID.
 

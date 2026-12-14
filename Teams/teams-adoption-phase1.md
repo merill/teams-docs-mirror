@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Microsoft Teams adoption phase 1 - Start - Microsoft Teams | Microsoft Learn
+description: In this article, you'll learn about the activities in the startup phase of Microsoft Teams adoption. Understand best practices on Microsoft Teams setup and team planning.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-phase1
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: fd01671a-2765-2ca8-c9de-6d498d6ef203
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2018-10-29T00:00:00.0000000Z
+ms.date: 2018-10-29T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: msteams
@@ -19,39 +22,30 @@ ms.subservice: msteams-admin
 ms.reviewer: karuanag
 ms.localizationpriority: medium
 search.appverid: MET150
-description: In this article, you'll learn about the activities in the startup phase of Microsoft Teams adoption. Understand best practices on Microsoft Teams setup and team planning.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adopt
 - seo-marvel-apr2020
 ms.collection:
 - Teams_ITAdmin_Adopt
 - M365-collaboration
-locale: en-us
 document_id: 70473df0-53bc-6d39-0e3d-c8afb14669ca
 document_version_independent_id: afcf89b3-0d2d-a0b7-453f-298f7ac0bf90
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-adoption-phase1.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-adoption-phase1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-adoption-phase1.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: fd01671a-2765-2ca8-c9de-6d498d6ef203
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-adoption-phase1.md
 ---
 
-# Microsoft Teams adoption phase 1 - Start - Microsoft Teams | Microsoft Learn
+# Microsoft Teams adoption phase 1 - Start - Microsoft Teams
 
 You'll start your Teams adoption with the following activities:
 

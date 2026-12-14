@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan Location-Based Routing for Operator Connect for India - Microsoft Teams | Microsoft Learn
+description: Learn how to plan and configure Location-Based Routing for Operator Connect for India.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/location-based-routing-india-plan
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4afb37f6-b8f0-9849-f69b-fec5d5fdcdec
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,39 +19,30 @@ ms.service: msteams
 ms.subservice: teams-calling
 audience: admin
 ms.reviewer: roykuntz
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 search.appverid: MET150
-description: Learn how to plan and configure Location-Based Routing for Operator Connect for India.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-voice
 - Tier1
-locale: en-us
 document_id: ebf4b151-6030-d8fe-ca5d-2ce77d3ae8f6
 document_version_independent_id: ebf4b151-6030-d8fe-ca5d-2ce77d3ae8f6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/location-based-routing-india-plan.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: location-based-routing-india-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/location-based-routing-india-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4afb37f6-b8f0-9849-f69b-fec5d5fdcdec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/location-based-routing-india-plan.md
 ---
 
-# Plan Location-Based Routing for Operator Connect for India - Microsoft Teams | Microsoft Learn
+# Plan Location-Based Routing for Operator Connect for India - Microsoft Teams
 
 In India, it's illegal to bypass the Public Switched Telephone Network (PSTN) provider. Because toll bypass is restricted, telecom service providers in India are required to block PSTN calls made or received by customers who are roaming outside of their PSTN location.
 

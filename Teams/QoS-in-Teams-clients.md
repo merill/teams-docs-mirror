@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Implement Quality of Service (QoS) in Microsoft Teams desktop clients on Windows - Microsoft Teams | Microsoft Learn
+description: Learn how to use Quality of Service (QoS) to optimize network traffic for the Microsoft Teams desktop client.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/qos-in-teams-clients
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 733ff909-a782-310b-6ff8-5053e5408653
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,44 +18,32 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: siunies
-ms.date: 2024-11-12T00:00:00.0000000Z
+ms.date: 2024-11-12T00:00:00Z
 audience: admin
-description: Learn how to use Quality of Service (QoS) to optimize network traffic for the Microsoft Teams desktop client.
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-ms.collection:
-- M365-collaboration
+f1.keywords: NOCSH
+ms.collection: M365-collaboration
 ms.custom:
 - seo-marvel-mar2020
 - seo-marvel-apr2020
-locale: en-us
 document_id: 6dd90fec-827b-5b36-8576-5ae38b33e455
 document_version_independent_id: 85815d3e-7796-b92d-fc3e-2d5c14743010
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/QoS-in-Teams-clients.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: qos-in-teams-clients
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/QoS-in-Teams-clients.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 733ff909-a782-310b-6ff8-5053e5408653
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/QoS-in-Teams-clients.md
 ---
 
-# Implement Quality of Service (QoS) in Microsoft Teams desktop clients on Windows - Microsoft Teams | Microsoft Learn
+# Implement Quality of Service (QoS) in Microsoft Teams desktop clients on Windows - Microsoft Teams
 
 There are multiple methods you can use to set the Differentiated Services Code Point (DSCP) markings for Teams desktop clients running on Windows. This article assumes you're using the default source port ranges as defined in [Implement QoS in Teams](qos-in-teams#step-3-choose-initial-port-ranges-for-each-media-type). If you customized the source port ranges for your environment, you need to adjust the following guidance to reflect the source ports being used.
 

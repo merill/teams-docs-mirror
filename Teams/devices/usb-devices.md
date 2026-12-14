@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Phones and Devices for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: See what USB peripherals and devices (such as headsets, speakerphones, webcams, and monitors) are certified for Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/usb-devices
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 886e2eb3-359c-23b6-2552-7691a9d99b41
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: slamprianou
-ms.date: 2024-10-01T00:00:00.0000000Z
+ms.date: 2024-10-01T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -22,33 +25,24 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: See what USB peripherals and devices (such as headsets, speakerphones, webcams, and monitors) are certified for Microsoft Teams.
-locale: en-us
+f1.keywords: NOCSH
 document_id: b118e0a7-1fef-feae-6c6d-e24c4485a5b9
 document_version_independent_id: ae18e2db-fbbf-f30c-3c56-17dd0d2b85d1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/usb-devices.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/usb-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/usb-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 886e2eb3-359c-23b6-2552-7691a9d99b41
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/usb-devices.md
 ---
 
-# Phones and Devices for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Phones and Devices for Microsoft Teams - Microsoft Teams
 
 The personal peripherals certification program ensures peripherals (such as headsets, speakerphones, webcams, and monitors) offer rich audio or video quality. Certified devices work (plug & play) with no extra configuration required, and offer call control with Microsoft Teams. The products provide a great experience for end users and administrators.
 

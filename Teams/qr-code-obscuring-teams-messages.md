@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: QR code obscuring in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how QR code obscuring works in Microsoft Teams. This feature blurs QR codes in messages from external senders.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/qr-code-obscuring-teams-messages
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 94ebfed4-160e-2351-aa48-34e37800233d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,38 +15,29 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: yilyang
-ms.date: 2026-10-20T00:00:00.0000000Z
+ms.date: 2026-10-20T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-f1.keywords:
-- NOCSH
-description: Learn how QR code obscuring works in Microsoft Teams. This feature blurs QR codes in messages from external senders.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 42196883-b43f-0280-87fe-b5bc6bb1b1ab
 document_version_independent_id: 42196883-b43f-0280-87fe-b5bc6bb1b1ab
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/qr-code-obscuring-teams-messages.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: qr-code-obscuring-teams-messages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/qr-code-obscuring-teams-messages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 94ebfed4-160e-2351-aa48-34e37800233d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/qr-code-obscuring-teams-messages.md
 ---
 
-# QR code obscuring in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# QR code obscuring in Microsoft Teams - Microsoft Teams
 
 ## Overview
 

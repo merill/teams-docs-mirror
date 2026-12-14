@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Attendee Capacity Pack add-on licenses for Teams events - Microsoft Teams | Microsoft Learn
+description: Learn how to assign and manage Attendee Capacity Pack add-on licenses for event organizers in your organization in the Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/attendee-capacity-pack-manage
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a466b127-95ce-ac24-6be2-cdb3157cbf2f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,38 +15,29 @@ ms.author: v-lanchin
 author: LanaChin8
 manager: v-jesserowe
 ms.reviewer: divyasrirk
-ms.date: 2026-07-06T00:00:00.0000000Z
+ms.date: 2026-07-06T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-events
 audience: admin
-ms.custom:
-- Licensing
-description: Learn how to assign and manage Attendee Capacity Pack add-on licenses for event organizers in your organization in the Teams admin center.
-locale: en-us
+ms.custom: Licensing
 document_id: 56e27776-4027-9e2e-83a4-c398f7ebe145
 document_version_independent_id: 56e27776-4027-9e2e-83a4-c398f7ebe145
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/attendee-capacity-pack-manage.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: attendee-capacity-pack-manage
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/attendee-capacity-pack-manage.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a466b127-95ce-ac24-6be2-cdb3157cbf2f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/attendee-capacity-pack-manage.md
 ---
 
-# Manage Attendee Capacity Pack add-on licenses for Teams events - Microsoft Teams | Microsoft Learn
+# Manage Attendee Capacity Pack add-on licenses for Teams events - Microsoft Teams
 
 Important
 

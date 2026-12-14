@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Manage Teams meeting auto recording - Microsoft Teams | Microsoft Learn
+description: Manage Teams meeting auto recording
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-teams-auto-recording
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 942fe3a7-7734-df33-2883-9a55f91e4b3e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Manage Teams meeting auto recording
 author: dj1298
 manager: adam
 ms.author: djball
 ms.service: msteams
 ms.topic: how-to
-ms.date: 2026-05-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-06T00:00:00Z
 document_id: ad9e7c28-8a7c-2dd2-c7c5-2f50f82ccd66
 document_version_independent_id: ad9e7c28-8a7c-2dd2-c7c5-2f50f82ccd66
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-teams-auto-recording.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-teams-auto-recording
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-teams-auto-recording.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 942fe3a7-7734-df33-2883-9a55f91e4b3e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-teams-auto-recording.md
 ---
 
-# Manage Teams meeting auto recording - Microsoft Teams | Microsoft Learn
+# Manage Teams meeting auto recording - Microsoft Teams
 
 You can control whether organizers have access to the **Record and transcribe automatically** setting in meeting options, webinars, and town halls. You can only apply this policy setting to users and groups.
 

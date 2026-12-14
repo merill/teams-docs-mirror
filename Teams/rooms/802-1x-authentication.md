@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Implementing 802.1x Authentication for Microsoft Teams Rooms on Windows - Microsoft Teams | Microsoft Learn
+description: This article serves as a comprehensive guide to assist you in configuring and implementing 802.1x authentication for Microsoft Teams Rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/802-1x-authentication
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 44db2155-8681-e365-63a2-9cb16b8d57b1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: dimehta
-ms.date: 2025-09-11T00:00:00.0000000Z
+ms.date: 2025-09-11T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -24,36 +27,25 @@ ms.collection:
 ms.localizationpriority: medium
 ms.custom: QuickDraft
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ai-usage: ai-assisted
-description: This article serves as a comprehensive guide to assist you in configuring and implementing 802.1x authentication for Microsoft Teams Rooms.
-locale: en-us
 document_id: 91eaa517-e61d-405f-764f-0f84667549d2
 document_version_independent_id: 91eaa517-e61d-405f-764f-0f84667549d2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/802-1x-authentication.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/802-1x-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/802-1x-authentication.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 44db2155-8681-e365-63a2-9cb16b8d57b1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/802-1x-authentication.md
 ---
 
-# Implementing 802.1x Authentication for Microsoft Teams Rooms on Windows - Microsoft Teams | Microsoft Learn
+# Implementing 802.1x Authentication for Microsoft Teams Rooms on Windows - Microsoft Teams
 
 For customers looking to implement 802.1x in network environments especially Zero Trust networks, Microsoft Teams Rooms for Windows offers support similar to that of other Windows devices. This article outlines the necessary steps for setting up and deploying 802.1x authentication.
 

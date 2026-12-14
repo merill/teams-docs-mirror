@@ -1,58 +1,51 @@
 ---
-layout: Conceptual
 title: Use general team templates in the admin center - Microsoft Teams | Microsoft Learn
+description: Learn how to manage and use general team templates in the Teams admin center to quickly and easily create teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/general-teams-templates-in-the-admin-console
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 75047d6f-53e2-bcd8-82ca-5fa0b5bee78a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: overview
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: yinchang
-ms.date: 2025-03-13T00:00:00.0000000Z
-ms.collection:
-- M365-collaboration
+ms.date: 2025-03-13T00:00:00Z
+ms.collection: M365-collaboration
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to manage and use general team templates in the Teams admin center to quickly and easily create teams.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - seo-marvel-apr2020
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-locale: en-us
 document_id: 37e011cf-a55a-1116-ab48-52eb7d119141
 document_version_independent_id: 8dfb4539-8661-bbe7-2d3e-dff9b53a4c33
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/general-teams-templates-in-the-admin-console.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: general-teams-templates-in-the-admin-console
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/general-teams-templates-in-the-admin-console.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 75047d6f-53e2-bcd8-82ca-5fa0b5bee78a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/general-teams-templates-in-the-admin-console.md
 ---
 
-# Use general team templates in the admin center - Microsoft Teams | Microsoft Learn
+# Use general team templates in the admin center - Microsoft Teams
 
 ## Overview
 

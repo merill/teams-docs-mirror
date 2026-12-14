@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Remote sign in and sign out for Teams phones - Microsoft Teams | Microsoft Learn
+description: Learn how to remotely sign in and sign out of Teams phones.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/remote-sign-in-and-sign-out-phones
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: df1dc220-9381-b55f-a685-719b8953f917
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: ayerragangu
-ms.date: 2024-09-17T00:00:00.0000000Z
+ms.date: 2024-09-17T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to remotely sign in and sign out of Teams phones.
-locale: en-us
 document_id: dcc87f6d-db89-cd76-a3df-ec1cd518539f
 document_version_independent_id: dcc87f6d-db89-cd76-a3df-ec1cd518539f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/remote-sign-in-and-sign-out-phones.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/remote-sign-in-and-sign-out-phones
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/remote-sign-in-and-sign-out-phones.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: df1dc220-9381-b55f-a685-719b8953f917
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/remote-sign-in-and-sign-out-phones.md
 ---
 
-# Remote sign in and sign out for Teams phones - Microsoft Teams | Microsoft Learn
+# Remote sign in and sign out for Teams phones - Microsoft Teams
 
 This article describes how to remote sign in and sign out Teams phones from the Teams admin center.
 

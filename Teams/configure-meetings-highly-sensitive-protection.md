@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Teams meetings with protection for highly sensitive data - Microsoft Teams | Microsoft Learn
+description: Learn how to configure Teams meetings for protection for highly sensitive information by using templates and sensitivity labels.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/configure-meetings-highly-sensitive-protection
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: aea112d0-b2d0-a9e8-5bc6-f7c1b1e22b68
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,41 +18,32 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: vivek.mohan
-ms.date: 2026-07-15T00:00:00.0000000Z
+ms.date: 2026-07-15T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - m365solution-compliantmeetings
 - m365initiative-meetings
 - highpri
 - Tier1
-description: Learn how to configure Teams meetings for protection for highly sensitive information by using templates and sensitivity labels.
-locale: en-us
 document_id: 1041ae7c-1de8-a1b9-2d62-c7f9d3869192
 document_version_independent_id: 1041ae7c-1de8-a1b9-2d62-c7f9d3869192
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/configure-meetings-highly-sensitive-protection.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-meetings-highly-sensitive-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/configure-meetings-highly-sensitive-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: aea112d0-b2d0-a9e8-5bc6-f7c1b1e22b68
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/configure-meetings-highly-sensitive-protection.md
 ---
 
-# Configure Teams meetings with protection for highly sensitive data - Microsoft Teams | Microsoft Learn
+# Configure Teams meetings with protection for highly sensitive data - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

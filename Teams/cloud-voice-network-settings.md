@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Network settings for cloud voice features - Microsoft Teams | Microsoft Learn
+description: Learn about the network settings that you must configure for Location-Based Routing for Direct Routing and enhanced emergency services.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/cloud-voice-network-settings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: cd6088be-2091-d3f1-0e7c-9d16a5a2339a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,47 +16,36 @@ ms.author: odocspr
 manager: pamgreen
 ms.topic: concept-article
 ms.reviewer: mshaikh
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.service: msteams
 ms.subservice: teams-calling
 audience: admin
 search.appverid: MET150
-description: Learn about the network settings that you must configure for Location-Based Routing for Direct Routing and enhanced emergency services.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - highpri
 - Tier1
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 664d4214-9f5d-d793-c9a3-9a75bc0e2c9b
 document_version_independent_id: f9f04eb1-4a4c-4a60-e42f-ec57dfe0a12a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/cloud-voice-network-settings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cloud-voice-network-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/cloud-voice-network-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: cd6088be-2091-d3f1-0e7c-9d16a5a2339a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/cloud-voice-network-settings.md
 ---
 
-# Network settings for cloud voice features - Microsoft Teams | Microsoft Learn
+# Network settings for cloud voice features - Microsoft Teams
 
 Learn about network regions, network sites, network subnets, and trusted IP addresses.
 

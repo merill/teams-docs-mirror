@@ -1,48 +1,41 @@
 ---
-layout: Conceptual
 title: Enable People Recognition on Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Learn how to enable people recognition with voice and face biometric data on Teams Rooms
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/teams-rooms-people-recognition
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5e905d81-4004-8c66-8c32-a36f6502ae3d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how to enable people recognition with voice and face biometric data on Teams Rooms
 author: PPAARRIISS
 ms.author: parisataheri
 manager: kspiess
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: itpro-rooms
-ms.date: 2025-12-12T00:00:00.0000000Z
+ms.date: 2025-12-12T00:00:00Z
 ms.localizationpriority: medium
-locale: en-us
 document_id: 65cc87de-7418-e6df-f59b-c57329bd83d6
 document_version_independent_id: 65cc87de-7418-e6df-f59b-c57329bd83d6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/teams-rooms-people-recognition.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/teams-rooms-people-recognition
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/teams-rooms-people-recognition.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2624a017-7337-44fa-9494-a407bb0e59fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a438284e-c3c3-4c36-ab0b-aa7c244b912c
-platformId: 5e905d81-4004-8c66-8c32-a36f6502ae3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/teams-rooms-people-recognition.md
 ---
 
-# Enable People Recognition on Teams Rooms - Microsoft Teams | Microsoft Learn
+# Enable People Recognition on Teams Rooms - Microsoft Teams
 
 Teams Rooms support **voice** and **face recognition** to identify who is speaking or appearing on camera in meetings from within the meeting room. When an [enrolled user](/en-us/microsoftteams/rooms/voice-and-face-recognition) joins meetings from a Teams Room, their contributions are accurately attributed in transcriptions, meeting recaps, and Copilot experiences. Recognition enhances collaboration by helping participants easily follow who said what, even when multiple people are in the room. 
 

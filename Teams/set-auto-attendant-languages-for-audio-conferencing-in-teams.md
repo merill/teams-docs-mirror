@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set Audio Conferencing auto attendant languages - Microsoft Teams | Microsoft Learn
+description: Learn how to select the audio conferencing auto attendant languages for an audio conferencing number in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/set-auto-attendant-languages-for-audio-conferencing-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2959e052-7040-a526-6f91-ea5f7afe6b92
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-09T00:00:00.0000000Z
+ms.date: 2026-10-09T00:00:00Z
 ms.topic: how-to
 ms.assetid: 26d73dda-ab26-4af4-8aec-d17f3479ae50
 ms.tgt.pltfrm: cloud
@@ -25,38 +28,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - seo-marvel-mar2020
-description: Learn how to select the audio conferencing auto attendant languages for an audio conferencing number in Microsoft Teams.
-locale: en-us
 document_id: ca018d38-e559-ba14-c8c5-ad9635094c09
 document_version_independent_id: 0c75b5f1-2680-0b87-02a9-8e111c68dd85
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/set-auto-attendant-languages-for-audio-conferencing-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-auto-attendant-languages-for-audio-conferencing-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/set-auto-attendant-languages-for-audio-conferencing-in-teams.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 2959e052-7040-a526-6f91-ea5f7afe6b92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/set-auto-attendant-languages-for-audio-conferencing-in-teams.md
 ---
 
-# Set Audio Conferencing auto attendant languages - Microsoft Teams | Microsoft Learn
+# Set Audio Conferencing auto attendant languages - Microsoft Teams
 
 The Audio Conferencing auto attendant for Microsoft Teams can greet audio callers in different languages when they join a meeting.
 

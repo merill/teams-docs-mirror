@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Share to Teams - Microsoft Teams | Microsoft Learn
+description: Learn about the Share to Teams feature, which allows users to share emails and email attachments from Outlook to any chat or channel in Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-outlook-share-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d8a13e2f-89b3-d594-0aad-c9d9139b61af
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.reviewer: 
-ms.date: 2021-03-10T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2021-03-10T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about the Share to Teams feature, which allows users to share emails and email attachments from Outlook to any chat or channel in Teams.
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.custom: chat-teams-channels-revamp
-locale: en-us
 document_id: 311beaec-73aa-da96-6793-c8750597b1fa
 document_version_independent_id: c730e71d-45e8-d912-85b8-0556daa3a57c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-outlook-share-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-outlook-share-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-outlook-share-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: d8a13e2f-89b3-d594-0aad-c9d9139b61af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-outlook-share-teams.md
 ---
 
-# Share to Teams - Microsoft Teams | Microsoft Learn
+# Share to Teams - Microsoft Teams
 
 Share to Teams from Outlook (Share to Teams) enables users to share emails, including attachments, from Outlook to any chat or channel in Teams.
 

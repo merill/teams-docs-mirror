@@ -1,55 +1,46 @@
 ---
-layout: Conceptual
 title: Using Network Planner - example scenario - Microsoft Teams | Microsoft Learn
+description: This example scenario shows you how to use the Network Planner tool to create sites and personas and run reports. The example includes local and remote sites with Public Switched Telephone Network (PSTN).
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/tutorial-network-planner-example
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f13cd72f-ec80-f3ca-a7ed-df4789508b06
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: rowille
 ms.topic: article
-ms.date: 2025-06-18T00:00:00.0000000Z
+ms.date: 2025-06-18T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: This example scenario shows you how to use the Network Planner tool to create sites and personas and run reports. The example includes local and remote sites with Public Switched Telephone Network (PSTN).
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: 55761aec-6deb-be2f-91a1-00eb7bb8371e
 document_version_independent_id: 28a5bc2f-1e11-fd2d-ad73-be794fd3b31c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/tutorial-network-planner-example.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: tutorial-network-planner-example
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/tutorial-network-planner-example.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: f13cd72f-ec80-f3ca-a7ed-df4789508b06
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/tutorial-network-planner-example.md
 ---
 
-# Using Network Planner - example scenario - Microsoft Teams | Microsoft Learn
+# Using Network Planner - example scenario - Microsoft Teams
 
 The Network Planner tool is available in the Teams admin center. It helps you determine network requirements for your organization. This example scenario shows how you can use the tool to create sites, personas, and running reports for a company called Contoso.
 

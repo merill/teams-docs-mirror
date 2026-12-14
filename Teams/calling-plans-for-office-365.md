@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Calling Plans - Microsoft Teams | Microsoft Learn
+description: Learn about Microsoft Teams Calling Plans and how to get licenses for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/calling-plans-for-office-365
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4143aa04-f22a-7b10-0c5f-177127f8ec27
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2026-07-30T00:00:00.0000000Z
+ms.date: 2026-07-30T00:00:00Z
 ms.topic: article
 ms.assetid: f47c6a97-bc8b-42e6-b5d4-ce6b41ed1918
 ms.tgt.pltfrm: cloud
@@ -26,8 +29,7 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - O365E_E5Voiceplandetails
 - O365M_E5Voiceplandetails
@@ -35,31 +37,23 @@ ms.custom:
 - Licensing
 - LIL_Placement
 - seo-marvel-apr2020
-description: Learn about Microsoft Teams Calling Plans and how to get licenses for your organization.
-locale: en-us
 document_id: 33bfc660-573d-b57e-8b67-6aa1fbe820ad
 document_version_independent_id: 53318fba-10e9-cd4b-f0ee-397cd10e8c0c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/calling-plans-for-office-365.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: calling-plans-for-office-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/calling-plans-for-office-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4143aa04-f22a-7b10-0c5f-177127f8ec27
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/calling-plans-for-office-365.md
 ---
 
-# Microsoft Teams Calling Plans - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Calling Plans - Microsoft Teams
 
 Microsoft Teams Calling Plans provide PSTN connectivity for Teams Phone, enabling users to make and receive external phone calls. This article helps you choose the right Calling Plan, understand licensing requirements, and purchase Calling Plans for your organization. This solution is the simplest option that connects Teams Phone to the PSTN for external calling.
 

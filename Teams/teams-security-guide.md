@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Security guide for Microsoft Teams overview - Microsoft Teams | Microsoft Learn
+description: Security advice and learnings for IT admins in installing, configuring, and maintaining Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-security-guide
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 82561909-c936-ccec-32e6-50972ce6a5bd
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,48 +14,38 @@ recommendations: true
 author: DivySri-RK
 ms.author: divyasrirk
 manager: prgholve
-ms.date: 2026-08-28T00:00:00.0000000Z
+ms.date: 2026-08-28T00:00:00Z
 ms.topic: reference
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: pawa
-description: Security advice and learnings for IT admins in installing, configuring, and maintaining Microsoft Teams.
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
 - essentials-security
 - trust-pod
-ms.custom:
-- Security
-locale: en-us
+ms.custom: Security
 document_id: 33613b2d-d607-ec47-1254-ae540d07ad59
 document_version_independent_id: aba728f0-0d3c-73fd-c7fe-68e69b6a753f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-security-guide.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-security-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-security-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 82561909-c936-ccec-32e6-50972ce6a5bd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-security-guide.md
 ---
 
-# Security guide for Microsoft Teams overview - Microsoft Teams | Microsoft Learn
+# Security guide for Microsoft Teams overview - Microsoft Teams
 
 Important
 

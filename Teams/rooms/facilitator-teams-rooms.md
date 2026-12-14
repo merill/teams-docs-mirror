@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Facilitator in Teams Rooms - Microsoft Teams | Microsoft Learn
+description: This user guide provides comprehensive setup instructions and information on using the Facilitator agent within Teams Rooms. The AI-powered Facilitator agent or app lets meeting participants hold unscheduled meetings and use Facilitator to  transcribe the entire meeting conversation and create rich AI notes with summaries, action items, and speaker attribution.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/facilitator-teams-rooms
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b7def7c9-f21b-78f2-a65e-244c7dbf89be
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: kramachandra
-ms.date: 2025-03-18T00:00:00.0000000Z
+ms.date: 2025-03-18T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: article
 audience: admin
@@ -27,34 +30,25 @@ ms.collection:
 - teams-copilot
 ms.custom: QuickDraft
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ai-usage: ai-assisted
-description: This user guide provides comprehensive setup instructions and information on using the Facilitator agent within Teams Rooms. The AI-powered Facilitator agent or app lets meeting participants hold unscheduled meetings and use Facilitator to  transcribe the entire meeting conversation and create rich AI notes with summaries, action items, and speaker attribution.
-locale: en-us
 document_id: e01a4394-f9ac-1f94-cc1e-386e931b7e81
 document_version_independent_id: e01a4394-f9ac-1f94-cc1e-386e931b7e81
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/facilitator-teams-rooms.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/facilitator-teams-rooms
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/facilitator-teams-rooms.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b7def7c9-f21b-78f2-a65e-244c7dbf89be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/facilitator-teams-rooms.md
 ---
 
-# Facilitator in Teams Rooms - Microsoft Teams | Microsoft Learn
+# Facilitator in Teams Rooms - Microsoft Teams
 
 Facilitator brings AI-powered experiences to Teams Rooms during scheduled, hybrid, and in-person meetings.
 

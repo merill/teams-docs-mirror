@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Rooms certified systems and peripherals - Microsoft Teams | Microsoft Learn
+description: Find lists of certified systems and peripherals for use with Microsoft Teams Rooms systems.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/certified-hardware
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2725e0ee-593f-8483-2cd5-4ec940f51528
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: raginis
-ms.date: 2026-02-19T00:00:00.0000000Z
+ms.date: 2026-02-19T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -21,38 +24,26 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier2
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-ms.custom:
-- seo-marvel-mar2020
-description: Find lists of certified systems and peripherals for use with Microsoft Teams Rooms systems.
-locale: en-us
+ms.custom: seo-marvel-mar2020
 document_id: 385700f1-12d2-e4a2-a649-051f8401d8a3
 document_version_independent_id: 385700f1-12d2-e4a2-a649-051f8401d8a3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/certified-hardware.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/certified-hardware
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/certified-hardware.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 2725e0ee-593f-8483-2cd5-4ec940f51528
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/certified-hardware.md
 ---
 
-# Teams Rooms certified systems and peripherals - Microsoft Teams | Microsoft Learn
+# Teams Rooms certified systems and peripherals - Microsoft Teams
 
 - [Teams Rooms for Windows](/en-us/microsoftteams/rooms/certified-hardware?tabs=Windows#tabpanel_1_Windows)
 - [Certified Room peripherals](/en-us/microsoftteams/rooms/certified-hardware?tabs=Devices#tabpanel_1_Devices)
@@ -279,7 +270,7 @@ The following devices are certified under the Microsoft Teams Rooms peripherals 
 | [Owl Labs Meeting Owl 3](https://owllabs.com/products/meeting-owl-3) | 6.7.10.74 |  |  |  |  |
 | [Owl Labs Owl Bar](https://owllabs.com/products/owl-bar) | 6.6.24.43 |  |  |  |  |
 | [Owl Labs Meeting Owl 4+](https://owllabs.com/products/meeting-owl-4-plus) | 6.7.24.78 |  |  |  |  |
-| [Owl Labs Meeting Owl 5 Pro](https://owllabs.com/products/meeting-owl-5-pro) | 6.8.30.80 |  |  |  |  |
+| [Owl Labs Meeting Owl 5 Pro](https://owllabs.com/products/meeting-owl-5-pro) | 6.9.36.7 |  |  |  |  |
 | [Panasonic 360 degree camera speakerphone PressIT360](https://docs.connect.panasonic.com/prodisplays/products/ty-csp1/) | 0.0.7904.54 |  |  |  |  |
 | [Panasonic AW-UE4 camera](https://pro-av.panasonic.net/products/aw-ue4/) | 02.03 |  |  |  |  |
 | [Polycom Studio Soundbar](https://www.polycom.com/hd-video-conferencing/room-video-systems/polycom-studio.html) | 1.1.2.000570 |  |  |  |  |
@@ -294,11 +285,11 @@ The following devices are certified under the Microsoft Teams Rooms peripherals 
 | Poly Studio V52 | 1.6.1.4243 |  |  |  |  |
 | Poly Studio V72 | 1.4.5-424011 |  |  |  |  |
 | EPOS SP 220 MS | 2.0.12.0 |  |  |  |  |
-| [EPOS SP20](https://www.eposaudio.com/en/us/enterprise/products/sp-20-ml-142ee5ca-speakerphone-1000226) | 1.2.15 |  |  |  |  |
-| [EPOS SP30](https://www.eposaudio.com/en/us/enterprise/products/sp-30-78c0cecc-bluetooth-speakerphone-1000223) | 2.1.52 |  |  |  |  |
-| [EPOS SP30T](https://www.eposaudio.com/en/us/enterprise/products/sp-30t-b949fe9a-bluetooth-speakerphone-1000225) | 3.2.63 |  |  |  |  |
-| [EPOS Expand 80T + 2 Extension Mics](https://www.eposaudio.com/en/us/enterprise/products/expand-80t-bluetooth-speakerphone-1000203) | Speakerphone — 4.6.55  Extension Mic — 0.2.314 |  |  |  |  |
-| [EPOS Expand Capture 5](https://www.eposaudio.com/en/us/enterprise/products/expand-capture-5-speakerphone-1000895) | 1.0.1 |  |  |  | ✔ |
+| [EPOS SP20](https://shop.eposaudio.com/en/us/products/sp-20-ml-speakerphone-1000226) | 1.2.15 |  |  |  |  |
+| [EPOS SP30](https://shop.eposaudio.com/en/us/products/expand-30) | 2.1.52 |  |  |  |  |
+| [EPOS SP30T](https://shop.eposaudio.com/en/us/products/sp-30t-bluetooth-speakerphone-1000225/support) | 3.2.63 |  |  |  |  |
+| [EPOS Expand 80T + 2 Extension Mics](https://shop.eposaudio.com/en/us/products/expand-80t-bluetooth-speakerphone-1000203/support) | Speakerphone — 4.6.55  Extension Mic — 0.2.314 |  |  |  |  |
+| [EPOS Expand Capture 5](https://shop.eposaudio.com/en/us/products/expand-capture-5-intelligent-speaker-1000895/support) | 1.0.1 |  |  |  | ✔ |
 | [EPOS EXPAND VISION 1M camera](https://www.eposaudio.com/en/us/enterprise/products/expand-vision-1m-usb-meeting-room-video-camera-1001197) | 9.24.0 |  |  |  |  |
 | [Extron DMP128 PLUS C V AT DSP System (DMP 128 Plus C V AT, DMP 128 Plus C AT, DMP 128 Plus C V, DMP 128 Plus C, DMP 128 Plus AT, DMP 128 Plus, DMP 128 FlexPlus C AT, DMP 128 FlexPlus C V AT)](https://www.extron.com/product/dmp128plus) | 1.08 |  |  |  |  |
 | [Extron DMP 64 PLUS C V AT DSP System (DMP 64 Plus C V AT, DMP 64 Plus C AT, DMP 64 Plus C V, DMP 64 Plus C)](https://www.extron.com/product/dmp64plus) | 1.08 |  |  |  |  |
@@ -329,7 +320,7 @@ The following devices are certified under the Microsoft Teams Rooms peripherals 
 | Yealink MTower + Yealink SmartVision 40 | MTower: 322.411.0.6  SmartVision 40: 286.413.0.96 |  |  |  |  |
 | Yealink MeetingBar A50 | 323.320.0.31 |  |  |  |  |
 | Shure Microflex Ecosystem^1^: [MXA925 Ceiling Array Microphone](https://www.shure.com/products/microphones/mxa925) or [MXA910 Ceiling Array Microphone](https://www.shure.com/products/microphones/mxa910?variant=MXA910AL-60CM) or [MXA920 Ceiling Array Microphone](https://www.shure.com/products/microphones/mxa920?variant=MXA920W-S) or [MXA901 Conferencing Ceiling Array Microphone](https://www.shure.com/products/microphones/mxa901?variant=MXA901W-R) or [MXA710 Linear Array Microphone](https://www.shure.com/products/microphones/mxa710?variant=MXA710AL-2FT%2520) or MXA310 Table Array Microphone + Shure [IntelliMix P300 Audio Conferencing Processor](https://www.shure.com/products/mixers/p300?variant=P300-IMX) or [ANIUSB-MATRIX Network Interface](https://www.shure.com/products/mixers/aniusb-matrix?variant=ANIUSB-MATRIX) or [ANIUSB-C Audio Network Interface](https://www.shure.com/products/mixers/aniusb-c) + Shure [MXN5W-C Ceiling Speaker](https://www.shure.com/products/loudspeakers/mxn5?variant=MXN5W-C) or [Shure MXN-6 Networked Pendant Loudspeaker](https://www.shure.com/products/loudspeakers/mxn-6?variant=MXN-6B) or [Shure MXN-AMP POE+ Powered Multichannel Amplifier](https://www.shure.com/products/loudspeakers/mxn-amp?variant=MXN-AMP) + [Shure MXP-1 Mini Pendant Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-1?variant=MXP-1B) or [MXP-3 Wall Mount Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-3?variant=MXP-3B) or [MXP-5 Ceiling-Mount Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-5?variant=MXP-5B) or [MXP-6 Pendant Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-6?variant=MXP-6B) | MXA925: FW: 6.9.0.34  MXA910: FW 4.1  MXA920: FW 1.1.56  MXA901: FW 6.0.15.0  MXA710: FW 1.2.0  MXA310: FW 4.1,  P300: FW 4.1, ANIUSB-MATRIX: FW 4.7.21  ANIUSB-C Audio Network Interface: FW: 6.9.0.6  MXN5W-C: FW 1.0.4 MXN-AMP: FW 6.0.73 |  |  |  |  |
-| Shure Microflex Ecosystem^1^: [MXA925 Ceiling Array Microphone](https://www.shure.com/products/microphones/mxa925) or [MXA910 Ceiling Array Microphone](https://www.shure.com/products/microphones/mxa910?variant=MXA910AL-60CM) or [MXA920 Ceiling Array Microphone](https://www.shure.com/products/microphones/mxa920?variant=MXA920W-S) or [MXA901 Conferencing Ceiling Array Microphone](https://www.shure.com/products/microphones/mxa901?variant=MXA901W-R) or [MXA710 Linear Array Microphone](https://www.shure.com/products/microphones/mxa710?variant=MXA710AL-2FT%2520) or MXA310 Table Array Microphone + [Shure IntelliMix Room Software DSP](https://www.shure.com/products/software/intellimix_room) on Crestron UC-C100-T with ASUSTeK Computer INC 9934 Compute or Dell OptiPlex7080XE or on Lenovo ThinkSmart Core + [Shure MXN5W-C Ceiling Speaker](https://www.shure.com/products/loudspeakers/mxn5?variant=MXN5W-C) or [Shure MXN-AMP POE+ Powered Multichannel Amplifier](https://www.shure.com/products/loudspeakers/mxn-amp?variant=MXN-AMP) + [Shure MXP-1 Mini Pendant Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-1?variant=MXP-1B) or [MXP-3 Wall Mount Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-3?variant=MXP-3B) or [MXP-5 Ceiling-Mount Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-5?variant=MXP-5B) or [MXP-6 Pendant Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-6?variant=MXP-6B) | MXA925: FW: 6.9.0.34  MXA910: FW 4.1  MXA920: FW 1.1.56  MXA901: FW 6.0.15.0  MXA710: FW 1.2.0  MXA310: FW 4.1,  IntelliMix Room: FW 3.0.4.14 MXN5W-C: FW 1.0.4  MXN-AMP: FW 6.0.73 |  |  |  |  |
+| Shure Microflex Ecosystem^1^: [MXA925 Ceiling Array Microphone](https://www.shure.com/products/microphones/mxa925) or [MXA910 Ceiling Array Microphone](https://www.shure.com/en-GB/products/microphones/mxa910?variant=MXA910AL-60CM) or [MXA920 Ceiling Array Microphone](https://www.shure.com/products/microphones/mxa920?variant=MXA920W-S) or [MXA901 Conferencing Ceiling Array Microphone](https://www.shure.com/products/microphones/mxa901?variant=MXA901W-R) or [MXA710 Linear Array Microphone](https://www.shure.com/products/microphones/mxa710?variant=MXA710AL-2FT%2520) or MXA310 Table Array Microphone + [Shure IntelliMix Room Software DSP](https://www.shure.com/products/software/intellimix_room) on Crestron UC-C100-T with ASUSTeK Computer INC 9934 Compute or Dell OptiPlex7080XE or on Lenovo ThinkSmart Core + [Shure MXN5W-C Ceiling Speaker](https://www.shure.com/products/loudspeakers/mxn5?variant=MXN5W-C) or [Shure MXN-AMP POE+ Powered Multichannel Amplifier](https://www.shure.com/products/loudspeakers/mxn-amp?variant=MXN-AMP) + [Shure MXP-1 Mini Pendant Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-1?variant=MXP-1B) or [MXP-3 Wall Mount Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-3?variant=MXP-3B) or [MXP-5 Ceiling-Mount Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-5?variant=MXP-5B) or [MXP-6 Pendant Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-6?variant=MXP-6B) | MXA925: FW: 6.9.0.34  MXA910: FW 4.1  MXA920: FW 1.1.56  MXA901: FW 6.0.15.0  MXA710: FW 1.2.0  MXA310: FW 4.1,  IntelliMix Room: FW 3.0.4.14 MXN5W-C: FW 1.0.4  MXN-AMP: FW 6.0.73 |  |  |  |  |
 | Shure MXA902 System: [MXA902 Ceiling Array Microphone and Loudspeaker](https://www.shure.com/products/microphones/mxa902?variant=MXA902W-S) + Shure [IntelliMix P300 Audio Conferencing Processor](https://www.shure.com/products/mixers/p300?variant=P300-IMX) or [ANIUSB-MATRIX Network Interface](https://www.shure.com/products/mixers/aniusb-matrix?variant=ANIUSB-MATRIX) or [ANIUSB-C Audio Network Interface](https://www.shure.com/products/mixers/aniusb-c) or [Shure IntelliMix Room Software DSP](https://www.shure.com/products/software/intellimix_room) on Crestron UC-C100-T with ASUSTeK Computer INC 9934 Compute or Dell OptiPlex7080XE or on Lenovo ThinkSmart Core | MXA902: FW 5.0.115  P300: FW 4.1  ANIUSB-MATRIX: FW 4.7.21  ANIUSB-C Audio Network Interface: FW: 6.9.0.6  IntelliMix Room: FW 3.0.4.14 |  |  |  |  |
 | [Shure MXW neXt 2](https://www.shure.com/products/wireless-systems/microflex-wireless-next): Shure MXW6X/C Cardioid Boundary Transmitter + Shure MXWAPXD2 Access Point Transceiver + [Shure MXN5W-C Ceiling Speaker](https://www.shure.com/products/loudspeakers/mxn5?variant=MXN5W-C) or [Shure MXN-AMP POE+ Powered Multichannel Amplifier](https://www.shure.com/products/loudspeakers/mxn-amp?variant=MXN-AMP) + [Shure MXP-1 Mini Pendant Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-1?variant=MXP-1B) or [MXP-3 Wall Mount Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-3?variant=MXP-3B) or [MXP-5 Ceiling-Mount Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-5?variant=MXP-5B) or [MXP-6 Pendant Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-6?variant=MXP-6B) | MXW6X/C Transmitter: 1.1.0.236 MXWAPXD2: 1.1.0.236 MXN5W-C: 1.5.21.0  MXN-AMP:FW 6.0.73 |  |  |  |  |
 | [Shure MXW neXt 4](https://www.shure.com/products/wireless-systems/microflex-wireless-next): Shure MXW6X/C Cardioid Boundary Transmitter + Shure MXWAPX4 Access Point Transceiver + [Shure MXN5W-C Ceiling Speaker](https://www.shure.com/products/loudspeakers/mxn5?variant=MXN5W-C) or [Shure MXN-AMP POE+ Powered Multichannel Amplifier](https://www.shure.com/products/loudspeakers/mxn-amp?variant=MXN-AMP) + [Shure MXP-1 Mini Pendant Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-1?variant=MXP-1B) or [MXP-3 Wall Mount Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-3?variant=MXP-3B) or [MXP-5 Ceiling-Mount Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-5?variant=MXP-5B) or [MXP-6 Pendant Passive Loudspeaker](https://www.shure.com/products/loudspeakers/mxp-6?variant=MXP-6B) | MXW6X/C Transmitter: 3.1.0.241 MXWAPX4: 3.1.0.259 MXN5W-C: 6.2.6.0  MXN-AMP: FW 6.0.73 |  |  |  |  |
@@ -364,6 +355,8 @@ The following devices are certified under the Microsoft Teams Rooms peripherals 
 | [Yamaha ADECIA Tabletop Solution](https://europe.yamaha.com/en/products/contents/unified_communications/adecia_tabletop/index.html) | E1.2.0 for table mic, D1.2.0 for processor |  |  |  |  |
 | [Yamaha ADECIA Wireless Solution](https://europe.yamaha.com/en/products/contents/unified_communications/adecia_wireless/index.html) | 1.9.5 for Wireless mic, 2.1.0 for processor |  |  |  |  |
 | Yamaha ADECIA Ceiling Solution using Ceiling Speakers | RM-CR (DSP): 2.7  RM-CG (Microphone): 2.7.1  VXC2P (Speaker): 1.0.0 |  |  |  |  |
+| Yamaha [DME3 Signal Processor](https://www.yamaha.com/2/uc-partners-microsoft/) + [RM-TT Tabletop Microphone](https://www.yamaha.com/2/uc-partners-microsoft/) + [VXL1-16P Column Speaker](https://www.yamaha.com/2/uc-partners-microsoft/) + [SWR2311P-10G Switch](https://www.yamaha.com/2/uc-partners-microsoft/) | RM-TT: A3.0.1  VXLI-16P: R3.0.0a0.0  DME 3: R0.43 |  |  |  |  |
+| Yamaha [DME5 Signal Processor](https://www.yamaha.com/2/uc-partners-microsoft/) + [RM-CG Ceiling Array Microphone](https://www.yamaha.com/2/uc-partners-microsoft/) + [VXC2P Dante/PoE Powered Ceiling Speaker](https://www.yamaha.com/2/uc-partners-microsoft/) + [SWR2311P-10G L2 Switch](https://www.yamaha.com/2/uc-partners-microsoft/) | 0.0.0.1718 |  |  |  |  |
 | [Yamaha YVC-1000MS](https://europe.yamaha.com/en/products/unified_communications/speakerphones/yvc-1000ms/index.html) | 1.0.0 |  |  |  |  |
 
 ‡ Customers may choose either the Dante interface or the network switch recommended by Biamp/Sennheiser for this bundle. ^1^ On a Teams Rooms device that is paired with a Shure microphone, the audio setting displayed on the device doesn't sync with the setting on the microphone in meetings that don't use Microsoft Teams.

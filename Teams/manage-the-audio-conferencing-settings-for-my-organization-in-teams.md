@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Audio Conferencing settings - Microsoft Teams | Microsoft Learn
+description: See Microsoft Teams steps to assign a dial-in conferencing license to a user and many other dial-in conferencing settings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-the-audio-conferencing-settings-for-my-organization-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: faca576c-610f-d75e-c766-12ba7d724f6b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-28T00:00:00.0000000Z
+ms.date: 2026-10-28T00:00:00Z
 ms.topic: how-to
 ms.assetid: bc9bd328-c5b2-44e5-af15-e02bf00e1c81
 ms.tgt.pltfrm: cloud
@@ -26,38 +29,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - seo-marvel-mar2020
-description: See Microsoft Teams steps to assign a dial-in conferencing license to a user and many other dial-in conferencing settings.
-locale: en-us
 document_id: f7992544-c8a5-c58f-390f-b42061f68992
 document_version_independent_id: 3054f911-36b6-3360-2290-02310688dc0a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-the-audio-conferencing-settings-for-my-organization-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-the-audio-conferencing-settings-for-my-organization-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-the-audio-conferencing-settings-for-my-organization-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: faca576c-610f-d75e-c766-12ba7d724f6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-the-audio-conferencing-settings-for-my-organization-in-teams.md
 ---
 
-# Manage Audio Conferencing settings - Microsoft Teams | Microsoft Learn
+# Manage Audio Conferencing settings - Microsoft Teams
 
 It might be easier for you to see all of the Audio Conferencing settings for Microsoft Teams in one place.
 

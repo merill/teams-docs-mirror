@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Reporting - Historical Reporting - Custom - Microsoft Teams | Microsoft Learn
+description: Learn how to use the Voice Applications Analytics Collector (VAAC) API to build custom historical reports outside of Power BI.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-report-historical-custom
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 659128eb-9fda-5da0-1c96-6b770ea817d0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -26,8 +29,7 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Reporting
 - ms.teamsadmincenter.autoattendants.overview
@@ -35,35 +37,23 @@ ms.custom:
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn how to build custom historical reports outside of Power BI for Teams Phone Agent, Auto Attendant, and Call Queue.
-description: Learn how to use the Voice Applications Analytics Collector (VAAC) API to build custom historical reports outside of Power BI.
-locale: en-us
 document_id: d0fcf1c5-076a-c963-a480-860da3b842a6
 document_version_independent_id: d0fcf1c5-076a-c963-a480-860da3b842a6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-report-historical-custom.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-report-historical-custom
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-report-historical-custom.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 659128eb-9fda-5da0-1c96-6b770ea817d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-report-historical-custom.md
 ---
 
-# Reporting - Historical Reporting - Custom - Microsoft Teams | Microsoft Learn
+# Reporting - Historical Reporting - Custom - Microsoft Teams
 
 Note
 

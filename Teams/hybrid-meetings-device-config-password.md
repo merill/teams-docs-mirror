@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Step 5 - Turn off password expiration - Microsoft Teams | Microsoft Learn
+description: Disable password expiration on resource accounts used with Teams Rooms devices.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-device-config-password
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0abff8a6-ee3f-fc6d-a806-3512be4a884e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -27,31 +30,23 @@ f1.keywords:
 - remote work
 - Teams meetings
 ms.localizationpriority: high
-description: Disable password expiration on resource accounts used with Teams Rooms devices.
-locale: en-us
 document_id: 3beec0ce-0b72-9c12-6068-dbff759f1d56
 document_version_independent_id: 3beec0ce-0b72-9c12-6068-dbff759f1d56
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/hybrid-meetings-device-config-password.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-meetings-device-config-password
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/hybrid-meetings-device-config-password.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0abff8a6-ee3f-fc6d-a806-3512be4a884e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/hybrid-meetings-device-config-password.md
 ---
 
-# Step 5 - Turn off password expiration - Microsoft Teams | Microsoft Learn
+# Step 5 - Turn off password expiration - Microsoft Teams
 
 ![IT Pro audience](media/hybrid-audience-itpro-small.png)
 

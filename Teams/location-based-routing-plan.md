@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan Location-Based Routing for Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn how to plan Location-Based Routing for Teams Phone Direct Routing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/location-based-routing-plan
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 89303828-bc40-4786-b149-b03bcb308774
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,40 +19,31 @@ ms.service: msteams
 ms.subservice: teams-calling
 audience: admin
 ms.reviewer: filippse
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 search.appverid: MET150
-description: Learn how to plan Location-Based Routing for Teams Phone Direct Routing.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-locale: en-us
 document_id: 5e427e0b-ef18-6947-27a6-eb75ddbdead7
 document_version_independent_id: baf34a47-7d43-8291-7792-dd0b5dac1931
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/location-based-routing-plan.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: location-based-routing-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/location-based-routing-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 89303828-bc40-4786-b149-b03bcb308774
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/location-based-routing-plan.md
 ---
 
-# Plan Location-Based Routing for Direct Routing - Microsoft Teams | Microsoft Learn
+# Plan Location-Based Routing for Direct Routing - Microsoft Teams
 
 In some countries and regions, it's illegal to bypass the Public Switched Telephone Network (PSTN) provider to decrease long-distance calling costs.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: 'Teams Phone Direct Routing: Definitions and RFC standards - Microsoft Teams | Microsoft Learn'
+description: How Teams Phone Direct Routing implements RFC standard protocols.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-protocols
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bc09546b-c1dd-6f81-b7f0-32ec6e137d67
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-calling
@@ -22,33 +25,24 @@ ms.collection:
 - Tier1
 ms.reviewer: filippse
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: How Teams Phone Direct Routing implements RFC standard protocols.
-locale: en-us
+f1.keywords: NOCSH
 document_id: fe63a384-d262-ea29-c793-6266228035bf
 document_version_independent_id: a1bc23e7-3241-bc8b-7e41-d34941d9f4ff
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-protocols.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-protocols
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-protocols.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: bc09546b-c1dd-6f81-b7f0-32ec6e137d67
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-protocols.md
 ---
 
-# Teams Phone Direct Routing: Definitions and RFC standards - Microsoft Teams | Microsoft Learn
+# Teams Phone Direct Routing: Definitions and RFC standards - Microsoft Teams
 
 This article describes how Teams Phone Direct Routing uses standard protocols defined by the Internet Engineering Task Force's Requests for Comments (RFC). This article is intended for voice administrators who are responsible for configuring the connection between the on-premises Session Border Controller (SBC) and the Session Initiation Protocol (SIP) proxy service.
 

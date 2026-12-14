@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Allow users to delete bot messages in Teams - Microsoft Teams | Microsoft Learn
+description: Learn how you can allow your users to delete bot messages in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/delete-bot-messages
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8f946159-c3ed-8f09-608f-dfa991b0066e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: mkbond007
-ms.author: mabond
+author: DivySri-RK
+ms.author: divyasrirk
 manager: dansimp
 ms.reviewer: deekshanyab, mmarchant
-ms.date: 2025-08-12T00:00:00.0000000Z
+ms.date: 2025-08-12T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -21,39 +24,27 @@ audience: Admin
 ms.collection:
 - M365-collaboration
 - magic-ai-copilot
-ms.custom:
-- admindeeplinkTEAMS
-f1.keywords:
-- NOCSH
+ms.custom: admindeeplinkTEAMS
+f1.keywords: NOCSH
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn how you can allow your users to delete bot messages in Microsoft Teams.
-locale: en-us
 document_id: f7b85475-291c-fe69-e981-91c7fdc54a1f
 document_version_independent_id: f7b85475-291c-fe69-e981-91c7fdc54a1f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/delete-bot-messages.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: delete-bot-messages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/delete-bot-messages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 8f946159-c3ed-8f09-608f-dfa991b0066e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/delete-bot-messages.md
 ---
 
-# Allow users to delete bot messages in Teams - Microsoft Teams | Microsoft Learn
+# Allow users to delete bot messages in Teams - Microsoft Teams
 
 The growing catalog of Copilot features and agents in Teams means that your users' chats could include messages from bots, like [Facilitator](facilitator-teams). Your users may find times when the bot's messages are inaccurate, out of date, or irrelevant. In these scenarios, your users may want to delete a bot's messages.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Operator Connect - Microsoft Teams | Microsoft Learn
+description: Learn more about how to configure Operator Connect.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/operator-connect-configure
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: babf22c6-138c-ac18-5dde-570d4fc1db1d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
@@ -26,38 +29,26 @@ search.appverid: MET150
 f1.keywords:
 - NOCSH
 - ms.teamsadmincenter.directrouting.overview
-description: Learn more about how to configure Operator Connect.
 ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-jun2020
-locale: en-us
 document_id: 709c5bb1-843a-c243-16b6-86bd9f114d37
 document_version_independent_id: e5e9415f-bd40-4084-e280-59be5cc186a6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/operator-connect-configure.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: operator-connect-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/operator-connect-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: babf22c6-138c-ac18-5dde-570d4fc1db1d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/operator-connect-configure.md
 ---
 
-# Configure Operator Connect - Microsoft Teams | Microsoft Learn
+# Configure Operator Connect - Microsoft Teams
 
 This article describes how to configure Operator Connect. Before configuring Operator Connect, be sure to read [Plan for Operator Connect](operator-connect-plan) for information about prerequisites and licensing. For a list of operators participating in the Microsoft Operator Connect Program and the countries or regions where their service is available, see the [Microsoft 365 Operator Connect directory](https://microsoftpartners.microsoft.com/abs/Operator-Directory/).
 

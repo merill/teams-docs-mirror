@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Configure the Skype Meetings App to work with Teams - Microsoft Teams | Microsoft Learn
+description: Admins can use the Microsoft Teams admin center to configure the Skype Meetings App to work with Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/configure-skype-meetings-app-to-work-with-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e4d3e692-5505-3100-2b23-bbaf5a6609bf
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.reviewer: 
+ms.reviewer: ''
 author: wlibebe
 ms.author: wlibebe
 manager: pamgreen
-ms.date: 2019-06-21T00:00:00.0000000Z
+ms.date: 2019-06-21T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 audience: admin
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Admins can use the Microsoft Teams admin center to configure the Skype Meetings App to work with Teams
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-locale: en-us
 document_id: 2e412595-1a6e-8f12-dd7b-d268513632d3
 document_version_independent_id: b7f1f24e-f21d-3258-ced9-67590fef9b45
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/configure-skype-meetings-app-to-work-with-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-skype-meetings-app-to-work-with-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/configure-skype-meetings-app-to-work-with-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/49ce37d9-33ea-421e-9eb9-c852f2d9c13f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d2e24716-af9a-48e2-bf0d-f248d9cc672a
-platformId: e4d3e692-5505-3100-2b23-bbaf5a6609bf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/configure-skype-meetings-app-to-work-with-teams.md
 ---
 
-# Configure the Skype Meetings App to work with Teams - Microsoft Teams | Microsoft Learn
+# Configure the Skype Meetings App to work with Teams - Microsoft Teams
 
 After a user is upgraded to Microsoft Teams, admins can use the Microsoft Teams admin center to specify the preferred app that users will use to join Skype for Business meetings.
 

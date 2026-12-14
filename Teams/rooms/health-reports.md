@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Management Pro portal health reports - Microsoft Teams | Microsoft Learn
+description: This article helps you in monitoring the health of your devices in the Microsoft Teams Management Pro portal.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/health-reports
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ee6354e8-3d0e-c8b8-a2fc-05925084dcbd
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
-ms.date: 2025-02-28T00:00:00.0000000Z
+ms.date: 2025-02-28T00:00:00Z
 ms.reviewer: obahidika
 ms.topic: article
 audience: Admin
@@ -23,31 +26,23 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: This article helps you in monitoring the health of your devices in the Microsoft Teams Management Pro portal.
-locale: en-us
 document_id: 16517818-b4c9-d014-8ee5-90925a09b6e9
 document_version_independent_id: 16517818-b4c9-d014-8ee5-90925a09b6e9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/health-reports.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/health-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/health-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ee6354e8-3d0e-c8b8-a2fc-05925084dcbd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/health-reports.md
 ---
 
-# Teams Management Pro portal health reports - Microsoft Teams | Microsoft Learn
+# Teams Management Pro portal health reports - Microsoft Teams
 
 There are reports for health and usage that are available in the **Reporting** node in the Teams Rooms Pro Management portal. The **Reporting** node contains data for the health and usage of your Microsoft Teams Rooms in the Pro Management portal. The **Overview** tab surfaces tenant-wide health trends of your rooms. The **Health** tab displays a list of rooms with their corresponding health data. Room usage based on calendar information and call quality data is visible under the **Usage** tab. This feature is available with a Teams Rooms Pro License.
 

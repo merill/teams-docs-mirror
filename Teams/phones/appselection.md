@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Control which apps appear on Phone Devices - Microsoft Teams | Microsoft Learn
+description: Article describing how to remove select apps from Phone Devices via Teams Admin Center
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/appselection
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4ad0ac01-be30-01d5-58ba-4ddccecbd698
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Article describing how to remove select apps from Phone Devices via Teams Admin Center
 author: pbadkur1
 ms.author: prashibadkur
 manager: kponnus
 ms.service: msteams
 ms.subservice: itpro-devices
 ms.topic: blog
-ms.date: 2026-05-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-11T00:00:00Z
 document_id: b951c673-cb67-8d3a-4050-c3e9d6a9fcb4
 document_version_independent_id: b951c673-cb67-8d3a-4050-c3e9d6a9fcb4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/appselection.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/appselection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/appselection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 4ad0ac01-be30-01d5-58ba-4ddccecbd698
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/appselection.md
 ---
 
-# Control which apps appear on Phone Devices - Microsoft Teams | Microsoft Learn
+# Control which apps appear on Phone Devices - Microsoft Teams
 
 IT admins can now disable specific apps on Teams-certified desk phones so they don't appear in the user experience.
 

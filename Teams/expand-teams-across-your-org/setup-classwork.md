@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up Classwork in Teams for Education - Microsoft Teams | Microsoft Learn
+description: The Classwork feature in Teams for Education allows educators to create and organize class resources.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/expand-teams-across-your-org/setup-classwork
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: cbf9b1d4-cd62-8f74-3db7-a11a4b845a6a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -19,34 +22,26 @@ ms.collection:
 - M365-collaboration
 - tier3
 search.appverid: MET150
-ms.date: 2026-10-21T00:00:00.0000000Z
-f1.keywords: 
-description: The Classwork feature in Teams for Education allows educators to create and organize class resources.
+ms.date: 2026-10-21T00:00:00Z
+f1.keywords: ''
 ms.localizationpriority: medium
-locale: en-us
 document_id: 7e5df196-c530-3b7c-b014-225a3c5bf39a
 document_version_independent_id: 7e5df196-c530-3b7c-b014-225a3c5bf39a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/expand-teams-across-your-org/setup-classwork.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: expand-teams-across-your-org/setup-classwork
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/expand-teams-across-your-org/setup-classwork.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: cbf9b1d4-cd62-8f74-3db7-a11a4b845a6a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/expand-teams-across-your-org/setup-classwork.md
 ---
 
-# Set up Classwork in Teams for Education - Microsoft Teams | Microsoft Learn
+# Set up Classwork in Teams for Education - Microsoft Teams
 
 The Classwork feature in Teams for Education allows educators to create and organize class resources, including Assignments, OneNote Class Notebook pages, web links, files, and Teams channels. With Classwork, educators can curate a view of content and resources that will help students navigate a class and see everything in one place.
 

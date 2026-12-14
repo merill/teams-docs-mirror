@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Preapproval of RSC permissions - Microsoft Teams | Microsoft Learn
+description: Learn how to create, manage, and delete resource-specific consent preapproval policies for apps in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/preapproval-rsc-permissions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 733b61ab-36e1-0f12-6fea-6be1890e90dd
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how to create, manage, and delete resource-specific consent preapproval policies for apps in Microsoft Teams.
 author: MSFTRickyCastaneda
 ms.author: rcastaneda
 manager: nickwalkmsft
@@ -16,37 +18,27 @@ ms.topic: how-to
 audience: admin
 ms.service: msteams
 ms.subservice: teams-apps
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 search.appverid: MET150
-ms.date: 2026-11-27T00:00:00.0000000Z
+ms.date: 2026-11-27T00:00:00Z
 ms.localizationpriority: medium
-locale: en-us
 document_id: f889eaf6-b425-005f-89be-d8abbd19d932
 document_version_independent_id: f889eaf6-b425-005f-89be-d8abbd19d932
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/preapproval-rsc-permissions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: preapproval-rsc-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/preapproval-rsc-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 733b61ab-36e1-0f12-6fea-6be1890e90dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/preapproval-rsc-permissions.md
 ---
 
-# Preapproval of RSC permissions - Microsoft Teams | Microsoft Learn
+# Preapproval of RSC permissions - Microsoft Teams
 
 Resource-specific consent (RSC) permissions preapproval gives you granular control over the RSC permissions an app can request when it's installed. RSC permissions are granted to an app at installation time. With preapproval policies, you can define the maximum permissions an app can request from users and receive consent for during installation.
 

@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Teams Progressive Web Apps (PWAs) - Microsoft Teams | Microsoft Learn
+description: Progressive Web Apps (PWAs) allow sites like Teams on the web to offer more desktop capabilities that are typically unavailable to websites.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-progressive-web-apps
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f0c381bd-0f88-fa53-8486-186f264cc7ec
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Progressive Web Apps (PWAs) allow sites like Teams on the web to offer more desktop capabilities that are typically unavailable to websites.
 author: officedocspr5
 ms.author: odocspr
 manager: jacktremper
 audience: admin
 displayType: one-column
-ms.date: 2026-03-27T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2026-03-27T00:00:00Z
+ms.reviewer: ''
 ms.service: msteams
 ms.subservice: teams-apps
 ms.topic: tutorial
@@ -24,37 +26,27 @@ search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - tier2
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - seo-marvel-mar2020
-locale: en-us
 document_id: 24101ab0-2fed-ccc0-6849-893da4041dcc
 document_version_independent_id: 24101ab0-2fed-ccc0-6849-893da4041dcc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-progressive-web-apps.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-progressive-web-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-progressive-web-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-platformId: f0c381bd-0f88-fa53-8486-186f264cc7ec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-progressive-web-apps.md
 ---
 
-# Teams Progressive Web Apps (PWAs) - Microsoft Teams | Microsoft Learn
+# Teams Progressive Web Apps (PWAs) - Microsoft Teams
 
 A Progressive Web App (PWA) is a type of web application that can be installed on a device and provides a user experience similar to a native desktop app. PWAs allow sites like Teams on the web to offer more desktop capabilities that are typically unavailable to websites.
 

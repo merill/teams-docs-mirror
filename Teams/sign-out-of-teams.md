@@ -1,59 +1,53 @@
 ---
-layout: Conceptual
 title: Sign out of Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to sign out of Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/sign-out-of-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 007cde7e-b110-b7d6-4885-973b381c42c7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 search.appverid: MET150
-ms.reviewer: 
-ms.date: 2025-06-30T00:00:00.0000000Z
-description: Learn how to sign out of Microsoft Teams.
+ms.reviewer: ''
+ms.date: 2025-06-30T00:00:00Z
 ms.custom: seo-marvel-apr2020
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - trust-pod
-f1.keywords:
-- NOCSH
-locale: en-us
+f1.keywords: NOCSH
 document_id: a4d56b6e-a220-710c-f051-6e78bf0883fe
 document_version_independent_id: d1aa0964-725e-0b99-00c0-7ddcfad46920
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/sign-out-of-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sign-out-of-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/sign-out-of-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 007cde7e-b110-b7d6-4885-973b381c42c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/sign-out-of-teams.md
 ---
 
-# Sign out of Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Sign out of Microsoft Teams - Microsoft Teams
 
 It's a good idea to remain signed in to Microsoft Teams to ensure you don't miss incoming calls, chat messages, meeting starts, and other notifications. The Teams desktop app supports multiple accounts side-by-side, removing the need to sign out and sign back in. [Learn more about Teams](/en-us/microsoftteams/teams-client-desktop-admin).
 
-However, there are times where users might need to sign out of Teams, for example when they’re using a device that's shared with another person. Users should always initate signing out from inside the Teams app, and Microsoft recommends against using custom scripts that attempt to programmatically sign out users. Things are a bit different for Shared Device Mode: Global sign in and sign out for Frontline, which is described later in this article.
+However, there are times where users might need to sign out of Teams, for example when they’re using a device that's shared with another person. Users should always initiate signing out from inside the Teams app, and Microsoft recommends against using custom scripts that attempt to programmatically sign out users. Things are a bit different for Shared Device Mode: Global sign in and sign out for Frontline, which is described later in this article.
 
 ## Sign out of Teams on the web
 

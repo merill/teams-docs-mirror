@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Prepare your environment for Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Learn about how to prepare your infrastructure for deploying Microsoft Teams Rooms so that you can take advantage of all of the features.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-prep
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 78b0cc1e-3af5-29a4-bc21-cf5fb9a26970
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: mattslomka
-ms.date: 2026-11-25T00:00:00.0000000Z
+ms.date: 2026-11-25T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -21,36 +24,27 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.assetid: b4e0ad1e-12e5-4130-aec1-d8c9cd3a5965
-description: Learn about how to prepare your infrastructure for deploying Microsoft Teams Rooms so that you can take advantage of all of the features.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: a711c07e-10b3-baf0-b92c-9dbcf6ab9474
 document_version_independent_id: 2038cd48-44b1-1ed1-6e50-48290eef5605
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/rooms-prep.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/rooms-prep
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/rooms-prep.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 78b0cc1e-3af5-29a4-bc21-cf5fb9a26970
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/rooms-prep.md
 ---
 
-# Prepare your environment for Teams Rooms - Microsoft Teams | Microsoft Learn
+# Prepare your environment for Teams Rooms - Microsoft Teams
 
 This section contains an overview of the steps required to prepare your network environment so that you can use all of the features of Microsoft Teams Rooms. This section also includes information on configuring local administrative access to your Teams Rooms devices.
 
@@ -176,6 +170,17 @@ To support tenant restrictions, ensure you have your proxy configuration on your
 
 Tenant restrictions aren't supported today on Teams Rooms on Android devices. Consult with your Android device OEM for potential workarounds.
 
+## Plan identity, enrollment, and device security
+
+Treat Teams Rooms as purpose-built appliances. Apply only identity, enrollment, configuration, security, and compliance controls that the selected platform supports.
+
+- Use least-privileged administrative roles and restrict local administrative access.
+- Use dedicated groups for room resource accounts and stable device groups or tested device filters for platform-specific policy assignment.
+- For Teams Rooms on Windows, select a supported Microsoft Entra join and Intune enrollment method and keep Windows policy separate from Android policy.
+- For Teams Rooms on Android and Teams panels, create the Teams AOSP Device Management enrollment profile before sign-in when enrollment applies.
+- Do not require user-interactive MFA, self-service password registration, or another sign-in action that an unattended room cannot complete.
+- Validate every security agent, policy, certificate, proxy, and configuration change in a production-equivalent pilot with a documented rollback.
+
 ## Teams Rooms on Windows administrative access
 
 ### Using an admin group
@@ -217,3 +222,20 @@ If you would like to rename the computer after joining it to a domain, use [Rena
 ## Teams Rooms on Android administrative access
 
 Local administrative access to Teams Rooms on Android devices is controlled by the Teams device equipment manufacturer. Consult the device documentation for default accounts and passwords and instructions for how to change those passwords.
+
+## Validate device-specific connectivity and dependencies
+
+Validate the selected platform, license, enrollment state, and management design instead of applying a fixed required/optional matrix to every room.
+
+| Dependency | Validation question |
+| --- | --- |
+| Microsoft Teams and Microsoft 365 | Can the device reach every service required for meetings, calendar, content, identity, and calling? |
+| Microsoft Intune | Does the selected license include Intune, and does the deployment intend to enroll this platform? |
+| Microsoft Store and Windows Update | Can Teams Rooms on Windows reach the update sources required by the approved servicing model? |
+| Pro Management Portal | Does the room appear in the portal, and can assigned operators manage the supported functions? |
+| Proxy and certificates | Is the proxy configuration noninteractive and trusted by every room component, including the room app, operating system, management agent, and update services? |
+| 802.1X | Has the exact device and OEM implementation passed production-equivalent authentication testing? |
+| Bandwidth and QoS | Does the site support expected media traffic with the agreed quality target? |
+
+- Record platform, model, firmware, license, enrollment state, network segment, test date, tester, and result.
+- Retest after major firmware, network, proxy, certificate, enrollment, or Conditional Access changes.

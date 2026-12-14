@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Intelligent call delegation in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage Intelligent call delegation for users in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/intelligent-call-delegation
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d2198986-f4ec-0717-be80-08c8edafeefe
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: nijait
-ms.date: 2026-11-18T00:00:00.0000000Z
+ms.date: 2026-11-18T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
@@ -20,35 +23,23 @@ audience: admin
 f1.keywords:
 - NOCSH
 - System.Collections.Generic.Dictionary`2[System.String,System.Object]
-description: Learn how to manage Intelligent call delegation for users in your organization.
-locale: en-us
 document_id: 8f2b039c-ee67-f2e8-daaf-357f56e8ffa1
 document_version_independent_id: 8f2b039c-ee67-f2e8-daaf-357f56e8ffa1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/intelligent-call-delegation.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: intelligent-call-delegation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/intelligent-call-delegation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: d2198986-f4ec-0717-be80-08c8edafeefe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/intelligent-call-delegation.md
 ---
 
-# Manage Intelligent call delegation in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage Intelligent call delegation in Microsoft Teams - Microsoft Teams
 
 **APPLIES TO:**![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Meetings ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Events ![Image of a checkmark for Yes](/en-us/office/media/icons/success-teams.png)Calls
 

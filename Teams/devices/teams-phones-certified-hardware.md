@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams phones certified hardware - Microsoft Teams | Microsoft Learn
+description: Find lists of certified Teams phones running on Android.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/teams-phones-certified-hardware
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8d21b5a8-8c01-6c45-9f7e-e00c41d969de
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: divank
-ms.date: 2024-09-26T00:00:00.0000000Z
+ms.date: 2024-09-26T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -21,38 +24,26 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier2
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-ms.custom:
-- seo-marvel-mar2020
-description: Find lists of certified Teams phones running on Android.
-locale: en-us
+ms.custom: seo-marvel-mar2020
 document_id: e763b2b6-8885-b5be-0fc7-ed211ba7b605
 document_version_independent_id: e763b2b6-8885-b5be-0fc7-ed211ba7b605
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/teams-phones-certified-hardware.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/teams-phones-certified-hardware
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/teams-phones-certified-hardware.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 8d21b5a8-8c01-6c45-9f7e-e00c41d969de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/teams-phones-certified-hardware.md
 ---
 
-# Teams phones certified hardware - Microsoft Teams | Microsoft Learn
+# Teams phones certified hardware - Microsoft Teams
 
 The Microsoft Teams devices Certification Program ensures devices meet a high standard, with higher performance targets and quality metrics across the entire Teams experience (audio, video, user interface). Microsoft and OEM partners are actively working together to ensure devices meet all certification requirements, including security, audio and video quality, Teams experience, and accessibility.
 
@@ -111,10 +102,12 @@ Devices must be updated to newer application releases (when available) to remain
 
 ### Firmware versions released to the Public cloud
 
-** Audiocodes **
+ **Audiocodes** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
+| C430HD/C435HD/C436HD/C455HD/C470HD | `2.7.604 (AOSP)` | `N/A` | Teams client: `1449/1.0.94.2026224505` Microsoft Intune: `26.6.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 04, 2026 |
+| C456HD | `3.1.246 (AOSP)` | `N/A` | Teams client: `1.0.94.2026224505` Microsoft Intune: `26.6.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `TPBA.251030.034` | December 04, 2026 |
 | C430HD/C435HD/C436HD/C455HD/C470HD | `2.7.597 (AOSP)` | `N/A` | Teams client: `1449/1.0.94.2026224505` Microsoft Intune: `26.6.3` Authenticator: `6.2607.4685` Admin Agent: `1.0.0.202609172331.product (870)` | October 19, 2026 |
 | C456HD | `3.1.226 (AOSP)` | `N/A` | Teams client: `1449/1.0.94.2026101002` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202604060507.product (820)` | September 10, 2026 |
 | C430HD/C435HD/C436HD/C455HD/C470HD | `2.7.565 (AOSP)` | `N/A` | Teams client: `1449/1.0.94.2026104705` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202604060507.product (820)` | August 24, 2026 |
@@ -141,7 +134,7 @@ Devices must be updated to newer application releases (when available) to remain
 | C435HD/C448HD/C450HD/C455HD/C470HD | `1.19.456` | `1.15.289` | Teams client: `1449/1.0.94.2023020602` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202301162118.product` | April 6, 2023 |
 | C435HD/C448HD/C450HD/C455HD/C470HD | `1.19.341` | N/A | Teams client: `1449/1.0.94.2022110803` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202209060820.product` | January 23, 2023 |
 
-** Crestron **
+ **Crestron** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
@@ -151,7 +144,7 @@ Devices must be updated to newer application releases (when available) to remain
 | UC-2 | `1.0.7.35` | N/A | Teams client: `1449/1.0.94.2022110803` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202301162118.product` | April 20, 2023 |
 | UC-2 | `1.0.6.28` | N/A | Teams client: `1449/1.0.94.2022062103` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202205230848.product` | February 14, 2023 |
 
-** HP | Poly **
+ **HP | Poly** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
@@ -185,10 +178,11 @@ Devices must be updated to newer application releases (when available) to remain
 | CCX350/CCX400/CCX500/CCX505/CCX600 | `8.0.2.3267` | N/A | Teams client: `1449/1.0.94.2022110803` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202209060820.product` | February 16, 2023 |
 | Trio C60 | `8.0.2.3266` | N/A | Teams client: `1449/1.0.94.2022110803` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202209060820.product` | February 16, 2023 |
 
-** Yealink **
+ **Yealink** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
+| MP52 E2/MP54 E2/MP55 E2/MP56 E2/MP58 E2 | `176.15.0.200 (AOSP)` | Firmware: `176.15.0.160` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)`MDEP: `VPA0.250418.193` | December 11, 2026 |
 | MP66 W | `202.15.0.16` | `N/A` | Teams client: `1449/1.0.94.2026220406` Microsoft Intune: `26.03.1` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product  (856)` | September 02, 2026 |
 | MP52 E2/MP54 E2/MP55 E2/MP56 E2/MP58 E2 | `176.15.0.194 (AOSP)` | `176.15.0.160` | Teams client: `1449/1.0.94.2025443703` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | May 12, 2026 |
 | MP52 E2/MP54 E2/MP55 E2/MP56 E2/MP58 E2 | `176.15.0.191 (AOSP)` | `176.15.0.160` | Teams client: `1449/1.0.94.2025443703` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | February 11, 2026 |
@@ -225,7 +219,7 @@ Devices must be updated to newer application releases (when available) to remain
 > 
 > ### Firmware versions released to the Federal clouds
 
-** Audiocodes **
+ **Audiocodes** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date | Cloud |
 | --- | --- | --- | --- | --- | --- |
@@ -238,7 +232,7 @@ Devices must be updated to newer application releases (when available) to remain
 | C435HD/C455HD | `1.19.705` | `1.19.456` | Teams client: `1449/1.0.94.2024011003` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202310260109.product` | August 27, 2025 | GCCH |
 | C435HD/C455HD | `1.19.456` | `1.15.289` | Teams client: `1449/1.0.94.2023020602` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202301162118.product` | April 6, 2023 | GCCH |
 
-** HP | poly **
+ **HP | poly** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date | Cloud |
 | --- | --- | --- | --- | --- | --- |

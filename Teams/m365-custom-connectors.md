@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Microsoft 365 connectors and custom connectors - Microsoft Teams | Microsoft Learn
+description: Learn how connectors keep your team updated by frequently delivering content and updates directly into a Teams channel for services you use.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/m365-custom-connectors
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 20b23c77-b45d-b4b2-d5a2-f42e7744bc04
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,42 +18,30 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-apps
 audience: admin
-ms.date: 2026-04-13T00:00:00.0000000Z
-ms.collection:
-- M365-collaboration
+ms.date: 2026-04-13T00:00:00Z
+ms.collection: M365-collaboration
 ms.reviewer: vivg
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how connectors keep your team updated by frequently delivering content and updates directly into a Teams channel for services you use.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 76456782-494f-0c6c-11d6-19032e3e498c
 document_version_independent_id: 76456782-494f-0c6c-11d6-19032e3e498c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/m365-custom-connectors.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: m365-custom-connectors
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/m365-custom-connectors.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 20b23c77-b45d-b4b2-d5a2-f42e7744bc04
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/m365-custom-connectors.md
 ---
 
-# Manage Microsoft 365 connectors and custom connectors - Microsoft Teams | Microsoft Learn
+# Manage Microsoft 365 connectors and custom connectors - Microsoft Teams
 
 Important
 

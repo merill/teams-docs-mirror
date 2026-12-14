@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan your deployment for Teams Phones - Microsoft Teams | Microsoft Learn
+description: This article provides an overview of the tasks and steps to deploy Teams phones in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/plan-device-deployment
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 65c16c8f-3214-4b08-07dc-c4f84cf4152a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: prashibadkur
-ms.date: 2024-10-21T00:00:00.0000000Z
+ms.date: 2024-10-21T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,34 +24,25 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
-description: This article provides an overview of the tasks and steps to deploy Teams phones in your organization.
-locale: en-us
 document_id: 8c0a3824-95c1-154d-bbae-08c054f5fc6d
 document_version_independent_id: 8c0a3824-95c1-154d-bbae-08c054f5fc6d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/plan-device-deployment.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/plan-device-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/plan-device-deployment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 65c16c8f-3214-4b08-07dc-c4f84cf4152a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/plan-device-deployment.md
 ---
 
-# Plan your deployment for Teams Phones - Microsoft Teams | Microsoft Learn
+# Plan your deployment for Teams Phones - Microsoft Teams
 
 Teams phones are a great way to stay connected and productive with your colleagues and customers. These devices are designed to provide a seamless calling and meeting experience. With just three easy steps, you can deploy a [Teams Phone device certified by Microsoft](https://www.microsoft.com/en-us/microsoft-teams/across-devices/devices/category/desk-phones-teams-displays/34?page=1&amp;filterIds=), in your spaces and enjoy advanced calling features.
 

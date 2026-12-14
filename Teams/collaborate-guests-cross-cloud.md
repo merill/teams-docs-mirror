@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Collaborate with guests from other Microsoft 365 cloud environments - Microsoft Teams | Microsoft Learn
+description: Enable guest collaboration between Microsoft 365 cloud environments, configure cross-tenant access, and follow these steps to collaborate securely.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/collaborate-guests-cross-cloud
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4fa17403-15f3-62c3-777f-594104c8f001
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MJMicrosoft
 manager: David-Rosenthal
 ms.author: majaisin
 ms.reviewer: dacarrol
-ms.date: 2026-08-06T00:00:00.0000000Z
+ms.date: 2026-08-06T00:00:00Z
 audience: ITPro
 ms.topic: how-to
 ms.service: m365-planning
@@ -28,35 +31,23 @@ ms.collection:
 ms.custom: m365-solutions-doc-set
 ms.localizationpriority: medium
 f1.keywords: NOCSH
-description: Enable guest collaboration between Microsoft 365 cloud environments, configure cross-tenant access, and follow these steps to collaborate securely.
-locale: en-us
 document_id: d8f2f936-79aa-7ea5-4d87-d735880db659
 document_version_independent_id: d8f2f936-79aa-7ea5-4d87-d735880db659
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/collaborate-guests-cross-cloud.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaborate-guests-cross-cloud
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/collaborate-guests-cross-cloud.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4fa17403-15f3-62c3-777f-594104c8f001
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/collaborate-guests-cross-cloud.md
 ---
 
-# Collaborate with guests from other Microsoft 365 cloud environments - Microsoft Teams | Microsoft Learn
+# Collaborate with guests from other Microsoft 365 cloud environments - Microsoft Teams
 
 This article explains how to enable guest collaboration between Microsoft 365 cloud environments so users can work with external guests across Azure clouds. Microsoft 365 organizations have one of several tenant types and are located in one of three Microsoft Azure clouds:
 

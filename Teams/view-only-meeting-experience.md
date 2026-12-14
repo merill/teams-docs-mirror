@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: View-only meeting experience - Microsoft Teams | Microsoft Learn
+description: Learn about the Teams view-only meeting experience for admins, presenters, and attendees.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/view-only-meeting-experience
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 02ea9ab3-3b08-ebdb-487a-efb0018201ef
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,44 +14,35 @@ recommendations: true
 ms.author: wlibebe
 author: wlibebe
 ms.reviewer: christi.balaki
-ms.date: 2024-09-26T00:00:00.0000000Z
+ms.date: 2024-09-26T00:00:00Z
 manager: pamgreen
 ms.topic: article
 audience: admin
 ms.service: msteams
 ms.subservice: meetings
 search.appverid: MET150
-description: Learn about the Teams view-only meeting experience for admins, presenters, and attendees.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-locale: en-us
 document_id: 2bf705c2-1f24-bdb5-e712-e8408b941aca
 document_version_independent_id: ddedd7e0-7d85-06e0-7f20-8b83b3dccec7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/view-only-meeting-experience.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: view-only-meeting-experience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/view-only-meeting-experience.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 02ea9ab3-3b08-ebdb-487a-efb0018201ef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/view-only-meeting-experience.md
 ---
 
-# View-only meeting experience - Microsoft Teams | Microsoft Learn
+# View-only meeting experience - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Meetings ![Image of a x for no](/en-us/office/media/icons/cancel-teams.png) Events
 

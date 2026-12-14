@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Teams app usage report - Microsoft Teams | Microsoft Learn
+description: Learn how to use the Teams app usage report in Teams admin center to know the active teams and users of an app.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/app-usage-report
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d8e5fb0b-8870-739d-6b74-e5aa9967c97f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: vapati
-ms.date: 2022-09-27T00:00:00.0000000Z
-f1.keywords:
-- NOCSH
+ms.date: 2022-09-27T00:00:00Z
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-ms.collection:
-- M365-collaboration
-description: Learn how to use the Teams app usage report in Teams admin center to know the active teams and users of an app.
+ms.collection: M365-collaboration
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: ed4904e2-a072-56fc-bc54-4e7d2582d8fd
 document_version_independent_id: c70894ac-67e3-be36-4fa6-a95c78fa736a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-analytics-and-reports/app-usage-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-analytics-and-reports/app-usage-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-analytics-and-reports/app-usage-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d8e5fb0b-8870-739d-6b74-e5aa9967c97f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-analytics-and-reports/app-usage-report.md
 ---
 
-# Microsoft Teams app usage report - Microsoft Teams | Microsoft Learn
+# Microsoft Teams app usage report - Microsoft Teams
 
 The Teams app usage report in the Microsoft Teams admin center provides you with insights about which apps users are using in Teams. You can gain insights into the apps activity in your organization for different microsoft (Viva Learning, Shifts etc.), third-party (Polly, Trello etc.) & Line of Business (LOB) Teams apps.
 

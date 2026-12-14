@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Ultra-Low Latency (ULL) streaming for Teams events - Microsoft Teams | Microsoft Learn
+description: Describes the Ultra-Low Latency (ULL) feature in Teams events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/ultra-low-latency-streaming-events
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 738677c3-ab00-73c8-85e3-635523933cc7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Describes the Ultra-Low Latency (ULL) feature in Teams events.
 author: chbalaki
 manager: preethir
 ms.author: chbalaki
 ms.service: msteams
 ms.subservice: teams-events
 ms.topic: concept-article
-ms.date: 2026-10-06T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-10-06T00:00:00Z
 document_id: 90c51422-c946-f45a-b1b9-ff88478f241c
 document_version_independent_id: 90c51422-c946-f45a-b1b9-ff88478f241c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/ultra-low-latency-streaming-events.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ultra-low-latency-streaming-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/ultra-low-latency-streaming-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 738677c3-ab00-73c8-85e3-635523933cc7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/ultra-low-latency-streaming-events.md
 ---
 
-# Ultra-Low Latency (ULL) streaming for Teams events - Microsoft Teams | Microsoft Learn
+# Ultra-Low Latency (ULL) streaming for Teams events - Microsoft Teams
 
 **APPLIES TO:**![Image of a x for no](/en-us/office/media/icons/cancel-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Check-in and auto release on Teams Panels - Microsoft Teams | Microsoft Learn
+description: This article provides guidance on how to enable check-in and auto release for Teams panels.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/check-in-and-auto-release
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 08c71f9d-8c3a-87ca-c670-832cbb3cc9f3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: altonk
-ms.date: 2026-05-07T00:00:00.0000000Z
+ms.date: 2026-05-07T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: This article provides guidance on how to enable check-in and auto release for Teams panels.
-locale: en-us
 document_id: df6391e0-0e71-301b-b61e-26a2084654e7
 document_version_independent_id: df6391e0-0e71-301b-b61e-26a2084654e7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/check-in-and-auto-release.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/check-in-and-auto-release
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/check-in-and-auto-release.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 08c71f9d-8c3a-87ca-c670-832cbb3cc9f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/check-in-and-auto-release.md
 ---
 
-# Check-in and auto release on Teams Panels - Microsoft Teams | Microsoft Learn
+# Check-in and auto release on Teams Panels - Microsoft Teams
 
 When check-in and auto release are enabled, users must check in at the room they reserved at the start of the meeting. They can do so on Teams panels using the 'Check in' button, that appears ~20 minutes before the meeting start time or, when Teams panels are signed into the same resource account as Teams Rooms, they can do so by joining a meeting on Teams Room. If a user doesn't check in within a set amount of time after the meeting start time, the meeting room declines the meeting invite, sends a cancellation message to the meeting organizer, and the room becomes available for others to reserve.
 

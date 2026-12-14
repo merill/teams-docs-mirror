@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Custom in-meeting notification for recording and transcription - Microsoft Teams | Microsoft Learn
+description: Instruction on how IT admin can customize the recording and transcription banner/notification/message
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/recording-transcription-custom-message
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1fddd731-86ce-afbc-c4ee-2dd6fa705dc6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Instruction on how IT admin can customize the recording and transcription banner/notification/message
 author: ShuhanDong0903
 manager: yujin1
 ms.author: shuhandong
 ms.service: msteams
 ms.topic: article
-ms.date: 2025-12-01T00:00:00.0000000Z
+ms.date: 2025-12-01T00:00:00Z
 ms.subservice: meetings
-locale: en-us
 document_id: 97f6eed3-1974-1eef-b736-bb11eb16046c
 document_version_independent_id: 97f6eed3-1974-1eef-b736-bb11eb16046c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/recording-transcription-custom-message.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recording-transcription-custom-message
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/recording-transcription-custom-message.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 1fddd731-86ce-afbc-c4ee-2dd6fa705dc6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/recording-transcription-custom-message.md
 ---
 
-# Custom in-meeting notification for recording and transcription - Microsoft Teams | Microsoft Learn
+# Custom in-meeting notification for recording and transcription - Microsoft Teams
 
 ## Overview
 

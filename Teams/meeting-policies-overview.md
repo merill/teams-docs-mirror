@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage meeting and events policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn to manage meeting and events policy settings in Teams and use them to control the features available to meeting participants for meetings and events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/meeting-policies-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 79a36f70-9dcf-b685-2cb3-cdf8589fffef
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,45 +18,34 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: bryannyce
-ms.date: 2026-07-09T00:00:00.0000000Z
+ms.date: 2026-07-09T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.meetingpolicies.overview
 - seo-marvel-apr2020
-description: Learn to manage meeting and events policy settings in Teams and use them to control the features available to meeting participants for meetings and events.
-locale: en-us
 document_id: 813bcae6-1c45-1d12-6652-de7d0986edfa
 document_version_independent_id: fe0b1991-f210-bf08-850a-487f4c9b1b8e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/meeting-policies-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: meeting-policies-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/meeting-policies-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 79a36f70-9dcf-b685-2cb3-cdf8589fffef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/meeting-policies-overview.md
 ---
 
-# Manage meeting and events policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage meeting and events policies in Microsoft Teams - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Events
 

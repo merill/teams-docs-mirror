@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use Teams meeting templates, sensitivity labels, and admin policies together for sensitive meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to use Teams admin policies together with sensitivity labels and meeting templates to enhance security and compliance for sensitive meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/meeting-templates-sensitivity-labels-policies
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c3d9e35b-8c64-a49d-e024-8e00eee28779
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -14,42 +17,33 @@ manager: pamgreen
 ms.topic: article
 ms.service: msteams
 ms.subservice: meetings
-ms.reviewer: 
-ms.date: 2024-12-11T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2024-12-11T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - m365solution-compliantmeetings
 - m365initiative-meetings
 - highpri
 - Tier1
-description: Learn how to use Teams admin policies together with sensitivity labels and meeting templates to enhance security and compliance for sensitive meetings.
-locale: en-us
 document_id: acbfea21-a333-7cc4-b7a1-c947033847cf
 document_version_independent_id: acbfea21-a333-7cc4-b7a1-c947033847cf
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/meeting-templates-sensitivity-labels-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: meeting-templates-sensitivity-labels-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/meeting-templates-sensitivity-labels-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c3d9e35b-8c64-a49d-e024-8e00eee28779
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/meeting-templates-sensitivity-labels-policies.md
 ---
 
-# Use Teams meeting templates, sensitivity labels, and admin policies together for sensitive meetings - Microsoft Teams | Microsoft Learn
+# Use Teams meeting templates, sensitivity labels, and admin policies together for sensitive meetings - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: End user reporting for security - Microsoft Teams | Microsoft Learn
+description: Learn about end user reporting for security.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/end-user-reporting-security
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8b8822ca-35bb-7e0c-bb9c-c522e8cc3abb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,48 +14,38 @@ recommendations: true
 author: yilinyang-MSFT
 ms.author: yilyang
 manager: charup
-ms.date: 2026-07-08T00:00:00.0000000Z
+ms.date: 2026-07-08T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-ms.reviewer: 
-description: Learn about end user reporting for security.
+ms.reviewer: ''
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
 - teams-security
 - trust-pod
-ms.custom:
-- Security
-locale: en-us
+ms.custom: Security
 document_id: 43f7b35a-d959-4f17-ea52-36f4f2bec511
 document_version_independent_id: 43f7b35a-d959-4f17-ea52-36f4f2bec511
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/end-user-reporting-security.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: end-user-reporting-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/end-user-reporting-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8b8822ca-35bb-7e0c-bb9c-c522e8cc3abb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/end-user-reporting-security.md
 ---
 
-# End user reporting for security - Microsoft Teams | Microsoft Learn
+# End user reporting for security - Microsoft Teams
 
 In organizations with Microsoft Defender for Office 365 Plan 2 or Microsoft Defender XDR, admins can decide whether users can report malicious messages in Microsoft Teams. Security admins can also get visibility into the Teams messages that users are reporting.
 

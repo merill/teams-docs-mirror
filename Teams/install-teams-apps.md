@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Preinstall Teams apps for your org users - Microsoft Teams | Microsoft Learn
+description: How IT professionals preinstall Teams apps for users, in channels, and in meetings and manage the installation options of apps.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/install-teams-apps
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8852d111-f5e1-56b6-d204-9702b10fd8c1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,41 +19,32 @@ ms.service: msteams
 ms.subservice: teams-apps
 ms.custom: intro-get-started
 audience: admin
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.collection:
 - M365-collaboration
 - tier2
 - highpri
 ms.reviewer: mhayrapetyan
 search.appverid: MET150
-f1keywords:
-- ms.teamsadmincenter.manageapps.overview
-description: How IT professionals preinstall Teams apps for users, in channels, and in meetings and manage the installation options of apps.
+f1keywords: ms.teamsadmincenter.manageapps.overview
 ms.localizationpriority: medium
-locale: en-us
 document_id: 06c05cda-5654-a3b6-c7de-02dbbaa36633
 document_version_independent_id: 06c05cda-5654-a3b6-c7de-02dbbaa36633
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/install-teams-apps.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: install-teams-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/install-teams-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8852d111-f5e1-56b6-d204-9702b10fd8c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/install-teams-apps.md
 ---
 
-# Preinstall Teams apps for your org users - Microsoft Teams | Microsoft Learn
+# Preinstall Teams apps for your org users - Microsoft Teams
 
 Admins can install Microsoft Teams apps that work on Microsoft Outlook and the Microsoft 365 app (formerly known as Office.com) for some or all users in their organization. You can easily preinstall the apps on the supported hosts so that your users receive the apps easily. Alternately, users install apps on their own if you [make apps available to users for use](manage-apps#allow-or-block). You can proactively install apps for users so that you help them discover apps easily, ensure app retention, and save user's effort to install. For example, you can install IT helpdesk or ticketing app for all new employees to provide an easy and quick way for the new joiners to seek IT support.
 

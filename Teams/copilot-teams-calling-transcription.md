@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Microsoft Copilot in Teams calls - Microsoft Teams | Microsoft Learn
+description: Learn how to manage Microsoft Copilot in Teams for calls with calling policies in the Teams admin center. Learn how to manage transcripts and transcription for Copilot in Microsoft Teams for calls.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-calling-transcription
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ade0f1f1-eeaf-3956-ae8b-842709c9c7f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: dansimp
 ms.reviewer: emkirby
-ms.date: 2026-09-30T00:00:00.0000000Z
+ms.date: 2026-09-30T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
@@ -21,9 +24,8 @@ ms.subservice: teams-calling
 audience: Admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
-ms.custom: 
+f1.keywords: CSH
+ms.custom: ''
 ms.collection:
 - M365-collaboration
 - m365initiative-voice
@@ -31,33 +33,23 @@ ms.collection:
 - Tier1
 - teams-copilot
 - magic-ai-copilot
-description: Learn how to manage Microsoft Copilot in Teams for calls with calling policies in the Teams admin center. Learn how to manage transcripts and transcription for Copilot in Microsoft Teams for calls.
-locale: en-us
 document_id: cd939532-4f54-39ea-9b87-e1e41215517c
 document_version_independent_id: cd939532-4f54-39ea-9b87-e1e41215517c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/copilot-teams-calling-transcription.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-teams-calling-transcription
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/copilot-teams-calling-transcription.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ade0f1f1-eeaf-3956-ae8b-842709c9c7f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/copilot-teams-calling-transcription.md
 ---
 
-# Manage Microsoft Copilot in Teams calls - Microsoft Teams | Microsoft Learn
+# Manage Microsoft Copilot in Teams calls - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) 1:1 Teams calls ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Public Switched Telephone Network (PSTN) calls
 

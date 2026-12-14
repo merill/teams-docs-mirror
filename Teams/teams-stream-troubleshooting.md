@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshooting live streaming in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: This article discusses troubleshooting options for Microsoft Teams streaming events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-stream-troubleshooting
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4c1cf1f2-8142-18c6-9e7a-6181ec457877
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -19,39 +22,28 @@ ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 ms.reviewer: christi.balaki,cmunden
-ms.date: 2025-03-28T00:00:00.0000000Z
+ms.date: 2025-03-28T00:00:00Z
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: This article discusses troubleshooting options for Microsoft Teams streaming events.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: f758c73e-1237-111e-1f60-542ddc25f8ea
 document_version_independent_id: f758c73e-1237-111e-1f60-542ddc25f8ea
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-stream-troubleshooting.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-stream-troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-stream-troubleshooting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 4c1cf1f2-8142-18c6-9e7a-6181ec457877
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-stream-troubleshooting.md
 ---
 
-# Troubleshooting live streaming in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Troubleshooting live streaming in Microsoft Teams - Microsoft Teams
 
 Important
 

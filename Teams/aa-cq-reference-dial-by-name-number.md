@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Reference - Dial by Name and Dial by Number - Microsoft Teams | Microsoft Learn
+description: Reference for Dial by Name and Dial by Extension, including search formats, keypad and speech input, directory limits, and languages.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-reference-dial-by-name-number
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e5e656de-0c42-b3e5-73d7-8295bb4d5b4f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,8 +28,7 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - Phone System
@@ -34,35 +36,23 @@ ms.custom:
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
 customer-intent: As a Teams Administrator, I want to understand how Dial by Name and Dial by Number work and what the limitations are.
-description: Reference for Dial by Name and Dial by Extension, including search formats, keypad and speech input, directory limits, and languages.
-locale: en-us
 document_id: 016be911-545f-28e4-97d2-549f1078a196
 document_version_independent_id: 9021aad0-83c0-1173-01ae-6cc68217e8d4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-reference-dial-by-name-number.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-reference-dial-by-name-number
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-reference-dial-by-name-number.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e5e656de-0c42-b3e5-73d7-8295bb4d5b4f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-reference-dial-by-name-number.md
 ---
 
-# Reference - Dial by Name and Dial by Number - Microsoft Teams | Microsoft Learn
+# Reference - Dial by Name and Dial by Number - Microsoft Teams
 
 Important
 

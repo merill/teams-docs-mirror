@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Reference - PowerShell cmdlets for voice applications - Microsoft Teams | Microsoft Learn
+description: Find the PowerShell cmdlets you use to create and manage voice applications, including Teams Phone Agent, auto attendants, and call queues.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-reference-cmdlets
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a74989a9-ae3b-2c6e-9d23-b7425cfccbed
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -31,33 +34,23 @@ ms.custom:
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
 customer-intent: As a Teams Administrator, I want a reference list of all Teams cmdlets needed to fully manage voice applications configuration.
-description: Find the PowerShell cmdlets you use to create and manage voice applications, including Teams Phone Agent, auto attendants, and call queues.
-locale: en-us
 document_id: f9b9f205-5dee-ffcf-be6c-f01be1439cca
 document_version_independent_id: f9b9f205-5dee-ffcf-be6c-f01be1439cca
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-reference-cmdlets.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-reference-cmdlets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-reference-cmdlets.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: a74989a9-ae3b-2c6e-9d23-b7425cfccbed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-reference-cmdlets.md
 ---
 
-# Reference - PowerShell cmdlets for voice applications - Microsoft Teams | Microsoft Learn
+# Reference - PowerShell cmdlets for voice applications - Microsoft Teams
 
 Important
 
@@ -68,70 +61,6 @@ Submit a brief [Teams Phone & Voice AI Interest](https://go.microsoft.com/fwlink
 **We want your feedback**
 
 Help us improve Teams Phone Agent. [Share your feedback](https://go.microsoft.com/fwlink/?LinkId=2375134) on our planning and setup documentation, the Teams admin center experience, Teams Phone Agent features, or tell us about features and improvements you'd like to see.
-
-Caution
-
-**Daylight Savings Time changes – Manual changes to auto attendant time zones required by some customers.**
-
-On November 1, 2026, Daylight Savings Time will end in North America.
-
-In Canada, the provinces of Alberta, British Columbia, and Manitoba will remain on Daylight Savings Time and will not move the clocks back one hour.
-
-Customers with Teams Phone Agents serving these provinces that have time zone configurations that reference **(UTC-7:00) Mountain Time (US & Canada)**, **(UTC-8:00) Pacific Time (US & Canada)**, or **(UTC-05:00) Eastern Time (US & Canada)** must be updated as follows:
-
-- Alberta: Permanently moves to UTC-6:00.
-
-    - Change the auto attendant time zone selection from **(UTC-7:00) Mountain Time (US & Canada)** to **(UTC-6:00) Saskatchewan** as DST is not observed in Saskatchewan.
-- British Columbia: Permanently moves to UTC-7:00.
-
-    - Change the auto attendant time zone selection from **(UTC-8:00) Pacific Time (US & Canada)** to **(UTC-7:00) Arizona** as DST is not observed in Arizona.
-- Manitoba: Permanently moves to UTC-5:00.
-
-    - Change the auto attendant time zone selection from **(UTC-05:00) Eastern Time (US & Canada)** to **(UTC-05:00) Bogota, Lima, Quito, Rio Branco** or **(UTC-05:00) Chetumal** as DST is not observed in these areas.
-
-In Ontario, the following communities and areas will not turn clocks back and will remain on Central Daylight Time year‑round:
-
-- Kenora
-- Dryden
-- Fort Frances
-- Sioux Lookout
-- Red Lake
-- Rainy River
-- Other communities west of the 90th meridian that currently follow Central Time and change clocks seasonally
-
-Customers with Teams Phone Agents serving these areas that have time zone configurations that reference **(UTC-05:00) Eastern Time (US & Canada)** should change the time zone selection to **(UTC-05:00) Bogota, Lima, Quito, Rio Branco** or **(UTC-05:00) Chetumal** as DST is not observed in these areas.
-
-Caution
-
-**Daylight Savings Time changes – Manual changes to auto attendant time zones required by some customers.**
-
-On November 1, 2026, Daylight Savings Time will end in North America.
-
-In Canada, the provinces of Alberta, British Columbia, and Manitoba will remain on Daylight Savings Time and will not move the clocks back one hour.
-
-Customers with auto attendants serving these provinces that have time zone configurations that reference **(UTC-7:00) Mountain Time (US & Canada)**, **(UTC-8:00) Pacific Time (US & Canada)**, or **(UTC-05:00) Eastern Time (US & Canada)** must be updated as follows:
-
-- Alberta: Permanently moves to UTC-6:00.
-
-    - Change the auto attendant time zone selection from **(UTC-7:00) Mountain Time (US & Canada)** to **(UTC-6:00) Saskatchewan** as DST is not observed in Saskatchewan.
-- British Columbia: Permanently moves to UTC-7:00.
-
-    - Change the auto attendant time zone selection from **(UTC-8:00) Pacific Time (US & Canada)** to **(UTC-7:00) Arizona** as DST is not observed in Arizona.
-- Manitoba: Permanently moves to UTC-5:00.
-
-    - Change the auto attendant time zone selection from **(UTC-05:00) Eastern Time (US & Canada)** to **(UTC-05:00) Bogota, Lima, Quito, Rio Branco** or **(UTC-05:00) Chetumal** as DST is not observed in these areas.
-
-In Ontario, the following communities and areas will not turn clocks back and will remain on Central Daylight Time year‑round:
-
-- Kenora
-- Dryden
-- Fort Frances
-- Sioux Lookout
-- Red Lake
-- Rainy River
-- Other communities west of the 90th meridian that currently follow Central Time and change clocks seasonally
-
-Customers with auto attendants serving these areas that have time zone configurations that reference **(UTC-05:00) Eastern Time (US & Canada)** should change the time zone selection to **(UTC-05:00) Bogota, Lima, Quito, Rio Branco** or **(UTC-05:00) Chetumal** as DST is not observed in these areas.
 
 The following cmdlet references are for Microsoft Teams Phone Agent, Auto Attendants, and Call Queues.
 

@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Assign policy packages to users and groups - Microsoft Teams | Microsoft Learn
+description: Learn the different ways to assign policy packages to users and groups in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/assign-policy-packages
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 88737e40-6ced-2d59-7bd0-f545c521e674
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: tomkau, ritikag, jastark
-ms.date: 2021-03-10T00:00:00.0000000Z
+ms.date: 2021-03-10T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: Admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn the different ways to assign policy packages to users and groups in Microsoft Teams.
 f1keywords:
 - ms.teamsadmincenter.bulkoperations.users.edit
 - ms.teamsadmincenter.bulkoperations.edit
-locale: en-us
 document_id: 6c080965-d7fb-17f8-f4f6-8590e8287a3b
 document_version_independent_id: c15056e9-3c5f-f6f0-9412-302fd4d2d6aa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/assign-policy-packages.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: assign-policy-packages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/assign-policy-packages.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: 88737e40-6ced-2d59-7bd0-f545c521e674
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/assign-policy-packages.md
 ---
 
-# Assign policy packages to users and groups - Microsoft Teams | Microsoft Learn
+# Assign policy packages to users and groups - Microsoft Teams
 
 This article reviews the different ways to assign policy packages to users and groups in Microsoft Teams. Before reading, be sure you've read [Assign policies in Teams - getting started](policy-assignment-overview).
 

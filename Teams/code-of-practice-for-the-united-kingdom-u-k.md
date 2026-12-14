@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Code of practice for U.K. - Microsoft 365 calling plans - Microsoft Teams | Microsoft Learn
+description: Learn the code of practice for PSTN Calling plans for Skype for Business UK including, where to get help, and how to submit complaints and resolve disputes.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/code-of-practice-for-the-united-kingdom-u-k
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f4723b17-7211-6961-f112-f789de63728d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: pamgreen
 ms.author: pamgreen
 ms.reviewer: mikedav
-ms.date: 2017-11-28T00:00:00.0000000Z
+ms.date: 2017-11-28T00:00:00Z
 ms.topic: reference
 ms.assetid: 44c6c523-2cd8-43c5-a53c-e9c59489b9c6
 manager: serdars
@@ -24,40 +27,27 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Legal
 - seo-marvel-mar2020
-description: Learn the code of practice for PSTN Calling plans for Skype for Business UK including, where to get help, and how to submit complaints and resolve disputes.
-locale: en-us
 document_id: 50fccff1-1f55-ffde-7907-b0cfa79c026f
 document_version_independent_id: f2b2cdba-2892-28b2-ae62-cc281229004b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/code-of-practice-for-the-united-kingdom-u-k.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: code-of-practice-for-the-united-kingdom-u-k
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/code-of-practice-for-the-united-kingdom-u-k.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: f4723b17-7211-6961-f112-f789de63728d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/code-of-practice-for-the-united-kingdom-u-k.md
 ---
 
-# Code of practice for U.K. - Microsoft 365 calling plans - Microsoft Teams | Microsoft Learn
+# Code of practice for U.K. - Microsoft 365 calling plans - Microsoft Teams
 
 This Code applies to small business customers (organizations with 10 employees or less) in the United Kingdom (UK) with respect to the Microsoft 365 or Office 365 Calling Plan service (the "Service") in accordance with UK communications regulations. Other Skype for Business services are governed by your service agreement with Microsoft and any other terms applicable to your use of the particular service.
 

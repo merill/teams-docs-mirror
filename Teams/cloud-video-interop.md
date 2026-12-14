@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage and set up Cloud Video Interop for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Use Cloud Video Interop(CVI) as an intermediate solution to allow third-party meeting room devices to join Microsoft Teams meetings and events. This article explains how you can plan and set up Cloud Video Interop(CVI) for users in your organization and has release notes. Presenters can join and present in Teams events using their own Video Teleconferencing (VTC) devices, even if they're not Teams Rooms devices. Organizers can share CVI join codes directly from the event's share event dialog with presenters.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/cloud-video-interop
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: fbc8377a-914b-488f-3619-9934c2947a55
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -17,10 +20,8 @@ ms.subservice: meetings
 audience: admin
 search.appverid: MET150
 ms.reviewer: adam.jacobs
-ms.date: 2026-09-22T00:00:00.0000000Z
-f1.keywords:
-- NOCSH
-description: Use Cloud Video Interop(CVI) as an intermediate solution to allow third-party meeting room devices to join Microsoft Teams meetings and events. This article explains how you can plan and set up Cloud Video Interop(CVI) for users in your organization and has release notes. Presenters can join and present in Teams events using their own Video Teleconferencing (VTC) devices, even if they're not Teams Rooms devices. Organizers can share CVI join codes directly from the event's share event dialog with presenters.
+ms.date: 2026-09-22T00:00:00Z
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.collection:
 - M365-voice
@@ -30,30 +31,23 @@ ms.collection:
 ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-mar2020
-locale: en-us
 document_id: b092db56-a877-6c2f-b2e5-87dbccf35a90
 document_version_independent_id: 32dcfd3e-c8d6-94e8-8114-5ae83fc36a53
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/cloud-video-interop.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cloud-video-interop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/cloud-video-interop.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: fbc8377a-914b-488f-3619-9934c2947a55
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/cloud-video-interop.md
 ---
 
-# Manage and set up Cloud Video Interop for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage and set up Cloud Video Interop for Microsoft Teams - Microsoft Teams
 
 Cloud Video Interop (CVI) is a Microsoft Qualified third-party solution that enables third-party SIP and H.323 video room devices (VTCs) to join Microsoft Teams meetings. As an admin, you can manage CVI for your organization.
 

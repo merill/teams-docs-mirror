@@ -1,56 +1,49 @@
 ---
-layout: Conceptual
 title: Use government team templates in the admin center - Microsoft Teams | Microsoft Learn
+description: Learn how to use team templates to create team structures designed for government needs by providing predefined settings, channels, and pre-installed apps using the admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/government-teams-templates-in-the-admin-console
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: aff024a8-8f12-f67d-1dfc-df6721f66c15
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.reviewer: 
-ms.date: 2020-09-10T00:00:00.0000000Z
-ms.collection:
-- M365-collaboration
+ms.reviewer: ''
+ms.date: 2020-09-10T00:00:00Z
+ms.collection: M365-collaboration
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to use team templates to create team structures designed for government needs by providing predefined settings, channels, and pre-installed apps using the admin center.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - seo-marvel-apr2020
-locale: en-us
 document_id: bf0103b3-7ac0-90ee-51f3-3c148337947c
 document_version_independent_id: a33d217d-0c7c-0d68-a34d-db5fc21077bc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/government-teams-templates-in-the-admin-console.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: government-teams-templates-in-the-admin-console
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/government-teams-templates-in-the-admin-console.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: aff024a8-8f12-f67d-1dfc-df6721f66c15
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/government-teams-templates-in-the-admin-console.md
 ---
 
-# Use government team templates in the admin center - Microsoft Teams | Microsoft Learn
+# Use government team templates in the admin center - Microsoft Teams
 
 Team templates allow you to quickly and easily create teams by providing a predefined template of settings, channels, and pre-installed apps.
 

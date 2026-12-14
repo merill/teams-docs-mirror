@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Teams and Skype interoperability - Microsoft Teams | Microsoft Learn
+description: Learn about the interoperability capabilities between Teams users in your organization and Skype (Consumer) users.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-skype-interop
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7bbee790-bc12-8463-b3b2-f37903b01e65
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: odocspr
-author: officedocspr5
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.custom: chat-teams-channels-revamp
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.reviewer: vinbel
-ms.date: 2025-05-12T00:00:00.0000000Z
+ms.date: 2025-05-12T00:00:00Z
 search.appverid: MET150
-description: Learn about the interoperability capabilities between Teams users in your organization and Skype (Consumer) users.
 ms.localizationpriority: medium
-locale: en-us
 document_id: 3de87096-6253-ba71-f27a-0b161a36f0e2
 document_version_independent_id: 8b61b40d-496c-6069-8a60-38a6282e072a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-skype-interop.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-skype-interop
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-skype-interop.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/49ce37d9-33ea-421e-9eb9-c852f2d9c13f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d2e24716-af9a-48e2-bf0d-f248d9cc672a
-platformId: 7bbee790-bc12-8463-b3b2-f37903b01e65
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-skype-interop.md
 ---
 
-# Teams and Skype interoperability - Microsoft Teams | Microsoft Learn
+# Teams and Skype interoperability - Microsoft Teams
 
 Warning
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set a custom meeting template as the default in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to set a custom meeting template as the default template in Microsoft Teams to automatically apply meeting settings when users schedule meetings in the Teams calendar or Outlook.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/custom-meeting-templates-set-default
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9e467f4b-7e18-5dae-2f84-2b09f89f5f3d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,39 +18,30 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: maahma
-ms.date: 2026-10-30T00:00:00.0000000Z
+ms.date: 2026-10-30T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - m365solution-compliantmeetings
 - m365initiative-meetings
-description: Learn how to set a custom meeting template as the default template in Microsoft Teams to automatically apply meeting settings when users schedule meetings in the Teams calendar or Outlook.
-locale: en-us
 document_id: 038d8bf8-7490-11e9-f2e7-ad47f153d87a
 document_version_independent_id: 038d8bf8-7490-11e9-f2e7-ad47f153d87a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/custom-meeting-templates-set-default.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: custom-meeting-templates-set-default
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/custom-meeting-templates-set-default.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 9e467f4b-7e18-5dae-2f84-2b09f89f5f3d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/custom-meeting-templates-set-default.md
 ---
 
-# Set a custom meeting template as the default in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Set a custom meeting template as the default in Microsoft Teams - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

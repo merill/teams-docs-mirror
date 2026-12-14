@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: IP Relay in Canada - user guide - Microsoft Teams | Microsoft Learn
+description: Learn about the IP Relay in Canada message service.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/ip-relay-canada-user-guide
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b07a892a-0c5e-4133-4b09-1eeff04c28a3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,9 +15,9 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: mshaikh
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 ms.topic: article
-ms.assetid: 
+ms.assetid: ''
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-calling
@@ -25,36 +28,25 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords: 
-ms.custom:
-- Calling Plans
-description: Learn about the IP Relay in Canada message service.
-locale: en-us
+f1.keywords: ''
+ms.custom: Calling Plans
 document_id: 7847921f-2f3a-a911-0a92-85912f11faca
 document_version_independent_id: 7847921f-2f3a-a911-0a92-85912f11faca
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/ip-relay-canada-user-guide.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ip-relay-canada-user-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/ip-relay-canada-user-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b07a892a-0c5e-4133-4b09-1eeff04c28a3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/ip-relay-canada-user-guide.md
 ---
 
-# IP Relay in Canada - user guide - Microsoft Teams | Microsoft Learn
+# IP Relay in Canada - user guide - Microsoft Teams
 
 ## Scenario A
 

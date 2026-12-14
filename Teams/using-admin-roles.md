@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Use Microsoft Teams administrator roles to manage Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use the administrative roles to designate administrators who need different levels of access to manage Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/using-admin-roles
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6176ae09-d4f5-8f95-124b-8f525f08a146
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2026-02-26T00:00:00.0000000Z
+ms.date: 2026-02-26T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: msteams-admin
@@ -20,39 +23,30 @@ ms.collection:
 - M365-collaboration
 - essentials-manage
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.errorpage.needadminpermsforadmincenter.assignadminrolesarticle
 - ms.teamsadmincenter.errorpage.needadminperms.assignadminrolesarticle
 - ms.teamsadmincenter.signin.error.nopermissions
 - ms.teamsadmincenter.directrouting.cqd
 - seo-marvel-apr2020
-description: Learn how to use the administrative roles to designate administrators who need different levels of access to manage Teams.
-locale: en-us
 document_id: 6b434530-6bf2-6e00-6eae-6fa043d022ce
 document_version_independent_id: caab785f-e3a4-831a-87d8-26934a9f834f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/using-admin-roles.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: using-admin-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/using-admin-roles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6176ae09-d4f5-8f95-124b-8f525f08a146
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/using-admin-roles.md
 ---
 
-# Use Microsoft Teams administrator roles to manage Teams - Microsoft Teams | Microsoft Learn
+# Use Microsoft Teams administrator roles to manage Teams - Microsoft Teams
 
 Using Microsoft Entra ID, you can designate administrators who need different levels of access for managing Microsoft Teams. Administrators can manage the entire Teams workload, or they can have delegated permissions for troubleshooting call quality problems or managing your organization's telephony needs.
 

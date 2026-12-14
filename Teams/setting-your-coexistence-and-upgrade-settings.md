@@ -1,57 +1,48 @@
 ---
-layout: Conceptual
 title: Set your coexistence and upgrade settings - Microsoft Teams | Microsoft Learn
+description: Learn about how to set coexistence and upgrade settings for all users in your organization at once, or for a single or set of users in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/setting-your-coexistence-and-upgrade-settings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d6e03ca5-06d4-4662-6e52-a053997b7a83
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: upgrade-and-migration-article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.reviewer: bjwhalen
-ms.date: 2018-05-11T00:00:00.0000000Z
+ms.date: 2018-05-11T00:00:00Z
 search.appverid: MET150
-description: Learn about how to set coexistence and upgrade settings for all users in your organization at once, or for a single or set of users in your organization.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - seo-marvel-apr2020
-locale: en-us
 document_id: ffbf0bfd-c15e-b10b-0cc9-6a27ac1e6634
 document_version_independent_id: 58575371-9e09-fadb-76f6-7491df8580a3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/setting-your-coexistence-and-upgrade-settings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: setting-your-coexistence-and-upgrade-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/setting-your-coexistence-and-upgrade-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-platformId: d6e03ca5-06d4-4662-6e52-a053997b7a83
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/setting-your-coexistence-and-upgrade-settings.md
 ---
 
-# Set your coexistence and upgrade settings - Microsoft Teams | Microsoft Learn
+# Set your coexistence and upgrade settings - Microsoft Teams
 
 When you upgrade your Skype for Business users to use Teams, you have several options to help you make it a seamless process for your users. You have the option to make coexistence and upgrade settings for all of the users in your organization at once, or you can make settings changes for a single or set of users in your organization. Note that older versions of Skype for Business clients may not honor these settings. For more information about Skype for Business client versions, go to the [Skype for Business downloads and updates page](/en-us/skypeforbusiness/software-updates).
 

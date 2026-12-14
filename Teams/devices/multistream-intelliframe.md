@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: What is Microsoft Multi-Stream IntelliFrame and Intelligent Camera? - Microsoft Teams | Microsoft Learn
+description: Learn how to set up and use the Microsoft Teams Multi-Stream IntelliFrame cameras for hybrid meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/multistream-intelliframe
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e8793fdc-1cc2-f4b1-e57c-307ac107a1cc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: vishnuna
-ms.date: 2025-12-12T00:00:00.0000000Z
+ms.date: 2025-12-12T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,36 +24,25 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
-description: Learn how to set up and use the Microsoft Teams Multi-Stream IntelliFrame cameras for hybrid meetings.
-locale: en-us
 document_id: 3c8f9eb9-b315-64d8-d90f-0ec72b5f771b
 document_version_independent_id: 3c8f9eb9-b315-64d8-d90f-0ec72b5f771b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/multistream-intelliframe.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/multistream-intelliframe
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/multistream-intelliframe.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2624a017-7337-44fa-9494-a407bb0e59fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a438284e-c3c3-4c36-ab0b-aa7c244b912c
-platformId: e8793fdc-1cc2-f4b1-e57c-307ac107a1cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/multistream-intelliframe.md
 ---
 
-# What is Microsoft Multi-Stream IntelliFrame and Intelligent Camera? - Microsoft Teams | Microsoft Learn
+# What is Microsoft Multi-Stream IntelliFrame and Intelligent Camera? - Microsoft Teams
 
 Microsoft Teams Multi-Stream IntelliFrame is an AI (Artificial Intelligence) platform, which allows in-room users to inspire and share experiences for remote users.
 

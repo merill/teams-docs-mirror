@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Assisted upgrades - Microsoft Teams | Microsoft Learn
+description: Overview of assisted upgrades from Skype for Business Online to Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/upgrade-assisted
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1c24a4fc-2ef4-5072-1300-68f4bb3c3c7b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: upgrade-and-migration-article
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: billkau
-ms.date: 2021-04-22T00:00:00.0000000Z
+ms.date: 2021-04-22T00:00:00Z
 audience: admin
-description: Overview of assisted upgrades from Skype for Business Online to Teams
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Teams-upgrade-guidance
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
-locale: en-us
 document_id: 0a0d967c-8da2-54e2-13ff-2799be69d7f2
 document_version_independent_id: 9a32dbb8-10a4-5121-afba-fd7a73cb2a41
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/upgrade-assisted.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: upgrade-assisted
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/upgrade-assisted.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 1c24a4fc-2ef4-5072-1300-68f4bb3c3c7b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/upgrade-assisted.md
 ---
 
-# Assisted upgrades - Microsoft Teams | Microsoft Learn
+# Assisted upgrades - Microsoft Teams
 
 Microsoft retired Skype for Business Online on July 31, 2021. Microsoft is providing an assisted upgrade process to help organizations move remaining Skype for Business Online users to Teams Only. Microsoft assisted upgrades reduce the number of technical tasks and simplify the transition to a world without Skype for Business Online whether your organization is:
 

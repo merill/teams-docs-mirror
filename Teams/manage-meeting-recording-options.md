@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Microsoft Teams meeting recording and transcription options for sensitive meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to manage who can record and transcribe Teams meetings, automatic recording, and the recording lifecycle for sensitive meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-meeting-recording-options
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6a7aad12-0955-fe29-d58d-fbf94634f912
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,39 +18,30 @@ ms.topic: article
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: lisma, ritikag
-ms.date: 2024-11-12T00:00:00.0000000Z
+ms.date: 2024-11-12T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - m365solution-compliantmeetings
 - m365initiative-meetings
-description: Learn how to manage who can record and transcribe Teams meetings, automatic recording, and the recording lifecycle for sensitive meetings.
-locale: en-us
 document_id: 733c7b3e-1daa-7569-9059-c3c335262155
 document_version_independent_id: 733c7b3e-1daa-7569-9059-c3c335262155
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-meeting-recording-options.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-meeting-recording-options
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-meeting-recording-options.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6a7aad12-0955-fe29-d58d-fbf94634f912
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-meeting-recording-options.md
 ---
 
-# Manage Microsoft Teams meeting recording and transcription options for sensitive meetings - Microsoft Teams | Microsoft Learn
+# Manage Microsoft Teams meeting recording and transcription options for sensitive meetings - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

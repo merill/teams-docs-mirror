@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Reserve a room from a Teams Panel - Microsoft Teams | Microsoft Learn
+description: This article provides information for admins about using QR codes on Teams Panels to reserve rooms in an organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/reserving-rooms-with-a-qr-code
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5c19d6b0-bd86-c908-4bbb-5c6bd187bff0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: MSTonySmith
 ms.author: tonysmit
 ms.reviewer: eviegrimshaw
-ms.date: 2024-08-21T00:00:00.0000000Z
+ms.date: 2024-08-21T00:00:00Z
 manager: pamgreen
 audience: Admin
 ms.topic: how-to
@@ -22,34 +25,25 @@ ms.collection:
 - Teams_ITAdmin_Devices
 - Tier1
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: This article provides information for admins about using QR codes on Teams Panels to reserve rooms in an organization.
-locale: en-us
 document_id: 51d10825-bfdf-a79a-f41f-5ea7df240ae8
 document_version_independent_id: 51d10825-bfdf-a79a-f41f-5ea7df240ae8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/reserving-rooms-with-a-qr-code.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/reserving-rooms-with-a-qr-code
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/reserving-rooms-with-a-qr-code.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5c19d6b0-bd86-c908-4bbb-5c6bd187bff0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/reserving-rooms-with-a-qr-code.md
 ---
 
-# Reserve a room from a Teams Panel - Microsoft Teams | Microsoft Learn
+# Reserve a room from a Teams Panel - Microsoft Teams
 
 Teams Panels supports the ability for users to reserve the room by scanning a QR code on the home screen. This feature lets users book the room for meetings now, in the future, or as part of a scheduled meeting with a few steps. After scanning the QR code, they can either schedule a new meeting with the room pre-populated or view the room’s availability for their meetings and easily select to book the room.
 

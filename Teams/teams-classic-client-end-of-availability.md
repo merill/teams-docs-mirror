@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: End of availability for classic Teams client - Microsoft Teams | Microsoft Learn
+description: Learn about the end date for support and the end of availability for classic Teams client in regard to various groups of Teams users.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-classic-client-end-of-availability
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 973706c1-0a34-86a8-39b5-cf166a6b209c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,43 +15,34 @@ ms.author: divyasrirk
 author: DivySri-RK
 manager: jtremper
 ms.topic: article
-ms.date: 2026-07-16T00:00:00.0000000Z
+ms.date: 2026-07-16T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
-ms.reviewer: 
+ms.reviewer: ''
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn about the end date for support and the end of availability for classic Teams client in regard to various groups of Teams users.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: b5f759d5-3f96-c3a8-5102-0c4e101d62a4
 document_version_independent_id: b5f759d5-3f96-c3a8-5102-0c4e101d62a4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-classic-client-end-of-availability.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-classic-client-end-of-availability
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-classic-client-end-of-availability.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 973706c1-0a34-86a8-39b5-cf166a6b209c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-classic-client-end-of-availability.md
 ---
 
-# End of availability for classic Teams client - Microsoft Teams | Microsoft Learn
+# End of availability for classic Teams client - Microsoft Teams
 
 ## Overview
 

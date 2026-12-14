@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Plan for Operator Connect - Microsoft Teams | Microsoft Learn
+description: Learn how to plan your Operator Connect deployment for Microsoft Teams Phone, including prerequisites, onboarding guidance, and planning considerations.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/operator-connect-plan
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bace35e2-7e30-daa1-38b3-c6f534e1574f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how to plan your Operator Connect deployment for Microsoft Teams Phone, including prerequisites, onboarding guidance, and planning considerations.
 author: rosaswaby
 ms.author: rosaswaby
 manager: obaidshah
 ms.topic: how-to
 ms.service: msteams
-ms.date: 2026-08-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-08-24T00:00:00Z
 document_id: 30fbee95-7a4d-7e50-efb2-52726553229c
 document_version_independent_id: 60136744-9919-50a1-c371-d3e467700922
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/operator-connect-plan.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: operator-connect-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/operator-connect-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-platformId: bace35e2-7e30-daa1-38b3-c6f534e1574f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/operator-connect-plan.md
 ---
 
-# Plan for Operator Connect - Microsoft Teams | Microsoft Learn
+# Plan for Operator Connect - Microsoft Teams
 
 Operator Connect enables organizations to connect Microsoft Teams Phone to the Public Switched Telephone Network (PSTN) through a Microsoft-certified operator. It provides a simplified deployment experience by allowing operators to manage the PSTN infrastructure while administrators configure and manage users directly from the Teams admin center.
 

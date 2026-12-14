@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up call analytics for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Set up per-user call analytics to identify and troubleshoot Microsoft Teams call quality problems.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/set-up-call-analytics
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 921c6ed7-d572-b4b8-98b6-d8a84140d7a4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: dansimp
 ms.reviewer: mamcgrath
-ms.date: 2025-09-15T00:00:00.0000000Z
+ms.date: 2025-09-15T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.assetid: fbf7247a-84ae-46cc-9204-2c45b1c734cd
 ms.tgt.pltfrm: cloud
@@ -25,35 +28,25 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Reporting
-description: Set up per-user call analytics to identify and troubleshoot Microsoft Teams call quality problems.
-locale: en-us
+f1.keywords: CSH
+ms.custom: Reporting
 document_id: d8e804b9-4194-26d7-59db-92a57ce33ee7
 document_version_independent_id: 82951bb2-df67-c1f2-7153-f207357ef077
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/set-up-call-analytics.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-call-analytics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/set-up-call-analytics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 921c6ed7-d572-b4b8-98b6-d8a84140d7a4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/set-up-call-analytics.md
 ---
 
-# Set up call analytics for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Set up call analytics for Microsoft Teams - Microsoft Teams
 
 Note
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Platform support for Teams events features - Microsoft Teams | Microsoft Learn
+description: Learn about the supported platforms for events features in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/events-platform-support
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 88146e09-2a0d-5a36-fe50-dfaef82c275f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,38 +15,29 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: guptaharsh
-ms.date: 2026-04-01T00:00:00.0000000Z
+ms.date: 2026-04-01T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: teams-events
 audience: admin
-f1.keywords:
-- NOCSH
-description: Learn about the supported platforms for events features in Microsoft Teams.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 88a9769d-52b5-811e-2765-cb8846b54ab7
 document_version_independent_id: 88a9769d-52b5-811e-2765-cb8846b54ab7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/events-platform-support.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: events-platform-support
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/events-platform-support.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 88146e09-2a0d-5a36-fe50-dfaef82c275f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/events-platform-support.md
 ---
 
-# Platform support for Teams events features - Microsoft Teams | Microsoft Learn
+# Platform support for Teams events features - Microsoft Teams
 
 This article outlines the supported platforms for Teams events features.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn how Microsoft Direct Routing lets you connect a supported customer-provided Session Border Controller (SBC) to Microsoft Teams Phone.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-plan
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 32c82af6-0bf7-908c-6b0f-2fe82660f4ca
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,7 +16,7 @@ ms.author: odocspr
 manager: pamgreen
 audience: ITPro
 ms.reviewer: filippse
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: teams-calling
@@ -24,38 +27,25 @@ ms.collection:
 - m365initiative-voice
 - highpri
 - Tier1
-f1.keywords:
-- NOCSH
-ms.custom: 
-description: Learn how Microsoft Direct Routing lets you connect a supported customer-provided Session Border Controller (SBC) to Microsoft Teams Phone.
-locale: en-us
+f1.keywords: NOCSH
+ms.custom: ''
 document_id: 3d964547-6b38-cc5f-6b2b-7a50a1c7dae9
 document_version_independent_id: fa5850f9-1b92-9727-c344-bcffc227cbd6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-plan.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 32c82af6-0bf7-908c-6b0f-2fe82660f4ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-plan.md
 ---
 
-# Plan Direct Routing - Microsoft Teams | Microsoft Learn
+# Plan Direct Routing - Microsoft Teams
 
 Direct Routing enables organizations to connect their own telephony infrastructure to Microsoft Teams Phone by using a supported, customer-provided Session Border Controller (SBC). This allows organizations to use existing PSTN carriers, integrate third-party telephony systems, and maintain greater control over their voice infrastructure.
 

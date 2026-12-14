@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Integrate custom collaboration applications with Microsoft 365 - Microsoft Teams | Microsoft Learn
+description: Learn about how to integrate custom collaboration applications with Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/collaboration-integration
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 83e8e104-b070-b25d-b077-00580582e6c6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: daro
-ms.date: 2025-01-09T00:00:00.0000000Z
-author: officedocspr5
-ms.author: odocspr
+ms.date: 2025-01-09T00:00:00Z
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: integration
 audience: admin
@@ -19,37 +22,25 @@ ms.service: msteams
 ms.subservice: msteams-admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-ms.collection:
-- M365-collaboration
-description: Learn about how to integrate custom collaboration applications with Microsoft 365.
-locale: en-us
+f1.keywords: NOCSH
+ms.collection: M365-collaboration
 document_id: 8f954985-6365-b0d5-aa91-1761916bb57c
 document_version_independent_id: 8f954985-6365-b0d5-aa91-1761916bb57c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/collaboration-integration.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: collaboration-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/collaboration-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 83e8e104-b070-b25d-b077-00580582e6c6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/collaboration-integration.md
 ---
 
-# Integrate custom collaboration applications with Microsoft 365 - Microsoft Teams | Microsoft Learn
+# Integrate custom collaboration applications with Microsoft 365 - Microsoft Teams
 
 This article provides an overview of collaboration-related integrations in Microsoft 365 services. This topic may be of interest to independent software developers (ISVs) developing applications that integrate with Microsoft 365. Resources to learn how to create these types of integrations in any application are included in the following sections. APIs are also available to export data from Teams for use in such custom applications.
 
@@ -161,4 +152,4 @@ As you start working with Microsoft Graph, check out these references to get sta
 - [Best practices for working with Microsoft Graph](/en-us/graph/best-practices-concept).
 - [Export options for switching from Microsoft Teams](migration-from-teams).
 
-Developers and admins who are working with and implementing the scenarios described in this article can obtain assistance from Microsoft and its engineers, including managed technical support, by emailing InteropHelp@microsoft.com.
+Developers and admins who are working with and implementing the scenarios described in this article can obtain assistance from Microsoft by visiting [Graph Support](https://developer.microsoft.com/en-us/graph/support).

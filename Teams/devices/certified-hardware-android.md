@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Rooms on Android certified devices - Microsoft Teams | Microsoft Learn
+description: Find lists of certified systems and peripherals for use with Microsoft Teams Rooms systems on Android.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/certified-hardware-android
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 45020365-9840-7988-6ed2-7fca7d03fa9b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: divank
-ms.date: 2026-02-19T00:00:00.0000000Z
+ms.date: 2026-02-19T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -21,38 +24,26 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier2
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-ms.custom:
-- seo-marvel-mar2020
-description: Find lists of certified systems and peripherals for use with Microsoft Teams Rooms systems on Android.
-locale: en-us
+ms.custom: seo-marvel-mar2020
 document_id: e7d5e9fc-0da1-8b87-c728-437d5cb42c1b
 document_version_independent_id: e7d5e9fc-0da1-8b87-c728-437d5cb42c1b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/certified-hardware-android.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/certified-hardware-android
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/certified-hardware-android.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: 45020365-9840-7988-6ed2-7fca7d03fa9b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/certified-hardware-android.md
 ---
 
-# Teams Rooms on Android certified devices - Microsoft Teams | Microsoft Learn
+# Teams Rooms on Android certified devices - Microsoft Teams
 
 The Microsoft Teams Devices Certification Program ensures devices meet a high standard, with higher performance targets and quality metrics across the entire Teams experience (audio, video, user interface). Microsoft and OEM partners are actively working together to ensure devices meet all certification requirements, including security, audio and video quality, Teams experience, and accessibility.
 
@@ -88,6 +79,7 @@ For updates regarding certification and/or Microsoft support end dates, see [And
 | Barco ClickShare Hub Core (C-100RS) or Pro (C-300RS) + Logitech Meetup2 video bar | `4.02.01.0034 ` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |
 | Barco Control Panel (CSTUC001) | `N/A` | August 15, 2028 | Compatible with Barco ClickShare Hub Core and ClickShare Hub Pro | `N/A` |
 | Barco ClickShare Button (CSBTN005) | `N/A` | August 15, 2028 | Compatible with Barco ClickShare Hub Core and ClickShare Hub Pro | `N/A` |
+| BIAMP Devio UCX 2000 + Apprimo Touch 10 UCX-T + Vidi-280 + Parlé DCM-XA + Desono C-IC6 | `1.1.0+243.547077cf` | October 15, 2029 | Large rooms (4.5 m x 8.5 m) | 15 |
 | BIAMP Devio UCX 1000 + Apprimo Touch 10 UCX-T + Parlé VBC 2800 | `1.0.0+37.c7caca4d` | October 15, 2029 | Small Meeting Room (4.5 m x 4.5 m) | 15 |
 | BIAMP Devio UCX 1000 + Apprimo Touch 10 UCX-T + Parlé VBC 2800 | `1.0.0+37.c7caca4d` | October 15, 2029 | Medium size room (4.5 m x 6 m) | 15 |
 | Cisco Room Bar Pro | `ce11.23.0.10` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |
@@ -101,11 +93,13 @@ For updates regarding certification and/or Microsoft support end dates, see [And
 | Cisco Room Kit EQX | `ce11.23.0.10` | August 15, 2028 | Large Meeting Room (4.5 m x 8.5 m) | 13 |
 | Cisco Board Pro G2 55 | `ce11.27.0.5` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |
 | Cisco Board Pro G2 75 | `ce11.27.0.5` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |
-| Cisco Desk Pro G2 | `ce26.2.0.41` | October 15, 2030 | Focus Room (2.4 m x 2.4 m) | 15 |
-| Cisco Room Kit Pro G2 | `ce26.5.0.29` | October 15, 2030 | Large rooms (4.5 m x 8.5 m) | 15 |
+| Cisco Desk Pro G2 | `ce26.2.0.41` | October 15, 2029 | Focus Room (2.4 m x 2.4 m) | 15 |
+| Cisco Room Kit Pro G2 | `ce26.5.0.29` | October 15, 2029 | Large rooms (4.5 m x 8.5 m) | 15 |
 | Cisco Board Pro G3 55 | `ce26.5.0.16` | October 15, 2029 | Medium size room (4.5 m x 6 m) | 15 |
 | Cisco Board Pro G3 75 | `ce26.5.0.16` | October 15, 2029 | Medium size room (4.5 m x 6 m) | 15 |
-| CCE-4100 + TS-1080-UC + Jabra Panacast 50 | `1.0001.0049` | August 15, 2028 | Small size room (4.5 m x 4.5 m) | 13 |
+| Crestron CCE-4100 + TS-1080-UC + Jabra Panacast 50 | `1.0001.0049` | August 15, 2028 | Small size room (4.5 m x 4.5 m) | 13 |
+| Crestron CCE-4200 + TS-1080-UC + NAX-AP100/ 1x sennheiser TCCM + 2xPOE + Speakers + Huddly L1 camera | `1.0001.0049 ` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |
+| Crestron CCE-4200 + TS-1080-UC + NAX-AP100/ 2x sennheiser TCCM + 4xPOE + Speakers + i12 camera | `1.0001.0049 ` | August 15, 2028 | Large rooms (4.5 m x 8.5 m) | 13 |
 | Crestron AIO Video Bar 70 | `3.0.4096` | August 15, 2028 | Large meeting room (4.5 m x 8.5 m) | 13 |
 | Crestron Touch Console TS-1070 | `3.2.1045 ` | August 15, 2028 | Compatible with Crestron AIO Video Bar 70 | 13 |
 | DTEN Bar | `1.4.20` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 12 |
@@ -124,7 +118,7 @@ For updates regarding certification and/or Microsoft support end dates, see [And
 | Jabra PanaCast 40 VBS | `1.4.0-10` | August 15, 2028 | Small meeting room (4.5 m x 4.5 m) | 13 |
 | Jabra PanaCast Touch Console | `5.0.0-306 ` | August 15, 2028 | Compatible with Jabra PanaCast 55 VBS, Jabra PanaCast 50 VBS and PanaCast 40 VBS | 13 |
 | Logitech Rally Bar 2 (VR0050) | `CollabOS 2.1.78` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |
-| Logitech Tap IP 2 Touch console (VR0053) | `CollabOS-2.1.178` | October 4, 2028 | Compatible with Logitech Rally Bar 2 | 14 |
+| Logitech Tap IP 2 Touch console (VR0053) | `CollabOS-2.1.178` | October 4, 2028 | Compatible with Logitech Rally Bar Huddle, Rally Bar 2, and Rally Board 65 | 14 |
 | Logitech Tap USB Touch Console | `N/A` | August 15, 2028 | Compatible with Logitech Rally Bar, Rally Bar Mini, Roommate, Rally Board 65 and Rally Bar 2 | `N/A` |
 | Logitech Rally Bar (VR0019) | `CollabOS-2.0.23` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 12 |
 | Logitech Rally Bar Mini (VR0020) | `CollabOS-2.0.23` | August 15, 2028 | Small Meeting Room (4.5 m x 4.5 m) | 12 |
@@ -137,9 +131,8 @@ For updates regarding certification and/or Microsoft support end dates, see [And
 | MAXHUB XBar V50 | `ATB001.00.20250326.1141 ` | August 15, 2028 | Small Meeting Room (4.5 m x 4.5 m) | 13 |
 | MAXHUB XBar V70 | `ATB001.00.20250609.2146 ` | August 15, 2028 | Medium size Room (4.5 m x 6 m) | 13 |
 | MAXHUB Panel AP30 | `ATT101.00.20250609.1756 ` | August 15, 2028 | Compatible with XBar 50, XBar 70 | 13 |
-| Neat Pad Gen 2 Touch Console (nf25a5) | `NFA5.20260629.0156` | October 15, 2030 | Compatible with Neat Bar Gen 2, Neat Bar Pro, Neat Board 50, Neat Board Pro | 15 |
-| Neat Board 32 | `NFM2.20260729.1459` | October 15, 2030 | Focus Room (2.4 m x 2.4 m) | 15 |
-| Neat Bar Pro (nf21d1) + Shure Complete Room Bundle | `NFD1.20241113.0013` | September 3, 2026 (re-certification is pending) | Medium size room (4.5 m x 6 m) | 10 |
+| Neat Pad Gen 2 Touch Console (nf25a5) | `NFA5.20260629.0156` | October 15, 2029 | Compatible with Neat Bar Gen 2, Neat Bar Pro, Neat Board 50, Neat Board Pro | 15 |
+| Neat Board 32 | `NFM2.20260729.1459` | October 15, 2029 | Focus Room (2.4 m x 2.4 m) | 15 |
 | Neat Bar Pro (nf21d1) | `NFD2.20250720.0103 ` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |
 | Neat Pad Touch Console (nf19a1) | `NFA2.20250720.0059` | August 15, 2028 | Compatible with Neat Bar Gen 2, Neat Bar, Neat Bar Pro, Neat Board 50, Neat Board & Neat Board Pro 65 | 13 |
 | Neat Board 50 (nf22h1) | `NFH2.20250720.0103 ` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |
@@ -147,7 +140,7 @@ For updates regarding certification and/or Microsoft support end dates, see [And
 | Neat Board Pro 65 (nf23k1) | `NFK2.20250720.0103 ` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |
 | Neat Pad Pro Touch Console (nf25j1) | `NFJ2.20260318.0053` | October 15, 2029 | Compatible with Neat Bar Gen 2, Neat Bar Pro, Neat Board 50, Neat Board Pro | 15 |
 | Neat Center | N/A | August 15, 2028 | Compatible with Neat Bar Gen 2 + Neat Pad Touch Console | N/A |
-| Meeting Owl 5 Pro | `6.9.35.94 ` | October 15, 2030 | Small Meeting Room (4.5 m x 4.5 m) | 15 |
+| Meeting Owl 5 Pro | `6.9.35.94 ` | October 15, 2029 | Small Meeting Room (4.5 m x 4.5 m) | 15 |
 | Owl Tablet (USB touch console) | N/A | October 15, 2030 | Compatible with Meeting Owl 5 Pro | N/A |
 | Poly Studio X32 | `5.0.0.418601 ` | August 15, 2028 | Small meeting room (4.5 m x 4.5 m) | 13 |
 | Poly Studio X52 | `5.0.0.418601 ` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |
@@ -183,15 +176,20 @@ Devices must be updated to newer application releases (when available) to remain
 > 
 > ## Firmware versions released to Public cloud
 
-** Audiocodes **
+ **Audiocodes** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
+| AudioCodes RXV200-ES | `3.2.795 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `TPBA.251030.138` | December 11,2026 |
+| AudioCodes RXPad-ES | `3.2.795 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `TPBA.251030.138` | December 11,2026 |
+| Audiocodes RXV81 | `3.2.795 (AOSP)` | 2.8.950 | Teams client: `1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407 ` Admin Agent: `1.0.0.202609172331.product (870)` | December 09, 2026 |
+| Audiocodes RX-Pad | `3.2.795 (AOSP)` | 2.8.950 | Teams client: `1.0.96.2026261804` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407 ` Admin Agent: `1.0.0.202609172331.product (870)` | December 09, 2026 |
+| Audiocodes RXV200 | `3.2.795 (AOSP)` | 2.8.950 | Teams client: `1.0.96.2026261804` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407 ` Admin Agent: `1.0.0.202609172331.product (870)` | December 09, 2026 |
 | AudioCodes RXV200-ES | `3.2.666 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026144512` Microsoft Intune: `26.06.0` Authenticator: `6.2607.4685` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.138` | October 19, 2026 |
 | AudioCodes RXPad-ES | `3.2.666 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026144512` Microsoft Intune: `26.06.0` Authenticator: `6.2607.4685` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.138` | October 19, 2026 |
 | Audiocodes RXV81 | `3.0.654 (AOSP)` | 2.8.950 | Teams client: `1449/1.0.96.2026129709 ` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202604060507.product (820)` | September 15, 2026 |
-| Audiocodes RX-Pad | `3.0.654 (AOSP)` | 2.8.950 | Teams client: `1449/1.0.96.2025421910` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202604060507.product (820)` | September 15, 2026 |
-| Audiocodes RXV200 | `3.0.654 (AOSP)` | 2.8.950 | Teams client: `1449/1.0.96.2025421910` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202604060507.product (820)` | September 15, 2026 |
+| Audiocodes RX-Pad | `3.0.654 (AOSP)` | 2.8.950 | Teams client: `1449/1.0.96.2026129709` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202604060507.product (820)` | September 15, 2026 |
+| Audiocodes RXV200 | `3.0.654 (AOSP)` | 2.8.950 | Teams client: `1449/1.0.96.2026129709` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202604060507.product (820)` | September 15, 2026 |
 | AudioCodes RXV200-ES | `3.2.417 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026142702` Microsoft Intune: `26.03.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.034` | September 10, 2026 |
 | AudioCodes RXPad-ES | `3.2.417 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026142702` Microsoft Intune: `26.03.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.034` | September 10, 2026 |
 | Audiocodes RXV81 | `3.0.573 (AOSP)` | 2.8.950 | Teams client: `1449/1.0.96.2025421910` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | April 07, 2026 |
@@ -239,7 +237,7 @@ Devices must be updated to newer application releases (when available) to remain
 | Audiocodes RX-Pad | `2.0.369` | N/A | Teams client: `1449/1.0.97.2023062301` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202305022347.product` | July 24, 2023 |
 | Audiocodes RXV81 | `2.0.268` | N/A | Teams client: `1449/1.0.96.2023041207` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202301162118.product` | May 30, 2023 |
 
-** Barco **
+ **Barco** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
@@ -254,14 +252,14 @@ Devices must be updated to newer application releases (when available) to remain
 | Barco ClickShare Hub Core (C-100RS) | `04.02.01.0034 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2505.3166` Admin Agent: `1.0.0.202505080136.product (784)` | March 3, 2026 |
 | Barco ClickShare Hub Pro (C-300RS) | `04.02.01.0034 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2505.3166` Admin Agent: `1.0.0.202505080136.product (784)` | March 3, 2026 |
 
-** Cisco **
+ **Cisco** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
-| Cisco Desk Pro G2 | `ce ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | November 18, 2026 |
-| Cisco Room Kit Pro G2 | `ce ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | November 18, 2026 |
-| Cisco Board Pro G3 55 | `ce ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | November 18, 2026 |
-| Cisco Board Pro G3 75 | `ce ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | November 18, 2026 |
+| Cisco Desk Pro G2 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | November 18, 2026 |
+| Cisco Room Kit Pro G2 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | November 18, 2026 |
+| Cisco Board Pro G3 55 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | November 18, 2026 |
+| Cisco Board Pro G3 75 | `ce 27.0.1.5 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` MDEP: `VPA1.250815.074  ` | November 18, 2026 |
 | Cisco Board Pro 55 | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | November 18, 2026 |
 | Cisco Board Pro 75 | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | November 18, 2026 |
 | Cisco Room Bar | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | November 18, 2026 |
@@ -587,7 +585,7 @@ Devices must be updated to newer application releases (when available) to remain
 | Cisco Board Pro 55 | `11.3.1.16` | N/A | Teams client: `1449/1.0.96.2023010302` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202209060820.product` | March 30, 2023 |
 | Cisco Board Pro 75 | `11.3.1.16` | N/A | Teams client: `1449/1.0.96.2023010302` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202209060820.product` | March 30, 2023 |
 
-** Crestron **
+ **Crestron** 
 
 | Device model | Latest firmware version | Minimum firmware version | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
@@ -600,7 +598,7 @@ Devices must be updated to newer application releases (when available) to remain
 | Crestron AIO Video Bar 70 | `1.240912.1415` | N/A | Teams client: `1449/1.0.96.2024080804 ` Company Portal: `5.0.6152.0` Admin Agent: `1.0.0.202402202353.product` | November 11, 2024 |
 | Crestron Touch Panel TS-1070 | `2.005.1054.001` | N/A | Teams client: `1449/1.0.96.2024080804 ` Company Portal: `5.0.6152.0` Admin Agent: `1.0.0.202402202353.product` | November 11, 2024 |
 
-** DTEN **
+ **DTEN** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
@@ -646,7 +644,7 @@ Devices must be updated to newer application releases (when available) to remain
 | DTEN D7X 55" | `1.4.3.3` | N/A | Teams client: `1449/1.0.96.2023060802` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202305022347.product` | September 14, 2023 |
 | DTEN D7X 55" | `1.2.7.0` | N/A | Teams client: `1449/1.0.96.2022120503` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202301162118.product` | April 18, 2023 |
 
-** EPOS **
+ **EPOS** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
@@ -664,10 +662,13 @@ Devices must be updated to newer application releases (when available) to remain
 | EPOS EXPAND Vision 5T | `v1.4.23139.07` | N/A | Teams client: `1449/1.0.96.2023041207` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202205230848.product` | June 23, 2023 |
 | EPOS EXPAND Control 3C | `v1.4.23139.06` | N/A | Teams client: `1449/1.0.96.2023041207` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202205230848.product` | June 23, 2023 |
 
-** Jabra **
+ **Jabra** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
+| Jabra Panacast 55 VBS | `7.13.0-14 (AOSP)` | `7.7.0-23` | Teams client: `1449/1.0.96.2026144512` Microsoft Intune: `25.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPB8.250130.047` | December 10, 2026 |
+| Jabra Panacast 50 VBS | `7.13.0-14 (AOSP)` | `7.7.0-23` | Teams client: `1449/1.0.96.2026144512` Microsoft Intune: `25.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPB8.250130.047` | December 10, 2026 |
+| Jabra Panacast TC | `11.16.0-21 (AOSP)` | `10.2.0-20` | Teams client: `1449/1.0.96.2026144512` Microsoft Intune: `25.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.106` | December 10, 2026 |
 | Jabra Panacast 40 VBS | `5.12.0-43 (AOSP)` | `4.2.0-21` | Teams client: `1449/1.0.96.2026144512 ` Microsoft Intune: `26.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.106` | October 28, 2026 |
 | Jabra Panacast TC | `11.13.0-33 (AOSP)` | `10.2.0-20` | Teams client: `1449/1.0.96.2026144512 ` Microsoft Intune: `26.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.106` | October 28, 2026 |
 | Jabra Panacast 40 VBS | `4.2.0-21 (AOSP)` | `3.4.0-19` | Teams client: `1449/1.0.96.2026100103` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202604060507.product (820)` | August 24, 2026 |
@@ -691,7 +692,7 @@ Devices must be updated to newer application releases (when available) to remain
 | Jabra Panacast 50 VBS | `1.17.4-1` | N/A | Teams client: `1449/1.0.96.2023062301` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202306202019.product` | January 30, 2024 |
 | Jabra Panacast TC | `1.17.4-1` | N/A | Teams client: `1449/1.0.96.2023062301` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202306202019.product` | January 30, 2024 |
 
-** Logitech **
+ **Logitech** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
@@ -807,10 +808,13 @@ Devices must be updated to newer application releases (when available) to remain
 | Logi Rallybar Mini (VR0020) | `1.8.295` | N/A | Teams client: `1449/1.0.96.2022090606` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202209060820.product` | February 26, 2023 |
 | Logi RoomMate (VR0030) | `1.8.536` | N/A | Teams client: `1449/1.0.96.2022090606` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202209060820.product` | February 26, 2023 |
 
-** MaxHub **
+ **MaxHub** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
+| XBar V70 | `ATB001.00.20261028.0005 (AOSP)` | 'N/A' | Teams client: `1449/1.0.96.2026249711` Microsoft Intune: `26.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.092` | December 10, 2026 |
+| XBar V50 | `ATB001.00.20261028.0005 (AOSP)` | 'N/A' | Teams client: `1449/1.0.96.2026249711` Microsoft Intune: `26.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.092` | December 10, 2026 |
+| Panel AP30 | `ATT101.00.20261027.2355 (AOSP)` | 'N/A' | Teams client: `1449/1.0.96.2026249711` Microsoft Intune: `26.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.092` | December 10, 2026 |
 | XBar V70 | `ATB001.00.20260525.1443 (AOSP)` | '1449/1.0.96.2026100103' | Teams client: `1449/1.0.96.2026087210` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202604060507.product (820)` | June 17, 2026 |
 | XBar V50 | `ATB001.00.20260525.1443 (AOSP)` | '1449/1.0.96.2026100103' | Teams client: `1449/1.0.96.2026087210` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202604060507.product (820)` | June 17, 2026 |
 | Panel AP30 | `ATT101.00.20260524.0044 (AOSP)` | '1449/1.0.96.2026100103' | Teams client: `1449/1.0.96.2026087210` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202604060507.product (820)` | June 17, 2026 |
@@ -824,7 +828,7 @@ Devices must be updated to newer application releases (when available) to remain
 | XBar V50 | `ATB001.00.20251028.2101 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025208203` Microsoft Intune: `25.02.1` Authenticator: `6.2505.3166` Admin Agent: `1.0.0.202505080136.product (784)` | November 13, 2025 |
 | Panel AP30 | `ATT101.00.20251028.2234 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025208203` Microsoft Intune: `25.02.1` Authenticator: `6.2505.3166` Admin Agent: `1.0.0.202505080136.product (784)` | November 13, 2025 |
 
-** Neat **
+ **Neat** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
@@ -945,10 +949,27 @@ Devices must be updated to newer application releases (when available) to remain
 | Neat Board (nf20c1) | `NFC1.20221128.0009` | N/A | Teams client: `1449/1.0.96.2022120503` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202209060820.product` | February 16, 2023 |
 | Neat Pad touch console (nf19a1) | `NFA1.20221128.0005` | N/A | Teams client: `1449/1.0.96.2022120503` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202209060820.product` | February 16, 2023 |
 
-** HP | Poly **
+ **Owl Labs** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
+| Owl-MO5P | `6.9.36.21 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026126803` Microsoft Intune: `26.03.1` Authenticator: `6.2605.3066 ` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `VPA0.250418.327` | December 10, 2026 |
+
+ **HP | Poly** 
+
+| Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
+| --- | --- | --- | --- | --- |
+| Poly Studio X32 | `5.1.0-448936 (AOSP)` | 4.6.0-436380 | Teams client: `1449/1.0.96.2026261804` Microsoft Intune: `26.06.3` Authenticator: `6.2607.4685 ` Admin Agent: `1.0.0.202608280411.product (865)` | December 11, 2026 |
+| Poly Studio X52 | `5.1.0-448936 (AOSP)` | 4.6.0-436380 | Teams client: `1449/1.0.96.2026261804` Microsoft Intune: `26.06.3` Authenticator: `6.2607.4685 ` Admin Agent: `1.0.0.202608280411.product (865)` | December 11, 2026 |
+| Poly Studio X72 | `5.1.0-448936 (AOSP)` | 4.6.0-436380 | Teams client: `1449/1.0.96.2026261804` Microsoft Intune: `26.06.3` Authenticator: `6.2607.4685 ` Admin Agent: `1.0.0.202608280411.product (865)` | December 11, 2026 |
+| Poly Studio G62 | `5.1.0-448936 (AOSP)` | 4.6.0-436380 | Teams client: `1449/1.0.96.2026261804` Microsoft Intune: `26.06.3` Authenticator: `6.2607.4685 ` Admin Agent: `1.0.0.202608280411.product (865)` | December 11, 2026 |
+| Poly TC10 | `7.1.0.7003006 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804` Microsoft Intune: `26.06.3` Authenticator: `6.2607.4685 ` Admin Agent: `1.0.0.202608280411.product (865)` | December 11, 2026 |
+| Poly Studio X30 | `4.7.2-480045 (AOSP)` | 4.6.0-436380 | Teams client: `1449/1.0.96.2026261804` Microsoft Intune: `26.06.3` Authenticator: `6.2607.4685 ` Admin Agent: `1.0.0.202608280411.product (865)` | December 11 |
+| Poly Studio X50 | `4.7.2-480045 (AOSP)` | 4.6.0-436380 | Teams client: `1449/1.0.96.2026261804` Microsoft Intune: `26.06.3` Authenticator: `6.2607.4685 ` Admin Agent: `1.0.0.202608280411.product (865)` | December 11 |
+| Poly Studio X70 | `4.7.2-480045 (AOSP)` | 4.6.0-436380 | Teams client: `1449/1.0.96.2026261804` Microsoft Intune: `26.06.3` Authenticator: `6.2607.4685 ` Admin Agent: `1.0.0.202608280411.product (865)` | December 11 |
+| Poly Studio G7500 | `4.7.2-480045 (AOSP)` | 4.6.0-436380 | Teams client: `1449/1.0.96.2026261804` Microsoft Intune: `26.06.3` Authenticator: `6.2607.4685 ` Admin Agent: `1.0.0.202608280411.product (865)` | December 11 |
+| Poly TC8 | `6.7.2.7002977 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804` Microsoft Intune: `26.06.3` Authenticator: `6.2607.4685 ` Admin Agent: `1.0.0.202608280411.product (865)` | December 11 |
+| Poly TC10 | `6.7.2.7002977 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026261804` Microsoft Intune: `26.06.3` Authenticator: `6.2607.4685 ` Admin Agent: `1.0.0.202608280411.product (865)` | December 11 |
 | Poly Studio X32 | `5.0.1.470014 (AOSP)` | 4.6.0-436380 | Teams client: `1449/1.0.96.2025421910` Microsoft Intune: `25.02.1` Authenticator: `6.2512.8111` Admin Agent: `1.0.0.202511230136.product (803)` | September 21, 2026 |
 | Poly Studio X52 | `5.0.1.470014 (AOSP)` | 4.6.0-436380 | Teams client: `1449/1.0.96.2025421910` Microsoft Intune: `25.02.1` Authenticator: `6.2512.8111` Admin Agent: `1.0.0.202511230136.product (803)` | September 21, 2026 |
 | Poly Studio X72 | `5.0.1.470014 (AOSP)` | 4.6.0-436380 | Teams client: `1449/1.0.96.2025421910` Microsoft Intune: `25.02.1` Authenticator: `6.2512.8111` Admin Agent: `1.0.0.202511230136.product (803)` | September 21, 2026 |
@@ -1122,7 +1143,7 @@ Devices must be updated to newer application releases (when available) to remain
 | Poly Studio G7500 | `4.0.0-376092` | N/A | Teams client: `1449/1.0.96.2022120503` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202209060820.product` | March 23, 2023 |
 | Poly TC8 | `4.0.0.210993` | N/A | Teams client: `1449/1.0.96.2022120503` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202209060820.product` | March 23, 2023 |
 
-** Shure **
+ **Shure** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
@@ -1131,7 +1152,7 @@ Devices must be updated to newer application releases (when available) to remain
 | IntelliMix Bar Pro IMXBP | `1.3.0.68 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025421910` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202511230136.product (803)` | June 25, 2026 |
 | IntelliMix Touch Panel IMXTP10 | `1.3.0.53 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025421910` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202511230136.product (803)` | June 25, 2026 |
 
-** Yealink **
+ **Yealink** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
@@ -1220,7 +1241,7 @@ Devices must be updated to newer application releases (when available) to remain
 > 
 > ## Firmware versions released to Federal clouds
 
-** Audiocodes **
+ **Audiocodes** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date | Cloud |
 | --- | --- | --- | --- | --- | --- |
@@ -1237,7 +1258,7 @@ Devices must be updated to newer application releases (when available) to remain
 | Audiocodes RX-Pad | `2.6.280` | N/A | Teams client: `1449/1.0.96.2024080804` Company Portal: `5.0.6152.0` Admin Agent: `1.0.0.202407050618.product` | August 29, 2025 | GCCH |
 | Audiocodes RXV200 | `2.6.280` | N/A | Teams client: `1449/1.0.96.2024080804` Company Portal: `5.0.6152.0` Admin Agent: `1.0.0.202407050618.product` | August 29, 2025 | GCCH |
 
-** Cisco **
+ **Cisco** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date | Cloud |
 | --- | --- | --- | --- | --- | --- |
@@ -1373,7 +1394,7 @@ Devices must be updated to newer application releases (when available) to remain
 | Cisco Room Kit EQ | `11.11.1.10` | N/A | Teams client: `1449/1.0.96.2023111001` Company Portal: `5.0.6061.0` Admin Agent: `1.0.0.202310260109.product` | January 25, 2024 | GCCH |
 | Cisco Navigator | `11.11.1.10` | N/A | Teams client: `1449/1.0.96.2023111001` Company Portal: `5.0.6061.0` Admin Agent: `1.0.0.202310260109.product` | January 25, 2024 | GCCH |
 
-** Logitech **
+ **Logitech** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date | Cloud |
 | --- | --- | --- | --- | --- | --- |
@@ -1421,7 +1442,7 @@ Devices must be updated to newer application releases (when available) to remain
 | Logi RoomMate (VR0030) | `1.10.175` | N/A | Teams client: `1449/1.0.96.2023062301` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202306202019.product` | February 2, 2023 | GCCH |
 | Logi TAP IP (VR0029) | `1.10.129` | N/A | Teams client: `1449/1.0.96.2023062301` Company Portal: `5.0.5484.0` Admin Agent: `1.0.0.202306202019.product` | February 2, 2023 | GCCH |
 
-** Neat **
+ **Neat** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date | Cloud |
 | --- | --- | --- | --- | --- | --- |
@@ -1465,7 +1486,7 @@ Devices must be updated to newer application releases (when available) to remain
 | Neat Board 50 (nf22h1) | `NFH1.20240312.0005` | N/A | Teams client: `1449/1.0.96.2024032804` Company Portal: `5.0.6061.0` Admin Agent: `1.0.0.202310260109.product` | April 30, 2024 | GCCH |
 | Neat Pad touch console (nf19a1) | `NFA1.20240312.0503` | N/A | Teams client: `1449/1.0.96.2024032804` Company Portal: `5.0.6061.0` Admin Agent: `1.0.0.202310260109.product` | April 30, 2024 | GCCH |
 
-** HP | Poly **
+ **HP | Poly** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date | Cloud |
 | --- | --- | --- | --- | --- | --- |

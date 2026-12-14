@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage email communications for events - Microsoft Teams | Microsoft Learn
+description: Learn how to manage email communications for events in the Microsoft Teams admin center and through PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-email-communications
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d6d1bb1b-1a02-f3d1-b2ce-39c442149b1c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,36 +19,28 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-events
 ms.reviewer: absri
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-description: Learn how to manage email communications for events in the Microsoft Teams admin center and through PowerShell.
-locale: en-us
 document_id: 578bacbc-93b1-6035-7fad-48a3114704e5
 document_version_independent_id: 578bacbc-93b1-6035-7fad-48a3114704e5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-email-communications.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-email-communications
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-email-communications.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d6d1bb1b-1a02-f3d1-b2ce-39c442149b1c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-email-communications.md
 ---
 
-# Manage email communications for events - Microsoft Teams | Microsoft Learn
+# Manage email communications for events - Microsoft Teams
 
 **APPLIES TO:**![Image of a x for no](/en-us/office/media/icons/cancel-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

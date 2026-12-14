@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Local Media Optimization for Direct Routing - Microsoft Teams | Microsoft Learn
+description: Configure Local Media Optimization for Direct Routing
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-media-optimization-configure
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c731f830-74ad-9eae-5f53-6635e40fc00c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
@@ -22,37 +25,24 @@ ms.collection:
 - Tier1
 ms.reviewer: filippse
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Configure Local Media Optimization for Direct Routing
-locale: en-us
+f1.keywords: NOCSH
 document_id: ad0130c8-4343-ba04-cd55-0c3305a14347
 document_version_independent_id: 24db6f00-bfdc-ea9c-6922-e9f09e5cef27
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-media-optimization-configure.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-media-optimization-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-media-optimization-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: c731f830-74ad-9eae-5f53-6635e40fc00c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-media-optimization-configure.md
 ---
 
-# Configure Local Media Optimization for Direct Routing - Microsoft Teams | Microsoft Learn
+# Configure Local Media Optimization for Direct Routing - Microsoft Teams
 
 Configuration for Local Media Optimization is based on network settings that are common to other cloud voice features, such as Location-Based Routing and dynamic emergency calling. To learn more about network regions, network sites, network subnets, and trusted IP addresses, see [Network settings for cloud voice features](cloud-voice-network-settings).
 

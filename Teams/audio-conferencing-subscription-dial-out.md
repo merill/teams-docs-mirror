@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Audio Conferencing Dial-Out/Call Me At minutes - Microsoft Teams | Microsoft Learn
+description: Dial-Out and Call Me At minutes benefit. Each audio conferencing subscription provides 60-minutes per-user per-month to Zone A countries and regions.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/audio-conferencing-subscription-dial-out
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c0fba945-0b13-a925-733c-e12e33d020c7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: mikedav, oscarr
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-10-08T00:00:00Z
 ms.topic: concept-article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,36 +28,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Licensing
 - seo-marvel-mar2020
-description: Dial-Out and Call Me At minutes benefit. Each audio conferencing subscription provides 60-minutes per-user per-month to Zone A countries and regions.
-locale: en-us
 document_id: 037fe22c-ba09-e381-231d-c37f6bb2a774
 document_version_independent_id: e8046130-d407-3155-53c5-9043110cd793
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/audio-conferencing-subscription-dial-out.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: audio-conferencing-subscription-dial-out
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/audio-conferencing-subscription-dial-out.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c0fba945-0b13-a925-733c-e12e33d020c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/audio-conferencing-subscription-dial-out.md
 ---
 
-# Audio Conferencing Dial-Out/Call Me At minutes - Microsoft Teams | Microsoft Learn
+# Audio Conferencing Dial-Out/Call Me At minutes - Microsoft Teams
 
 ## Microsoft Teams and Audio Conferencing
 

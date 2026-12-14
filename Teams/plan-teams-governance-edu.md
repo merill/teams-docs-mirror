@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Education FAQ for IT admins - Microsoft Teams | Microsoft Learn
+description: Answers to frequently asked questions from administrators of Microsoft Education groups who use Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/plan-teams-governance-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 59f719ba-21e3-256c-83d5-a0834a72d812
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,41 +18,32 @@ ms.topic: faq
 ms.service: msteams
 ms.subservice: teams-education
 ms.reviewer: rowille
-ms.date: 2018-07-27T00:00:00.0000000Z
+ms.date: 2018-07-27T00:00:00Z
 audience: admin
-description: Answers to frequently asked questions from administrators of Microsoft Education groups who use Teams.
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - tier2
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 815d1ce1-cb68-25b5-6a59-435461559495
 document_version_independent_id: 1f6ac386-4ca4-1cde-bae0-ed6df8c94d61
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/plan-teams-governance-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-teams-governance-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/plan-teams-governance-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 59f719ba-21e3-256c-83d5-a0834a72d812
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/plan-teams-governance-edu.md
 ---
 
-# Microsoft Education FAQ for IT admins - Microsoft Teams | Microsoft Learn
+# Microsoft Education FAQ for IT admins - Microsoft Teams
 
 Tip
 

@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Teams for Web - Overview and prerequisites - Microsoft Teams | Microsoft Learn
+description: Learn about Teams for Web - Overview and prerequisites
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-client-web
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3d5f8183-f6ed-d615-7f94-f962d548d31f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: odocspr
-author: officedocspr5
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: overview
-ms.date: 2025-08-15T00:00:00.0000000Z
+ms.date: 2025-08-15T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -22,34 +25,25 @@ ms.collection:
 - m365initiative-deployteams
 ms.reviewer: sburkman
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn about Teams for Web - Overview and prerequisites
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: d3ecfde1-818b-ffb5-aabf-2e3df0a72b3f
 document_version_independent_id: d3ecfde1-818b-ffb5-aabf-2e3df0a72b3f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-client-web.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-client-web
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-client-web.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3d5f8183-f6ed-d615-7f94-f962d548d31f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-client-web.md
 ---
 
-# Teams for Web - Overview and prerequisites - Microsoft Teams | Microsoft Learn
+# Teams for Web - Overview and prerequisites - Microsoft Teams
 
 The Teams for Web is envisioned from the ground up with performance in mind, providing a faster, simpler, and more flexible experience. The Teams client installs and loads faster, letting you launch the app and join meetings more quickly, giving you more time to focus on business tasks.
 

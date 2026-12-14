@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Microsoft Teams add-on licenses - Microsoft Teams | Microsoft Learn
+description: Learn about Microsoft add-on licenses for Microsoft Teams and the capabilities you get with each license.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-add-on-licensing/microsoft-teams-add-on-licensing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: eea50309-6391-f11b-86f7-5c45beda7bda
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: pamgreen
 ms.reviewer: mikedav
-ms.date: 2026-03-26T00:00:00.0000000Z
+ms.date: 2026-03-26T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
@@ -25,37 +28,28 @@ ms.collection:
 - tier1
 - ContentFreshnessFY24
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.custom:
 - Licensing
 - LIL_Placement
-description: Learn about Microsoft add-on licenses for Microsoft Teams and the capabilities you get with each license.
-locale: en-us
 document_id: abae7324-861d-7ca7-7239-a5df8fd927d5
 document_version_independent_id: 8a30bd2f-9bc3-a0a8-8b31-d53836ead4d0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-add-on-licensing/microsoft-teams-add-on-licensing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-add-on-licensing/microsoft-teams-add-on-licensing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-add-on-licensing/microsoft-teams-add-on-licensing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: eea50309-6391-f11b-86f7-5c45beda7bda
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-add-on-licensing/microsoft-teams-add-on-licensing.md
 ---
 
-# Microsoft Teams add-on licenses - Microsoft Teams | Microsoft Learn
+# Microsoft Teams add-on licenses - Microsoft Teams
 
 This article is about Teams add-on licenses, which let you add capabilities for those Teams users in your organization who need them. The add-on licenses available to you depend on the Microsoft Teams plan you have.
 

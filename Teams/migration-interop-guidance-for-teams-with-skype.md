@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Migration and interoperability - Skype for Business - Microsoft Teams | Microsoft Learn
+description: Understand the fundamental concepts for managing your organization's transition to Teams from Skype for Business.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/migration-interop-guidance-for-teams-with-skype
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8745c1e5-6d0b-382d-7f36-3b696f3db134
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: reference
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: bjwhalen
-ms.date: 2018-05-24T00:00:00.0000000Z
-description: Understand the fundamental concepts for managing your organization's transition to Teams from Skype for Business.
+ms.date: 2018-05-24T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.dashboard.helparticle.coexistence
 - ms.teamsadmincenter.teamsupgrade.overview
 - seo-marvel-mar2020
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 49921e8a-55ac-f547-d4e2-d329f5089c2e
 document_version_independent_id: 91c3433a-3684-95cd-3426-4a5877b33106
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/migration-interop-guidance-for-teams-with-skype.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: migration-interop-guidance-for-teams-with-skype
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/migration-interop-guidance-for-teams-with-skype.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8745c1e5-6d0b-382d-7f36-3b696f3db134
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/migration-interop-guidance-for-teams-with-skype.md
 ---
 
-# Migration and interoperability - Skype for Business - Microsoft Teams | Microsoft Learn
+# Migration and interoperability - Skype for Business - Microsoft Teams
 
 Important
 
@@ -87,7 +78,7 @@ The modes are listed below. Cloud users must be TeamsOnly, and users homed on-pr
 | SfBOnly | Skype for Business | Skype for Business | No^3^ | Specialized scenario for organizations with strict requirements around data control. Teams is used only to join meetings scheduled by others. |
 |  |  |  |  |  |
 
-**Notes:**
+Note
 
 ^1^ The ability to join an existing meeting (whether scheduled in Teams or in Skype for Business) isn't governed by mode. By default, users can always join any meeting they are invited to.
 

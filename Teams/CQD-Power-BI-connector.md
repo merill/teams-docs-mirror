@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Install Power BI Connector to use CQD query templates - Microsoft Teams | Microsoft Learn
+description: Install Power BI Connector to use Call Quality Dashboard (CQD) query templates
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/cqd-power-bi-connector
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e19f1dfe-f5ee-30b1-7f08-3c86d327693d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: jamp
-ms.date: 2026-04-28T00:00:00.0000000Z
+ms.date: 2026-04-28T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,31 +27,23 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-description: Install Power BI Connector to use Call Quality Dashboard (CQD) query templates
-locale: en-us
 document_id: 067e8376-df94-9a44-5263-cd1fc84879bf
 document_version_independent_id: 924240c8-52c5-42db-36b8-28751f838784
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/CQD-Power-BI-connector.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cqd-power-bi-connector
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/CQD-Power-BI-connector.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-platformId: e19f1dfe-f5ee-30b1-7f08-3c86d327693d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/CQD-Power-BI-connector.md
 ---
 
-# Install Power BI Connector to use CQD query templates - Microsoft Teams | Microsoft Learn
+# Install Power BI Connector to use CQD query templates - Microsoft Teams
 
 Before you can use the Power BI query templates (PBIX files) for Microsoft Teams Call Quality Dashboard (CQD), you need to install the Microsoft Call Quality connector for Power BI, using the *MicrosoftCallQuality.pqx* file included in the [download](https://www.microsoft.com/download/details.aspx?id=102291).
 

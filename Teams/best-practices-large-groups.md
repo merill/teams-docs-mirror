@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Manage large teams in Microsoft Teams - best practices - Microsoft Teams | Microsoft Learn
+description: Learn about best practices for managing large teams in Microsoft Teams to meet your organization's needs.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/best-practices-large-groups
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 433e00c6-4aef-a154-bcde-438ab7b9e8e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.reviewer: 
-ms.date: 2025-03-13T00:00:00.0000000Z
-author: officedocspr5
-ms.author: odocspr
+ms.reviewer: ''
+ms.date: 2025-03-13T00:00:00Z
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: best-practice
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-description: Learn about best practices for managing large teams in Microsoft Teams to meet your organization's needs.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.custom:
 - seo-marvel-mar2020
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-locale: en-us
 document_id: e151c005-3dc7-763f-9811-7bb1fac2162c
 document_version_independent_id: 2718d9eb-25f5-2f93-aacc-427060f1016f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/best-practices-large-groups.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: best-practices-large-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/best-practices-large-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 433e00c6-4aef-a154-bcde-438ab7b9e8e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/best-practices-large-groups.md
 ---
 
-# Manage large teams in Microsoft Teams - best practices - Microsoft Teams | Microsoft Learn
+# Manage large teams in Microsoft Teams - best practices - Microsoft Teams
 
 Microsoft Teams is equally effective at facilitating communications between small groups with dozens of members and large groups with thousands of members. Review [Limits and specifications for Teams](limits-specifications-teams) for updates on team sizes. Increase in team size leads to unique management and operational challenges. This article describes best practices for creating and managing large teams comprised of thousands of members.
 

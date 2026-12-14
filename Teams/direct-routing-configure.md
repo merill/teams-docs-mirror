@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Configure Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn how to configure Microsoft Direct Routing to connect your on-premises telephony infrastructure to Teams Phone.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-configure
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4e396b74-3df8-fab8-66d9-3e06edcef218
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: filippse
-ms.date: 2026-03-16T00:00:00.0000000Z
+ms.date: 2026-03-16T00:00:00Z
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
@@ -26,34 +29,25 @@ ms.collection:
 - m365solution-scenario
 - highpri
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn how to configure Microsoft Direct Routing to connect your on-premises telephony infrastructure to Teams Phone.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 0a3a97bf-5eff-61a0-9bb0-f69f712fa834
 document_version_independent_id: 0fbf3b06-383b-54a3-ca13-92208ed9b4bc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-configure.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4e396b74-3df8-fab8-66d9-3e06edcef218
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-configure.md
 ---
 
-# Configure Direct Routing - Microsoft Teams | Microsoft Learn
+# Configure Direct Routing - Microsoft Teams
 
 Direct Routing lets you connect your on-premises telephony infrastructure to Microsoft Teams Phone. This article lists the high-level steps required to connect a supported on-premises Session Border Controller (SBC) to Direct Routing, and to configure Teams users to use Direct Routing to connect to the Public Switched Telephone Network (PSTN). This article links to associated articles for details.
 

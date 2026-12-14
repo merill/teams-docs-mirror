@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up Live chat in Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to set up and manage Live chat on your website and connect with customers in real time.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/set-up-live-chat
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 05134e6a-6eff-5104-a538-70b0d892932d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,39 +19,29 @@ ms.service: msteams
 ms.subservice: teams-chat
 audience: admin
 ms.reviewer: anbalmos, bekeren
-ms.date: 2026-08-06T00:00:00.0000000Z
-description: Learn how to set up and manage Live chat on your website and connect with customers in real time.
+ms.date: 2026-08-06T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.custom: teams-chat-and-channels
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
-locale: en-us
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 document_id: a766c78a-be05-db6a-73e3-b3ff22e96713
 document_version_independent_id: a766c78a-be05-db6a-73e3-b3ff22e96713
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/set-up-live-chat.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-live-chat
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/set-up-live-chat.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 05134e6a-6eff-5104-a538-70b0d892932d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/set-up-live-chat.md
 ---
 
-# Set up Live chat in Teams - Microsoft Teams | Microsoft Learn
+# Set up Live chat in Teams - Microsoft Teams
 
 Important
 

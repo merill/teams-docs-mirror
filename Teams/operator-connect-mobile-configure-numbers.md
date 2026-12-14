@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage phone numbers for Teams Phone Mobile - Microsoft Teams | Microsoft Learn
+description: Learn how to manage phone numbers for Teams Phone Mobile.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/operator-connect-mobile-configure-numbers
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 32a1b49f-f599-abd2-e57f-5f3a68cf50a8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
-ms.date: 2024-07-08T00:00:00.0000000Z
+ms.date: 2024-07-08T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
@@ -23,38 +26,26 @@ ms.collection:
 - Tier1
 ms.reviewer: odocspr
 search.appverid: MET150
-description: Learn how to manage phone numbers for Teams Phone Mobile.
 ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-jun2020
-locale: en-us
 document_id: e06d5fc6-5e8a-ce36-51f7-9e3e65bd8a3b
 document_version_independent_id: e06d5fc6-5e8a-ce36-51f7-9e3e65bd8a3b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/operator-connect-mobile-configure-numbers.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: operator-connect-mobile-configure-numbers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/operator-connect-mobile-configure-numbers.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 32a1b49f-f599-abd2-e57f-5f3a68cf50a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/operator-connect-mobile-configure-numbers.md
 ---
 
-# Manage phone numbers for Teams Phone Mobile - Microsoft Teams | Microsoft Learn
+# Manage phone numbers for Teams Phone Mobile - Microsoft Teams
 
 This is step 3 in how to configure Teams Phone Mobile. Before reading this article, be sure you've read [Configure Teams Phone Mobile](operator-connect-mobile-configure).
 

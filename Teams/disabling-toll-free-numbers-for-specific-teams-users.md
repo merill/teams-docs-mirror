@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Disabling toll-free numbers for specific Teams users - Microsoft Teams | Microsoft Learn
+description: Learn how to control how organizers can use toll-free numbers for their Audio Conferencing Bridge meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/disabling-toll-free-numbers-for-specific-teams-users
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6cd98e32-e581-eee3-7f5c-2ede08756990
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-09T00:00:00.0000000Z
+ms.date: 2026-10-09T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,36 +27,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - seo-marvel-mar2020
-description: Learn how to control how organizers can use toll-free numbers for their Audio Conferencing Bridge meetings.
-locale: en-us
 document_id: 7cb497f5-f5f5-50d6-5c58-cdd525143b5b
 document_version_independent_id: 68fbf64d-8054-de90-18f6-b8e3734e1997
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/disabling-toll-free-numbers-for-specific-teams-users.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: disabling-toll-free-numbers-for-specific-teams-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/disabling-toll-free-numbers-for-specific-teams-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6cd98e32-e581-eee3-7f5c-2ede08756990
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/disabling-toll-free-numbers-for-specific-teams-users.md
 ---
 
-# Disabling toll-free numbers for specific Teams users - Microsoft Teams | Microsoft Learn
+# Disabling toll-free numbers for specific Teams users - Microsoft Teams
 
 If your organization has toll-free numbers in its Microsoft Audio Conferencing Bridge, as an admin, you can manage whether meeting organizers can use toll-free numbers.
 

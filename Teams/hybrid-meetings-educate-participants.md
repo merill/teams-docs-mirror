@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams hybrid meeting participant best practices - Microsoft Teams | Microsoft Learn
+description: Learn about what meeting organizers, presenters, and participants, can do to create an inclusive meeting experience.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-educate-participants
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c9938a32-9517-0893-db39-bd4cab5204fa
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: tonysmit
 author: MSTonySmith
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: best-practice
 audience: Admin
 ms.service: msteams
@@ -27,33 +30,23 @@ f1.keywords:
 - remote work
 - Teams meetings
 ms.localizationpriority: high
-description: Learn about what meeting organizers, presenters, and participants, can do to create an inclusive meeting experience.
-locale: en-us
 document_id: 273d0073-0a25-8a71-c90b-64a9ae9876a2
 document_version_independent_id: 273d0073-0a25-8a71-c90b-64a9ae9876a2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/hybrid-meetings-educate-participants.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-meetings-educate-participants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/hybrid-meetings-educate-participants.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: c9938a32-9517-0893-db39-bd4cab5204fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/hybrid-meetings-educate-participants.md
 ---
 
-# Teams hybrid meeting participant best practices - Microsoft Teams | Microsoft Learn
+# Teams hybrid meeting participant best practices - Microsoft Teams
 
 ![IT Pro audience](media/hybrid-audience-itpro-small.png)
 

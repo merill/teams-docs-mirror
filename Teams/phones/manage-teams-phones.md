@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Teams phones - Microsoft Teams | Microsoft Learn
+description: Manage Teams phones you deployed in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/manage-teams-phones
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1c45db31-1bee-2de3-7015-0f6620c36c40
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: srpall
-ms.date: 2024-10-16T00:00:00.0000000Z
+ms.date: 2024-10-16T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -23,38 +26,29 @@ ms.collection:
 - m365initiative-deployteams
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.managedevices.overview
 - ms.teamsadmincenter.devicemanagement.overview
-description: Manage Teams phones you deployed in your organization.
 ms.localizationpriority: medium
 search.appverid: MET150
-locale: en-us
 document_id: 4d241f7b-ae2f-fac9-d977-d2f3061b1c2d
 document_version_independent_id: 4d241f7b-ae2f-fac9-d977-d2f3061b1c2d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/manage-teams-phones.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/manage-teams-phones
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/manage-teams-phones.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 1c45db31-1bee-2de3-7015-0f6620c36c40
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/manage-teams-phones.md
 ---
 
-# Manage Teams phones - Microsoft Teams | Microsoft Learn
+# Manage Teams phones - Microsoft Teams
 
 You can manage Teams phones used with Microsoft Teams in your organization from Microsoft Teams admin center. You can view and manage the device inventory for your organization and do tasks such as update, restart, and monitor diagnostics for devices. You can also create and assign configuration profiles to a device or groups of devices.
 

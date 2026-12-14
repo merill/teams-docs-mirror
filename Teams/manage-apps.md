@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage your apps in the Microsoft Teams admin center - Microsoft Teams | Microsoft Learn
+description: Learn how to manage Teams apps. Learn to allow or block apps, check org-level status and app properties, upload custom apps, and manage app settings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-apps
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bd3d3e03-7233-6946-67eb-97c3ed794168
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,43 +19,32 @@ ms.service: msteams
 ms.subservice: teams-apps
 ms.custom: intro-get-started
 audience: admin
-ms.date: 2026-07-05T00:00:00.0000000Z
+ms.date: 2026-07-05T00:00:00Z
 ms.collection:
 - M365-collaboration
 - tier2
 - highpri
 ms.reviewer: mhayrapetyan
 search.appverid: MET150
-f1keywords:
-- ms.teamsadmincenter.manageapps.overview
-description: Learn how to manage Teams apps. Learn to allow or block apps, check org-level status and app properties, upload custom apps, and manage app settings.
+f1keywords: ms.teamsadmincenter.manageapps.overview
 ms.localizationpriority: high
-locale: en-us
 document_id: fbbcabee-fa96-2878-e983-3c966f84ee15
 document_version_independent_id: 02fa4fd8-77e0-5cb2-a4af-576cbb68322f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-apps.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: bd3d3e03-7233-6946-67eb-97c3ed794168
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-apps.md
 ---
 
-# Manage your apps in the Microsoft Teams admin center - Microsoft Teams | Microsoft Learn
+# Manage your apps in the Microsoft Teams admin center - Microsoft Teams
 
 The Teams admin center includes dedicated pages and UI experiences for managing agents and apps. You can view and manage all agents and apps that are available in Teams for your organization from the [**Manage apps**](https://admin.teams.microsoft.com/policies/manage-apps) and [Built-in Teams agents](https://admin.teams.microsoft.com/policies/built-in-teams-agents) pages.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Education SKU reference - Microsoft Teams | Microsoft Learn
+description: Lists Education Faculty and Student licensing plans and SKU IDs.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/sku-reference-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3bccd5eb-cf70-f0b6-7c0e-42e768741543
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,8 +14,8 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: jtremper
-ms.reviewer: 
-ms.date: 2026-10-21T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-10-21T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -23,36 +26,24 @@ ms.collection:
 - tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Lists Education Faculty and Student licensing plans and SKU IDs.
-f1keywords: 
-locale: en-us
+f1keywords: ''
 document_id: ae22e4df-3f88-8c54-c55e-a3cd4f720cbc
 document_version_independent_id: 3be05aac-9860-e78c-aca7-c62de044c48b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/sku-reference-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sku-reference-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/sku-reference-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3bccd5eb-cf70-f0b6-7c0e-42e768741543
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/sku-reference-edu.md
 ---
 
-# Education SKU reference - Microsoft Teams | Microsoft Learn
+# Education SKU reference - Microsoft Teams
 
 This article lists Education Faculty and Student licensing plans (SKUs) and SKU IDs.
 

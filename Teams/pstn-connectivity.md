@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: PSTN connectivity options - Microsoft Teams | Microsoft Learn
+description: Learn more about Teams calling (PSTN connectivity) options and the decisions that you'll make for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/pstn-connectivity
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b7b8729c-1385-1ad5-7a0e-b04fcb5edb9c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
-ms.date: 2026-07-31T00:00:00.0000000Z
+ms.date: 2026-07-31T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-calling
@@ -25,38 +28,29 @@ ms.collection:
 - highpri
 - Tier1
 ms.reviewer: filippse
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.dashboard.helparticle.cloudvoice
 - seo-marvel-apr2020
 - seo-marvel-may2020
 search.appverid: MET150
-description: Learn more about Teams calling (PSTN connectivity) options and the decisions that you'll make for your organization.
-locale: en-us
 document_id: 0d3761e4-a357-f288-6a6e-ed6cb14a5c5c
 document_version_independent_id: c6f9667a-8f1f-09f4-7478-738cc6d98e81
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/pstn-connectivity.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: pstn-connectivity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/pstn-connectivity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b7b8729c-1385-1ad5-7a0e-b04fcb5edb9c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/pstn-connectivity.md
 ---
 
-# PSTN connectivity options - Microsoft Teams | Microsoft Learn
+# PSTN connectivity options - Microsoft Teams
 
 Microsoft Teams Phone enables organizations to connect phone numbers to Microsoft Teams, whether to support calling through Voice applications like Auto Attendants and Call Queues, or allowing users to make and receive Public Switched Telephone Network (PSTN) calls from the Teams app across desktop, mobile devices, certified Teams phones, and meeting room devices. Organizations can choose the PSTN connectivity option that best fits their business needs—from a fully Microsoft-managed solution to using an existing telecommunications provider or custom telephony infrastructure. Multiple PSTN connectivity options can also be used within the same Teams tenant to support different users, locations, and business requirements.
 

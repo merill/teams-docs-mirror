@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Viva Engage experiences in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about how to manage Viva Engage experiences in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-viva-experiences
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e6cefe67-e675-0af6-77d5-3c5a5338bfb2
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,50 +16,38 @@ ms.author: v-lilkafka
 manager: v-jesserowe
 ms.reviewer: adriennet
 ms.topic: how-to
-ms.date: 2026-11-19T00:00:00.0000000Z
+ms.date: 2026-11-19T00:00:00Z
 ms.service: msteams
 ms.subservice: teams-chat
 audience: admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.custom:
 - admindeeplinkTEAMS
 - teams-chat-and-channels
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: Learn about how to manage Viva Engage experiences in Microsoft Teams.
-locale: en-us
 document_id: 78f57061-2a53-d7f8-e73f-97baf430a52e
 document_version_independent_id: 78f57061-2a53-d7f8-e73f-97baf430a52e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-viva-experiences.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-viva-experiences
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-viva-experiences.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e4f48d48-dfb7-4973-a019-e504674667cb
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/495840e0-c52f-49d2-a584-185aefeb98c7
-platformId: e6cefe67-e675-0af6-77d5-3c5a5338bfb2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-viva-experiences.md
 ---
 
-# Manage Viva Engage experiences in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage Viva Engage experiences in Microsoft Teams - Microsoft Teams
 
 Note
 
-The Engage storylines experience in Teams is generally available. The Engage communities experience in Teams is currently in public preview. Features in public preview might not be complete and could undergo changes before the public GA release. They're provided for evaluation purposes only. For more information about Engage communities in Teams, see [Getting started with Viva Engage Communities in Microsoft Teams](https://support.microsoft.com/en-us/office/getting-started-with-viva-engage-communities-in-microsoft-teams-b9fa52b8-4d1f-4ed4-b285-03e2537d3dbe).
+The Engage storylines experience in Teams is generally available. For more information about Engage communities in Teams, see [Getting started with Viva Engage Communities in Microsoft Teams](https://support.microsoft.com/en-us/office/getting-started-with-viva-engage-communities-in-microsoft-teams-b9fa52b8-4d1f-4ed4-b285-03e2537d3dbe).
 
 Viva Engage unites your organization, allowing people to connect with leaders, coworkers, and communities. With Viva Engage, your users can generate ideas, share their work and experiences, and find connection at work.
 
@@ -112,7 +103,7 @@ To change the communities setting, complete the following steps:
 
 1. Sign in to the [Teams admin center](https://go.microsoft.com/fwlink/p/?linkid=2066851) with your admin credentials.
 2. In the left-rail menu, select **Settings & policies**.
-3. Select either **Global (Org-wide default) settings** or **Custom policies for users & groups**.
+3. Select **Global (Org-wide default) settings**.
 4. Scroll to the **Messaging** section and select **Messaging**.
 5. On the **Messaging settings** page, find the **Viva Engage** section.
 6. To enable **communities in Teams**, switch on the toggle.
@@ -124,7 +115,7 @@ To change the storyline setting, complete the following steps:
 
 1. Sign in to the [Teams admin center](https://go.microsoft.com/fwlink/p/?linkid=2066851) with your admin credentials.
 2. In the left-rail menu, select **Settings & policies**.
-3. Select either **Global (Org-wide default) settings** or **Custom policies for users & groups**.
+3. Select **Global (Org-wide default) settings**.
 4. Scroll to the **Messaging** section and select **Messaging**.
 5. On the **Messaging settings** page, find the **Viva Engage** section.
 6. To enable **storylines in Teams**, switch on the toggle.
@@ -181,27 +172,3 @@ Users can browse and join communities aligned with interests and organizational 
 - Join and engage with events in communities: ask questions, upvote, view live, or rewatch events.
 - Review analytics for insight into engagement trends (requires premium Viva Engage license).
 - Manage community settings, membership, admin, and expert roles seamlessly from the new experience (community admin only).
-
-## Viva Engage weekly digest in Teams
-
-Viva Engage can deliver a personalized weekly digest in the Teams Activity feed. The digest helps users catch up on relevant Viva Engage content from within Teams.
-
-The weekly digest can include:
-
-- Posts from people the user follows.
-- Posts from communities the user joined.
-- Recommended posts from other storylines and communities in the organization.
-
-From the digest, users can:
-
-- View and reply to posts.
-- React to posts.
-- Follow people.
-- Join communities.
-- Open the related conversation in Viva Engage.
-
-Viva Engage determines whether to deliver the weekly digest through Teams or Outlook based on content relevance and the appropriate delivery channel.
-
-Note
-
-The weekly digest doesn't replace the Viva Engage daily email digest.

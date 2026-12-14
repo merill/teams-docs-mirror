@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Learn how to set up Microsoft Teams Rooms, including planning, deploying, and managing the system to create your ideal virtual meeting room.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c4326675-940d-dc25-2976-f530cee17606
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: None
 feedback_product_url: ''
@@ -12,13 +15,12 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2026-07-13T00:00:00.0000000Z
+ms.date: 2026-07-13T00:00:00Z
 audience: ITPro
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-rooms
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.collection:
 - m365initiative-meetings
@@ -27,32 +29,24 @@ ms.collection:
 - highpri
 - Tier1
 ms.assetid: b4e0ad1e-12e5-4130-aec1-d8c9cd3a5965
-description: Learn how to set up Microsoft Teams Rooms, including planning, deploying, and managing the system to create your ideal virtual meeting room.
 ms.custom: seo-marvel-may2020; intro-overview
-locale: en-us
 document_id: db0a66cd-3317-4268-2c48-2aab5f390f33
 document_version_independent_id: 0aea0b4f-ec8f-aed7-36b2-612eedf57057
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/index.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/index.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c4326675-940d-dc25-2976-f530cee17606
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/index.md
 ---
 
-# Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Rooms - Microsoft Teams
 
 Transform meeting spaces ranging from small huddle areas to large conference rooms with a rich, collaborative Teams experience that's simple to use, deploy, and manage.
 

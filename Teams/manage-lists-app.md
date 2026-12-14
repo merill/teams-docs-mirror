@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Lists app for your organization - Microsoft Teams | Microsoft Learn
+description: Learn how to manage the Lists app in Teams for users in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-lists-app
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 367e7564-7a22-c5b1-514c-24ad7d3729b9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,15 +15,13 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: mmulpuru
-ms.date: 2026-06-01T00:00:00.0000000Z
+ms.date: 2026-06-01T00:00:00Z
 ms.topic: how-to
 audience: admin
 ms.service: msteams
 ms.subservice: teams-apps
 search.appverid: MET150
-description: Learn how to manage the Lists app in Teams for users in your organization.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
@@ -30,31 +31,24 @@ ms.collection:
 - m365-frontline
 - teams-1p-app-admin
 - highpri
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: 2c44662c-1a84-5ebb-d36d-24881e99cd4d
 document_version_independent_id: 26cea960-25e4-65a5-1e0f-afe076c26ad6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-lists-app.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-lists-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-lists-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 367e7564-7a22-c5b1-514c-24ad7d3729b9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-lists-app.md
 ---
 
-# Manage the Lists app for your organization - Microsoft Teams | Microsoft Learn
+# Manage the Lists app for your organization - Microsoft Teams
 
 ## Overview of Lists
 

@@ -1,57 +1,51 @@
 ---
-layout: Conceptual
 title: Governance quick start for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Quick start that covers the key decisions you need to make for phase 2 of your Microsoft Teams adoption plan.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-governance-quick-start
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 100fceaa-6635-afc0-7f1a-e2c790ddcf8a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: quickstart
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: karuanag
-ms.date: 2026-07-21T00:00:00.0000000Z
+ms.date: 2026-07-21T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Quick start that covers the key decisions you need to make for phase 2 of your Microsoft Teams adoption plan.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adopt
 - seo-marvel-apr2020
 ms.collection:
 - Teams_ITAdmin_Adopt
 - M365-collaboration
-locale: en-us
 document_id: 630d8bc9-ba1d-8d41-f3b1-00a1ea03a43d
 document_version_independent_id: 3d15b49e-5fe1-dba7-9ba8-9c4eac728e14
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-adoption-governance-quick-start.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-adoption-governance-quick-start
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-adoption-governance-quick-start.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 100fceaa-6635-afc0-7f1a-e2c790ddcf8a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-adoption-governance-quick-start.md
 ---
 
-# Governance quick start for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Governance quick start for Microsoft Teams - Microsoft Teams
 
 The following activities happen simultaneously, and they might involve all or part of your key team. As a best practice, defer large-scale governance and security conversations for after you complete your initial experimentation with Teams. It's important to understand how governance decisions might impact the end-user experience and will simplify the decisions you need to make at that later date. For this phase there are some decisions that need to be made. To successfully make them you first need to answer the following questions:
 

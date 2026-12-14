@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use organization-wide teams in Microsoft Teams to help everyone collaborate - Microsoft Teams | Microsoft Learn
+description: Learn how to create and manage an organization-wide team in Teams to provide a way for everyone in a small to medium-sized organization to collaborate.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/create-an-org-wide-team
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d0904345-f43a-fe4e-0b0a-ec7f0c1ee3c5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,16 +15,14 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: shubhanshi.jain
-ms.date: 2026-10-01T00:00:00.0000000Z
+ms.date: 2026-10-01T00:00:00Z
 ms.topic: how-to
 audience: admin
 ms.service: msteams
 ms.subservice: teams-chat
 search.appverid: MET150
-description: Learn how to create and manage an organization-wide team in Teams to provide a way for everyone in a small to medium-sized organization to collaborate.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - EngageScoreOct2022
@@ -30,30 +31,23 @@ ms.custom:
 - seo-marvel-apr2020
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-locale: en-us
 document_id: 76309c0b-2a9c-36a8-d7c7-f7d6f311d39b
 document_version_independent_id: bc69c0e3-0fa7-c86e-5e8c-067c8811e9bf
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/create-an-org-wide-team.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-an-org-wide-team
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/create-an-org-wide-team.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d0904345-f43a-fe4e-0b0a-ec7f0c1ee3c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/create-an-org-wide-team.md
 ---
 
-# Use organization-wide teams in Microsoft Teams to help everyone collaborate - Microsoft Teams | Microsoft Learn
+# Use organization-wide teams in Microsoft Teams to help everyone collaborate - Microsoft Teams
 
 Global administrators can create organization-wide teams that provide a way for everyone in a small-to-medium-sized organization to be part of a single and collaborative team. Organization-wide teams automatically include every user in the organization and keep the membership up to date as users join and leave the organization.
 

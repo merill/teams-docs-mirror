@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Rooms and Devices feature comparison - Microsoft Teams | Microsoft Learn
+description: A guide comparing the Teams devices for shared spaces features between Windows and Android.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/teams-devices-feature-comparison
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b6655a03-8650-f03f-195b-d1719fd1402f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MattSlomka
 ms.author: mattslomka
 manager: pamgreen
 ms.reviewer: mattslomka
-ms.date: 2026-11-20T00:00:00.0000000Z
+ms.date: 2026-11-20T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -22,34 +25,25 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier2
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: Medium
-description: A guide comparing the Teams devices for shared spaces features between Windows and Android.
-locale: en-us
 document_id: 64cc650b-b313-cfab-9f45-190b94c128f4
 document_version_independent_id: 9e93ac07-3f1b-9fd4-1907-17f0075bd837
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/teams-devices-feature-comparison.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/teams-devices-feature-comparison
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/teams-devices-feature-comparison.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b6655a03-8650-f03f-195b-d1719fd1402f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/teams-devices-feature-comparison.md
 ---
 
-# Teams Rooms and Devices feature comparison - Microsoft Teams | Microsoft Learn
+# Teams Rooms and Devices feature comparison - Microsoft Teams
 
 Microsoft Teams Rooms experiences are designed with customers in mind. Microsoft offers a breadth of options: Teams Rooms on Windows, Teams Rooms on Android, and Teams panels mounted outside of the conference room.
 

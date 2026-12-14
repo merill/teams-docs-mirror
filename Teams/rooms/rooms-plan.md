@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan for Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+description: This article explains the relevant planning considerations for deploying Microsoft Teams Rooms, the next generation of Skype Room Systems.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-plan
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 61b194c7-4684-393c-df3d-bbd191fd092c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2026-01-20T00:00:00.0000000Z
+ms.date: 2026-01-20T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -21,35 +24,26 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.assetid: b4e0ad1e-12e5-4130-aec1-d8c9cd3a5965
-description: This article explains the relevant planning considerations for deploying Microsoft Teams Rooms, the next generation of Skype Room Systems.
-locale: en-us
 document_id: 78187b02-b08d-5b10-587d-82c81652b675
 document_version_independent_id: 78187b02-b08d-5b10-587d-82c81652b675
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/rooms-plan.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/rooms-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/rooms-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 61b194c7-4684-393c-df3d-bbd191fd092c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/rooms-plan.md
 ---
 
-# Plan for Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+# Plan for Microsoft Teams Rooms - Microsoft Teams
 
 This article introduces an end-to-end approach to planning, delivering, and operating Microsoft Teams Rooms as part of your overall meeting and conference room strategy.
 
@@ -146,6 +140,14 @@ As part of your discovery, it's key to consider room acoustics and layout. For e
 
 Evaluate which Microsoft Teams Rooms solution is the most suitable for each room based on the future capabilities you want for the room. Decide which AV peripheral devices are the best fit, depending on room size and layout.
 
+#### Choose the platform and identity model
+
+1. Classify the space as a shared meeting-room scenario and identify whether it also needs a scheduling panel.
+2. Compare Teams Rooms on Windows and Teams Rooms on Android against the room’s required features, peripherals, deployment method, management model, update model, and support capability.
+3. Validate current feature availability. Core meeting experiences are available on both platforms, but feature timing and peripheral support can differ.
+4. Confirm that the room uses a resource account and decide whether an associated Teams panel uses that same account.
+5. Record the selected platform, certified system, peripherals, identity model, deployment route, owner, quantity, and rationale for each room type.
+
 For guidance for the type of system and peripheral devices by room type and size, see [Teams Rooms devices by space](https://www.microsoft.com/microsoft-teams/across-devices/spaces) and select your room size. For a list of certified Teams Rooms systems and peripherals, see [Teams Rooms certified systems and peripherals](certified-hardware).
 
 Based on the vendor you prefer, use the information provided in the requirements article to define your Microsoft Teams Rooms and supported peripheral device configuration per room type, and use this as a template for your deployment.
@@ -158,6 +160,13 @@ Some room types might not be applicable for your deployment.
 | --- | --- |
 | ![rooms in scope.](../media/audio_conferencing_image7.png)Decision points | - Which types of rooms are in scope for your deployment?<br>- Which systems will you deploy for each room type? |
 | ![gather material.](../media/audio_conferencing_image9.png)Next steps | - Start to gather key operational material for your chosen systems, and engage your procurement team. |
+
+#### Verify certification and lifecycle
+
+- Confirm that the room system and every required peripheral are currently certified for the selected Teams Rooms platform.
+- For Android systems, record the certification end date and the OEM upgrade or replacement path.
+- Validate room size, accessibility, regional, cloud, procurement, and support requirements before standardizing a model.
+- Recheck certification immediately before purchase and before a large rollout because certification and support status can change.
 
 *Sample Microsoft Teams Rooms deployment template for your organization*
 
@@ -190,6 +199,23 @@ Depending on your deployment scale and approach, you might decide to have the Mi
 Your organization must execute monitoring, administration, and management tasks on an ongoing basis, and it's key to agree who will undertake these tasks early in your deployment.
 
 Many organizations have an AV team or partner who manages their conference rooms and devices. It's important to decide who manages the Microsoft Teams Rooms devices going forward to monitor performance and deploy software updates and hotfixes.
+
+#### Plan deployment and operations at scale
+
+Define the authoritative management surface for each setting before the pilot. Do not assume that one portal owns every identity, mailbox, device, compliance, update, and room-health configuration.
+
+| Management surface | Primary planning responsibility |
+| --- | --- |
+| Microsoft 365 admin center | Licenses, service setup, administrative roles, and tenant-level prerequisites. |
+| Exchange admin center | Resource mailboxes, calendar processing, room lists, booking behavior, and related Exchange settings. |
+| Microsoft Entra admin center | Resource identities, groups, device objects, join state, authentication, and Conditional Access. |
+| Microsoft Intune admin center | Supported enrollment, configuration, compliance, certificates, applications, and device actions. |
+| Teams Rooms Pro Management Portal | Room inventory, health, incidents, updates, reports, roles, and supported remote-management functions. |
+| OEM tools | Manufacturer-specific firmware, peripherals, lifecycle, diagnostics, and settings where current OEM guidance supports them. |
+
+- Choose a representative pilot and define production success, pause, rollback, and escalation criteria.
+- Plan administrative scopes, room groups, sites, update rings, alert routing, and helpdesk ownership before production deployment.
+- Include room-quality reporting, such as the Quality of Experience Report Power BI template, when licensing and permissions are available.
 
 Consider which helpdesk queue you route Microsoft Teams Rooms-related calls to, and provide an FAQ to the helpdesk team so they can better understand how to use Microsoft Teams Rooms and the key troubleshooting steps they can take. A good starting point for this FAQ is the [user help](https://support.microsoft.com/office/microsoft-teams-rooms-help-e667f40e-5aab-40c1-bd68-611fe0002ba2) and [Known issues](known-issues).
 

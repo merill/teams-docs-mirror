@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Respond to Data Subject Requests (DSRs) for Microsoft Teams Rooms Pro Management - Microsoft Teams | Microsoft Learn
+description: Respond to Data Subject Requests (DSRs) for Microsoft Teams Rooms Pro Management
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-data-subject-requests
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 48a7f1d6-d714-1f81-9b9a-443e674a7c06
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Respond to Data Subject Requests (DSRs) for Microsoft Teams Rooms Pro Management
 author: srpall
 ms.author: srpall
 ms.service: msteams
 ms.topic: best-practice
-ms.date: 2026-05-13T00:00:00.0000000Z
+ms.date: 2026-05-13T00:00:00Z
 ms.subservice: itpro-rooms
-locale: en-us
 document_id: 1c0660a9-71ff-3d11-f6a5-1bce7105fbed
 document_version_independent_id: 1c0660a9-71ff-3d11-f6a5-1bce7105fbed
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/rooms-data-subject-requests.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/rooms-data-subject-requests
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/rooms-data-subject-requests.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 48a7f1d6-d714-1f81-9b9a-443e674a7c06
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/rooms-data-subject-requests.md
 ---
 
-# Respond to Data Subject Requests (DSRs) for Microsoft Teams Rooms Pro Management - Microsoft Teams | Microsoft Learn
+# Respond to Data Subject Requests (DSRs) for Microsoft Teams Rooms Pro Management - Microsoft Teams
 
 #### Overview
 

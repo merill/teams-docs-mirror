@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams call flows - Microsoft Teams | Microsoft Learn
+description: Learn how Teams uses online call flows.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/microsoft-teams-online-call-flows
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1f93046f-0e23-0ad3-3c85-c558de322919
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
-ms.date: 2026-03-30T00:00:00.0000000Z
+ms.date: 2026-03-30T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-calling
@@ -19,41 +22,28 @@ ms.reviewer: jastark
 audience: admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-voice
 - Tier1
-description: Learn how Teams uses online call flows.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 43c84773-337e-9df7-7fbd-fc9d94280711
 document_version_independent_id: 223a78a0-67fd-8b96-be3f-153bb400101b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/microsoft-teams-online-call-flows.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: microsoft-teams-online-call-flows
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/microsoft-teams-online-call-flows.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 1f93046f-0e23-0ad3-3c85-c558de322919
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/microsoft-teams-online-call-flows.md
 ---
 
-# Microsoft Teams call flows - Microsoft Teams | Microsoft Learn
+# Microsoft Teams call flows - Microsoft Teams
 
 Tip
 

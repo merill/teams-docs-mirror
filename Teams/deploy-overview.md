@@ -1,54 +1,48 @@
 ---
-layout: Conceptual
 title: IT Admins - Microsoft Teams deployment overview - Microsoft Teams | Microsoft Learn
+description: Learn which Microsoft Teams deployment option is right for you.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/deploy-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: cc69cd1f-2610-465d-f70a-660149161466
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2026-02-26T00:00:00.0000000Z
+ms.date: 2026-02-26T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-description: Learn which Microsoft Teams deployment option is right for you.
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
 - essentials-get-started
-locale: en-us
 document_id: b131c7fd-ec71-6b6f-4443-ddaf5cb44bf6
 document_version_independent_id: 0c1fb61b-a6cc-e856-d969-54bc13ec699c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/deploy-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/deploy-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: cc69cd1f-2610-465d-f70a-660149161466
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/deploy-overview.md
 ---
 
-# IT Admins - Microsoft Teams deployment overview - Microsoft Teams | Microsoft Learn
+# IT Admins - Microsoft Teams deployment overview - Microsoft Teams
 
 Tip
 

@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Quick start - Set up Microsoft Teams for Education - Microsoft Teams | Microsoft Learn
+description: IT administrators at education institutions can use this quick start guide to deploy Microsoft Teams for Education across their organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-quick-start-guide-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 207723d2-7783-1411-218d-0c34ba661328
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: IT administrators at education institutions can use this quick start guide to deploy Microsoft Teams for Education across their organization.
 author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 audience: admin
 displayType: one-column
-ms.date: 2018-08-30T00:00:00.0000000Z
-ms.reviewer: 
+ms.date: 2018-08-30T00:00:00Z
+ms.reviewer: ''
 ms.service: msteams
 ms.subservice: teams-education
 ms.topic: tutorial
@@ -25,35 +27,27 @@ ms.collection:
 - M365-collaboration
 - essentials-overview
 - essentials-get-started
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - seo-marvel-mar2020
-locale: en-us
 document_id: 70d7ee94-e805-65a6-8b31-01793bb06af5
 document_version_independent_id: f48f1373-d83d-48f1-4e69-c4a8c313399d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-quick-start-guide-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-quick-start-guide-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-quick-start-guide-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 207723d2-7783-1411-218d-0c34ba661328
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-quick-start-guide-edu.md
 ---
 
-# Quick start - Set up Microsoft Teams for Education - Microsoft Teams | Microsoft Learn
+# Quick start - Set up Microsoft Teams for Education - Microsoft Teams
 
 This guide is for **IT admins in education**, including admins who haven't yet deployed Teams.
 
@@ -137,7 +131,7 @@ To successfully drive adoption of Microsoft 365 and Teams, stay focused on your 
 
 Here’s a quick checklist of our best practices to get you started.
 
-1. **Read the [Microsoft 365 Adoption Guidance](https://aka.ms/office365adoptionguide)** for best practices. Also available to you is our supplemental content for [creating a change management strategy for Microsoft Teams](change-management-strategy) to document your approach.
+1. **Read the [Microsoft 365 Adoption Guidance](https://adoption.microsoft.com/en-us/microsoft-365/)** for best practices. Also available to you is our supplemental content for [creating a change management strategy for Microsoft Teams](change-management-strategy) to document your approach.
 2. **Study [Microsoft 365 activity reports](teams-activity-reports)** to understand usage across your school. If you aren’t a Microsoft 365 admin, ask your admin to give you Reports Reader permissions so you can access activity reports.
 3. **Capture feedback from your educators** on their experience with Microsoft 365 and Teams. Use a channel in Teams when your school has fewer than 5000 individuals. Use a public group in Viva Engage when your school is larger than the membership limit in Teams.
 4. **Nurture your champions and highlight your wins.** Reward educators for embracing these new tools and using them in innovative ways. This ensures continued use of Microsoft 365 and Teams.

@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Remote management of contacts for Teams Phones - Microsoft Teams | Microsoft Learn
+description: IT Admins can remotely add or delete contacts from their Teams Phones using Teams admin center
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/remote-contacts-management
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b759ffb1-f2b0-c8a3-7108-dc0e2d22ce07
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: IT Admins can remotely add or delete contacts from their Teams Phones using Teams admin center
 author: ArchanaYerragangu
 ms.author: ayerragangu
 manager: naanur
 ms.service: msteams
 ms.subservice: teams-calling
 ms.topic: article
-ms.date: 2025-07-21T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-07-21T00:00:00Z
 document_id: f21fcb16-a39d-635c-2bfb-b1ea09708e4c
 document_version_independent_id: f21fcb16-a39d-635c-2bfb-b1ea09708e4c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/remote-contacts-management.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/remote-contacts-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/remote-contacts-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: b759ffb1-f2b0-c8a3-7108-dc0e2d22ce07
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/remote-contacts-management.md
 ---
 
-# Remote management of contacts for Teams Phones - Microsoft Teams | Microsoft Learn
+# Remote management of contacts for Teams Phones - Microsoft Teams
 
 This article provides guidance on the remote management of contacts on Microsoft Teams certified Phones using the Teams admin center. This feature allows users to easily access emergency or frequently used contacts available in the Company contacts folder on Teams Phones.
 

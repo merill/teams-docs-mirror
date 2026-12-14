@@ -1,53 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Teams enterprise deployment overview - Microsoft Teams | Microsoft Learn
+description: Learn how to deploy enterprise features of Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/deploy-enterprise-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 329024db-85f8-a032-ed01-558223d0f42d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2021-01-29T00:00:00.0000000Z
+ms.date: 2021-01-29T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-description: Learn how to deploy enterprise features of Microsoft Teams.
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
-locale: en-us
 document_id: dadf811e-f1d5-1eeb-e0c7-76fac62b6bff
 document_version_independent_id: d2d1204b-ca8f-a92d-bab2-c34df7b5cc95
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/deploy-enterprise-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy-enterprise-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/deploy-enterprise-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 329024db-85f8-a032-ed01-558223d0f42d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/deploy-enterprise-overview.md
 ---
 
-# Microsoft Teams enterprise deployment overview - Microsoft Teams | Microsoft Learn
+# Microsoft Teams enterprise deployment overview - Microsoft Teams
 
 If you're a medium or large business, you need to think about things like:
 

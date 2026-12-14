@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Whiteboard on Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Learn how to use Microsoft Whiteboard on Microsoft Teams Rooms to enhance collaboration during and outside of scheduled meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/whiteboard-rooms
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8f420ae5-e6da-c120-5382-b69648ca9dc1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: yoojinjung
-ms.date: 2026-04-23T00:00:00.0000000Z
+ms.date: 2026-04-23T00:00:00Z
 ms.topic: article
 audience: admin
 ms.service: msteams
@@ -24,37 +27,24 @@ ms.collection:
 - Tier1
 ms.custom: QuickDraft
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to use Microsoft Whiteboard on Microsoft Teams Rooms to enhance collaboration during and outside of scheduled meetings.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 993345be-44cf-8358-e7d7-992f79ea5a8a
 document_version_independent_id: 993345be-44cf-8358-e7d7-992f79ea5a8a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/whiteboard-rooms.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/whiteboard-rooms
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/whiteboard-rooms.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/622cdb89-fa44-4dc3-87e9-f495242dcd5a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d1478bb7-eb0a-4eae-b619-c1761960995f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 8f420ae5-e6da-c120-5382-b69648ca9dc1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/whiteboard-rooms.md
 ---
 
-# Whiteboard on Teams Rooms - Microsoft Teams | Microsoft Learn
+# Whiteboard on Teams Rooms - Microsoft Teams
 
 Microsoft Whiteboard on Microsoft Teams Rooms is a tool for enhancing collaboration by allowing participants to visually share ideas and work together in real-time, no matter where they are. This article provides information on how to use Whiteboard in both meeting and nonmeeting scenarios.
 

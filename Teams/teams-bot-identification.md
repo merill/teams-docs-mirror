@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Bot Identification Program - Microsoft Teams | Microsoft Learn
+description: Learn about the Teams Bot Identification Program.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-bot-identification
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1d177f67-71a7-11d5-d8c9-6f7094beee93
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,35 +19,26 @@ ms.service: msteams
 ms.subservice: meetings
 audience: admin
 ms.reviewer: jessiewa
-ms.date: 2026-06-26T00:00:00.0000000Z
+ms.date: 2026-06-26T00:00:00Z
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: Learn about the Teams Bot Identification Program.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 5c8dee86-aded-5c65-1b8c-eee1a178f686
 document_version_independent_id: 5c8dee86-aded-5c65-1b8c-eee1a178f686
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-bot-identification.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-bot-identification
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-bot-identification.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 1d177f67-71a7-11d5-d8c9-6f7094beee93
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-bot-identification.md
 ---
 
-# Teams Bot Identification Program - Microsoft Teams | Microsoft Learn
+# Teams Bot Identification Program - Microsoft Teams
 
 ## Introduction
 

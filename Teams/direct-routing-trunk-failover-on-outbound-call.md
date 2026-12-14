@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Trunk failover on outbound calls - Microsoft Teams | Microsoft Learn
+description: Read this topic to learn how to handle trunk failovers on outbound calls from Teams to the Session Border Controller (SBC).
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-trunk-failover-on-outbound-call
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: fdc44c86-f2d4-79ba-d9b3-29f46681c558
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,7 +16,7 @@ author: officedocspr5
 manager: pamgreen
 audience: ITPro
 ms.reviewer: filippse
-ms.date: 2025-05-06T00:00:00.0000000Z
+ms.date: 2025-05-06T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-calling
@@ -23,33 +26,24 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Read this topic to learn how to handle trunk failovers on outbound calls from Teams to the Session Border Controller (SBC).
-locale: en-us
+f1.keywords: NOCSH
 document_id: 485ba3d8-4016-aeb6-214c-22645d4ed439
 document_version_independent_id: 328e0dac-7821-7607-0d89-8fba7711b11c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-trunk-failover-on-outbound-call.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-trunk-failover-on-outbound-call
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-trunk-failover-on-outbound-call.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: fdc44c86-f2d4-79ba-d9b3-29f46681c558
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-trunk-failover-on-outbound-call.md
 ---
 
-# Trunk failover on outbound calls - Microsoft Teams | Microsoft Learn
+# Trunk failover on outbound calls - Microsoft Teams
 
 This topic describes how to avoid trunk failovers on outbound calls--from Teams to the Session Border Controller (SBC).
 

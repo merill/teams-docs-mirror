@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Email a user their Audio Conferencing information - Microsoft Teams | Microsoft Learn
+description: Learn about how to send your users an email with their Audio Conferencing information in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/send-an-email-to-a-user-with-their-dial-in-information-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 25adb222-38a6-afa5-863d-e5a62976ab0c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-09T00:00:00.0000000Z
+ms.date: 2026-10-09T00:00:00Z
 ms.topic: how-to
 ms.assetid: 7440d3e2-1b49-4258-bd2c-79e9072f8c8d
 ms.tgt.pltfrm: cloud
@@ -25,36 +28,27 @@ ms.collection:
 audience: Admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - seo-marvel-apr2020
-description: Learn about how to send your users an email with their Audio Conferencing information in Microsoft Teams.
-locale: en-us
 document_id: 63e4e416-2409-1db4-29a8-e56cddee79de
 document_version_independent_id: dd134eff-26be-488d-46bc-8104d0b96614
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/send-an-email-to-a-user-with-their-dial-in-information-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: send-an-email-to-a-user-with-their-dial-in-information-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/send-an-email-to-a-user-with-their-dial-in-information-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 25adb222-38a6-afa5-863d-e5a62976ab0c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/send-an-email-to-a-user-with-their-dial-in-information-in-teams.md
 ---
 
-# Email a user their Audio Conferencing information - Microsoft Teams | Microsoft Learn
+# Email a user their Audio Conferencing information - Microsoft Teams
 
 Sometimes, Microsoft Teams users need you to send them their Audio Conferencing information. As an admin, you can do this by selecting **Send conference info via email** under the properties for a user. When you send this email, it contains all of the Audio Conferencing information, including the conference phone or dial in phone number for the user.
 

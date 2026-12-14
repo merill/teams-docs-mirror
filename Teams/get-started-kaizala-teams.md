@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Kaizala and Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: This article describes how Kaizala compliments the rich capabilities and features in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/get-started-kaizala-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c304fa56-cc55-5356-82ae-b115e5939215
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -14,39 +17,30 @@ manager: jtremper
 ms.topic: reference
 ms.service: msteams
 audience: admin
-ms.reviewer: 
-ms.date: 2022-01-28T00:00:00.0000000Z
-description: This article describes how Kaizala compliments the rich capabilities and features in Microsoft Teams.
-f1.keywords: 
+ms.reviewer: ''
+ms.date: 2022-01-28T00:00:00Z
+f1.keywords: ''
 ms.localizationpriority: medium
-search.appverid: 
-ms.collection:
-- M365-collaboration
-ms.custom: 
-locale: en-us
+search.appverid: ''
+ms.collection: M365-collaboration
+ms.custom: ''
 document_id: 9364db24-9494-b9e3-7f8a-8bd08b327acc
 document_version_independent_id: 9364db24-9494-b9e3-7f8a-8bd08b327acc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/get-started-kaizala-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started-kaizala-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/get-started-kaizala-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c304fa56-cc55-5356-82ae-b115e5939215
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/get-started-kaizala-teams.md
 ---
 
-# Kaizala and Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Kaizala and Microsoft Teams - Microsoft Teams
 
 Important
 

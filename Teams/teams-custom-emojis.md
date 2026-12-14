@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Custom emojis in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about adding custom emojis to Microsoft Teams chats.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-custom-emojis
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 847405c3-c1fa-81c1-f821-55ad8f73f1f3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,43 +15,33 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.topic: article
-ms.date: 2026-10-01T00:00:00.0000000Z
+ms.date: 2026-10-01T00:00:00Z
 ms.service: msteams
 ms.subservice: teams-chat
 audience: admin
-ms.collection:
-- M365-collaboration
-ms.reviewer: 
+ms.collection: M365-collaboration
+ms.reviewer: ''
 ms.custom: teams-chat-and-channels
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn about adding custom emojis to Microsoft Teams chats.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: 474da111-913f-634a-c7bd-7d32caa9a09f
 document_version_independent_id: 474da111-913f-634a-c7bd-7d32caa9a09f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-custom-emojis.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-custom-emojis
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-custom-emojis.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 847405c3-c1fa-81c1-f821-55ad8f73f1f3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-custom-emojis.md
 ---
 
-# Custom emojis in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Custom emojis in Microsoft Teams - Microsoft Teams
 
 Microsoft Teams now allows users to add their own custom emojis and reactions by uploading an image or GIF file. These emojis and reactions are also accessible to all users in the tenant alongside the standard Teams emojis and reactions. Up to 5,000 custom emojis can be added per tenant. This feature is currently not available for EDU tenants.
 

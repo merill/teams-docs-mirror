@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Change the settings for an Audio Conferencing bridge - Microsoft Teams | Microsoft Learn
+description: Change audio conferencing bridge settings, including entry and exit notifications, play names or phone numbers, tones, and prompt callers to record their name.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/change-the-settings-for-an-audio-conferencing-bridge
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6074b7e3-cdb5-e786-e83b-2a9902c1e4c4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-10-08T00:00:00Z
 ms.topic: how-to
 ms.assetid: 783fad3f-b77c-422b-b91f-7c8b0af324fb
 ms.tgt.pltfrm: cloud
@@ -26,37 +29,28 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - ms.teamsadmincenter.audioconferencing.bridgesettings
 - seo-marvel-mar2020
-description: Change audio conferencing bridge settings, including entry and exit notifications, play names or phone numbers, tones, and prompt callers to record their name.
-locale: en-us
 document_id: 95ca1eb6-710d-5b82-e5e3-13eb1e29c28f
 document_version_independent_id: 62ac8be2-18a6-b13a-4cb9-60727e05c0e7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/change-the-settings-for-an-audio-conferencing-bridge.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: change-the-settings-for-an-audio-conferencing-bridge
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/change-the-settings-for-an-audio-conferencing-bridge.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6074b7e3-cdb5-e786-e83b-2a9902c1e4c4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/change-the-settings-for-an-audio-conferencing-bridge.md
 ---
 
-# Change the settings for an Audio Conferencing bridge - Microsoft Teams | Microsoft Learn
+# Change the settings for an Audio Conferencing bridge - Microsoft Teams
 
 When you set up Audio Conferencing in Microsoft 365 or Office 365, you get phone numbers for your users through an audio conferencing bridge. A conferencing bridge can have one or more phone numbers that are included at the bottom of the meeting invite. These phone numbers allow users to join Microsoft Teams meetings by dialing in.
 

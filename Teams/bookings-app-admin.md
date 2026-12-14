@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Bookings app in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage the Bookings app in Teams for users in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/bookings-app-admin
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9e0197e8-5fe3-1638-9a98-31d7109237e5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -14,9 +17,8 @@ manager: jtremper
 audience: ITPro
 ms.topic: article
 ms.service: bookings
-search.appverid: 
-f1.keywords:
-- NOCSH
+search.appverid: ''
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.collection:
 - microsoftcloud-healthcare
@@ -28,32 +30,24 @@ ms.collection:
 - highpri
 - m365initiative-meetings
 ms.reviewer: pritikar
-ms.date: 2024-04-01T00:00:00.0000000Z
-description: Learn how to manage the Bookings app in Teams for users in your organization.
-locale: en-us
+ms.date: 2024-04-01T00:00:00Z
 document_id: c1cf44b6-0499-9a1f-aa73-48e777fbe4a0
 document_version_independent_id: b9af859f-9ff2-8975-b900-33fc8c087cae
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/bookings-app-admin.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: bookings-app-admin
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/bookings-app-admin.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 9e0197e8-5fe3-1638-9a98-31d7109237e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/bookings-app-admin.md
 ---
 
-# Manage the Bookings app in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage the Bookings app in Microsoft Teams - Microsoft Teams
 
 ## Overview of Bookings
 

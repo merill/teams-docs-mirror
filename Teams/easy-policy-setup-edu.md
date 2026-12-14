@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams for Education Policy Wizard to easily apply policies for safe learning - Microsoft Teams | Microsoft Learn
+description: Learn how to use the Teams for Education policy wizard to easily apply policies for students and educators to keep your learning environment safe.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/easy-policy-setup-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1c16e659-f3c5-360a-a0ca-ff576c2029ee
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: shajohri, angch
-ms.date: 2025-05-30T00:00:00.0000000Z
+ms.date: 2025-05-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,32 +27,24 @@ ms.collection:
 - tier2
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to use the Teams for Education policy wizard to easily apply policies for students and educators to keep your learning environment safe.
-f1keywords: 
-locale: en-us
+f1keywords: ''
 document_id: 0ebe30d6-2b8f-b8fd-3a22-0cbb1f7fabcb
 document_version_independent_id: 99e96c91-d183-f794-0825-db150fefa7aa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/easy-policy-setup-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: easy-policy-setup-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/easy-policy-setup-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 1c16e659-f3c5-360a-a0ca-ff576c2029ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/easy-policy-setup-edu.md
 ---
 
-# Teams for Education Policy Wizard to easily apply policies for safe learning - Microsoft Teams | Microsoft Learn
+# Teams for Education Policy Wizard to easily apply policies for safe learning - Microsoft Teams
 
 ## Overview
 

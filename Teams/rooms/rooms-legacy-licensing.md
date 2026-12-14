@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Rooms legacy licenses - Microsoft Teams | Microsoft Learn
+description: Learn about and compare the licenses previously available for different types of calling and meeting features in Microsoft Teams Rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-legacy-licensing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0d89173d-fcb9-d20f-880d-3aa723714472
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2024-09-16T00:00:00.0000000Z
+ms.date: 2024-09-16T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -23,37 +26,28 @@ ms.collection:
 - Tier1
 search.appverid: MET150
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom:
 - Licensing
 - LIL_Placement
 - seo-marvel-apr2020
-description: Learn about and compare the licenses previously available for different types of calling and meeting features in Microsoft Teams Rooms.
-locale: en-us
 document_id: 9b45cbd5-7d90-7dfc-6127-9bd9dcc79991
 document_version_independent_id: 9b45cbd5-7d90-7dfc-6127-9bd9dcc79991
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/rooms-legacy-licensing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/rooms-legacy-licensing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/rooms-legacy-licensing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0d89173d-fcb9-d20f-880d-3aa723714472
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/rooms-legacy-licensing.md
 ---
 
-# Microsoft Teams Rooms legacy licenses - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Rooms legacy licenses - Microsoft Teams
 
 This article is provided to customers who purchased Microsoft Teams Rooms Standard or Microsoft Teams Rooms Premium legacy licenses prior to September 6th, 2022. Teams Rooms Standard and Teams Rooms Premium legacy licenses are no longer available for purchase. If your legacy licenses are expiring soon, or if you need to purchase new licenses for your Teams Rooms devices, see [Microsoft Teams Rooms licenses](rooms-licensing).
 

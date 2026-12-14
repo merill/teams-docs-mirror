@@ -1,58 +1,50 @@
 ---
-layout: Conceptual
 title: Using Teams client with remote desktop services - Microsoft Teams | Microsoft Learn
+description: Learn how to use Microsoft Teams with remote desktop services.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-on-rds
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e3840392-23c8-18b5-e5f4-1e903eb0deb1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: alivano
-ms.date: 2025-09-03T00:00:00.0000000Z
+ms.date: 2025-09-03T00:00:00Z
 ms.topic: how-to
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
 search.appverid: MET150
-description: Learn how to use Microsoft Teams with remote desktop services.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - highpri
 - Tier1
-locale: en-us
 document_id: 26b8d73b-187d-a76c-5502-91d686a5e34f
 document_version_independent_id: 26b8d73b-187d-a76c-5502-91d686a5e34f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-on-rds.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-on-rds
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-on-rds.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: e3840392-23c8-18b5-e5f4-1e903eb0deb1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-on-rds.md
 ---
 
-# Using Teams client with remote desktop services - Microsoft Teams | Microsoft Learn
+# Using Teams client with remote desktop services - Microsoft Teams
 
 This article describes the requirements and limitations for using Microsoft Teams in a remote desktop services (RDS) environment. Only Windows Server 2022 and 2025 are supported.
 

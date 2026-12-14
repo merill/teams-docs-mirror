@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Teams updates - Microsoft Teams | Microsoft Learn
+description: This article outlines the process behind updating the Microsoft Teams desktop client.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-client-update
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 46ec0059-6d1b-07fb-011f-9d885955fe59
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-ms.collection:
-- M365-collaboration
-ms.reviewer: 
-ms.date: 2026-07-20T00:00:00.0000000Z
+ms.collection: M365-collaboration
+ms.reviewer: ''
+ms.date: 2026-07-20T00:00:00Z
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: This article outlines the process behind updating the Microsoft Teams desktop client.
+f1.keywords: NOCSH
 ms.localizationpriority: Medium
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 442f8c6b-95ba-a09e-639d-b9dd141198f6
 document_version_independent_id: 442f8c6b-95ba-a09e-639d-b9dd141198f6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-client-update.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-client-update
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-client-update.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 46ec0059-6d1b-07fb-011f-9d885955fe59
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-client-update.md
 ---
 
-# Teams updates - Microsoft Teams | Microsoft Learn
+# Teams updates - Microsoft Teams
 
 Keeping Microsoft Teams up-to-date is crucial for maximizing productivity and staying connected. Regular updates mean you have access to the latest features, security enhancements, and bug fixes. Updating not only improves the overall performance and reliability of the application, it also helps you and your team collaborate more efficiently. By staying current with updates, you reduce the risk of having issues and ensure compatibility with other tools, making it easier to focus on your work without interruptions.
 

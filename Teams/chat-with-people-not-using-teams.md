@@ -1,46 +1,41 @@
 ---
-layout: Conceptual
 title: Chat with anyone not using Teams - Microsoft Teams | Microsoft Learn
+description: Microsoft Teams introduces a new capability allowing users to start a chat with anyone who has an email address, even if they're not currently using Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/chat-with-people-not-using-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 24d06035-461f-8474-6072-ec2e8fae32f8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Microsoft Teams introduces a new capability allowing users to start a chat with anyone who has an email address, even if they're not currently using Teams
-author: niteshgolchha85
-ms.author: nigolc
-manager: pamgreen
+author: officedocspr5
+ms.author: odocspr
+manager: jtremper
 ms.reviewer: daro
 ms.service: msteams
 ms.topic: overview
-ms.date: 2025-11-11T00:00:00.0000000Z
+ms.date: 2025-11-11T00:00:00Z
 ms.subservice: teams-chat
-locale: en-us
 document_id: edc8ba36-121b-5ea1-5158-aecce3f2db74
 document_version_independent_id: edc8ba36-121b-5ea1-5158-aecce3f2db74
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/chat-with-people-not-using-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: chat-with-people-not-using-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/chat-with-people-not-using-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 24d06035-461f-8474-6072-ec2e8fae32f8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/chat-with-people-not-using-teams.md
 ---
 
-# Chat with anyone not using Teams - Microsoft Teams | Microsoft Learn
+# Chat with anyone not using Teams - Microsoft Teams
 
 Microsoft Teams allows users to start a chat with anyone who has an email address, even if they're not currently using Teams. This feature enables seamless communication and collaboration with external contacts without requiring them to download an app or create an account. Admins have full control over this feature and can disable it if necessary, ensuring compliance with organizational policies.
 
@@ -143,7 +138,7 @@ This feature respects your existing **B2B Guest Access policies**. If your tenan
 
 #### Can in-tenant users chat with external users who aren't on the allowed federation list but are on Teams?
 
-Your federation policies are respected as these policies govern how your users find and chat with Teams users. 
+Your federation policies are respected as these policies govern how your users find and chat with Teams users.
 
 #### Can users share documents with the recipient?
 

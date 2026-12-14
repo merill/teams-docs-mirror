@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Dimensions and measurements - Call Quality Dashboard (CQD) - Microsoft Teams | Microsoft Learn
+description: Get detailed information about the dimensions and measurements used by the Call Quality Dashboard (CQD) for Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/dimensions-and-measures-available-in-call-quality-dashboard
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9f54d2f7-d317-9ae5-9445-80da94a6e338
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: jamp
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.topic: article
 ms.assetid: e97aeeee-9e43-416f-b433-9cdd63d8874b
 ms.tgt.pltfrm: cloud
@@ -26,36 +29,27 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Reporting
 - seo-marvel-mar2020
-description: Get detailed information about the dimensions and measurements used by the Call Quality Dashboard (CQD) for Microsoft Teams.
-locale: en-us
 document_id: 1a455280-ea8e-2ddf-2965-60d9dcc0e21d
 document_version_independent_id: 7fb320d3-fa69-23fa-113c-53e9d2e11ada
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/dimensions-and-measures-available-in-call-quality-dashboard.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dimensions-and-measures-available-in-call-quality-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/dimensions-and-measures-available-in-call-quality-dashboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 9f54d2f7-d317-9ae5-9445-80da94a6e338
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/dimensions-and-measures-available-in-call-quality-dashboard.md
 ---
 
-# Dimensions and measurements - Call Quality Dashboard (CQD) - Microsoft Teams | Microsoft Learn
+# Dimensions and measurements - Call Quality Dashboard (CQD) - Microsoft Teams
 
 The Call Quality Dashboard (CQD) for Microsoft Teams allows you to understand the quality of calls made with these services. This article describes the dimensions and measurements visible through CQD. To learn more about CQD, see [Use CQD to manage call and meeting quality in Microsoft Teams](quality-of-experience-review-guide).
 

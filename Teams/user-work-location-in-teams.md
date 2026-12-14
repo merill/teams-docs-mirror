@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: User work location in Teams - Microsoft Teams | Microsoft Learn
+description: Learn how users can set up and use their daily work location in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/user-work-location-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 82992b61-a33b-9168-5ce8-6193951125c3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,42 +19,32 @@ ms.service: msteams
 ms.subservice: teams-chat
 audience: admin
 ms.reviewer: seema.bansal
-ms.date: 2025-05-22T00:00:00.0000000Z
-description: Learn how users can set up and use their daily work location in Microsoft Teams.
+ms.date: 2025-05-22T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.custom:
 - seo-marvel-apr2020
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
-locale: en-us
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 document_id: ae746638-3528-aaa5-3412-f9bb147848b4
 document_version_independent_id: ae746638-3528-aaa5-3412-f9bb147848b4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/user-work-location-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-work-location-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/user-work-location-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 82992b61-a33b-9168-5ce8-6193951125c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/user-work-location-in-teams.md
 ---
 
-# User work location in Teams - Microsoft Teams | Microsoft Learn
+# User work location in Teams - Microsoft Teams
 
 Work location is part of a user's profile in Microsoft Teams and throughout Microsoft 365. Users can set work locations in Microsoft Teams and share visibility for each day they're in the office or working from home, making it easier to coordinate in-person meetings. By default, anyone in the organization using Teams can see, in nearly real time, locations shared by others.
 

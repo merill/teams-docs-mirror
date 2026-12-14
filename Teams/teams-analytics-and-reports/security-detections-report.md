@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Security detections report in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use the Teams security detections report to investigate potential impersonations, malicious urls, and weaponizable file shares detected in Teams messaging.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/security-detections-report
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 55b0c7c3-7820-fe14-1785-dd180fbef5e7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,33 +19,25 @@ ms.topic: concept-article
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: yilyang
-ms.date: 2026-07-30T00:00:00.0000000Z
+ms.date: 2026-07-30T00:00:00Z
 ms.localizationpriority: medium
-description: Learn how to use the Teams security detections report to investigate potential impersonations, malicious urls, and weaponizable file shares detected in Teams messaging.
-locale: en-us
 document_id: af271943-69b1-5627-3315-899cfa2a1faf
 document_version_independent_id: af271943-69b1-5627-3315-899cfa2a1faf
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-analytics-and-reports/security-detections-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-analytics-and-reports/security-detections-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-analytics-and-reports/security-detections-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 55b0c7c3-7820-fe14-1785-dd180fbef5e7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-analytics-and-reports/security-detections-report.md
 ---
 
-# Security detections report in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Security detections report in Microsoft Teams - Microsoft Teams
 
 ## Overview
 

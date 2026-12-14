@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: An overview of customizations for meetings in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about the different customization options for meetings in Microsoft Teams, and where you can go for more detailed steps. Learn about Teams meeting themes, custom meeting backgrounds, and meeting templates.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/custom-meetings-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 50788451-0232-325e-fe93-b0f403f1da8a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,41 +19,32 @@ ms.service: msteams
 ms.subservice: meetings
 audience: admin
 ms.reviewer: margidesai, nraghavan
-ms.date: 2025-06-16T00:00:00.0000000Z
+ms.date: 2025-06-16T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - Tier1
 - m365initiative-meetings
-f1.keywords:
-- NOCSH
-ms.custom: 
-description: Learn about the different customization options for meetings in Microsoft Teams, and where you can go for more detailed steps. Learn about Teams meeting themes, custom meeting backgrounds, and meeting templates.
-locale: en-us
+f1.keywords: NOCSH
+ms.custom: ''
 document_id: 3105d7eb-e03f-ad83-a341-a98fe76c7ea6
 document_version_independent_id: 3105d7eb-e03f-ad83-a341-a98fe76c7ea6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/custom-meetings-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: custom-meetings-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/custom-meetings-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 50788451-0232-325e-fe93-b0f403f1da8a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/custom-meetings-overview.md
 ---
 
-# An overview of customizations for meetings in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# An overview of customizations for meetings in Microsoft Teams - Microsoft Teams
 
 ## Overview
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Commitments - Microsoft Teams | Microsoft Learn
+description: Understand Microsoft Teams commitments and Microsoft 365 app interoperability.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-commitments/microsoft-teams-commitments
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 37210a2d-ef98-41c3-a6a4-5942a066ac95
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,38 +14,28 @@ recommendations: true
 ms.author: dansimp
 author: Dansimp
 manager: dansimp
-ms.date: 2025-10-22T00:00:00.0000000Z
+ms.date: 2025-10-22T00:00:00Z
 audience: ITPro
 ms.topic: article
 ms.service: msteams
 ms.localizationpriority: high
-description: Understand Microsoft Teams commitments and Microsoft 365 app interoperability.
-locale: en-us
 document_id: c1b67dc9-ed62-84da-ba3c-3fda53f4db3c
 document_version_independent_id: c1b67dc9-ed62-84da-ba3c-3fda53f4db3c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-commitments/microsoft-teams-commitments.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-commitments/microsoft-teams-commitments
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-commitments/microsoft-teams-commitments.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 37210a2d-ef98-41c3-a6a4-5942a066ac95
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-commitments/microsoft-teams-commitments.md
 ---
 
-# Microsoft Teams Commitments - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Commitments - Microsoft Teams
 
 Microsoft has long provided interoperability information, interfaces, and tools to help our vibrant ecosystem of partners integrate their products and services with Microsoft 365 productivity applications. This ecosystem includes communication and collaboration solution providers that compete with Microsoft Teams. Alongside these resources, we have also offered data portability solutions to our customers to allow them to move between services. In keeping with these values, Microsoft entered into agreement with the European Commission (Microsoft’s "**Commitments**"), which formalized many of those interoperability and data portability practices. Those Commitments can be found [here](https://ec.europa.eu/competition/antitrust/cases1/202537/AT_40721_7173.pdf).
 

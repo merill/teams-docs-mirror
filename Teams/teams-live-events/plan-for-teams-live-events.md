@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan for live events in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: In this article, learn about the factors to consider before you set up live events in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-live-events/plan-for-teams-live-events
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d5864eeb-9112-46cf-118f-d63995020abf
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,9 +19,8 @@ ms.service: msteams
 ms.subservice: teams-events
 audience: admin
 ms.reviewer: christi.balaki,cmunden
-ms.date: 2024-10-03T00:00:00.0000000Z
-f1.keywords:
-- NOCSH
+ms.date: 2024-10-03T00:00:00Z
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
@@ -27,32 +29,24 @@ ms.collection:
 - enabler-strategic
 - highpri
 search.appverid: MET150
-description: In this article, learn about the factors to consider before you set up live events in Microsoft Teams.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 2b679199-caa5-4cc5-27e5-60a2cf999f69
 document_version_independent_id: 6878c954-e248-94c2-7602-47437ec7a2dd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-live-events/plan-for-teams-live-events.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-live-events/plan-for-teams-live-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-live-events/plan-for-teams-live-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d5864eeb-9112-46cf-118f-d63995020abf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-live-events/plan-for-teams-live-events.md
 ---
 
-# Plan for live events in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Plan for live events in Microsoft Teams - Microsoft Teams
 
 Important
 

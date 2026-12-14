@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Acquire phone numbers for your organization - Microsoft Teams | Microsoft Learn
+description: Learn how to get telephone numbers for Microsoft Teams for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-phone-numbers-landing-page
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e75361a2-731b-a980-eb24-245551131177
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: julienp
-ms.date: 2026-05-28T00:00:00.0000000Z
+ms.date: 2026-05-28T00:00:00Z
 ms.topic: article
 ms.assetid: 6b61cb3c-361c-48a8-a9ef-d81bddde27bb
 ms.tgt.pltfrm: cloud
@@ -26,8 +29,7 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: Medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.voice.phonenumbers.overview
 - ms.teamsadmincenter.voice.searchandacquire.PSTNpartner
@@ -35,31 +37,23 @@ ms.custom:
 - ms.lync.lac.VASAMissingGeoCodes
 - Calling Plans
 - seo-marvel-apr2020
-description: Learn how to get telephone numbers for Microsoft Teams for your organization.
-locale: en-us
 document_id: 83357059-7998-84aa-32ee-655c18a60fcd
 document_version_independent_id: 74646315-46b3-1265-4517-a618219db2e3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-phone-numbers-landing-page.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-phone-numbers-landing-page
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-phone-numbers-landing-page.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e75361a2-731b-a980-eb24-245551131177
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-phone-numbers-landing-page.md
 ---
 
-# Acquire phone numbers for your organization - Microsoft Teams | Microsoft Learn
+# Acquire phone numbers for your organization - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Microsoft Calling Plans, Operator Connect, Teams Phone Mobile, and Direct Routing
 

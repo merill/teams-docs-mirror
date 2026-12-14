@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Proximity Join using Bluetooth and ultrasound - Microsoft Teams | Microsoft Learn
+description: Learn how to use the Proximity Join feature using Bluetooth and Ultrasound connectivity to nudge a Microsoft Teams Room console into a meeting you're having for an optimum meeting room experience.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/proximity-join
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3b26661f-5bb1-a104-7e27-d7d415305cb0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: leungsam
-ms.date: 2026-04-13T00:00:00.0000000Z
+ms.date: 2026-04-13T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,32 +27,24 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to use the Proximity Join feature using Bluetooth and Ultrasound connectivity to nudge a Microsoft Teams Room console into a meeting you're having for an optimum meeting room experience.
 f1keywords: NOCSH
-locale: en-us
 document_id: 2aadd6d6-7f0e-5043-9e85-eab380368591
 document_version_independent_id: 2aadd6d6-7f0e-5043-9e85-eab380368591
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/proximity-join.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/proximity-join
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/proximity-join.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3b26661f-5bb1-a104-7e27-d7d415305cb0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/proximity-join.md
 ---
 
-# Proximity Join using Bluetooth and ultrasound - Microsoft Teams | Microsoft Learn
+# Proximity Join using Bluetooth and ultrasound - Microsoft Teams
 
 Proximity Join is a feature that lets end users use the Teams app on a desktop or mobile device to invite or nudge a Microsoft Teams Room into a Teams meeting. The Teams Room doesn't need to be invited to the meeting to be joined using proximity join. Proximity join is also a requirement to enable [Room Remote](https://support.microsoft.com/office/use-a-room-remote-to-control-a-room-device-in-microsoft-teams-af126a46-4ad5-47b1-a449-e3c63952698e) functionality. This feature uses wireless technologies that can be individually turned on or off based on the requirements of the environment:
 

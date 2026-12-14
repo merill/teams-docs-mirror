@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage meeting policies for audio and video - Microsoft Teams | Microsoft Learn
+description: Learn to manage meeting policy settings in Teams for audio and video.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/meeting-policies-audio-and-video
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 96a1336d-24c6-0692-ce01-1a475b8e5e0d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,43 +18,34 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: casjacks
-ms.date: 2026-02-27T00:00:00.0000000Z
+ms.date: 2026-02-27T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.meetingpolicies.audioandvideo
 - seo-marvel-apr2020
-description: Learn to manage meeting policy settings in Teams for audio and video.
-locale: en-us
 document_id: f5d3a28c-7a66-831f-e610-9bf7d4edf9eb
 document_version_independent_id: 0bc4a251-816e-0d77-efb2-53b7ffccb0f5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/meeting-policies-audio-and-video.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: meeting-policies-audio-and-video
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/meeting-policies-audio-and-video.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 96a1336d-24c6-0692-ce01-1a475b8e5e0d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/meeting-policies-audio-and-video.md
 ---
 
-# Manage meeting policies for audio and video - Microsoft Teams | Microsoft Learn
+# Manage meeting policies for audio and video - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

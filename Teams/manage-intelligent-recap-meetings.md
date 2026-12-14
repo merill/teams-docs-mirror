@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage intelligent recap for Teams meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to use meeting policies to manage intelligent recap and expiration of AI summary documents for Microsoft Teams meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-intelligent-recap-meetings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: cd273114-1dd5-8428-2d2b-c023532586a5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: huhu
 author: Chibaheit
 manager: jiazha
 ms.reviewer: xiale
-ms.date: 2026-12-02T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: how-to
 ms.service: msteams
@@ -20,38 +23,26 @@ ms.subservice: meetings
 audience: Admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
-ms.custom: 
-ms.collection:
-- magic-ai-copilot
-description: Learn how to use meeting policies to manage intelligent recap and expiration of AI summary documents for Microsoft Teams meetings.
-locale: en-us
+f1.keywords: CSH
+ms.custom: ''
+ms.collection: magic-ai-copilot
 document_id: 5c30ad6d-387d-c551-3d12-69f138a6bdd9
 document_version_independent_id: 5c30ad6d-387d-c551-3d12-69f138a6bdd9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-intelligent-recap-meetings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-intelligent-recap-meetings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-intelligent-recap-meetings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: cd273114-1dd5-8428-2d2b-c023532586a5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-intelligent-recap-meetings.md
 ---
 
-# Manage intelligent recap for Teams meetings - Microsoft Teams | Microsoft Learn
+# Manage intelligent recap for Teams meetings - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Events ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Calls
 

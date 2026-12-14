@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Usage report for the Teams client - Microsoft Teams | Microsoft Learn
+description: Information about the Teams client usage report, what it does and how to make the best use of it.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-client-usage-report
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 513454d5-22f5-4216-3550-d21a151bcb47
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: odocspr
-author: officedocspr5
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
-ms.date: 2025-06-30T00:00:00.0000000Z
+ms.date: 2025-06-30T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -21,34 +24,25 @@ ms.collection:
 - m365initiative-deployteams
 ms.reviewer: daro
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Information about the Teams client usage report, what it does and how to make the best use of it.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: 34056df4-3e24-871d-fc61-105ed28933fe
 document_version_independent_id: 34056df4-3e24-871d-fc61-105ed28933fe
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-client-usage-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-client-usage-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-client-usage-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 513454d5-22f5-4216-3550-d21a151bcb47
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-client-usage-report.md
 ---
 
-# Usage report for the Teams client - Microsoft Teams | Microsoft Learn
+# Usage report for the Teams client - Microsoft Teams
 
 The Microsoft Teams desktop client usage report gives you an overview of the Teams desktop clients in use within your organization. It highlights platform, version, and user type to help you better understand the current state of your user’s desktop clients.
 

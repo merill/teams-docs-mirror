@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Assign policies to large sets of users in your school - Microsoft Teams | Microsoft Learn
+description: Learn how to assign policies to large sets of users in your educational institution based on group membership or directly through a batch assignment for remote school (teleschool, tele-school) purposes.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/batch-group-policy-assignment-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6a1beafe-2fea-741a-2ed4-8152a45beca0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: angch
-ms.date: 2020-03-09T00:00:00.0000000Z
+ms.date: 2020-03-09T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -23,37 +26,26 @@ ms.collection:
 - remotework
 - tier2
 ms.localizationpriority: medium
-ms.custom:
-- has-azure-ad-ps-ref, azure-ad-ref-level-one-done
+ms.custom: has-azure-ad-ps-ref, azure-ad-ref-level-one-done
 search.appverid: MET150
-description: Learn how to assign policies to large sets of users in your educational institution based on group membership or directly through a batch assignment for remote school (teleschool, tele-school) purposes.
-f1keywords: 
-locale: en-us
+f1keywords: ''
 document_id: 6fe8cc5e-0f33-d33a-6765-a3f3a33f1522
 document_version_independent_id: 13cc4718-4967-695d-cd07-13c3021d8682
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/batch-group-policy-assignment-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: batch-group-policy-assignment-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/batch-group-policy-assignment-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/86a4b315-a9f1-4577-b985-6fb0e0e67420
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96ac410d-d052-4707-8007-df31dd0fe041
-platformId: 6a1beafe-2fea-741a-2ed4-8152a45beca0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/batch-group-policy-assignment-edu.md
 ---
 
-# Assign policies to large sets of users in your school - Microsoft Teams | Microsoft Learn
+# Assign policies to large sets of users in your school - Microsoft Teams
 
 Important
 

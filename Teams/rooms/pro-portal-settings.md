@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Managing settings for Teams devices - Microsoft Teams | Microsoft Learn
+description: This article provides guidance on how to manage your Teams device settings. It outlines the application settings that can be applied directly on the device and synchronized with the Teams Rooms Pro management portal, or alternatively, configured from the Teams Rooms Pro management portal to the device.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/pro-portal-settings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5ed26301-9ef8-c49e-2239-67eb0f9423e5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: kimmatlock
-ms.date: 2026-09-30T00:00:00.0000000Z
+ms.date: 2026-09-30T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -23,31 +26,23 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: This article provides guidance on how to manage your Teams device settings. It outlines the application settings that can be applied directly on the device and synchronized with the Teams Rooms Pro management portal, or alternatively, configured from the Teams Rooms Pro management portal to the device.
-locale: en-us
 document_id: cd7afc53-5593-2c57-4432-8ece01731e18
 document_version_independent_id: cd7afc53-5593-2c57-4432-8ece01731e18
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/pro-portal-settings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/pro-portal-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/pro-portal-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5ed26301-9ef8-c49e-2239-67eb0f9423e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/pro-portal-settings.md
 ---
 
-# Managing settings for Teams devices - Microsoft Teams | Microsoft Learn
+# Managing settings for Teams devices - Microsoft Teams
 
 In the Microsoft Teams Rooms Pro Management portal, you can configure settings for Microsoft Teams devices (Teams Rooms on Windows, Teams Rooms on Android, Teams Panels and Teams Phones), provided you have the necessary role-based access control permissions for Rooms Management. For more information, see [role-based access control in the Microsoft Teams Rooms Pro Management portal](/en-us/microsoftteams/rooms/rooms-pro-rbac).
 

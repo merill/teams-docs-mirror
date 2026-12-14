@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Configure a Session Border Controller for multiple tenants - Microsoft Teams | Microsoft Learn
+description: Learn how to configure one Session Border Controller (SBC) to serve multiple tenants for Microsoft partners and/or Public Switched Telephone Network (PSTN) carriers.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-sbc-multiple-tenants
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d05ceeb2-0cdd-fa86-429f-0b961155e00d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: filippse
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
@@ -23,38 +26,25 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn how to configure one Session Border Controller (SBC) to serve multiple tenants for Microsoft partners and/or Public Switched Telephone Network (PSTN) carriers.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 1cb0c2ef-6274-9167-ecc6-3695d7460a8d
 document_version_independent_id: aacf7318-02fc-a1c3-369c-65e6936fdb3c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-sbc-multiple-tenants.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-sbc-multiple-tenants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-sbc-multiple-tenants.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: d05ceeb2-0cdd-fa86-429f-0b961155e00d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-sbc-multiple-tenants.md
 ---
 
-# Configure a Session Border Controller for multiple tenants - Microsoft Teams | Microsoft Learn
+# Configure a Session Border Controller for multiple tenants - Microsoft Teams
 
 Direct Routing supports configuring one Session Border Controller (SBC) to serve multiple tenants.
 

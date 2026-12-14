@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Premium - Overview for admins - Microsoft Teams | Microsoft Learn
+description: Learn about Microsoft Teams Premium for administrators and IT Professionals.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/enhanced-teams-experience
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: aecfe48c-188a-b977-5993-ea4ab9610d34
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: spraveen, margidesai
-ms.date: 2026-04-10T00:00:00.0000000Z
+ms.date: 2026-04-10T00:00:00Z
 ms.topic: overview
 ms.service: msteams
 ms.subservice: msteams-admin
@@ -22,36 +25,26 @@ ms.collection:
 - m365initiative-meetings
 - highpri
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-ms.custom:
-- Licensing
-description: Learn about Microsoft Teams Premium for administrators and IT Professionals.
-locale: en-us
+ms.custom: Licensing
 document_id: 7a5338e6-ae08-bb92-3769-4af2932bf02c
 document_version_independent_id: 7a5338e6-ae08-bb92-3769-4af2932bf02c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/enhanced-teams-experience.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: enhanced-teams-experience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/enhanced-teams-experience.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: aecfe48c-188a-b977-5993-ea4ab9610d34
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/enhanced-teams-experience.md
 ---
 
-# Microsoft Teams Premium - Overview for admins - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Premium - Overview for admins - Microsoft Teams
 
 ![Information icon](media/info.png)**The features described in this article require Teams Premium.** Teams Premium licenses aren't a replacement for Teams licenses. Users must have both a Teams license and a Teams Premium license for Teams and Teams Premium features to work properly. For more information about feature availability and licensing, see [Teams Premium licensing](teams-add-on-licensing/licensing-enhance-teams).
 

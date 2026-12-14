@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage agents and app setup policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to pin apps, install apps, and allow users to upload custom apps by creating, editing, and managing app setup policies.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-app-setup-policies
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ea293c84-fa66-93a3-9cf1-2d50dc2d1c96
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,43 +19,30 @@ ms.tgt.pltfrm: cloud
 ms.subservice: teams-apps
 ms.service: msteams
 audience: Admin
-ms.date: 2026-05-12T00:00:00.0000000Z
+ms.date: 2026-05-12T00:00:00Z
 ms.reviewer: mhayrapetyan
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn how to pin apps, install apps, and allow users to upload custom apps by creating, editing, and managing app setup policies.
-f1.keywords:
-- CSH
-ms.custom:
-- ms.teamsadmincenter.appsetuppolicies.overview
-locale: en-us
+f1.keywords: CSH
+ms.custom: ms.teamsadmincenter.appsetuppolicies.overview
 document_id: 6f91604a-35b0-dfbb-55b2-b601cb0841b0
 document_version_independent_id: 84bcd0d7-b4ed-f13e-c84b-2ec6a7661ae9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-app-setup-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-app-setup-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-app-setup-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: ea293c84-fa66-93a3-9cf1-2d50dc2d1c96
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-app-setup-policies.md
 ---
 
-# Manage agents and app setup policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage agents and app setup policies in Microsoft Teams - Microsoft Teams
 
 As an admin, you use setup policies to manage, install and pin agents and apps and control which users can upload custom agents and apps in personal or team contexts. Pinning helps promote adoption of agents and apps for users and it provides quick access. To learn more, see [app setup policy](app-policies).
 

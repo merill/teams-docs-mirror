@@ -1,56 +1,49 @@
 ---
-layout: Conceptual
 title: 'Microsoft Teams: Accessibility Declaration of Conformance - France - Microsoft Teams | Microsoft Learn'
+description: "Microsoft Teams est l'outil de chat collaboratif d'Office 365 qui intègre toutes les personnes, contenus et outils dont votre équipe a besoin pour être plus impliquée et efficace. "
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/accessibility-declaration-of-conformance-in-france-for-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: daaea7c6-9602-7f0e-3d9b-42cb92543694
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: pamgreen
-ms.author: pamgreen
+author: DivySri-RK
+ms.author: divyasrirk
 manager: serdars
 ms.reviewer: mikedav
-ms.date: 2024-06-28T00:00:00.0000000Z
+ms.date: 2024-06-28T00:00:00Z
 ms.topic: reference
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 search.appverid: MET150
 ms.localizationpriority: Low
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Legal
 - seo-marvel-mar2020
-description: "Microsoft Teams est l'outil de chat collaboratif d'Office 365 qui intègre toutes les personnes, contenus et outils dont votre équipe a besoin pour être plus impliquée et efficace. "
-locale: en-us
 document_id: a543ab26-751f-b8b7-d142-cd2556705000
 document_version_independent_id: f3acdfea-3780-332f-fd09-06ef76014ad4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/accessibility-declaration-of-conformance-in-france-for-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: accessibility-declaration-of-conformance-in-france-for-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/accessibility-declaration-of-conformance-in-france-for-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: daaea7c6-9602-7f0e-3d9b-42cb92543694
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/accessibility-declaration-of-conformance-in-france-for-teams.md
 ---
 
-# Microsoft Teams: Accessibility Declaration of Conformance - France - Microsoft Teams | Microsoft Learn
+# Microsoft Teams: Accessibility Declaration of Conformance - France - Microsoft Teams
 
 Date : 23 juin 2021
 

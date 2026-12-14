@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Migrating from Slack to Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Guidance on migrating data from Slack to Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/slack-to-teams-migration-tool
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ea29abb6-811f-b22b-0768-e087ae851d09
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: heidip
 author: MicrosoftHeidi
 manager: dansimp
 ms.topic: upgrade-and-migration-article
-ms.date: 2026-08-31T00:00:00.0000000Z
+ms.date: 2026-08-31T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -21,36 +24,25 @@ ms.collection:
 - m365initiative-deployteams
 ms.reviewer: troys
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Guidance on migrating data from Slack to Microsoft Teams.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: e5004988-3387-9271-91b0-a1348ba363c5
 document_version_independent_id: e5004988-3387-9271-91b0-a1348ba363c5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/slack-to-teams-migration-tool.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: slack-to-teams-migration-tool
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/slack-to-teams-migration-tool.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: ea29abb6-811f-b22b-0768-e087ae851d09
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/slack-to-teams-migration-tool.md
 ---
 
-# Migrating from Slack to Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Migrating from Slack to Microsoft Teams - Microsoft Teams
 
 The Slack to Teams Migration Tool from Microsoft allows customers to migrate data from their Slack workspace to Microsoft Teams. The current version of the tool migrates the following data:
 

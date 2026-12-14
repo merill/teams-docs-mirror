@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: How to create and configure resource accounts for Teams Rooms and panels - Microsoft Teams | Microsoft Learn
+description: Read this article for information on how to create resource accounts for Teams rooms and shared devices. These devices include Microsoft Teams Rooms, Teams panels, and Surface Hub.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/create-resource-account
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c9f54a1f-c7f2-ce44-a468-ef3bb9a350a2
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: srpall
-ms.date: 2026-02-20T00:00:00.0000000Z
+ms.date: 2026-02-20T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -21,36 +24,27 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.custom: seo-marvel-apr2020
 ms.assetid: f09f4c2a-2608-473a-9a27-f94017d6e9dd
-description: Read this article for information on how to create resource accounts for Teams rooms and shared devices. These devices include Microsoft Teams Rooms, Teams panels, and Surface Hub.
-locale: en-us
 document_id: a560986f-99b6-9e5e-a3a3-2a10309d4247
 document_version_independent_id: a560986f-99b6-9e5e-a3a3-2a10309d4247
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/create-resource-account.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/create-resource-account
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/create-resource-account.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c9f54a1f-c7f2-ce44-a468-ef3bb9a350a2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/create-resource-account.md
 ---
 
-# How to create and configure resource accounts for Teams Rooms and panels - Microsoft Teams | Microsoft Learn
+# How to create and configure resource accounts for Teams Rooms and panels - Microsoft Teams
 
 This article provides steps to create resource accounts for shared spaces and devices, and it includes steps to configure resource accounts for Microsoft Teams Rooms on Windows, Teams Rooms on Android, & Teams panels.
 
@@ -67,6 +61,15 @@ If you want to know more about Teams resource accounts, see [Manage resources ac
 Note
 
 If using Microsoft Teams panels, the same Teams Rooms resource account signs in to the Teams Rooms device and any associated Teams panels.
+
+## Plan the resource account
+
+Before creating the account, record the room or space that it represents and the deployment settings that downstream teams need.
+
+- Create a unique resource account for each Teams Rooms installation or device implementation.
+- Choose a naming convention, usage location, Teams Rooms license, mailbox and booking behavior, time zone, calling requirement, and required group assignments.
+- Decide whether a Teams panel associated with the room will use the same room resource account.
+- Identify the groups used for deployment, management, enrollment, compliance, and Conditional Access, but apply only policies supported by the target platform.
 
 ## Before you begin
 
@@ -123,23 +126,84 @@ When naming your resource accounts, we recommend using a standard naming convent
 Create a resource account using a method from one of the following tabs:
 
 # [In Microsoft 365 admin center](#tab/m365-admin-center)
+Use the following guided procedure to create a resource account, configure its sign-in credentials, and assign a Microsoft Teams Rooms license.
+
+##### Step 1: Open Rooms & equipment
+
 1. Sign in to the Microsoft 365 admin center with administrative credentials for your Microsoft 365 tenant.
-2. Go to **Resources** in the left panel, and then select **Rooms & equipment**. (If these options aren't available in the panel, you may need to select **Show all** first.)
-3. Select **Add resource** to create a new resource account. Enter a name, email address, and capacity for the account, then select **Save**.
-4. By default, resource accounts are configured with the following settings:
+2. In the left navigation pane, select **Show all** if the complete navigation menu isn't displayed.
+3. Select **Resources**, and then select **Rooms & equipment**.
 
-    - Allow repeat meetings
-    - Automatically decline meetings outside of the following limits
-        - Booking window (days): 180
-        - Maximum duration (hours): 24
-    - Auto accept meeting requests
+- **Complete:** The **Rooms & equipment** page appears and **Add resource** is available.
 
-    If you want to change them, select **Edit booking options** before you select **Close**. If you want to change them later, go to **Resources** &gt; **Rooms & equipment**, select the resource account. Then under **Booking options**, select **Edit**.
-5. Go to **Users** &gt; **Active users**, and select the room you created to open the properties panel.
-6. Next, assign a password to the resource account. In the panel, select **Reset password**.
-7. Requiring a password change on first login for a Teams Rooms device causes sign in problems. Uncheck **Require this user to change their password when they first sign in**, and select **Reset password**.
-8. Assign the Teams Rooms license, purchased in the earlier step. In the panel, select **Licenses and apps**.
-9. Check the box next to **Microsoft Teams Rooms Pro** or **Microsoft Teams Rooms Basic**, and select **Save changes**
+##### Step 2: Add the room resource
+
+1. On the **Rooms & equipment** page, select **Add resource**.
+2. Enter a recognizable room name, email address, and capacity.
+3. Select **Save**.
+
+Important
+
+For a Teams Rooms resource account, the account's user principal name must match its SMTP email address.
+
+- **Complete:** The new room appears on the **Rooms & equipment** page.
+
+##### Step 3: Review the booking options
+
+By default, a newly created room resource allows recurring meetings, automatically accepts eligible meeting requests, declines meetings outside the configured limits, uses a 180-day booking window, and allows a maximum meeting duration of 24 hours.
+
+1. Select the newly created room resource.
+2. Under **Booking options**, select **Edit**.
+3. Review the available booking settings and make any required changes.
+4. Select **Save**.
+
+You can also review these settings immediately after creating the resource by selecting **Edit booking options** before closing the resource-creation pane.
+
+- **Complete:** The room's booking options match the intended scheduling behavior for the physical space.
+
+##### Step 4: Open the room account
+
+1. In the Microsoft 365 admin center, select **Users**, and then select **Active users**.
+2. Search for the room resource account you created.
+3. Select the account to open its properties pane.
+
+- **Complete:** The room resource account properties appear.
+
+##### Step 5: Set the room account password
+
+1. In the room account properties pane, select **Reset password**.
+2. Create a password or allow the Microsoft 365 admin center to generate one.
+3. Clear **Require this user to change their password when they first sign in**.
+4. Select **Reset password**.
+5. Store the password using your organization's approved credential-management process.
+
+Important
+
+Requiring a password change during the first sign-in causes sign-in problems on Teams Rooms devices. The resource account must be able to sign in without an interactive password-change prompt.
+
+- **Complete:** The account has a known password and doesn't require a password change during its first sign-in.
+
+##### Step 6: Assign the Teams Rooms license
+
+1. In the room account properties pane, select **Licenses and apps**.
+2. Confirm that the correct **Usage location** is assigned to the account.
+3. Select **Microsoft Teams Rooms Basic** or **Microsoft Teams Rooms Pro**.
+4. Select **Save changes**.
+
+- **Complete:** The selected Teams Rooms license appears as assigned to the resource account.
+
+##### Step 7: Confirm the account configuration
+
+- The account represents the correct physical room.
+- The display name and email address follow your naming convention.
+- The user principal name matches the SMTP email address.
+- The correct usage location and Teams Rooms license are assigned.
+- The password is securely recorded and doesn't require a change at first sign-in.
+- The account is assigned to the required deployment and management groups.
+
+##### Next steps
+
+After creating and licensing the resource account, configure its Exchange mailbox properties and time zone, turn off password expiration, apply the approved security configuration, and validate the account before using it to sign in to the Teams Rooms device.
 
 # [With Exchange Online PowerShell](#tab/exchange-online)
 1. Connect to [Exchange Online PowerShell](/en-us/powershell/exchange/connect-to-exchange-online-powershell).
@@ -225,6 +289,14 @@ Important
 - The default time zone for resource accounts is Pacific Standard Time. You must change the time zone setting of the resource account to match the time zone where the physical resource is located. Go to [Time zone settings are incorrect or missing for multiple mailboxes in Microsoft 365](/en-us/exchange/troubleshoot/user-and-shared-mailboxes/incorrect-missing-time-zone-settings) for more information on changing the time zone of resource accounts.
 - If you're creating resource accounts for Teams Rooms, the resource account's UPN must match the SMTP address of the resource account.
 
+### Security handoff
+
+Protect room resource accounts with a device-specific Conditional Access design rather than controls that require interactive user action. Exclude the accounts from policies that require user-interactive MFA or registration prompts, and validate that the room can satisfy every selected control.
+
+- Confirm that the selected license and enrollment design can produce a compliant device before requiring compliance.
+- Use dedicated pilot groups, report-only mode, the What If tool, and sign-in logs before broad enforcement.
+- Keep Windows and Android compliance and Conditional Access designs separate, and follow the current supported-policy article for the selected platform.
+
 ## Configure Exchange mailbox properties
 
 Based on organizational requirements, you may wish to customize how the resource account responds to and processes meeting invitations. Using Exchange PowerShell, you can set many properties, review the [Set-CalendarProcessing](/en-us/powershell/module/exchange/mailboxes/set-calendarprocessing) cmdlet for all available configurations. The following are recommended for Teams Rooms:
@@ -233,7 +305,7 @@ Based on organizational requirements, you may wish to customize how the resource
 - **AddOrganizerToSubject: `$false`** The meeting organizer isn't added to the subject of the meeting request on the resource account calendar.
 - **AllowRecurringMeetings: `$true`** Recurring meetings are accepted.
 - **DeleteAttachments: `$true`** Teams Rooms devices can't access meeting attachments, deleting attachments ensures they're not stored on the resource account calendar.
-- **DeleteComments: `$false`** Keep any text in the message body of incoming meeting requests which is required to create join buttons for [third-party meetings](/en-us/microsoftteams/rooms/third-party-join) on a Teams Rooms device.
+- **DeleteComments: `$false`** Keep any text in the message body of incoming meeting requests which is required to create join buttons for meeting links included in the message body. This can include Teams meetings scheduled incorrectly (where hidden calendar attributes don't contain the meeting link) or [third-party meetings](/en-us/microsoftteams/rooms/third-party-join) on a Teams Rooms device.
 - **DeleteSubject: `$false`** Keep the subject of incoming meeting requests on the resource accounts calendar.
 - **ProcessExternalMeetingMessages: `$true`** Specifies whether to process meeting requests organized outside your Exchange environment. This option is required for meeting invites sent directly by an external organizer as well external organized meetings forwarded by an internal user.
 - **RemovePrivateProperty: `$false`** Ensures the private flag that sent by the meeting organizer in the original meeting request remains as specified.
@@ -283,3 +355,12 @@ To turn off password expiration, follow the steps in one of the following tabs:
     ```
 
 ---
+
+## Validate the account before device setup
+
+- Confirm the account has the intended license, usage location, sign-in state, and password configuration.
+- Confirm mailbox booking behavior, calendar processing, time zone, room list membership, and location metadata match the physical room design.
+- Confirm the account is in the correct groups for deployment, enrollment, management, compliance, and Conditional Access.
+- Send a test booking and verify that it is processed as intended and appears on the room calendar.
+- Run the Teams Rooms sign-in connectivity test and resolve identity, licensing, Exchange, network, or policy failures before installing the device.
+- If the scenario includes PSTN calling, validate the phone number, calling policy, inbound calling, outbound calling, and emergency location.

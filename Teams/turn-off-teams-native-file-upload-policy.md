@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Turn off Teams Native File Upload policy - Microsoft Teams | Microsoft Learn
+description: Learn how to create, set, assign, and adjust the Teams Files Policy using PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/turn-off-teams-native-file-upload-policy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0d72f839-ee54-521f-40b5-046f8d9392de
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.reviewer: 
-ms.date: 2024-11-12T00:00:00.0000000Z
-search.appverid: 
-description: Learn how to create, set, assign, and adjust the Teams Files Policy using PowerShell.
+ms.reviewer: ''
+ms.date: 2024-11-12T00:00:00Z
+search.appverid: ''
 audience: admin
 ms.localizationpriority: medium
 ms.custom: chat-teams-channels-revamp
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 50bf1be7-48ca-f814-687f-2ee967bfd9d9
 document_version_independent_id: 50bf1be7-48ca-f814-687f-2ee967bfd9d9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/turn-off-teams-native-file-upload-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: turn-off-teams-native-file-upload-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/turn-off-teams-native-file-upload-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0d72f839-ee54-521f-40b5-046f8d9392de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/turn-off-teams-native-file-upload-policy.md
 ---
 
-# Turn off Teams Native File Upload policy - Microsoft Teams | Microsoft Learn
+# Turn off Teams Native File Upload policy - Microsoft Teams
 
 Microsoft Teams uses OneDrive and SharePoint to store and share content, but some organizations and users might prefer to use third-party storage providers.
 

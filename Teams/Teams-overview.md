@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Introduction to Microsoft Teams for admins - Microsoft Teams | Microsoft Learn
+description: Find the right path to rolling out Microsoft Teams in your organization. Learn about the Teams infrastructure and using Teams with Microsoft 365 or Office 365.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: fe92bb73-e579-57b6-ce84-46c54967d632
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,44 +19,35 @@ ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: divyasrirk
-ms.date: 2026-08-14T00:00:00.0000000Z
-description: Find the right path to rolling out Microsoft Teams in your organization. Learn about the Teams infrastructure and using Teams with Microsoft 365 or Office 365.
+ms.date: 2026-08-14T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
 - essentials-overview
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.dashboard.allteamsdocuments
 - intro-overview
 - teams-chat-and-channels
-locale: en-us
 document_id: a795a46e-52eb-c338-8bd2-fd0133cfcfd0
 document_version_independent_id: 1d64ea4b-376b-4845-c5e0-ce90f8ed6089
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/Teams-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/Teams-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: fe92bb73-e579-57b6-ce84-46c54967d632
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/Teams-overview.md
 ---
 
-# Introduction to Microsoft Teams for admins - Microsoft Teams | Microsoft Learn
+# Introduction to Microsoft Teams for admins - Microsoft Teams
 
 If you're the admin for Microsoft Teams in your organization, you're in the right place. When you're ready to get going with Teams, start with [Teams deployment overview](deploy-overview) and [Set up secure file sharing and collaboration with Microsoft Teams](/en-us/microsoft-365/solutions/setup-secure-collaboration-with-teams).
 

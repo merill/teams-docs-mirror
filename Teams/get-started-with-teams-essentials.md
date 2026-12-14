@@ -1,55 +1,49 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Essentials QuickStart guide for small businesses - Microsoft Teams | Microsoft Learn
+description: Learn how to get started with Microsoft Teams Essentials subscription plan in your small or business.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/get-started-with-teams-essentials
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: cc85ea37-781c-2e3f-f47a-10af2262bb23
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: mirelar
-ms.date: 2025-04-16T00:00:00.0000000Z
+ms.date: 2025-04-16T00:00:00Z
 ms.topic: quickstart
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-description: Learn how to get started with Microsoft Teams Essentials subscription plan in your small or business.
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
 - tier1
-locale: en-us
 document_id: bd6aab8c-b426-9fdd-9dc9-075c6a9770fa
 document_version_independent_id: bd6aab8c-b426-9fdd-9dc9-075c6a9770fa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/get-started-with-teams-essentials.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started-with-teams-essentials
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/get-started-with-teams-essentials.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: cc85ea37-781c-2e3f-f47a-10af2262bb23
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/get-started-with-teams-essentials.md
 ---
 
-# Microsoft Teams Essentials QuickStart guide for small businesses - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Essentials QuickStart guide for small businesses - Microsoft Teams
 
 Microsoft Teams Essentials is a standalone Teams subscription that provides an all-in-one solution with meetings, chat, and collaboration for small businesses. As your business adapts to the increased need for remote working and virtual connections, you may be searching for a way to securely collaborate with employees, partners, suppliers, and customers. Whether you're a multi-city bakery, or a nine-person event agency, Microsoft Teams Essentials can bring your business together through one connected experience.
 

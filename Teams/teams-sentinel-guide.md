@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Sentinel and Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Security advice and learnings for IT admins on using Sentinel to monitor and hunt threats that may arise in Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-sentinel-guide
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 940ab403-3555-543f-d615-fc6a3c4998cc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,45 +18,33 @@ ms.topic: reference
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-ms.reviewer: 
-ms.date: 2020-04-30T00:00:00.0000000Z
-description: Security advice and learnings for IT admins on using Sentinel to monitor and hunt threats that may arise in Teams.
+ms.reviewer: ''
+ms.date: 2020-04-30T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
 - trust-pod
-ms.custom:
-- Security
-locale: en-us
+ms.custom: Security
 document_id: 0157c71c-b57d-ecdf-d2de-1d6f02eaf238
 document_version_independent_id: 25eae9c1-9730-a88b-066d-75e9116f389c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-sentinel-guide.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-sentinel-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-sentinel-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 940ab403-3555-543f-d615-fc6a3c4998cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-sentinel-guide.md
 ---
 
-# Microsoft Sentinel and Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Microsoft Sentinel and Microsoft Teams - Microsoft Teams
 
 Important
 

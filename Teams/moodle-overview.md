@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Introduction to Moodle LMS - Microsoft Teams | Microsoft Learn
+description: Learn how to integrate Moodle LMS with Teams for audio or video calls, chats, course management, insights, and ensure accessibility with mConnect.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/moodle-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3bcf53d3-8fc9-604c-0141-0dffdb259e65
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -14,34 +17,24 @@ manager: joglocke
 ms.topic: overview
 ms.service: msteams
 audience: admin
-ms.date: 2026-08-11T00:00:00.0000000Z
-description: Learn how to integrate Moodle LMS with Teams for audio or video calls, chats, course management, insights, and ensure accessibility with mConnect.
-locale: en-us
+ms.date: 2026-08-11T00:00:00Z
 document_id: 6306b775-353c-2bc7-0778-7e8e7ed6bb33
 document_version_independent_id: 6306b775-353c-2bc7-0778-7e8e7ed6bb33
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/moodle-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: moodle-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/moodle-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 3bcf53d3-8fc9-604c-0141-0dffdb259e65
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/moodle-overview.md
 ---
 
-# Introduction to Moodle LMS - Microsoft Teams | Microsoft Learn
+# Introduction to Moodle LMS - Microsoft Teams
 
 Moodle is one of the largest open-source learning management systems (LMS). It provides a unique remote learning experience powered by secure privacy services. Moodle LMS integrates with Microsoft Teams to provide the following services:
 

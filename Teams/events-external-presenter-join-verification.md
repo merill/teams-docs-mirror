@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage join verification for external presenters in Teams events - Microsoft Teams | Microsoft Learn
+description: Learn how to manage whether external presenters are required to verify their identities before they join Teams events in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/events-external-presenter-join-verification
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 876b4881-1b40-50f9-a7e8-3457acfbd333
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,38 +15,29 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: anahitab
 ms.reviewer: kasimpso
-ms.date: 2026-06-26T00:00:00.0000000Z
+ms.date: 2026-06-26T00:00:00Z
 ms.topic: overview
 ms.service: msteams
 ms.subservice: meetings
 audience: admin
-f1.keywords:
-- NOCSH
-description: Learn how to manage whether external presenters are required to verify their identities before they join Teams events in your organization.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 125742bf-4a77-df6b-ecb3-45ea7380e902
 document_version_independent_id: 125742bf-4a77-df6b-ecb3-45ea7380e902
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/events-external-presenter-join-verification.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: events-external-presenter-join-verification
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/events-external-presenter-join-verification.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 876b4881-1b40-50f9-a7e8-3457acfbd333
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/events-external-presenter-join-verification.md
 ---
 
-# Manage join verification for external presenters in Teams events - Microsoft Teams | Microsoft Learn
+# Manage join verification for external presenters in Teams events - Microsoft Teams
 
 **APPLIES TO:**![Image of an X for no](/en-us/office/media/icons/cancel-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

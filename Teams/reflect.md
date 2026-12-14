@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: IT Admin Guide to Reflect in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: An IT Admin guide to Reflect in Microsoft Teams for Education.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/reflect
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8e16c2f2-60ad-7be7-79df-d889f237c2cc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,42 +18,31 @@ ms.topic: reference
 ms.service: msteams
 ms.subservice: teams-education
 audience: admin
-ms.reviewer: 
-ms.date: 2026-02-27T00:00:00.0000000Z
-description: An IT Admin guide to Reflect in Microsoft Teams for Education.
+ms.reviewer: ''
+ms.date: 2026-02-27T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - tier2
-locale: en-us
 document_id: fa697156-8251-44b2-f40f-444b136d3e7d
 document_version_independent_id: de958e0a-358a-c09e-6dfb-5a2651841e10
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/reflect.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: reflect
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/reflect.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 8e16c2f2-60ad-7be7-79df-d889f237c2cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/reflect.md
 ---
 
-# IT Admin Guide to Reflect in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# IT Admin Guide to Reflect in Microsoft Teams - Microsoft Teams
 
 This document provides information concerning [Microsoft Reflect](https://aka.ms/reflect) – an integral part of [Education Insights in Microsoft Teams](class-insights). Reflect helps students recognize and navigate their emotions by providing regular opportunities to share and be heard. Reflect can help broaden learners' emotional vocabulary and deepen empathy for their peers while also providing valuable feedback to educators for a healthy classroom community.
 

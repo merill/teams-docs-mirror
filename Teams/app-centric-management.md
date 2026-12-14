@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: App centric management to manage user access to Teams apps - Microsoft Teams | Microsoft Learn
+description: Manage access to Teams apps using app centric management.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/app-centric-management
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4118d5db-812b-add1-59b4-6479208facc3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -21,41 +24,28 @@ ms.collection:
 - M365-collaboration
 - Tier1
 search.appverid: MET150
-ms.date: 2026-04-14T00:00:00.0000000Z
+ms.date: 2026-04-14T00:00:00Z
 ms.reviewer: mhayrapetyan
-description: Manage access to Teams apps using app centric management.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: high
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 4f0f6177-da44-cc08-d8d3-ca1d90bd4d2d
 document_version_independent_id: 4f0f6177-da44-cc08-d8d3-ca1d90bd4d2d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/app-centric-management.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: app-centric-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/app-centric-management.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 4118d5db-812b-add1-59b4-6479208facc3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/app-centric-management.md
 ---
 
-# App centric management to manage user access to Teams apps - Microsoft Teams | Microsoft Learn
+# App centric management to manage user access to Teams apps - Microsoft Teams
 
 Important
 

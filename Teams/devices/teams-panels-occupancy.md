@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Occupancy state on Teams panels - Microsoft Teams | Microsoft Learn
+description: This article provides you with the information needed so that Teams panels show the correct status when they are in a call, free, or when the meeting room is occupied.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/teams-panels-occupancy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b0da858e-3428-5d35-be18-5f5d1381d2eb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: eviegrimshaw
-ms.date: 2025-03-11T00:00:00.0000000Z
+ms.date: 2025-03-11T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: This article provides you with the information needed so that Teams panels show the correct status when they are in a call, free, or when the meeting room is occupied.
-locale: en-us
 document_id: 3cdddee1-7540-0f55-e5e9-1594139b5778
 document_version_independent_id: 3cdddee1-7540-0f55-e5e9-1594139b5778
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/teams-panels-occupancy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/teams-panels-occupancy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/teams-panels-occupancy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b0da858e-3428-5d35-be18-5f5d1381d2eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/teams-panels-occupancy.md
 ---
 
-# Occupancy state on Teams panels - Microsoft Teams | Microsoft Learn
+# Occupancy state on Teams panels - Microsoft Teams
 
 Teams panels can now smartly utilize signals from Teams Rooms devices and occupancy sensors paired with Teams panels to indicate when a room is in use, so users aren't surprised to find an available room is occupied.
 

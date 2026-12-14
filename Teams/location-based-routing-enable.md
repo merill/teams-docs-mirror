@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Enable Location-Based Routing for Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn how to enable Location-Based Routing for Direct Routing, including enabling it for users, network sites, gateway configurations, and calling policies.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/location-based-routing-enable
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 77b695f2-fdfa-9c2c-5c20-840a48da7b0d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,46 +16,35 @@ author: officedocspr5
 manager: pamgreen
 ms.topic: how-to
 ms.reviewer: filippse
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.service: msteams
 ms.subservice: teams-calling
 audience: admin
 search.appverid: MET150
-description: Learn how to enable Location-Based Routing for Direct Routing, including enabling it for users, network sites, gateway configurations, and calling policies.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 471f2c60-5cb1-6863-30d5-4692f40d695a
 document_version_independent_id: 2c4c5ea5-41e6-514c-b675-0bc2c0b5aaa9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/location-based-routing-enable.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: location-based-routing-enable
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/location-based-routing-enable.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 77b695f2-fdfa-9c2c-5c20-840a48da7b0d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/location-based-routing-enable.md
 ---
 
-# Enable Location-Based Routing for Direct Routing - Microsoft Teams | Microsoft Learn
+# Enable Location-Based Routing for Direct Routing - Microsoft Teams
 
 This article describes how to enable Location-Based Routing for Direct Routing. Before you follow the steps in this article, make sure you've read [Plan Location-Based Routing for Direct Routing](location-based-routing-plan) and completed the steps in [Configure network settings for Location-Based Routing](location-based-routing-configure-network-settings).
 

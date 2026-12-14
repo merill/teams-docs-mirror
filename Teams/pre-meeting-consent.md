@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Require participant consent before joining Teams meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to configure a custom consent message that meeting participants must accept before they can join meetings hosted by organizers in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/pre-meeting-consent
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 14945431-c269-989f-8efc-0898ff14de33
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,40 +15,29 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: vivekmo
-ms.date: 2026-10-02T00:00:00.0000000Z
+ms.date: 2026-10-02T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 audience: admin
-f1.keywords:
-- NOCSH
-description: Learn how to configure a custom consent message that meeting participants must accept before they can join meetings hosted by organizers in your organization.
-locale: en-us
+f1.keywords: NOCSH
 document_id: be31e0ce-b336-2352-22e7-19928c2e9883
 document_version_independent_id: be31e0ce-b336-2352-22e7-19928c2e9883
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/pre-meeting-consent.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: pre-meeting-consent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/pre-meeting-consent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 14945431-c269-989f-8efc-0898ff14de33
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/pre-meeting-consent.md
 ---
 
-# Require participant consent before joining Teams meetings - Microsoft Teams | Microsoft Learn
+# Require participant consent before joining Teams meetings - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Events
 

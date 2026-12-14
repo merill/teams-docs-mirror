@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Rooms home screen and admin controls - Microsoft Teams | Microsoft Learn
+description: Learn about the Microsoft Teams Rooms home screen design and features.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/mtr-home-refresh
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d2585b8e-ec1b-afcb-7fc2-f7f5cb8fc066
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: henrikalim
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -21,34 +24,25 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: Learn about the Microsoft Teams Rooms home screen design and features.
-locale: en-us
 document_id: 57a3d302-b586-7147-0ef3-4cd8db136ca5
 document_version_independent_id: 57a3d302-b586-7147-0ef3-4cd8db136ca5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/mtr-home-refresh.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/mtr-home-refresh
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/mtr-home-refresh.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d2585b8e-ec1b-afcb-7fc2-f7f5cb8fc066
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/mtr-home-refresh.md
 ---
 
-# Teams Rooms home screen and admin controls - Microsoft Teams | Microsoft Learn
+# Teams Rooms home screen and admin controls - Microsoft Teams
 
 Microsoft Teams Rooms includes a modern home screen design that provides a seamless, intuitive, and consistent look and feel with other Teams devices. The touch console (or touch board) offers a clean and straightforward user experience, prominently displaying a room calendar, an easy access to join upcoming scheduled meetings with a single touch, and commonly used actions like starting a meeting, making a call, and sharing content. Additionally, the home screen features customizable background options, allowing you to tailor the interface to your organization's needs. This user-centric design ensures efficient collaboration and communication, enhancing productivity in a modern workplace environment.
 

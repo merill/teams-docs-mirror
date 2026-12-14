@@ -1,55 +1,45 @@
 ---
-layout: Conceptual
 title: Microsoft Teams IT architecture and voice solutions posters - Microsoft Teams | Microsoft Learn
+description: 'Summary: Learn about the logical architecture of productivity services in Microsoft 365, leading with Microsoft Teams. Also learn about voice solutions for Teams.'
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-architecture-solutions-posters
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 17ba5b79-566f-550c-a2c6-809f894d4fa9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2019-04-16T00:00:00.0000000Z
+ms.date: 2019-04-16T00:00:00Z
 audience: ITPro
 ms.topic: landing-page
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.localizationpriority: high
-ms.collection:
-- M365-collaboration
-search.appverid:
-- MET150
-f1.keywords:
-- NOCSH
-description: 'Summary: Learn about the logical architecture of productivity services in Microsoft 365, leading with Microsoft Teams. Also learn about voice solutions for Teams.'
-locale: en-us
+ms.collection: M365-collaboration
+search.appverid: MET150
+f1.keywords: NOCSH
 document_id: ad3ad624-9792-91b7-c85f-09b839b1ea44
 document_version_independent_id: e8288f91-11bd-599b-8a88-074917b315a4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-architecture-solutions-posters.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-architecture-solutions-posters
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-architecture-solutions-posters.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 17ba5b79-566f-550c-a2c6-809f894d4fa9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-architecture-solutions-posters.md
 ---
 
-# Microsoft Teams IT architecture and voice solutions posters - Microsoft Teams | Microsoft Learn
+# Microsoft Teams IT architecture and voice solutions posters - Microsoft Teams
 
 ## Teams interactions with Microsoft 365 services
 

@@ -1,58 +1,52 @@
 ---
-layout: Conceptual
 title: Use retail team templates - Microsoft Teams | Microsoft Learn
+description: Learn how to manage and use the retail team templates in the Teams admin center and with Microsoft Graph to quickly and easily create teams for your retail organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/get-started-with-retail-teams-templates
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: dc9f43d8-7409-5d4c-9089-e85d8ae87438
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: yinchang
-ms.date: 2019-02-01T00:00:00.0000000Z
+ms.date: 2019-02-01T00:00:00Z
 ms.collection:
 - M365-collaboration
 - m365-frontline
 - highpri
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn how to manage and use the retail team templates in the Teams admin center and with Microsoft Graph to quickly and easily create teams for your retail organization.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - seo-marvel-apr2020
-locale: en-us
 document_id: bc242a3d-356e-de35-6b05-76b6d8ed19cd
 document_version_independent_id: 63e4b610-7b5c-c157-7bb7-97c19756aee7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/get-started-with-retail-teams-templates.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: get-started-with-retail-teams-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/get-started-with-retail-teams-templates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: dc9f43d8-7409-5d4c-9089-e85d8ae87438
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/get-started-with-retail-teams-templates.md
 ---
 
-# Use retail team templates - Microsoft Teams | Microsoft Learn
+# Use retail team templates - Microsoft Teams
 
 ## Overview
 

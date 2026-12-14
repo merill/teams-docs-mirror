@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Deployment checklist for the Teams client - Microsoft Teams | Microsoft Learn
+description: A checklist of things you need to do and check in your environment before installing the Teams client. Helpful for medium and large business specifically.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-client-deployment-checklist
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c2fdfa36-df21-a4a2-de03-420b500b88c3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: heidip
 author: MicrosoftHeidi
 manager: jtremper
 ms.topic: checklist
-ms.date: 2025-06-30T00:00:00.0000000Z
+ms.date: 2025-06-30T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -22,34 +25,25 @@ ms.collection:
 - m365initiative-deployteams
 ms.reviewer: amitsri
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: A checklist of things you need to do and check in your environment before installing the Teams client. Helpful for medium and large business specifically.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: 48fd5509-ec53-b346-c16b-12ad445a74a1
 document_version_independent_id: 48fd5509-ec53-b346-c16b-12ad445a74a1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-client-deployment-checklist.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-client-deployment-checklist
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-client-deployment-checklist.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c2fdfa36-df21-a4a2-de03-420b500b88c3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-client-deployment-checklist.md
 ---
 
-# Deployment checklist for the Teams client - Microsoft Teams | Microsoft Learn
+# Deployment checklist for the Teams client - Microsoft Teams
 
 As part of the deployment for the Teams client, we have information on the executables, locations, and the installer package of the client. Organizations may have different settings in their environment, such as antivirus, network settings, QoS, and so on.
 

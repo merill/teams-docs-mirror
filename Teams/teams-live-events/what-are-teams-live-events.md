@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: What are Microsoft Teams live events? - Microsoft Teams | Microsoft Learn
+description: Learn how live events enable users to broadcast video and content too large online audiences in Teams, Viva Engage, and Stream.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-live-events/what-are-teams-live-events
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: dc0b1720-b473-7b1c-0613-b3eeb755e346
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -21,40 +24,31 @@ ms.collection:
 - m365solution-scenario
 - highpri
 ms.reviewer: chbalaki,bryanyce,cmunden
-ms.date: 2024-09-18T00:00:00.0000000Z
+ms.date: 2024-09-18T00:00:00Z
 audience: admin
 search.appverid: MET150
-description: Learn how live events enable users to broadcast video and content too large online audiences in Teams, Viva Engage, and Stream.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.dashboard.helparticle.liveevents
 - ms.teamsadmincenter.liveevents.policies
 ms.localizationpriority: medium
-locale: en-us
 document_id: becbf3ca-b88c-b033-a145-9a1af201ced3
 document_version_independent_id: 41a6a9b5-d3dd-d8c9-9e97-920ff2fd1a24
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-live-events/what-are-teams-live-events.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-live-events/what-are-teams-live-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-live-events/what-are-teams-live-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: dc0b1720-b473-7b1c-0613-b3eeb755e346
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-live-events/what-are-teams-live-events.md
 ---
 
-# What are Microsoft Teams live events? - Microsoft Teams | Microsoft Learn
+# What are Microsoft Teams live events? - Microsoft Teams
 
 Important
 

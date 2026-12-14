@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: How ready is your organization for Microsoft Teams? - Microsoft Teams | Microsoft Learn
+description: Assess your stakeholders, identify early adopters, and evaluate if your organization is ready for the transition to Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-assess-readiness
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5706c26a-41fd-3e71-fb32-e0e8198ca3e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2018-11-01T00:00:00.0000000Z
+ms.date: 2018-11-01T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: msteams
@@ -19,39 +22,30 @@ ms.subservice: msteams-admin
 ms.reviewer: karuanag
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Assess your stakeholders, identify early adopters, and evaluate if your organization is ready for the transition to Teams.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adopt
 - seo-marvel-apr2020
 ms.collection:
 - Teams_ITAdmin_Adopt
 - M365-collaboration
-locale: en-us
 document_id: afe8255e-c65c-f930-3c1e-31f249777798
 document_version_independent_id: 911df0c9-34d8-ae6d-36dd-b87b390d33e5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-adoption-assess-readiness.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-adoption-assess-readiness
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-adoption-assess-readiness.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5706c26a-41fd-3e71-fb32-e0e8198ca3e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-adoption-assess-readiness.md
 ---
 
-# How ready is your organization for Microsoft Teams? - Microsoft Teams | Microsoft Learn
+# How ready is your organization for Microsoft Teams? - Microsoft Teams
 
 Now that your project team has come together and you're beginning to see what Teams can do for your organization, it's important to assess your organization's readiness for the Teams transition. To assess your readiness, you need to:
 

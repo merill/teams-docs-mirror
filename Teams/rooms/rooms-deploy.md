@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Rooms Deployment Overview - Microsoft Teams | Microsoft Learn
+description: Read this article to learn about how to deploy Microsoft Teams Rooms and Teams panels, including the deployment phases.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-deploy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 04916566-2358-5b06-238b-a1a4ea27d551
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: altsou
-ms.date: 2026-01-21T00:00:00.0000000Z
+ms.date: 2026-01-21T00:00:00Z
 ms.topic: install-set-up-deploy
 audience: Admin
 ms.service: msteams
@@ -21,36 +24,27 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.custom: seo-marvel-apr2020
 ms.assetid: 678689e4-d547-499b-be64-7d8f16dd8668
-description: Read this article to learn about how to deploy Microsoft Teams Rooms and Teams panels, including the deployment phases.
-locale: en-us
 document_id: 99951587-c6ee-feb3-ab39-8d6b6969e939
 document_version_independent_id: 1cb9d2e6-d4c1-628a-79bf-6ae405263f1d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/rooms-deploy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/rooms-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/rooms-deploy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 04916566-2358-5b06-238b-a1a4ea27d551
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/rooms-deploy.md
 ---
 
-# Microsoft Teams Rooms Deployment Overview - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Rooms Deployment Overview - Microsoft Teams
 
 After completing planning for Teams Rooms (see [Planning for Teams Rooms](rooms-plan)), the next phase is deployment. Deploying Teams Rooms is broken down into a few phases:
 
@@ -60,6 +54,15 @@ After completing planning for Teams Rooms (see [Planning for Teams Rooms](rooms-
 4. Enabling the Teams Rooms Pro Management Portal and assigning administrative roles (see [Accessing the Pro Management Portal](enrolling-mtrp-managed-service))
 5. Configuring Intune for your Teams Rooms
 6. Physically deploying your Teams Rooms devices and completing the initial setup steps
+
+### Use deployment gates for each rollout wave
+
+Treat each deployment wave as a controlled release. Before devices move to production, define the owner, pilot population, success criteria, rollback plan, escalation route, and evidence required to complete the wave.
+
+- Standardize supported room patterns, naming, resource accounts, groups, network profiles, and security baselines.
+- Assign owners across Teams, Microsoft 365, Exchange, Microsoft Entra, Intune, network, security, facilities, AV, and support.
+- Reserve site access, staging, shipping, mounting, cabling, configuration, and acceptance-testing resources before the installation date.
+- Record every space, device, peripheral, resource account, owner, support contact, deployment state, and lifecycle date in a shared inventory.
 
 Tip
 
@@ -119,14 +122,32 @@ Teams Rooms on Windows devices can be managed in Intune to expand device managem
 
 For Teams Rooms on Windows devices, Intune enrollment can be completed using [AutoPilot + AutoLogin](autopilot-autologin) or in one of several other manually [enrollment methods offered by Intune](/en-us/mem/intune/fundamentals/deployment-guide-enrollment-windows).
 
-For Teams Rooms on Android and Teams panel devices, Intune enrollment is requirement for a successful sign in. Teams Android devices use Android Device Administrator today as their enrollment method, for information on enabling Intune enrollment see these instructions: [Configure Intune to enroll Teams Android-based devices](/en-us/microsoftteams/devices/phones-panels-deploy#configure-intune-to-enroll-teams-android-based-devices).
+Teams Rooms on Android and Teams panels use Android Open Source Project (AOSP) Device Management when Intune enrollment applies. Create the Teams AOSP enrollment profile and any supported compliance policy before device sign-in. Teams Rooms Basic doesn’t include Intune licensing; Intune licensing is not present, the device will not enroll in Intune, in that case, do not require the device to be marked compliant in conditional access.
 
 | - | - |
 | --- | --- |
 | ![scenario support.](../media/audio_conferencing_image7.png)Decision points | - Enabling Teams Rooms on Windows devices to enroll in Intune<br>- Enabling Teams Rooms on Android and Teams panels to enroll in Intune |
 | ![prepare host machine.](../media/audio_conferencing_image9.png)Next steps | - Physically deploying your Teams Rooms devices and completing the initial setup |
 
+### Plan Conditional Access and compliance
+
+Design access around both the resource account and the device platform. Use only controls that the target Teams Rooms platform can satisfy, and keep Windows and Android policy designs separate.
+
+- Inventory existing Conditional Access policies that can affect room resource accounts.
+- Use dedicated resource-account groups and tested device groups or filters when room-specific targeting is required.
+- Do not require user-interactive multifactor authentication or registration prompts that an unattended room cannot complete.
+- If compliance is required, confirm that licensing, enrollment, and the assigned platform-specific compliance policy can produce a compliant device.
+- Start in report-only mode, validate with pilot rooms, use the What If tool and sign-in logs, and document rollback before broad enforcement.
+
 ## Physically deploying and configuring your Teams Rooms devices
+
+### Choose the setup path
+
+Choose a platform-specific setup path before equipment arrives. Use the maintained Windows or Android procedure for click-by-click setup; the checkpoints below connect those procedures to the deployment plan.
+
+- For Teams Rooms on Windows, choose Windows Autopilot and Autologin where it fits your supported provisioning model or manual first-time setup path.
+- For Teams Rooms on Android, use the OEM first-time setup experience, prepare AOSP enrollment and compliance when they apply, and choose local or supported remote sign-in.
+- Do not use one platform’s enrollment, compliance, configuration, or update assumptions for the other platform.
 
 ### Device deployment
 
@@ -155,9 +176,39 @@ Once signed in, you can configure settings each Microsoft Teams Rooms system. Fo
 | ![decision point configure.](../media/audio_conferencing_image7.png)Decision points | - Decide whether to manually configure each Microsoft Teams Rooms system or use a central XML file. |
 | ![next steps remote approach.](../media/audio_conferencing_image9.png)Next steps | - Test your new Teams Rooms devices. |
 
+#### Teams Rooms on Windows setup checkpoints
+
+- Confirm the resource account, license, password, network, certificates, proxy, peripherals, and room inventory record are ready.
+- Register hardware and assign the intended Autopilot, device, enrollment, configuration, compliance, and Conditional Access profiles when those services are part of the design.
+- Complete the selected first-time setup path, sign in with the room resource account, and verify Microsoft Entra join and Intune enrollment states where used.
+- Confirm the room appears in Teams administration and the Pro Management Portal, receives the intended configuration and updates, and can restart without user intervention.
+
+#### Teams Rooms on Android setup checkpoints
+
+- Confirm the certified room system, OEM-supported firmware, peripherals, resource account, license, and network dependencies.
+- Create the Teams AOSP enrollment profile and supported compliance policy before sign-in when Intune enrollment applies.
+- Complete OEM setup and resource-account sign-in, then verify the device appears in Teams administration, Intune when used, and the Pro Management Portal.
+- Apply supported OEM and Teams configuration, update to the approved software and firmware baseline, and validate restart and sign-in behavior.
+
+#### Optional voice, face, and people recognition
+
+If the selected room supports recognition experiences, validate certified hardware, licensing, privacy requirements, administrator configuration, and the end-user enrollment experience before enabling them broadly.
+
+- Document whether recognition is enabled, who can use it, how users enroll or remove profiles, and how support teams validate or disable the experience.
+
 ### Testing
 
 After Teams Rooms is deployed, you should test it. Check that the capabilities listed in [Microsoft Teams Rooms help](https://support.microsoft.com/office/microsoft-teams-rooms-help-e667f40e-5aab-40c1-bd68-611fe0002ba2?ui=en-us&amp;rs=en-us&amp;ad=us) are working on the deployed device. We recommend that the deployment team check that Microsoft Teams Rooms is appearing in Teams Admin Center and in Teams Rooms Pro Management Portal. It's also important that you make several test calls and meetings to check quality.
+
+#### Acceptance test
+
+Before handoff, test the complete unattended lifecycle rather than only a single meeting.
+
+- Confirm calendar synchronization, booking behavior, time zone, one-touch join, audio, video, content sharing, calling, and every required peripheral.
+- Confirm the room appears in the approved inventory, Teams administration surfaces, Intune when used, and the Pro Management Portal.
+- Restart the device and verify that sign-in, compliance, calendar, management, and meeting functions recover without user intervention.
+- Confirm the device receives the intended configuration and update ring, and record the tested software, firmware, network, and policy state.
+- Have operations accept the room with a named owner, alert route, support path, and rollback or recovery procedure.
 
 ### Asset management
 

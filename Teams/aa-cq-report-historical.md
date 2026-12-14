@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Reporting - Voice applications historical reports - Microsoft Teams | Microsoft Learn
+description: Learn how to install, configure, and interpret the Power BI historical reports for Teams Phone Agent, Auto Attendant, and Call Queue.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-report-historical
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c81df42d-9204-ebc7-b0bd-5e62c0484186
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -26,8 +29,7 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Reporting
 - ms.teamsadmincenter.directrouting.cqd
@@ -37,35 +39,23 @@ ms.custom:
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn about historical reporting for Teams Phone Agent, Auto Attendant, and Call Queue so I can enable my business leads to report on their call flows and representative performance.
-description: Learn how to install, configure, and interpret the Power BI historical reports for Teams Phone Agent, Auto Attendant, and Call Queue.
-locale: en-us
 document_id: f10dcb86-8529-c107-a208-36e09a27cd9b
 document_version_independent_id: f10dcb86-8529-c107-a208-36e09a27cd9b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-report-historical.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-report-historical
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-report-historical.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-platformId: c81df42d-9204-ebc7-b0bd-5e62c0484186
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-report-historical.md
 ---
 
-# Reporting - Voice applications historical reports - Microsoft Teams | Microsoft Learn
+# Reporting - Voice applications historical reports - Microsoft Teams
 
 Note
 

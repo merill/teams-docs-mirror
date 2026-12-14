@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Multiple camera view in Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Learn how to set up and manage multiple cameras in Microsoft Teams Rooms on Windows to provide various angles and perspectives during meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/multicamera-view
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 317aee54-b436-ff41-e056-a4d7699a5f1a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sammili
-ms.date: 2026-06-05T00:00:00.0000000Z
+ms.date: 2026-06-05T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-rooms
@@ -20,39 +23,28 @@ audience: Admin
 ms.collection:
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
 ms.custom: QuickDraft
 ai-usage: ai-assisted
-description: Learn how to set up and manage multiple cameras in Microsoft Teams Rooms on Windows to provide various angles and perspectives during meetings.
-locale: en-us
 document_id: e7e4f290-7422-4fa1-3368-0836f8675e40
 document_version_independent_id: e7e4f290-7422-4fa1-3368-0836f8675e40
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/multicamera-view.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/multicamera-view
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/multicamera-view.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 317aee54-b436-ff41-e056-a4d7699a5f1a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/multicamera-view.md
 ---
 
-# Multiple camera view in Teams Rooms - Microsoft Teams | Microsoft Learn
+# Multiple camera view in Teams Rooms - Microsoft Teams
 
 Multiple camera view activates multiple cameras in Microsoft Teams Rooms on Windows capture in room participants in large and complex spaces such as multi-purpose rooms and classrooms. Remote participants can experience multiple camera view in Teams meetings on Microsoft Teams Desktop (Windows and Mac) and Teams Rooms on Windows. It isn't available in peer-to-peer calls or Teams Events.
 

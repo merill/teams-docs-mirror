@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Microsoft Teams for Virtualized Desktop Infrastructure (VDI) - Microsoft Teams | Microsoft Learn
+description: Learn about install Teams for Virtualized Desktop Infrastructure (VDI)
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-client-vdi-requirements-deploy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 59af0e76-1442-df69-395c-707ff49a6286
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: upgrade-and-migration-article
-ms.date: 2026-11-20T00:00:00.0000000Z
+ms.date: 2026-11-20T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -22,34 +25,25 @@ ms.collection:
 - m365initiative-deployteams
 ms.reviewer: fklurfan
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn about install Teams for Virtualized Desktop Infrastructure (VDI)
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: daebac54-993e-c5d5-4b79-617efcbb1ffb
 document_version_independent_id: daebac54-993e-c5d5-4b79-617efcbb1ffb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-client-vdi-requirements-deploy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-client-vdi-requirements-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-client-vdi-requirements-deploy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 59af0e76-1442-df69-395c-707ff49a6286
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-client-vdi-requirements-deploy.md
 ---
 
-# Microsoft Teams for Virtualized Desktop Infrastructure (VDI) - Microsoft Teams | Microsoft Learn
+# Microsoft Teams for Virtualized Desktop Infrastructure (VDI) - Microsoft Teams
 
 This article describes the requirements and limitations of using the Microsoft Teams client in a virtualized environment.
 

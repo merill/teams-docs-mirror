@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Passwordless sign-in for personal Teams phones without DCF - Microsoft Teams | Microsoft Learn
+description: Learn how to set up Microsoft Authenticator passwordless phone sign-in for personally assigned Teams phones so users don't need device code flow.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/passwordless-sign-in-personal-teams-phones
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d48cf2db-e1ab-c7de-e864-aeaf53db4a06
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MattSlomka
 ms.author: mattslomka
 manager: kimmatlock
 ms.reviewer: srpall
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,38 +24,25 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: Medium
-description: Learn how to set up Microsoft Authenticator passwordless phone sign-in for personally assigned Teams phones so users don't need device code flow.
-locale: en-us
 document_id: f3a72c41-7963-339c-6008-60f1bf870a46
 document_version_independent_id: f3a72c41-7963-339c-6008-60f1bf870a46
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/passwordless-sign-in-personal-teams-phones.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/passwordless-sign-in-personal-teams-phones
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/passwordless-sign-in-personal-teams-phones.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5686b492-7c45-4088-8291-ecc0458747d3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/838f4f15-80c1-4d49-b873-501fe4ed2d28
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: d48cf2db-e1ab-c7de-e864-aeaf53db4a06
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/passwordless-sign-in-personal-teams-phones.md
 ---
 
-# Passwordless sign-in for personal Teams phones without DCF - Microsoft Teams | Microsoft Learn
+# Passwordless sign-in for personal Teams phones without DCF - Microsoft Teams
 
 If your organization uses personally assigned Microsoft Teams phones and wants to reduce or remove its dependency on device code flow (DCF) for security reasons, this article describes an alternative.
 

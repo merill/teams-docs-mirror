@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Microsoft Teams chat experience when communicating with people outside the organization - Microsoft Teams | Microsoft Learn
+description: Learn about the native Teams chat experience for external access users in Microsoft Teams where both users are in the TeamsOnly upgrade mode.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/native-chat-for-external-users
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7dce722c-4dad-2ce0-c3be-fa413b46af7b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: how-to
 ms.service: msteams
@@ -23,36 +26,27 @@ ms.collection:
 - M365-collaboration
 - m365initiative-externalcollab
 ms.reviewer: manish.jaisinghani
-ms.date: 2025-02-09T00:00:00.0000000Z
+ms.date: 2025-02-09T00:00:00Z
 search.appverid: MET150
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: Learn about the native Teams chat experience for external access users in Microsoft Teams where both users are in the TeamsOnly upgrade mode.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 1ac8f101-bdb5-2b55-d5f4-e070b70768d4
 document_version_independent_id: 964d836e-d00b-b585-8f02-e03c5ec8dab9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/native-chat-for-external-users.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: native-chat-for-external-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/native-chat-for-external-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7dce722c-4dad-2ce0-c3be-fa413b46af7b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/native-chat-for-external-users.md
 ---
 
-# Microsoft Teams chat experience when communicating with people outside the organization - Microsoft Teams | Microsoft Learn
+# Microsoft Teams chat experience when communicating with people outside the organization - Microsoft Teams
 
 When a Microsoft Teams user is chatting with someone outside the organization, there are two possible chat experiences:
 

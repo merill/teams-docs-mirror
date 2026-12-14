@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setup - Voice enable Microsoft Foundry agents - Microsoft Teams | Microsoft Learn
+description: Learn how to voice enable Microsoft Foundry agents through Teams Phone by using resource accounts, Azure Communication Services, and PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-direct-foundry
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7727a1ca-c101-0664-da55-682f163e0eba
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-12-10T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,42 +28,29 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn about voice enabling my Microsoft Foundry agents through Teams Phone so I know when and how to use them within my organization.
-description: Learn how to voice enable Microsoft Foundry agents through Teams Phone by using resource accounts, Azure Communication Services, and PowerShell.
-locale: en-us
 document_id: 30adfa22-7526-63c6-3650-75ee14af854c
 document_version_independent_id: 30adfa22-7526-63c6-3650-75ee14af854c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-direct-foundry.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-direct-foundry
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-direct-foundry.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/54fcef21-b24a-4ef4-9c4a-a525c23ee9a3
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ab60220-e56b-41ff-a8bf-45b8d7ab716f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 7727a1ca-c101-0664-da55-682f163e0eba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-direct-foundry.md
 ---
 
-# Setup - Voice enable Microsoft Foundry agents - Microsoft Teams | Microsoft Learn
+# Setup - Voice enable Microsoft Foundry agents - Microsoft Teams
 
 ## Planning and licensing review
 
@@ -81,7 +71,7 @@ None.
 
 [Microsoft Foundry](https://go.microsoft.com/fwlink/?LinkId=2387204) is the enterprise AI platform to build, ground, and govern AI apps and agents at scale. It brings together your full agent lifecycle with open development, built-in intelligence, and consistent security, compliance, and policy controls across every agent.
 
-Voice enabling Microsoft Foundry agents through Microsoft Teams Phone allow you to create conversational AI bots and attach them to a [Teams Phone Agent](aa-cq-plan-overview#teams-phone-agent) enable direct calling by assigning a phone number. By using these first-party conversational voice agents, you can significantly enhance your current Interactive Voice Response experiences or upgrade your current call flows.
+Voice-enabling Microsoft Foundry agents through Microsoft Teams Phone lets you create conversational AI bots and attach them to a [Teams Phone Agent](aa-cq-plan-overview#teams-phone-agent) or enable direct calling by assigning them a phone number. By using these first-party conversational voice agents, you can significantly enhance your current Interactive Voice Response experiences or upgrade your current call flows.
 
 By front-ending your call flow with a Microsoft Foundry voice agent, you unlock deep automation and tailored experiences. You can design custom workflows to handle common inquiries, such as billing, order status, and inventory checks. The agent acts as an intelligent first point of contact, resolving issues independently before seamlessly routing the call to a human representative using traditional Teams Phone routing systems if needed.
 

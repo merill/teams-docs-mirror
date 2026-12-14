@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Add peripherals to inventory - Microsoft Teams | Microsoft Learn
+description: Learn how to gather information about connected devices and add them to your inventory in Microsoft Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/get-peripheral-information
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 90ebf13e-d00b-8ae9-2763-8a8b1c480b43
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: altonk
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: eviegrimshaw
-ms.date: 2026-07-08T00:00:00.0000000Z
+ms.date: 2026-07-08T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -24,35 +27,24 @@ ms.collection:
 - Tier1
 ms.custom: QuickDraft
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to gather information about connected devices and add them to your inventory in Microsoft Teams
-locale: en-us
+f1.keywords: NOCSH
 document_id: 42ef7e0d-60d3-64a6-20e1-0ef922c53e96
 document_version_independent_id: 42ef7e0d-60d3-64a6-20e1-0ef922c53e96
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/get-peripheral-information.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/get-peripheral-information
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/get-peripheral-information.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 90ebf13e-d00b-8ae9-2763-8a8b1c480b43
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/get-peripheral-information.md
 ---
 
-# Add peripherals to inventory - Microsoft Teams | Microsoft Learn
+# Add peripherals to inventory - Microsoft Teams
 
 The script utilizes PowerShell cmdlets and native Windows API functions to gather information about connected devices (peripherals). It can tell the differences between different types of peripherals such as USB devices, monitors, cameras, speakers, and microphones.
 

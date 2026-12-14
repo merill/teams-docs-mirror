@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Stream classification in Call Quality Dashboard (CQD) - Microsoft Teams | Microsoft Learn
+description: Learn how stream quality is classified in the Call Quality Dashboard (CQD) for Microsoft Teams and Skype for Business.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/stream-classification-in-call-quality-dashboard
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 98d88377-1709-cf4e-69b0-e797b7b5bdf7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: jamp
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,37 +27,25 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Optimization
-description: Learn how stream quality is classified in the Call Quality Dashboard (CQD) for Microsoft Teams and Skype for Business.
-locale: en-us
+f1.keywords: CSH
+ms.custom: Optimization
 document_id: c697f3c0-3a9b-d02d-ca6c-3a05cd0e8890
 document_version_independent_id: c3f9010d-9ec1-3453-05e3-2ed473a66b80
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/stream-classification-in-call-quality-dashboard.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: stream-classification-in-call-quality-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/stream-classification-in-call-quality-dashboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 98d88377-1709-cf4e-69b0-e797b7b5bdf7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/stream-classification-in-call-quality-dashboard.md
 ---
 
-# Stream classification in Call Quality Dashboard (CQD) - Microsoft Teams | Microsoft Learn
+# Stream classification in Call Quality Dashboard (CQD) - Microsoft Teams
 
 The Call Quality Dashboard (CQD) for Microsoft Teams allows you to gain insights into the quality of calls made using Microsoft Teams. This topic provides detailed information about the quality classification of media streams. To learn more about CQD and how to set it up, see [Set up Call Quality Dashboard](turning-on-and-using-call-quality-dashboard).
 

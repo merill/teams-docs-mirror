@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setup - Compliance Recording for Call Queues template - Microsoft Teams | Microsoft Learn
+description: Learn how to set up compliance recording on a call queue template so agent-answered calls are recorded without per-agent policies.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-call-queue-template-recording-compliance
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e1a66597-c7b9-c566-201f-dc8c34046376
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,42 +28,29 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to set up a compliance recording for call queues template that I can apply to my call queues so that representative (agent)-answered inbound calls are recorded without assigning a recording policy to each representative.
-description: Learn how to set up compliance recording on a call queue template so agent-answered calls are recorded without per-agent policies.
-locale: en-us
 document_id: 5a37741f-c469-7f46-4f97-1c23959e5b31
 document_version_independent_id: 5a37741f-c469-7f46-4f97-1c23959e5b31
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-setup-call-queue-template-recording-compliance.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-setup-call-queue-template-recording-compliance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-setup-call-queue-template-recording-compliance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: e1a66597-c7b9-c566-201f-dc8c34046376
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-setup-call-queue-template-recording-compliance.md
 ---
 
-# Setup - Compliance Recording for Call Queues template - Microsoft Teams | Microsoft Learn
+# Setup - Compliance Recording for Call Queues template - Microsoft Teams
 
 ## Planning and licensing review
 

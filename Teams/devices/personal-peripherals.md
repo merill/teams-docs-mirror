@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Personal peripherals for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about the features and capabilities of Teams certified personal peripherals and how they can enhance your Microsoft Teams experience.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/personal-peripherals
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 70df88ac-4ba4-c15b-bdbb-e4713e90bc74
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: lbirenboim
-ms.date: 2025-02-13T00:00:00.0000000Z
+ms.date: 2025-02-13T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -22,36 +25,27 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
 ai-usage: ai-assisted
-description: Learn about the features and capabilities of Teams certified personal peripherals and how they can enhance your Microsoft Teams experience.
-locale: en-us
 document_id: 6d3fe819-cd7c-1294-7aa3-d529e7619bfe
 document_version_independent_id: 6d3fe819-cd7c-1294-7aa3-d529e7619bfe
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/personal-peripherals.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/personal-peripherals
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/personal-peripherals.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 70df88ac-4ba4-c15b-bdbb-e4713e90bc74
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/personal-peripherals.md
 ---
 
-# Personal peripherals for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Personal peripherals for Microsoft Teams - Microsoft Teams
 
 This article describes in detail all the features that come with personal peripherals certified for Microsoft Teams. Many users don't know about all the wonderful capabilities that these devices have and this article will provide users with a single place of truth that shares about all the features that personal peripherals certified for Microsoft Teams offer. This article will be updated when new features roll out, allowing users to easily stay in the loop about what's new with these personal peripherals certified for Microsoft Teams and to utilize their devices and all their capabilities to the highest capacity.
 

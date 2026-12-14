@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure private lines in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to configure private telephone lines for users in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/private-line
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5abfa84d-8e3a-30eb-4367-a8cc6e8deafa
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,41 +18,32 @@ ms.reviewer: mshaikh
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 audience: admin
 search.appverid: MET150
-description: Learn how to configure private telephone lines for users in Microsoft Teams.
 ms.localizationpriority: medium
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- CSH
-locale: en-us
+f1.keywords: CSH
 document_id: 175c6dc4-f0eb-d2c3-d736-16fc4eced6e1
 document_version_independent_id: 175c6dc4-f0eb-d2c3-d736-16fc4eced6e1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/private-line.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: private-line
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/private-line.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5abfa84d-8e3a-30eb-4367-a8cc6e8deafa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/private-line.md
 ---
 
-# Configure private lines in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Configure private lines in Microsoft Teams - Microsoft Teams
 
 This article describes how to configure private telephone lines for users with Teams Phone in Microsoft Teams.
 

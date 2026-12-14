@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Reporting - Auto attendant and Call queue real-time metrics - Microsoft Teams | Microsoft Learn
+description: Learn about the real-time metrics that are available for Auto attendants and Call queues.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-report-real-time
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d5320ee5-3c2d-beff-7726-bda0eebf913b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,39 +28,30 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn about the real-time metrics that are available and who can see them.
-description: Learn about the real-time metrics that are available for Auto attendants and Call queues.
-locale: en-us
 document_id: ce3c4674-3c2a-665f-c46a-2cb76e2f552d
 document_version_independent_id: ce3c4674-3c2a-665f-c46a-2cb76e2f552d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-report-real-time.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-report-real-time
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-report-real-time.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d5320ee5-3c2d-beff-7726-bda0eebf913b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-report-real-time.md
 ---
 
-# Reporting - Auto attendant and Call queue real-time metrics - Microsoft Teams | Microsoft Learn
+# Reporting - Auto attendant and Call queue real-time metrics - Microsoft Teams
 
 Important
 

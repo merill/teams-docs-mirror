@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Introduction to recording Microsoft Teams calls, meetings, and events - Microsoft Teams | Microsoft Learn
+description: Learn about Teams recordings for calling, meetings, and events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-recording-policy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 933f82ff-821d-a47c-b2e4-703cc77fe732
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
-ms.date: 2024-11-11T00:00:00.0000000Z
+ms.date: 2024-11-11T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ms.service: msteams
@@ -19,9 +22,7 @@ ms.subservice: meetings
 ms.reviewer: ritikag
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about Teams recordings for calling, meetings, and events.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adopt
 - seo-marvel-mar2020
@@ -32,30 +33,23 @@ ms.collection:
 - m365initiative-meetings
 - m365initiative-voice
 - purview-compliance
-locale: en-us
 document_id: 896e3ed7-aaf5-ad40-9a5f-1374d85c3e82
 document_version_independent_id: 253d2a6b-9225-723a-cbc1-c296c3cfd36c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-recording-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-recording-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-recording-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 933f82ff-821d-a47c-b2e4-703cc77fe732
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-recording-policy.md
 ---
 
-# Introduction to recording Microsoft Teams calls, meetings, and events - Microsoft Teams | Microsoft Learn
+# Introduction to recording Microsoft Teams calls, meetings, and events - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Calls
 

@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Set up Facilitator in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about how Facilitator in Microsoft Teams enables group collaboration powered by Copilot.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/facilitator-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e9b6de00-ab36-9d32-5aef-6e4b84c30f2d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: solomon.alex, grace.culver
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: install-set-up-deploy
 ms.tgt.pltfrm: cloud
@@ -26,66 +29,47 @@ ms.collection:
 ms.custom:
 - admindeeplinkTEAMS
 - admindeeplinkMAC
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn about how Facilitator in Microsoft Teams enables group collaboration powered by Copilot.
-locale: en-us
 document_id: 345955eb-0e31-0cc3-a4bf-2f23668f3dea
 document_version_independent_id: 345955eb-0e31-0cc3-a4bf-2f23668f3dea
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/facilitator-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: facilitator-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/facilitator-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: e9b6de00-ab36-9d32-5aef-6e4b84c30f2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/facilitator-teams.md
 ---
 
-# Set up Facilitator in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Set up Facilitator in Microsoft Teams - Microsoft Teams
 
 Important
 
-There are Facilitator capabilities generally available and certain capabilities in public preview.
+There are Facilitator capabilities generally available and certain capabilities in public preview. The following Facilitator capabilities are currently generally available:
 
-> 
-> The following Facilitator capabilities are currently generally available:
-> 
-> - Collaborative, real-time notes editable by all participants via the *Notes* tab
-> - AI-powered Q&A from meeting and web content
-> - Visual timeline markers to track topics and time, with reminders at midway and wrap-up
-> - Word document creation in meeting or post meeting, for example "@Facilitator, create a BRD based on this meeting for the executive review"
-> - Enhanced Teams Rooms experience with chat, notes, and timers
-> - Mobile capture of ad-hoc discussions and action items
-> - Licensed users can interact with the agent by mentioning it in the chat, for example "@Facilitator add these topics to the agenda…"
-> 
-> 
-> The following Facilitator capabilities are currently in public preview:
-> 
-> - Task tracking integration with Planner
-> - PowerPoint deck creation in meeting or post meeting, for example "@Facilitator, Create a product planning PowerPoint deck based on last two meetings for executive review"
-> 
+- Collaborative, real-time notes editable by all participants via the *Notes* tab.
+- AI-powered Q&A from meeting and web content.
+- Visual timeline markers to track topics and time, with reminders at midway and wrap-up.
+- Word document creation in meeting or post meeting, for example "@Facilitator, create a BRD based on this meeting for the executive review".
+- Enhanced Teams Rooms experience with chat, notes, and timers.
+- Mobile capture of ad-hoc discussions and action items.
+- Licensed users can interact with the agent by mentioning it in the chat, for example "@Facilitator add these topics to the agenda…".
+
+The following Facilitator capabilities are currently in public preview:
+
+- Task tracking integration with Planner.
+- PowerPoint deck creation in meeting or post meeting, for example "@Facilitator, Create a product planning PowerPoint deck based on last two meetings for executive review".
 
 Note
 
-We have migrated to a new back-end system to improve document generation. As part of this change, Loop file generation has been discontinued as of July 31, 2026. Facilitator live notes remain unaffected.
-
-> 
-> Features in preview might not be complete and could undergo changes before becoming available in the public release. They're provided for evaluation and exploration purposes only. For more information about Teams features in public preview, see [Microsoft Teams Public preview](public-preview-doc-updates).
+We have migrated to a new back-end system to improve document generation. As part of this change, Loop file generation has been discontinued as of July 31, 2026. Facilitator live notes remain unaffected. Features in preview might not be complete and could undergo changes before becoming available in the public release. They're provided for evaluation and exploration purposes only. For more information about Teams features in public preview, see [Microsoft Teams Public preview](public-preview-doc-updates).
 
 Facilitator is an AI-powered agent that helps keep meetings focused, organized, and action-oriented by surfacing agendas, tracking progress, and capturing key highlights in real time. It supports collaboration through a conversational interface and integrates with tools like Planner, Word, Loop, and Teams Rooms. Use Facilitator in:
 

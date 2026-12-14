@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Role-based access control in the Microsoft Teams Rooms Pro Management Portal - Microsoft Teams | Microsoft Learn
+description: Learn about role-based access control in the Microsoft Teams Rooms Pro Management Portal.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-pro-rbac
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b0d2054b-5900-00aa-533a-f328bcfc588d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: ayerragangu
-ms.date: 2026-02-27T00:00:00.0000000Z
+ms.date: 2026-02-27T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -23,32 +26,24 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about role-based access control in the Microsoft Teams Rooms Pro Management Portal.
-f1keywords: 
-locale: en-us
+f1keywords: ''
 document_id: 8a9a93a3-9abf-814a-909e-c6ab2575496b
 document_version_independent_id: 3a1fcd15-d9d5-370b-9658-f95563c2d6f7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/rooms-pro-rbac.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/rooms-pro-rbac
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/rooms-pro-rbac.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b0d2054b-5900-00aa-533a-f328bcfc588d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/rooms-pro-rbac.md
 ---
 
-# Role-based access control in the Microsoft Teams Rooms Pro Management Portal - Microsoft Teams | Microsoft Learn
+# Role-based access control in the Microsoft Teams Rooms Pro Management Portal - Microsoft Teams
 
 Role-based access control (RBAC) in the Microsoft Teams Rooms Pro Management portal helps you manage user access to room resource data in your organization. By assigning roles to your portal users, you can limit what they can see and change. Each role has a set of permissions that determines what users with that role can access and change within your organization.
 

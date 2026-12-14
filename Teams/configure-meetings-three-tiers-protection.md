@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Teams meetings with three tiers of protection - Microsoft Teams | Microsoft Learn
+description: Learn how to configure Teams meetings for better security using three tiers of protection, balancing security with ease of collaboration.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/configure-meetings-three-tiers-protection
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6d278f71-b279-5579-fcac-a391fdcdf4e2
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -14,43 +17,34 @@ manager: pamgreen
 ms.topic: solution-overview
 ms.service: msteams
 ms.subservice: meetings
-ms.reviewer: 
-ms.date: 2024-11-14T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2024-11-14T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - m365solution-compliantmeetings
 - m365solution-overview
 - m365initiative-meetings
 - highpri
 - Tier1
-description: Learn how to configure Teams meetings for better security using three tiers of protection, balancing security with ease of collaboration.
-locale: en-us
 document_id: f747e74c-5e6c-dbe9-f5b2-9ca07c11a332
 document_version_independent_id: f747e74c-5e6c-dbe9-f5b2-9ca07c11a332
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/configure-meetings-three-tiers-protection.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-meetings-three-tiers-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/configure-meetings-three-tiers-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6d278f71-b279-5579-fcac-a391fdcdf4e2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/configure-meetings-three-tiers-protection.md
 ---
 
-# Configure Teams meetings with three tiers of protection - Microsoft Teams | Microsoft Learn
+# Configure Teams meetings with three tiers of protection - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

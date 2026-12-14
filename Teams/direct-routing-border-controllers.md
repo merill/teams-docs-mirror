@@ -1,16 +1,19 @@
 ---
-layout: Conceptual
 title: Session Border Controllers certified for Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn about which Session Border Controllers (SBCs) are certified for Microsoft Direct Routing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-border-controllers
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e87c4086-b652-1c22-a1eb-5ae706d4d8f6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.author: odocspr
 ms.reviewer: FilippSe
-ms.date: 2026-09-28T00:00:00.0000000Z
+ms.date: 2026-09-28T00:00:00Z
 author: officedocspr5
 manager: pamgreen
 audience: ITPro
@@ -23,36 +26,25 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn about which Session Border Controllers (SBCs) are certified for Microsoft Direct Routing.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 1b1a1c01-10a9-7f69-1c7b-1a566b0f5112
 document_version_independent_id: 329ee759-40fc-98fb-b91e-87786c63024b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-border-controllers.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-border-controllers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-border-controllers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/eea02214-631d-404a-92d1-5a3357c32a26
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f42c31d7-eed9-43b7-9757-54caffb53cdc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: e87c4086-b652-1c22-a1eb-5ae706d4d8f6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-border-controllers.md
 ---
 
-# Session Border Controllers certified for Direct Routing - Microsoft Teams | Microsoft Learn
+# Session Border Controllers certified for Direct Routing - Microsoft Teams
 
 Microsoft partners with selected Session Border Controllers (SBC) vendors to certify that their SBCs work with Direct Routing.
 
@@ -91,17 +83,17 @@ We're not accepting new nominations for certification until further notice.
 
 | Vendor | Product | Non-media bypass | Media bypass | Software version | 911 Service Provider Capable\* | ELIN capable |
 | --- | --- | --- | --- | --- | --- | --- |
-| [AudioCodes](https://www.audiocodes.com/products/products-for-microsoft-teams/direct-routing-sbcs-for-microsoft-teams) | Mediant 500 SBC | ✔ | ✔ | Supported 7.40A.600 (Recommended 7.40A.500) | ✔ | ✔ |
-|  | Mediant 500 Li SBC | ✔ | ✔ | Supported 7.2x.xxx (Recommended 7.40A.400) | ✔ | ✔ |
-|  | Mediant 800 SBC | ✔ | ✔ | Supported 7.40A.600 (Recommended 7.40A.500) | ✔ | ✔ |
-|  | Mediant 2600 SBC | ✔ | ✔ | Supported 7.40A.600 (Recommended 7.40A.500) | ✔ | ✔ |
-|  | Mediant 4000 SBC | ✔ | ✔ | Supported 7.40A.600 (Recommended 7.40A.500) | ✔ | ✔ |
-|  | Mediant 1000B SBC | ✔ | ✔ | Supported 7.40A.600 (Recommended 7.40A.500) | ✔ | ✔ |
-|  | Mediant 7000 SBC | ✔ | ✔ | Supported 7.40A.600 (Recommended 7.40A.600) | ✔ | ✔ |
-|  | Mediant 9000 SBC | ✔ | ✔ | Supported 7.40A.600 (Recommended 7.40A.500) | ✔ | ✔ |
-|  | Virtual Edition SBC | ✔ | ✔ | Supported 7.40A.600 (Recommended 7.40A.500) | ✔ | ✔ |
-|  | Mediant Cloud Edition SBC | ✔ | ✔ | Supported 7.40A.600 (Recommended 7.40A.500) | ✔ | ✔ |
-|  | Mediant 3100 | ✔ | ✔ | Supported 7.40A.600 (Recommended 7.40A.500) | ✔ | ✔ |
+| [AudioCodes](https://www.audiocodes.com/products/products-for-microsoft-teams/direct-routing-sbcs-for-microsoft-teams) | Mediant 500 SBC | ✔ | ✔ | 7.40A.600.xxx or 7.60A.400.xxx | ✔ | ✔ |
+|  | Mediant 500-i SBC | ✔ | ✔ | 7.28A.356.xxx | ✔ | ✔ |
+|  | Mediant 800 SBC | ✔ | ✔ | 7.40A.600.xxx or 7.60A.400.xxx | ✔ | ✔ |
+|  | Mediant 2600 SBC | ✔ | ✔ | 7.40A.600.xxx or 7.60A.400.xxx | ✔ | ✔ |
+|  | Mediant 4000 SBC | ✔ | ✔ | 7.40A.600.xxx or 7.60A.400.xxx | ✔ | ✔ |
+|  | Mediant 1000B SBC | ✔ | ✔ | 7.40A.600.xxx or 7.60A.400.xxx | ✔ | ✔ |
+|  | Mediant 7000 SBC | ✔ | ✔ | 7.40A.600.xxx or 7.60A.400.xxx | ✔ | ✔ |
+|  | Mediant 9000 SBC | ✔ | ✔ | 7.40A.600.xxx or 7.60A.400.xxx | ✔ | ✔ |
+|  | Mediant Virtual Edition SBC | ✔ | ✔ | 7.40A.600.xxx or 7.60A.400.xxx | ✔ | ✔ |
+|  | Mediant Cloud Edition SBC | ✔ | ✔ | 7.40A.600.xxx or 7.60A.400.xxx | ✔ | ✔ |
+|  | Mediant 3100 | ✔ | ✔ | 7.40A.600.xxx or 7.60A.400.xxx | ✔ | ✔ |
 | [Ribbon Communications](https://ribboncommunications.com/solutions/enterprise-solutions/secure-cloud-communications/microsoft-solutions-teams-direct-routing-0) | SBC 5400 | ✔ | ✔ | Supported on available versions of 11.1 and later, 10.1, 9.2, and 7.2 (Recommended latest version) | ✔ |  |
 |  | SBC 7000 | ✔ | ✔ | Supported on available versions of 11.1 and later, 10.1, 9.2, and 7.2 (Recommended latest version) | ✔ |  |
 |  | All SBC SWe variants, including hosted offers | ✔ | ✔ | Supported on available versions of 11.1 and later, 10.1, 9.2, and 7.2 (Recommended latest version) | ✔ |  |
@@ -174,14 +166,14 @@ The following table describes which SBC vendors support [Local Media Optimizatio
 
 | Vendor | Product | Software version |
 | --- | --- | --- |
-| [AudioCodes](https://www.audiocodes.com/media/13253/connecting-audiocodes-sbc-to-microsoft-teams-direct-routing-enterprise-model-configuration-note.pdf) | Mediant 500 SBC | 7.20A.256 |
-|  | Mediant 800 SBC | Supported 7.20A.258 (Recommended 7.40A.100) |
-|  | Mediant 2600 SBC | Supported 7.20A.258 (Recommended 7.40A.100) |
-|  | Mediant 4000 SBC | Supported 7.20A.258 (Recommended 7.40A.100) |
-|  | Mediant 1000B SBC | Supported 7.20A.258 (Recommended 7.40A.100) |
-|  | Mediant 9000 SBC | Supported 7.20A.258 (Recommended 7.40A.100) |
-|  | Mediant Virtual Edition SBC | Supported 7.20A.258 (Recommended 7.40A.100) |
-|  | Mediant Cloud Edition SBC | Supported 7.20A.258 (Recommended 7.40A.100) |
+| [AudioCodes](https://www.audiocodes.com/media/13253/connecting-audiocodes-sbc-to-microsoft-teams-direct-routing-enterprise-model-configuration-note.pdf) | Mediant 500 SBC | 7.40A.600.xxx or 7.60A.400.xxx |
+|  | Mediant 800 SBC | 7.40A.600.xxx or 7.60A.400.xxx |
+|  | Mediant 2600 SBC | 7.40A.600.xxx or 7.60A.400.xxx |
+|  | Mediant 4000 SBC | 7.40A.600.xxx or 7.60A.400.xxx |
+|  | Mediant 7000 SBC | 7.40A.600.xxx or 7.60A.400.xxx |
+|  | Mediant 9000 SBC | 7.40A.600.xxx or 7.60A.400.xxx |
+|  | Mediant Virtual Edition SBC | 7.40A.600.xxx or 7.60A.400.xxx |
+|  | Mediant Cloud Edition SBC | 7.40A.600.xxx or 7.60A.400.xxx |
 | [Ribbon SBC Core](https://ribboncommunications.com/solutions/enterprise-solutions/secure-cloud-communications/microsoft-solutions-teams-direct-routing-0) | SBC 5110 | 8.2 or higher SW version |
 |  | SBC 5210 | 8.2 or higher SW version |
 |  | SBC 5400 | 8.2 or higher SW version |

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Office 365 Audio Conferencing Extended Dial-out Minutes to US and Canada - Microsoft Teams | Microsoft Learn
+description: Learn about Office 365 Audio Conferencing Extended Dial-out Minutes to US and Canada.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/dial-out-minutes-canada-us
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c8b4d58b-c075-9f87-2d51-b19d3d2a97fe
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,43 +18,32 @@ ms.topic: article
 ms.service: msteams
 ms.subservice: teams-audio-conferencing
 ms.reviewer: oscarr
-ms.date: 2026-10-09T00:00:00.0000000Z
+ms.date: 2026-10-09T00:00:00Z
 audience: admin
-description: Learn about Office 365 Audio Conferencing Extended Dial-out Minutes to US and Canada.
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: b4345161-db6e-1cf8-59fe-4330b4cc2852
 document_version_independent_id: c5f811f1-9501-2ab6-8dbb-2868ccf90c1c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/dial-out-minutes-canada-us.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dial-out-minutes-canada-us
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/dial-out-minutes-canada-us.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c8b4d58b-c075-9f87-2d51-b19d3d2a97fe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/dial-out-minutes-canada-us.md
 ---
 
-# Office 365 Audio Conferencing Extended Dial-out Minutes to US and Canada - Microsoft Teams | Microsoft Learn
+# Office 365 Audio Conferencing Extended Dial-out Minutes to US and Canada - Microsoft Teams
 
 For customers adopting our Audio Conferencing service and have a high business need for dialing out to US and Canada, Microsoft now provides an add-on offer. The add-on allows virtually unlimited US and Canada dial-out minutes for any audio conferencing user, subject to a fair use policy. Meeting organizers with the add-on can make virtually unlimited with fair use policy dial-out calls to US and Canada. These calls don't deduct from their tenant’s Zone A country/region dial-out usage pool or Communications Credits. ^1^
 

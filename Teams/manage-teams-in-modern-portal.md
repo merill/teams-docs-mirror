@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Manage teams in the Microsoft Teams admin center - Microsoft Teams | Microsoft Learn
+description: Learn how to view or update the teams that your organization has set up for collaboration in the Microsoft Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-teams-in-modern-portal
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b93f22ad-73dd-cdfb-d5d3-9d9671de9201
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: how-to
 ms.service: msteams
@@ -17,41 +20,32 @@ ms.subservice: msteams-admin
 audience: admin
 search.appverid: MET150
 ms.reviewer: jastark
-ms.date: 2026-02-26T00:00:00.0000000Z
+ms.date: 2026-02-26T00:00:00Z
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - seo-marvel-apr2020
 ms.collection:
 - M365-collaboration
 - essentials-manage
-description: Learn how to view or update the teams that your organization has set up for collaboration in the Microsoft Teams admin center.
-locale: en-us
 document_id: 3b51b67a-d89c-723f-3520-87cb2dc93b90
 document_version_independent_id: 78d10cbc-d75b-2b02-d49c-2c3fe1579807
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-teams-in-modern-portal.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-teams-in-modern-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-teams-in-modern-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b93f22ad-73dd-cdfb-d5d3-9d9671de9201
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-teams-in-modern-portal.md
 ---
 
-# Manage teams in the Microsoft Teams admin center - Microsoft Teams | Microsoft Learn
+# Manage teams in the Microsoft Teams admin center - Microsoft Teams
 
 This article provides an overview of the management tools for Teams in the Microsoft Teams admin center.
 

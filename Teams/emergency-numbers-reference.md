@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Emergency numbers country and region reference - Microsoft Teams | Microsoft Learn
+description: Reference article listing emergency numbers for countries/regions.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/emergency-numbers-reference
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c2671d8e-6778-465a-c91a-6c5c1f4f0ff3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.date: 2026-05-28T00:00:00.0000000Z
+ms.date: 2026-05-28T00:00:00Z
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
@@ -25,38 +28,25 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: Reference article listing emergency numbers for countries/regions.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: f4d97eda-981c-79fa-f322-dca59d0cb67d
 document_version_independent_id: f4d97eda-981c-79fa-f322-dca59d0cb67d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/emergency-numbers-reference.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: emergency-numbers-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/emergency-numbers-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/000aaee4-f890-4b0a-bd33-24fb2aefa882
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57828563-e363-48c1-ac42-c4d23fb7ba52
-platformId: c2671d8e-6778-465a-c91a-6c5c1f4f0ff3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/emergency-numbers-reference.md
 ---
 
-# Emergency numbers country and region reference - Microsoft Teams | Microsoft Learn
+# Emergency numbers country and region reference - Microsoft Teams
 
 The following table lists the ISO country code and the associated emergency numbers for that country.
 

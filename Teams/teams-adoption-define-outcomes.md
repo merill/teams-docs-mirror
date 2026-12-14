@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Define outcomes and success for adopting Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to measure the outcomes and success of your broad-scale enablement of Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-define-outcomes
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 592f8a77-ca2c-69b4-21f7-7773575b6ed8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2018-11-01T00:00:00.0000000Z
+ms.date: 2018-11-01T00:00:00Z
 audience: Admin
 ms.topic: how-to
 ms.service: msteams
@@ -25,33 +28,24 @@ ms.collection:
 ms.reviewer: karuanag
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to measure the outcomes and success of your broad-scale enablement of Teams.
-locale: en-us
+f1.keywords: NOCSH
 document_id: a3382a91-be9f-bfab-d91f-3197a6655b97
 document_version_independent_id: 51459c35-8bb3-1aaa-0da0-2128d29251ea
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-adoption-define-outcomes.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-adoption-define-outcomes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-adoption-define-outcomes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 592f8a77-ca2c-69b4-21f7-7773575b6ed8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-adoption-define-outcomes.md
 ---
 
-# Define outcomes and success for adopting Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Define outcomes and success for adopting Microsoft Teams - Microsoft Teams
 
 For every business scenario or service you modernize, it's critical to define what success looks like for your business. You will have gathered that information for your initial scenarios as you mapped them in your prior phase. As you prepare for your scale implementation, you'll need to revisit and expand these important success criteria.
 

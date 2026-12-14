@@ -1,56 +1,50 @@
 ---
-layout: Conceptual
 title: Prepare your IT staff for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about how to prepare IT staff in your organization for deploying and supporting Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/upgrade-prepare-it-pros
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ec1570a0-c3e0-cecd-3f34-4a0fbb43da9c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: landerl
-ms.date: 2018-05-29T00:00:00.0000000Z
-description: Learn about how to prepare IT staff in your organization for deploying and supporting Microsoft Teams.
+ms.date: 2018-05-29T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Teams-upgrade-guidance
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
 - seo-marvel-apr2020
-locale: en-us
 document_id: 5c924ecf-0941-3f4d-f492-b7559313c2bd
 document_version_independent_id: 32d8d9c0-4e0f-7ccc-ac9c-f6ff6b2200c4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/upgrade-prepare-IT-pros.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: upgrade-prepare-it-pros
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/upgrade-prepare-IT-pros.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ec1570a0-c3e0-cecd-3f34-4a0fbb43da9c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/upgrade-prepare-IT-pros.md
 ---
 
-# Prepare your IT staff for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Prepare your IT staff for Microsoft Teams - Microsoft Teams
 
 ![Upgrade journey diagram, emphasizing the Technical Readiness stage.](media/upgrade-banner-tech-readiness.png)
 

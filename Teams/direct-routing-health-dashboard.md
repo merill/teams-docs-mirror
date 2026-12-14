@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Health dashboard for Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn how to use health dashboard to monitor the connection between your Session Border Controller (SBC) and Direct Routing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-health-dashboard
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 12e7bb03-219e-8852-b3f5-14b527849418
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: mshaikh
-ms.date: 2026-04-29T00:00:00.0000000Z
+ms.date: 2026-04-29T00:00:00Z
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
@@ -23,35 +26,24 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn how to use health dashboard to monitor the connection between your Session Border Controller (SBC) and Direct Routing.
-locale: en-us
+f1.keywords: NOCSH
 document_id: edf8b00d-17dc-7655-abc6-34ef14f00ecc
 document_version_independent_id: 08606d75-3213-6a5c-ebc4-6b902bff86df
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-health-dashboard.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-health-dashboard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-health-dashboard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 12e7bb03-219e-8852-b3f5-14b527849418
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-health-dashboard.md
 ---
 
-# Health dashboard for Direct Routing - Microsoft Teams | Microsoft Learn
+# Health dashboard for Direct Routing - Microsoft Teams
 
 The health dashboard for Direct Routing lets you monitor the connection between your Session Border Controller (SBC) and the Direct Routing interface.
 
@@ -79,24 +71,42 @@ The Direct Routing summary shows the total number of SBCs, voice routes in the s
 
 The **SBCs** tab in the table shows the following information about your SBCs.
 
-- **SBC**: The FQDN of the paired SBC.
+- **SBC**: The FQDN of the paired SBC. The icon displayed beside SBC name represents the SBC's overall status. Icons are as determined as follows:
+
+    - Normal (green): Overall status is Active. Conditions met is SBC in the Active overall state.
+    - Warning (red): Overall status is Warning. Conditions met is no recent calls, no recent ping observations, or both.
+    - Error (red): Overall status is No Data. Conditions met is Overall Status in NoData.
 - **Network effectiveness**: The network effectiveness ratio measures the ability of a network to deliver calls by measuring the number of calls sent versus the number of calls delivered to a recipient.
 
     It measures the ability of networks to deliver calls to the far-end terminal, excluding user actions resulting in call rejections. If the recipient rejected a call or sent the call to voicemail, the call is counted as a successful delivery. This means that an answer message, a busy signal, or a ring with no answer are all considered successful calls.
 
     For example, assume Direct Routing sent a call to the SBC and the SBC returns SIP code "504 Server Time-out - The server attempted to access another server in attempting to process the request and didn't receive a prompt response". This response indicates an issue on the SBC side and decreases the network effectiveness ratio in the dashboard for this SBC.
 
-    Because the action you take might depend on the number of calls affected, the dashboard shows how many calls were analyzed to calculate a parameter. If the number of calls is less than 100, the network effectiveness ratio might be low, but still be normal.
+The dashboard shows how many calls were analyzed to calculate a parameter because the action you take might depend on the number of calls affected. If the number of calls is less than 100, the network effectiveness ratio might be low, but still be normal. If no calls, the NER is 0.
 
-    The formula used to calculate the network effectiveness ratio is:
+The formula used to calculate the network effectiveness ratio is:
 
-    Network effectiveness ratio = 100 x (Answered calls + User Busy + Ring no Answer + Terminal Reject Seizures)/Total Calls.
+```
+Network effectiveness ratio = 100 x (Answered calls + User Busy + Ring no Answer + Terminal Reject Seizures)/Total Calls.
+```
+
 - **Average call duration**: Average call duration is an indicator of the quality of end user experience. A decrease of the average call duration value often indicates problems with calling experience (noise, glitches, delays, and mid-call and other failures). If users experience issues with voice, they can redial the numbers several times or, after a short call, switch to a mobile device.
 
-    We recommend establishing a baseline for the average call duration for your company. If this parameter goes significantly below the baseline, it might indicate that your users are having issues with call quality or reliability and are hanging up earlier than usual. If you start seeing extremely low average call duration, for example 15 seconds, callers might be hanging up because your service isn't performing reliably.
+    We recommend establishing a baseline for the average call duration for your company. If this parameter goes significantly below the baseline, it might indicate that your users are having issues with call quality or reliability and are hanging up earlier than usual. If you start seeing extremely low average call duration, for example 15 seconds, callers might be hanging up because your service isn't performing reliably. Because the action you take might depend on the number of calls affected, the dashboard shows how many calls were analyzed to calculate a parameter. Possible metric indicators are as follows:
 
-    Because the action you take might depend on the number of calls affected, the dashboard shows how many calls were analyzed to calculate a parameter.
-- **TLS connectivity status**: Transport Layer Security (TLS) connectivity shows the status of the TLS connections between Direct Routing and the SBC. The dashboard also analyzes the certificate expiration date and warns if a certificate is set to expire within 30 days so that admins can renew the certificate before service is disrupted.
+    - Normal (green): no warning condition is met.
+    - Warning (orange): average call duration is below 30 seconds with at least 100 calls.
+- **TLS connectivity status**: Transport Layer Security (TLS) connectivity shows the status of the TLS connections between Direct Routing and the SBC. The dashboard also analyzes the certificate expiration date and warns if a certificate is set to expire within 30 days so that admins can renew the certificate before service is disrupted. The TLS cell combines different underlying conditions under one label:
+
+    - Expired certificate and no available TLS/certificate data both display as Inactive
+    - A certificate approaching expiry displays Warning
+    - SIP OPTIONS and overall SBC status are separate signals
+
+    Possible metric indicators are as follows:
+
+    - Normal (green): certificate is available and valid for more than 30 days.
+    - Warning (orange): certificate expires within 30 days.
+    - Error (red): certificate has expired or certificate information is unavailable.
 
     Select the Warning message for a detailed issue description and recommendations for how to fix the issue.
 - **SIP options status**: By default, the SBC sends options messages every minute. This configuration can vary for different SBC vendors. Direct Routing warns if the SIP options aren't sent or aren't configured.
@@ -110,7 +120,11 @@ The **SBCs** tab in the table shows the following information about your SBCs.
     - Warning, SIP Messages aren't configured: Trunk monitoring using SIP options isn’t turned on. Microsoft Calling System uses SIP options and Transport Layer Security (TLS) handshake monitoring to detect the health of the connected SBCs at the application level. You’ll have issues if this trunk can be reached at the network level (by ping), but the certificate has expired or the SIP stack doesn’t work. To help identify such problems early, we recommend enabling sending SIP options. Check your SBC manufacturer documentation for more information about how to configure sending SIP options.
 - **Concurrent calls capacity**: You can specify the limit of concurrent calls that an SBC can handle by using the [New-CsOnlinePSTNGateway](/en-us/powershell/module/microsoftteams/new-csonlinepstngateway) or [Set-CsOnlinePSTNGateway](/en-us/powershell/module/microsoftteams/set-csonlinepstngateway) command with the `-MaxConcurrentSessions` parameter.
 
-    This parameter calculates how many calls were sent or received by Direct Routing using a specific SBC and compares it with the limit set. If the SBC also handles calls to different PBXs, this number won't show the actual concurrent calls.
+    This parameter calculates how many calls were sent or received by Direct Routing using a specific SBC and compares it with the limit set. If the SBC also handles calls to different PBXs, this number won't show the actual concurrent calls. Possible metric indicators are as follows:
+
+    - Normal (green): Utilization below 90% of configured capacity
+    - Warning (orange): Utilization is at least 90% but below 100%. Also applies to capacity when configuration is missing.
+    - Error (red): Capacity utilization is exactly 100% (full-capacity state).
 
 ## Detailed information for each SBC
 
@@ -138,3 +152,8 @@ The detailed view shows the following additional parameters:
     You can slide the data by number of days and call direction (inbound, outbound, or all streams).
 - **Network effectiveness**: The same parameter that appears on the Overall health dashboard, but with the option to slice the data by time series or call direction.
 - **Average call duration**: The average call duration by time series and call direction (inbound, outbound, or all streams).
+
+## Dashboard Considerations
+
+- **Data Lag:** Total data lag in the report is less than 10 minutes. This accounts for all metrics calculated every 5 minutes, plus a few minutes for all data collection and processing across the dashboard. All metric & data updates follow the same refresh cadence.
+- **Cloud Coverage:** GCCH/DoD misses Quality of Experience (QoE) events and therefore network parameters are always 0.

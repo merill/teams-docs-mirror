@@ -1,47 +1,41 @@
 ---
-layout: Conceptual
 title: Report suspicious Teams Calls - Microsoft Teams | Microsoft Learn
+description: Learn how users can report suspicious or scam calls in Microsoft Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/end-user-reporting-teams-calling
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b77befa0-0c28-78f8-35b7-388efbe6998f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how users can report suspicious or scam calls in Microsoft Teams
 author: smahadevan
 ms.author: smahadevan
 manager: charup
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.topic: how-to
-ms.date: 2026-03-04T00:00:00.0000000Z
-ms.custom:
-- Security
-locale: en-us
+ms.date: 2026-03-04T00:00:00Z
+ms.custom: Security
 document_id: 6c12d870-94a5-bedc-574b-011c604bfba3
 document_version_independent_id: 6c12d870-94a5-bedc-574b-011c604bfba3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/end-user-reporting-teams-calling.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: end-user-reporting-teams-calling
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/end-user-reporting-teams-calling.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b77befa0-0c28-78f8-35b7-388efbe6998f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/end-user-reporting-teams-calling.md
 ---
 
-# Report suspicious Teams Calls - Microsoft Teams | Microsoft Learn
+# Report suspicious Teams Calls - Microsoft Teams
 
 In organizations with Microsoft Defender for Office 365 Plan 2 or Microsoft Defender XDR, admins can decide whether users can report malicious or suspicious calls in Microsoft Teams. Security admins can also get visibility into the Teams calls that users are reporting.
 

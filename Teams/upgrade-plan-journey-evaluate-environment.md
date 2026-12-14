@@ -1,55 +1,49 @@
 ---
-layout: Conceptual
 title: Evaluate your environment before upgrading to Teams - Microsoft Teams | Microsoft Learn
+description: Learn about the requirements for properly evaluating your current environment for upgrading to Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/upgrade-plan-journey-evaluate-environment
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f0864c23-de56-6e65-34ed-d5f8640d0b04
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: landerl
-ms.date: 2018-05-29T00:00:00.0000000Z
-description: Learn about the requirements for properly evaluating your current environment for upgrading to Teams.
+ms.date: 2018-05-29T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Teams-upgrade-guidance
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
-locale: en-us
 document_id: 8f9986a1-5880-2450-ad05-c877f20fb210
 document_version_independent_id: de9e8d97-a169-d94f-9fd3-dba36731a636
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/upgrade-plan-journey-evaluate-environment.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: upgrade-plan-journey-evaluate-environment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/upgrade-plan-journey-evaluate-environment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f0864c23-de56-6e65-34ed-d5f8640d0b04
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/upgrade-plan-journey-evaluate-environment.md
 ---
 
-# Evaluate your environment before upgrading to Teams - Microsoft Teams | Microsoft Learn
+# Evaluate your environment before upgrading to Teams - Microsoft Teams
 
 ![Upgrade journey diagram, emphasizing the Technical Readiness stage.](media/upgrade-banner-tech-readiness.png)
 

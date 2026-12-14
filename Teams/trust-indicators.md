@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Representation of users outside of your organization - Microsoft Teams | Microsoft Learn
+description: Understanding how users outside of your organization are represented with badges.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/trust-indicators
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 525d47c7-d7fa-7dbc-f158-f3764ef4df06
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Understanding how users outside of your organization are represented with badges.
 author: sahibsingh2405
 manager: daro
 ms.author: sasingh
 ms.service: msteams
 ms.topic: feature-guide
-ms.date: 2025-09-23T00:00:00.0000000Z
+ms.date: 2025-09-23T00:00:00Z
 ms.subservice: msteams-admin
-locale: en-us
 document_id: 36bff020-fa28-8c0c-d204-a18beb95ae75
 document_version_independent_id: 36bff020-fa28-8c0c-d204-a18beb95ae75
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/trust-indicators.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: trust-indicators
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/trust-indicators.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 525d47c7-d7fa-7dbc-f158-f3764ef4df06
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/trust-indicators.md
 ---
 
-# Representation of users outside of your organization - Microsoft Teams | Microsoft Learn
+# Representation of users outside of your organization - Microsoft Teams
 
 ## Trust Indicators
 

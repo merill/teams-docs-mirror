@@ -1,54 +1,47 @@
 ---
-layout: Conceptual
 title: Customize your app store in Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to customize your organization's Teams app store by adding logo, custom backgrounds, and custom text colors.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/customize-your-app-store
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6ba168b2-91a8-0e1d-4539-ec5f9fba1a4b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: serdars
-ms.author: SerdarSoysal
+author: DivySri-RK
+ms.author: divyasrirk
 manager: prkosh
 ms.reviewer: prem
-ms.date: 2023-12-15T00:00:00.0000000Z
+ms.date: 2023-12-15T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-apps
 audience: Admin
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn how to customize your organization's Teams app store by adding logo, custom backgrounds, and custom text colors.
-locale: en-us
 document_id: dfaea5f2-b19c-6170-8f7c-a20712358b46
 document_version_independent_id: 974ed15e-e9a3-1559-1a5c-9636f09240b2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/customize-your-app-store.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: customize-your-app-store
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/customize-your-app-store.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6ba168b2-91a8-0e1d-4539-ec5f9fba1a4b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/customize-your-app-store.md
 ---
 
-# Customize your app store in Teams - Microsoft Teams | Microsoft Learn
+# Customize your app store in Teams - Microsoft Teams
 
 You can customize your organization's app store to reflect your company branding. You can add your logo, a custom background, and custom text colors to make it more inviting for users. Viewing a trusted logo and color scheme in an app store leads to increased user trust and user satisfaction.
 
@@ -68,7 +61,7 @@ Make sure that the background has enough contrast with the text so the users can
 
 Your options are:
 
-- Use Teams client default background theme
+- Use Teams client default background theme.
 - Choose a picture. When you select the background picture, you can upload the file of your choice. The background must be 1212 x 100 pixels, or it's scaled to that size. The file size of the image must be less than 5 MB. The supported formats are .svg, .png, and .jpg.
 - Choose a custom background. When you select **Choose a custom color**, a color chooser opens. Select the color that you want by adjusting the scale of the color chooser.
 

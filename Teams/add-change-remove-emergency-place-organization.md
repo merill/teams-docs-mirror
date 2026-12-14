@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Add places to emergency locations - Microsoft Teams | Microsoft Learn
+description: Learn how to add a place for an emergency location and assign a place to your users.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/add-change-remove-emergency-place-organization
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 112b946d-a7b6-092d-c315-2f82fc22de5b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2026-09-17T00:00:00.0000000Z
+ms.date: 2026-09-17T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,38 +28,25 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: Learn how to add a place for an emergency location and assign a place to your users.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 95e37447-e86a-a47c-7a00-e369b5767fc4
 document_version_independent_id: bf737b00-9fe6-2999-b8bd-9d462399c2c9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/add-change-remove-emergency-place-organization.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: add-change-remove-emergency-place-organization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/add-change-remove-emergency-place-organization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 112b946d-a7b6-092d-c315-2f82fc22de5b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/add-change-remove-emergency-place-organization.md
 ---
 
-# Add places to emergency locations - Microsoft Teams | Microsoft Learn
+# Add places to emergency locations - Microsoft Teams
 
 This article explains how to add places to an emergency location. It also describes how to assign a place for an emergency location to a user or phone number. Before reading this article, ensure you read [Manage emergency locations](add-change-remove-emergency-location-organization).
 

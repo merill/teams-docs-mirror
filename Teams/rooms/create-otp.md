@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Create a one-time password - Microsoft Teams | Microsoft Learn
+description: This article is for the IT administrator to learn about how to create a one-time password that will be shared with the system installer personnel.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/create-otp
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 83a280c6-34d8-757e-776e-34ac13a42c2e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,12 +16,11 @@ ms.author: tonysmit
 manager: serdars
 ms.reviewer: altsou
 audience: ITPro
-ms.date: 2024-09-12T00:00:00.0000000Z
+ms.date: 2024-09-12T00:00:00Z
 ms.topic: quickstart
 ms.service: msteams
 ms.subservice: itpro-rooms
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
@@ -26,33 +28,23 @@ ms.collection:
 - Tier1
 ms.custom: seo-marvel-apr2020
 ms.assetid: 678689e4-d547-499b-be64-7d8f16dd8668
-description: This article is for the IT administrator to learn about how to create a one-time password that will be shared with the system installer personnel.
-locale: en-us
 document_id: 09d4ad57-30ca-1bea-4577-ef7de4724fd0
 document_version_independent_id: 09d4ad57-30ca-1bea-4577-ef7de4724fd0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/create-otp.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/create-otp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/create-otp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 83a280c6-34d8-757e-776e-34ac13a42c2e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/create-otp.md
 ---
 
-# Create a one-time password - Microsoft Teams | Microsoft Learn
+# Create a one-time password - Microsoft Teams
 
 A one-time password (OTP) is used to provide authentication when someone is setting up and deploying Teams Rooms consoles that run on Windows without the need for a specific username and password used on the device. The one-time password is created in the Microsoft Teams Rooms Pro Management portal and only used for a single sign in session. Each Teams Rooms console you're deploying in your organization will need its own one-time password, else, its credentials will need to be added during a manual setup.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Rooms licenses - Microsoft Teams | Microsoft Learn
+description: Learn about and compare the available licenses for different types of calling and meeting features in Microsoft Teams Rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-licensing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ed76c8d8-94bc-5e2c-1334-674b077e7754
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2026-08-14T00:00:00.0000000Z
+ms.date: 2026-08-14T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -23,37 +26,28 @@ ms.collection:
 - Tier1
 search.appverid: MET150
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom:
 - Licensing
 - LIL_Placement
 - seo-marvel-apr2020
-description: Learn about and compare the available licenses for different types of calling and meeting features in Microsoft Teams Rooms.
-locale: en-us
 document_id: a2070d20-21d1-c8bb-bbb4-697083efcd20
 document_version_independent_id: f4998e3c-74ed-4a2b-fe7c-c55044b9a6b4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/rooms-licensing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/rooms-licensing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/rooms-licensing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ed76c8d8-94bc-5e2c-1334-674b077e7754
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/rooms-licensing.md
 ---
 
-# Microsoft Teams Rooms licenses - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Rooms licenses - Microsoft Teams
 
 Microsoft offers two licenses for Teams Rooms systems that participate in Teams meetings and calls:
 

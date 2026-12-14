@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Troubleshoot low-bandwidth scenarios for Teams - Microsoft Teams | Microsoft Learn
+description: Get help with meeting and video issues relating to low bandwidth problems in Teams. Whether you're a parent, an educator, or an IT Admin, you have options to improve the experience with Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/edu-remote-low-bandwidth
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a2a64a61-8073-79fb-42d5-aa359559efe1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,40 +19,31 @@ ms.service: msteams
 ms.subservice: teams-education
 audience: admin
 ms.reviewer: jesegher
-ms.date: 2020-03-23T00:00:00.0000000Z
-description: Get help with meeting and video issues relating to low bandwidth problems in Teams. Whether you're a parent, an educator, or an IT Admin, you have options to improve the experience with Teams.
+ms.date: 2020-03-23T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
 - tier2
-locale: en-us
 document_id: 9745711a-f2a6-c551-db56-f4ec81a119b6
 document_version_independent_id: b1711f90-3fe2-0ccd-8abb-646fd3079aa9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/edu-remote-low-bandwidth.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edu-remote-low-bandwidth
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/edu-remote-low-bandwidth.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a2a64a61-8073-79fb-42d5-aa359559efe1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/edu-remote-low-bandwidth.md
 ---
 
-# Troubleshoot low-bandwidth scenarios for Teams - Microsoft Teams | Microsoft Learn
+# Troubleshoot low-bandwidth scenarios for Teams - Microsoft Teams
 
 This article will give IT admins the best practices when dealing with low-bandwidth issues in Teams.
 

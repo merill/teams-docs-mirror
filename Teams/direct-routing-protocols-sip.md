@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: 'Teams Phone System Direct Routing: SIP protocol - Microsoft Teams | Microsoft Learn'
+description: Direct Routing SIP protocol
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-protocols-sip
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 12cf52a2-195a-82c9-0dc7-c0bc047eac2d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
-ms.date: 2026-08-21T00:00:00.0000000Z
+ms.date: 2026-08-21T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
@@ -22,35 +25,24 @@ ms.collection:
 - Tier1
 ms.reviewer: maksg, filippse
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Direct Routing SIP protocol
-locale: en-us
+f1.keywords: NOCSH
 document_id: 8acd94b0-411b-357f-2d22-668fd3be3e5d
 document_version_independent_id: 4b16f706-3809-c9b2-4b34-307d76988502
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-protocols-sip.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-protocols-sip
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-protocols-sip.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 12cf52a2-195a-82c9-0dc7-c0bc047eac2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-protocols-sip.md
 ---
 
-# Teams Phone System Direct Routing: SIP protocol - Microsoft Teams | Microsoft Learn
+# Teams Phone System Direct Routing: SIP protocol - Microsoft Teams
 
 This article describes how Direct Routing implements the Session Initiation Protocol (SIP). To route traffic between a Session Border Controller (SBC) and the SIP proxy, some SIP parameters must have specific values. This article is intended for voice administrators who are responsible for configuring the connection between the on-premises SBC and the SIP proxy service.
 

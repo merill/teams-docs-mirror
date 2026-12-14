@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure call recording, transcription, and captions in Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to enable users to record, transcribe, and turn on captions for calls in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/call-recording-transcription-captions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: fb24f854-d6ec-a786-ca29-cd136f7c1183
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,41 +18,32 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
 ms.reviewer: jastark
-ms.date: 2026-06-19T00:00:00.0000000Z
+ms.date: 2026-06-19T00:00:00Z
 audience: admin
 search.appverid: MET150
-description: Learn how to enable users to record, transcribe, and turn on captions for calls in Microsoft Teams.
 ms.localizationpriority: medium
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- CSH
-locale: en-us
+f1.keywords: CSH
 document_id: d149966d-f418-1e85-d4ef-dd9cea05e708
 document_version_independent_id: d149966d-f418-1e85-d4ef-dd9cea05e708
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/call-recording-transcription-captions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: call-recording-transcription-captions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/call-recording-transcription-captions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: fb24f854-d6ec-a786-ca29-cd136f7c1183
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/call-recording-transcription-captions.md
 ---
 
-# Configure call recording, transcription, and captions in Teams - Microsoft Teams | Microsoft Learn
+# Configure call recording, transcription, and captions in Teams - Microsoft Teams
 
 Users can record, transcribe, and view captions in Teams calls. This article explains how to configure these features for your users. For an overview of recording and transcription policies for Teams calls and meetings, see [Overview: Recording and transcription for Teams meetings, events, and calls](recording-transcription-overview).
 

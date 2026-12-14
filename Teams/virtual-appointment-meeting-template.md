@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Virtual appointment meeting template in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage the Virtual appointment meeting template in Teams for your organization. Your users can use this template to schedule virtual appointments with external guests, such as customers, clients, and other people outside your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/virtual-appointment-meeting-template
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ff084eb0-634b-c5af-0549-c85e4df5d478
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,40 +18,32 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: jewilcze
-ms.date: 2024-11-11T00:00:00.0000000Z
+ms.date: 2024-11-11T00:00:00Z
 search.appverid: MET150
 audience: admin
-description: Learn how to manage the Virtual appointment meeting template in Teams for your organization. Your users can use this template to schedule virtual appointments with external guests, such as customers, clients, and other people outside your organization.
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - m365-frontline
 - m365initiative-meetings
 - m365-virtual-appointments
-locale: en-us
 document_id: 3f8e8b4f-1258-f7d0-2eee-6c53eb32c33c
 document_version_independent_id: 3f8e8b4f-1258-f7d0-2eee-6c53eb32c33c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/virtual-appointment-meeting-template.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: virtual-appointment-meeting-template
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/virtual-appointment-meeting-template.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ff084eb0-634b-c5af-0549-c85e4df5d478
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/virtual-appointment-meeting-template.md
 ---
 
-# Manage the Virtual appointment meeting template in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage the Virtual appointment meeting template in Microsoft Teams - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Meetings ![Image of a x for no](/en-us/office/media/icons/cancel-teams.png) Events
 

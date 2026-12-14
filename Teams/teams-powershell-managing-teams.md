@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Teams with Microsoft Teams PowerShell - Microsoft Teams | Microsoft Learn
+description: Learn to manage Microsoft Teams using Teams PowerShell.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-powershell-managing-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f6c896a9-e941-b66c-75db-9ee03df3c6f6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,38 +15,29 @@ ms.reviewer: mattslomka
 author: MattSlomka
 ms.author: mattslomka
 manager: kimmatlock
-ms.date: 2020-06-30T00:00:00.0000000Z
+ms.date: 2020-06-30T00:00:00Z
 ms.topic: how-to
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.collection:
-- M365-collaboration
-description: Learn to manage Microsoft Teams using Teams PowerShell.
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 6a60f957-8007-280c-4081-aa1930771767
 document_version_independent_id: d6e71a44-d4ba-b82c-c2fc-ea667f7a889a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-powershell-managing-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-powershell-managing-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-powershell-managing-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f6c896a9-e941-b66c-75db-9ee03df3c6f6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-powershell-managing-teams.md
 ---
 
-# Manage Teams with Microsoft Teams PowerShell - Microsoft Teams | Microsoft Learn
+# Manage Teams with Microsoft Teams PowerShell - Microsoft Teams
 
 This article shows you how to use Microsoft Teams PowerShell to manage Teams.
 

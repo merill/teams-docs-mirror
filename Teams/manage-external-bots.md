@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Manage external bots and their access to meetings hosted in your organization - Microsoft Teams | Microsoft Learn
+description: Learn how to configure the access that external bots get to Teams meetings hosted in your organization
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-external-bots
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6b448f69-2aa8-9ee3-68b0-247dabf78a81
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how to configure the access that external bots get to Teams meetings hosted in your organization
 author: vivekmohanms
 ms.author: vivekmo
 ms.service: msteams
 ms.topic: how-to
-ms.date: 2026-05-22T00:00:00.0000000Z
+ms.date: 2026-05-22T00:00:00Z
 ms.subservice: meetings
 manager: sachand
-locale: en-us
 document_id: 1648b052-beda-cf4d-b80d-0abf05433745
 document_version_independent_id: 1648b052-beda-cf4d-b80d-0abf05433745
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-external-bots.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-external-bots
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-external-bots.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 6b448f69-2aa8-9ee3-68b0-247dabf78a81
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-external-bots.md
 ---
 
-# Manage external bots and their access to meetings hosted in your organization - Microsoft Teams | Microsoft Learn
+# Manage external bots and their access to meetings hosted in your organization - Microsoft Teams
 
 **Applies to:** Microsoft Teams
 

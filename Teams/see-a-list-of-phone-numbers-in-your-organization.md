@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: See a list of telephone numbers in your organization - Microsoft Teams | Microsoft Learn
+description: Learn how to see a list of all telephone numbers in your organization and all numbers that are assigned to users or unassigned.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/see-a-list-of-phone-numbers-in-your-organization
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 841ab87c-1bbf-3108-3fb9-0ff89c187f98
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
 ms.reviewer: davlick, roykuntz, jastark, pavellatif
-ms.date: 2026-05-28T00:00:00.0000000Z
+ms.date: 2026-05-28T00:00:00Z
 ms.topic: how-to
 ms.assetid: 93098bc5-df63-4a1f-8734-0b72a6280a69
 ms.tgt.pltfrm: cloud
@@ -26,36 +29,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Calling Plans
 - seo-marvel-mar2020
-description: Learn how to see a list of all telephone numbers in your organization and all numbers that are assigned to users or unassigned.
-locale: en-us
 document_id: 224b0537-e144-f5ed-6974-6e34733bceb2
 document_version_independent_id: 4f1875c6-77ef-f636-669e-5f3af9691f7d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/see-a-list-of-phone-numbers-in-your-organization.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: see-a-list-of-phone-numbers-in-your-organization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/see-a-list-of-phone-numbers-in-your-organization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 841ab87c-1bbf-3108-3fb9-0ff89c187f98
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/see-a-list-of-phone-numbers-in-your-organization.md
 ---
 
-# See a list of telephone numbers in your organization - Microsoft Teams | Microsoft Learn
+# See a list of telephone numbers in your organization - Microsoft Teams
 
 This article is for Teams admins who are managing telephone numbers for their organization's tenant.
 

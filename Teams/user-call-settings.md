@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure call forwarding and delegation settings - Microsoft Teams | Microsoft Learn
+description: Learn how to configure user settings for call forwarding and delegation.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/user-call-settings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9b7db04f-c4f6-4a49-f41a-a3d8404277b3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: roykuntz, jastark
-ms.date: 2026-03-16T00:00:00.0000000Z
+ms.date: 2026-03-16T00:00:00Z
 ms.topic: how-to
 ms.assetid: 67ccda94-1210-43fb-a25b-7b9785f8a061
 ms.tgt.pltfrm: cloud
@@ -25,37 +28,28 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
-description: Learn how to configure user settings for call forwarding and delegation.
-locale: en-us
 document_id: 8d3dd879-564e-62ca-2095-3ef6ae4fab2d
 document_version_independent_id: 8ed3dff3-b2b8-b3db-6db9-6bbecdb6cf5c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/user-call-settings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-call-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/user-call-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 9b7db04f-c4f6-4a49-f41a-a3d8404277b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/user-call-settings.md
 ---
 
-# Configure call forwarding and delegation settings - Microsoft Teams | Microsoft Learn
+# Configure call forwarding and delegation settings - Microsoft Teams
 
 This article describes how you, the administrator, can change call forwarding and delegation settings for your users. The call delegation feature in Teams Phone is sometimes referred to in the industry as *shared line appearance*.
 

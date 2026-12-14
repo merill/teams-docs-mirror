@@ -1,63 +1,53 @@
 ---
-layout: Conceptual
 title: Manage Skype for Business settings in the Microsoft Teams admin center - Microsoft Teams | Microsoft Learn
+description: Learn how to manage settings for Skype for Business features in the Microsoft Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/skype-for-business-settings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1b4022ef-02fd-a6fd-a51e-1ded30ff8123
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: jastark
-ms.date: 2020-09-28T00:00:00.0000000Z
+ms.date: 2020-09-28T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: Admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 f1.keywords:
 - CSH
 - ms.teamsadmincenter.org-widesettings.skypeforbusiness.overview
 - ms.teamsadmincenter.org-widesettings.skypeforbusiness.presence
 - ms.teamsadmincenter.org-widesettings.skypeforbusiness.skypemeetingbroadcast
 - ms.teamsadmincenter.users.skypeforbusiness.settings
-ms.custom: 
+ms.custom: ''
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to manage settings for Skype for Business features in the Microsoft Teams admin center.
-locale: en-us
 document_id: 16b014e6-09d8-2b55-c717-931ca172aff9
 document_version_independent_id: 54405f84-0c6b-63f9-ace7-fcb6275e052b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/skype-for-business-settings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: skype-for-business-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/skype-for-business-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 1b4022ef-02fd-a6fd-a51e-1ded30ff8123
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/skype-for-business-settings.md
 ---
 
-# Manage Skype for Business settings in the Microsoft Teams admin center - Microsoft Teams | Microsoft Learn
+# Manage Skype for Business settings in the Microsoft Teams admin center - Microsoft Teams
 
 As an admin, the Microsoft Teams admin center is where you manage Skype for Business features for Skype for Business users in your organization. You can manage settings for your organization on the **Skype for Business** page and settings for individual users on the **Skype for Business** tab of user detail pages.
 

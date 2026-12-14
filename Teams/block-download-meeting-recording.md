@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Block the download of Teams meeting recording and transcript files from SharePoint or OneDrive - Microsoft Teams | Microsoft Learn
+description: Learn how administrators can block the download of Teams meeting recording and transcript files from SharePoint and OneDrive.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/block-download-meeting-recording
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3074733d-8323-dab5-e453-c8a7821534fb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -18,7 +21,7 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 ms.localizationpriority: medium
-ms.date: 2024-09-18T00:00:00.0000000Z
+ms.date: 2024-09-18T00:00:00Z
 ms.collection:
 - Tier1
 - Highpri
@@ -28,35 +31,23 @@ search.appverid:
 - SPO160
 - MET150
 - BSA160
-description: Learn how administrators can block the download of Teams meeting recording and transcript files from SharePoint and OneDrive.
-locale: en-us
 document_id: ec2a2a69-7449-abb7-54bd-09991d5ec3f6
 document_version_independent_id: ec2a2a69-7449-abb7-54bd-09991d5ec3f6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/block-download-meeting-recording.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: block-download-meeting-recording
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/block-download-meeting-recording.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: 3074733d-8323-dab5-e453-c8a7821534fb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/block-download-meeting-recording.md
 ---
 
-# Block the download of Teams meeting recording and transcript files from SharePoint or OneDrive - Microsoft Teams | Microsoft Learn
+# Block the download of Teams meeting recording and transcript files from SharePoint or OneDrive - Microsoft Teams
 
 ![Information icon](media/info.png)**Some features in this article require [Microsoft Syntex - SharePoint Advanced Management](/en-us/sharepoint/advanced-management)**
 

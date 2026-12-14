@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Chat, teams, channels, & apps in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Contains step-by-step guidance to configure Teams settings for chat, teams, apps, and channels in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/deploy-chat-teams-channels-microsoft-teams-landing-page
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5efaaed7-0a2b-5d7e-c05b-916626d40fe9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: karuanag
-ms.date: 2024-11-04T00:00:00.0000000Z
+ms.date: 2024-11-04T00:00:00Z
 author: officedocspr5
 ms.author: odocspr
 manager: jtremper
@@ -18,42 +21,33 @@ ms.service: msteams
 ms.subservice: teams-chat
 audience: admin
 search.appverid: MET150
-description: Contains step-by-step guidance to configure Teams settings for chat, teams, apps, and channels in Microsoft Teams.
 ms.localizationpriority: high
 ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.dashboard.helparticle.quickstartteamsadmin
 - intro-get-started
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-locale: en-us
 document_id: c73be3fd-282d-8e5a-02f8-37d2f27c95ab
 document_version_independent_id: 0baeeca3-237f-31dc-d3da-35140b9ebb9a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/deploy-chat-teams-channels-microsoft-teams-landing-page.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy-chat-teams-channels-microsoft-teams-landing-page
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/deploy-chat-teams-channels-microsoft-teams-landing-page.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5efaaed7-0a2b-5d7e-c05b-916626d40fe9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/deploy-chat-teams-channels-microsoft-teams-landing-page.md
 ---
 
-# Chat, teams, channels, & apps in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Chat, teams, channels, & apps in Microsoft Teams - Microsoft Teams
 
 Teams provides a great out-of-the-box collaboration experience for your organization, and most organizations find that the default settings work for them. This article helps you decide whether to change any of the default settings, based on your organization's profile and business requirements, then it walks you through each change. We've split the settings into two groups, starting with the core set of changes you're more likely to make. The second group includes the additional settings you may want to configure, based on your organization's needs.
 

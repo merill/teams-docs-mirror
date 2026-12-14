@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Health signals - Microsoft Teams | Microsoft Learn
+description: This article shows you the health signals that are available, not available, or not applicable for Teams Rooms on Windows, Teams Rooms on Android, Teams panels, Teams phones, and Microsoft Device Ecosystem Platform (MDEP).
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/signals
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 216e3a89-4a43-2d48-07af-6fc33deaf887
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: srpall
 manager: mattslomka
 ms.reviewer: mattslomka
-ms.date: 2026-10-05T00:00:00.0000000Z
+ms.date: 2026-10-05T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,33 +27,23 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: This article shows you the health signals that are available, not available, or not applicable for Teams Rooms on Windows, Teams Rooms on Android, Teams panels, Teams phones, and Microsoft Device Ecosystem Platform (MDEP).
-locale: en-us
 document_id: 79ab7ba4-8c08-3909-1c25-63695b2e3e3e
 document_version_independent_id: 79ab7ba4-8c08-3909-1c25-63695b2e3e3e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/signals.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/signals
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/signals.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 216e3a89-4a43-2d48-07af-6fc33deaf887
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/signals.md
 ---
 
-# Health signals - Microsoft Teams | Microsoft Learn
+# Health signals - Microsoft Teams
 
 The Pro Management Portal monitors your Teams devices through granular signals, which are telemetry-based monitors for components that are important to the function of Teams devices. Each signal is used to proactively detect issues, trigger alerts, and support automated ticketing and remediation workflows.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Overview of security and compliance - Microsoft Teams | Microsoft Learn
+description: An overview of Microsoft Teams security and compliance features including privacy and encryption, auditing and reporting, and more.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/security-compliance-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3df66294-43ff-ba75-d668-1018ff23bca9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,13 +14,12 @@ recommendations: true
 author: DivySri-RK
 ms.author: divyasrirk
 manager: prgholve
-ms.date: 2025-04-04T00:00:00.0000000Z
+ms.date: 2025-04-04T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.reviewer: 
+ms.reviewer: ''
 audience: admin
-description: An overview of Microsoft Teams security and compliance features including privacy and encryption, auditing and reporting, and more.
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
@@ -26,36 +28,28 @@ ms.collection:
 - purview-compliance
 - essentials-security
 - essentials-compliance
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.dashboard.helparticle.securityandcompliance
 - seo-marvel-apr2020
 - seo-marvel-jun2020
-locale: en-us
 document_id: ca579d63-182b-d6f5-8777-79248fa27ed9
 document_version_independent_id: b4c27d1b-b2f1-41ac-b15c-d12b448a539e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/security-compliance-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-compliance-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/security-compliance-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3df66294-43ff-ba75-d668-1018ff23bca9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/security-compliance-overview.md
 ---
 
-# Overview of security and compliance - Microsoft Teams | Microsoft Learn
+# Overview of security and compliance - Microsoft Teams
 
 Microsoft Teams is built on the Microsoft 365 and Office 365 hyper-scale, enterprise-grade cloud, delivering the advanced security and compliance capabilities our customers expect. This article contains Teams-specific security and compliance information. Don't miss these Microsoft Mechanics videos about security and compliance:
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Deploy Teams Rooms on Android and Teams panels - Microsoft Teams | Microsoft Learn
+description: This article gives you an overview of how to deploy Teams panels, and Microsoft Teams Rooms on Android using Conditional Access and Intune.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/mtra-panels-deploy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 10f2997f-bac8-9d7b-32e1-d9c4a03a0ce9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,14 +14,13 @@ recommendations: true
 author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
-ms.date: 2025-11-25T00:00:00.0000000Z
+ms.date: 2025-11-25T00:00:00Z
 ms.reviewer: mattslomka
 ms.topic: install-set-up-deploy
 ms.service: msteams
 ms.subservice: itpro-devices
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - teams-rooms-devices
 - M365-voice
@@ -26,31 +28,23 @@ ms.collection:
 - Tier1
 search.appverid: MET150
 ms.localizationpriority: medium
-description: This article gives you an overview of how to deploy Teams panels, and Microsoft Teams Rooms on Android using Conditional Access and Intune.
-locale: en-us
 document_id: ee8bb423-3bb5-6024-2a1f-b759330039b6
 document_version_independent_id: ee8bb423-3bb5-6024-2a1f-b759330039b6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/mtra-panels-deploy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/mtra-panels-deploy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/mtra-panels-deploy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 10f2997f-bac8-9d7b-32e1-d9c4a03a0ce9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/mtra-panels-deploy.md
 ---
 
-# Deploy Teams Rooms on Android and Teams panels - Microsoft Teams | Microsoft Learn
+# Deploy Teams Rooms on Android and Teams panels - Microsoft Teams
 
 This article gives you an overview of how to deploy Teams panels and Microsoft Teams Rooms on Android using Conditional Access and Intune.
 

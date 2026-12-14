@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Turn off Communication Credits auto recharge for Microsoft MCA Customers - Microsoft Teams | Microsoft Learn
+description: Learn how to turn off Communication Credits automatic recharge if you're a Microsoft Customer Agreement (MCA) customer.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/turn-off-communication-credits-auto-recharge-mca-customers
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 13f2bd11-0b06-8361-926a-77d7f37ca1cf
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: odocspr
 author: officedocspr5
 manager: jtremper
 ms.reviewer: dachocro
-ms.date: 2026-04-30T00:00:00.0000000Z
+ms.date: 2026-04-30T00:00:00Z
 ms.topic: how-to
 ms.assetid: 691c9301-1f66-41fe-9b2c-ca24ae987463
 ms.tgt.pltfrm: cloud
@@ -26,38 +29,27 @@ ms.collection:
 - highpri
 - Tier1
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Licensing
 - admindeeplinkMAC
-description: Learn how to turn off Communication Credits automatic recharge if you're a Microsoft Customer Agreement (MCA) customer.
-locale: en-us
 document_id: 0d8f6008-136f-52a1-70c8-f721f1be0491
 document_version_independent_id: efaeb679-a1c9-ab98-9f0b-f253a19cecec
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/turn-off-communication-credits-auto-recharge-mca-customers.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: turn-off-communication-credits-auto-recharge-mca-customers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/turn-off-communication-credits-auto-recharge-mca-customers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32a16317-1f6b-490b-86ee-a2f31dda9381
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/04d891c0-5bfa-4605-a844-964f64f59c36
-platformId: 13f2bd11-0b06-8361-926a-77d7f37ca1cf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/turn-off-communication-credits-auto-recharge-mca-customers.md
 ---
 
-# Turn off Communication Credits auto recharge for Microsoft MCA Customers - Microsoft Teams | Microsoft Learn
+# Turn off Communication Credits auto recharge for Microsoft MCA Customers - Microsoft Teams
 
 Microsoft Customer Agreements (MCA) allow customers to pay for services *after* the services were consumed, also known as post-usage billing.
 

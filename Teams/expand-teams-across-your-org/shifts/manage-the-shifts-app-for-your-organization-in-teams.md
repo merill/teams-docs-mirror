@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Shifts app for your organization - Microsoft Teams | Microsoft Learn
+description: Learn how to set up and manage the Shifts app in Teams for frontline workers in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/expand-teams-across-your-org/shifts/manage-the-shifts-app-for-your-organization-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 04e8ffe8-f85a-9402-26bc-f924a3f6d398
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,16 +14,14 @@ recommendations: true
 author: vikasalmal0201
 ms.author: vikasalmal
 manager: jtremper
-ms.date: 2026-05-22T00:00:00.0000000Z
+ms.date: 2026-05-22T00:00:00Z
 ms.topic: how-to
 ms.reviewer: harrywong
 audience: admin
 ms.service: msteams
 ms.subservice: teams-apps
 search.appverid: MET150
-description: Learn how to set up and manage the Shifts app in Teams for frontline workers in your organization.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
@@ -30,30 +31,23 @@ ms.collection:
 - teams-1p-app-admin
 - highpri
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 58ea9573-59b1-1499-fb83-517d0ee0f034
 document_version_independent_id: bf98f739-ff51-0b90-dbc5-c594d3dacecd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/expand-teams-across-your-org/shifts/manage-the-shifts-app-for-your-organization-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: expand-teams-across-your-org/shifts/manage-the-shifts-app-for-your-organization-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/expand-teams-across-your-org/shifts/manage-the-shifts-app-for-your-organization-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 04e8ffe8-f85a-9402-26bc-f924a3f6d398
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/expand-teams-across-your-org/shifts/manage-the-shifts-app-for-your-organization-in-teams.md
 ---
 
-# Manage the Shifts app for your organization - Microsoft Teams | Microsoft Learn
+# Manage the Shifts app for your organization - Microsoft Teams
 
 ## Overview of Shifts
 

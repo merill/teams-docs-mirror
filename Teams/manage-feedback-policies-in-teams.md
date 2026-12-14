@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage user feedback in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage user feedback in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-feedback-policies-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 43fa908a-9eb1-2d71-6078-a43f74ed7860
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,43 +15,33 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: andrewklutz, mogrossm
-ms.date: 2026-08-27T00:00:00.0000000Z
+ms.date: 2026-08-27T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: Admin
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to manage user feedback in Microsoft Teams.
-locale: en-us
 document_id: 1bf3bc26-4cac-56c0-8669-6540adf3c502
 document_version_independent_id: bd7cd483-e40e-88c2-b9ee-b21a9ea73005
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-feedback-policies-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-feedback-policies-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-feedback-policies-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 43fa908a-9eb1-2d71-6078-a43f74ed7860
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-feedback-policies-in-teams.md
 ---
 
-# Manage user feedback in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage user feedback in Microsoft Teams - Microsoft Teams
 
 Users in your organization can send feedback about Microsoft Teams to let us know how we're doing directly from within the Teams desktop, web clients, and mobile. We're continually improving the Teams experience and we use this feedback to make Teams better.
 

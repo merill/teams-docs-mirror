@@ -1,52 +1,46 @@
 ---
-layout: Conceptual
 title: Integrating your business email with Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: How to connect your business email with Microsoft Teams, to allow meeting invites and calendar items to sync between accounts.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/integrating-business-email
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8973895d-a612-26ab-13f5-05e254bdcbf0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
-ms.date: 2025-03-12T00:00:00.0000000Z
+ms.date: 2025-03-12T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-ms.collection: 
-ms.reviewer: 
+ms.collection: ''
+ms.reviewer: ''
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: How to connect your business email with Microsoft Teams, to allow meeting invites and calendar items to sync between accounts.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: 0d7e2308-36c4-5b85-7291-5ddce6e2ea21
 document_version_independent_id: 0d7e2308-36c4-5b85-7291-5ddce6e2ea21
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/integrating-business-email.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: integrating-business-email
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/integrating-business-email.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8973895d-a612-26ab-13f5-05e254bdcbf0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/integrating-business-email.md
 ---
 
-# Integrating your business email with Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Integrating your business email with Microsoft Teams - Microsoft Teams
 
 Note
 

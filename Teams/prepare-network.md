@@ -1,60 +1,49 @@
 ---
-layout: Conceptual
 title: Prepare your organization's network for Teams - Microsoft Teams | Microsoft Learn
+description: Learn about preparing your organization's network for Microsoft Teams, including network requirements, network optimization, and bandwidth requirements.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/prepare-network
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 69a76b9d-2c57-bd1d-d55f-c6e0ae6b09e5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: snchatur
-ms.date: 2026-10-28T00:00:00.0000000Z
+ms.date: 2026-10-28T00:00:00Z
 audience: admin
-description: Learn about preparing your organization's network for Microsoft Teams, including network requirements, network optimization, and bandwidth requirements.
 ms.localizationpriority: high
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
-f1.keywords:
-- NOCSH
-ms.custom:
-- seo-marvel-mar2020
-locale: en-us
+f1.keywords: NOCSH
+ms.custom: seo-marvel-mar2020
 document_id: 1d996cf7-9f48-2b30-7759-afaf3fe82caa
 document_version_independent_id: 24dd6cdf-d35f-53b2-06c2-0a27891825d4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/prepare-network.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: prepare-network
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/prepare-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 69a76b9d-2c57-bd1d-d55f-c6e0ae6b09e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/prepare-network.md
 ---
 
-# Prepare your organization's network for Teams - Microsoft Teams | Microsoft Learn
+# Prepare your organization's network for Teams - Microsoft Teams
 
 ## Network requirements
 

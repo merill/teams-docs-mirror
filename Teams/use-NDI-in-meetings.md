@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Allow broadcast production in Teams meetings with NDI and SDI hardware - Microsoft Teams | Microsoft Learn
+description: Learn how to use NDI and SDI to broadcast meeting content in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/use-ndi-in-meetings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 922d16fe-3819-b8a1-3eec-d261632e2504
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,44 +14,35 @@ recommendations: true
 ms.author: wlibebe
 author: wlibebe
 ms.reviewer: christi.balaki
-ms.date: 2025-05-29T00:00:00.0000000Z
+ms.date: 2025-05-29T00:00:00Z
 manager: pamgreen
 ms.topic: how-to
 audience: admin
 ms.service: msteams
 ms.subservice: meetings
 search.appverid: MET150
-description: Learn how to use NDI and SDI to broadcast meeting content in Microsoft Teams.
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-locale: en-us
 document_id: 2465e854-e3b1-6bd0-c834-c696121e857a
 document_version_independent_id: 6b225ed2-0cd3-b3c3-0e3a-d7ce98031e16
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/use-NDI-in-meetings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: use-ndi-in-meetings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/use-NDI-in-meetings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 922d16fe-3819-b8a1-3eec-d261632e2504
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/use-NDI-in-meetings.md
 ---
 
-# Allow broadcast production in Teams meetings with NDI and SDI hardware - Microsoft Teams | Microsoft Learn
+# Allow broadcast production in Teams meetings with NDI and SDI hardware - Microsoft Teams
 
 Teams offers two options for broadcasting Teams meeting content:
 

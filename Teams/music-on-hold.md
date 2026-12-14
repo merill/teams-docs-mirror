@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Music on Hold - Microsoft Teams | Microsoft Learn
+description: Learn how to manage the Music on Hold feature in Microsoft Teams Phone.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/music-on-hold
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c752d0d5-dbf2-8198-940c-58003bf62e7a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -22,35 +25,25 @@ ms.collection:
 - ContentFreshnessFY24
 audience: Admin
 ms.reviewer: roykuntz
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.localizationpriority: medium
-description: Learn how to manage the Music on Hold feature in Microsoft Teams Phone.
-locale: en-us
 document_id: 416f3cdb-ca75-8224-bc04-985e5f7ea9dd
 document_version_independent_id: 6e8c6f33-8043-e367-b44b-74b5f5ee96f2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/music-on-hold.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: music-on-hold
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/music-on-hold.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: c752d0d5-dbf2-8198-940c-58003bf62e7a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/music-on-hold.md
 ---
 
-# Music on Hold - Microsoft Teams | Microsoft Learn
+# Music on Hold - Microsoft Teams
 
 When a Microsoft Teams user places an incoming call on hold, the caller can listen to selected music.
 

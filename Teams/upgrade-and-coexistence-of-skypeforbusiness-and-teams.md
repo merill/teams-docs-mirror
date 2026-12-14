@@ -1,27 +1,28 @@
 ---
-layout: Conceptual
 title: Choose your upgrade journey from Skype for Business to Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Details of Skype for Business and Microsoft Teams coexistence options, and of possible upgrade journeys to Teams, with example scenarios.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/upgrade-and-coexistence-of-skypeforbusiness-and-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 76ad5d61-b794-ae7c-c33d-a01b101708cc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: upgrade-and-migration-article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: landerl, bjwhalen
-ms.date: 2018-03-26T00:00:00.0000000Z
-description: Details of Skype for Business and Microsoft Teams coexistence options, and of possible upgrade journeys to Teams, with example scenarios.
+ms.date: 2018-03-26T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Teams-upgrade-guidance
 - ms.teamsadmincenter.orgwidesettings.teamsfeatures.upgradetoteamsarticle
@@ -29,32 +30,23 @@ ms.custom:
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
-locale: en-us
 document_id: 006dc464-2228-0d91-8726-223770c91411
 document_version_independent_id: 28877a22-b558-4da6-551b-9bcd9bac96c4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/upgrade-and-coexistence-of-skypeforbusiness-and-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: upgrade-and-coexistence-of-skypeforbusiness-and-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/upgrade-and-coexistence-of-skypeforbusiness-and-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-platformId: 76ad5d61-b794-ae7c-c33d-a01b101708cc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/upgrade-and-coexistence-of-skypeforbusiness-and-teams.md
 ---
 
-# Choose your upgrade journey from Skype for Business to Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Choose your upgrade journey from Skype for Business to Microsoft Teams - Microsoft Teams
 
 ![Upgrade journey diagram, emphasizing the Project Definition stage.](media/upgrade-banner-project-definition.png)
 

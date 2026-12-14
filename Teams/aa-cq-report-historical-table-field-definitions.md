@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Reporting - Historical Table Field Definitions - Microsoft Teams | Microsoft Learn
+description: Reference for the table and field definitions used in the Teams Phone Agent, Auto Attendant, and Call Queue historical Power BI reports.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-report-historical-table-field-definitions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c4797f74-4179-47d4-8dca-c1b537088d5a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -26,8 +29,7 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Reporting
 - ms.teamsadmincenter.autoattendants.overview
@@ -35,35 +37,23 @@ ms.custom:
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to understand the table field definitions in the Teams historical reporting.
-description: Reference for the table and field definitions used in the Teams Phone Agent, Auto Attendant, and Call Queue historical Power BI reports.
-locale: en-us
 document_id: 66b8d3d7-92d6-b3fa-503f-ab87526fc6e8
 document_version_independent_id: 66b8d3d7-92d6-b3fa-503f-ab87526fc6e8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-report-historical-table-field-definitions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-report-historical-table-field-definitions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-report-historical-table-field-definitions.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c389ea6b-b6a0-46df-93a1-1e21f25e19e7
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ada1b6-705b-4ed7-aad0-bffd1bd03dfa
-platformId: c4797f74-4179-47d4-8dca-c1b537088d5a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-report-historical-table-field-definitions.md
 ---
 
-# Reporting - Historical Table Field Definitions - Microsoft Teams | Microsoft Learn
+# Reporting - Historical Table Field Definitions - Microsoft Teams
 
 Note
 

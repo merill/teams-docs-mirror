@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Install Moodle integration with Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to install and configure the Moodle open-source Learning Management System (LMS) app for Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/install-moodle-integration
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2144fe8f-4bd8-d8f5-d088-a5fdc38ca693
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,48 +18,35 @@ ms.topic: integration
 ms.service: msteams
 ms.subservice: teams-education
 audience: admin
-ms.reviewer: 
-ms.date: 2026-07-08T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-07-08T00:00:00Z
 search.appverid: MET150
-description: Learn how to install and configure the Moodle open-source Learning Management System (LMS) app for Microsoft Teams.
 keywords: Teams Moodle app integration plugin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - tier2
 ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-mar2020
-locale: en-us
 document_id: 66c68e6d-936e-68f0-7405-d1e0fec62670
 document_version_independent_id: f954014f-8c01-08fa-9afb-476feeb346b2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/install-moodle-integration.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: install-moodle-integration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/install-moodle-integration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 2144fe8f-4bd8-d8f5-d088-a5fdc38ca693
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/install-moodle-integration.md
 ---
 
-# Install Moodle integration with Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Install Moodle integration with Microsoft Teams - Microsoft Teams
 
 [Moodle](https://moodle.org/), the most popular and open-source Learning Management System (LMS) in the world, is now integrated with Microsoft Teams! This integration helps teachers and students collaborate around Moodle courses, ask questions about their grades and assignments and stay updated with notifications--right within Teams!
 

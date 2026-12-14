@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use CQD to manage call and meeting quality in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to analyze and manage real-time media performance in Microsoft Teams by using the Call Quality Dashboard (CQD).
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/quality-of-experience-review-guide
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 16a5e529-bc49-0f4d-24cf-83cc580fe08a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,45 +18,33 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
 ms.reviewer: siunies, gageames, jamp
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 audience: admin
-description: Learn how to analyze and manage real-time media performance in Microsoft Teams by using the Call Quality Dashboard (CQD).
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - ContentFreshnessFY24
 - m365initiative-voice
-f1.keywords:
-- NOCSH
-ms.custom:
-- seo-marvel-mar2020
-locale: en-us
+f1.keywords: NOCSH
+ms.custom: seo-marvel-mar2020
 document_id: 2a04f5de-2679-37c7-7d00-607471ea516d
 document_version_independent_id: c96ec0af-910a-d9f8-9d3b-95564b39d7fa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/quality-of-experience-review-guide.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: quality-of-experience-review-guide
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/quality-of-experience-review-guide.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 16a5e529-bc49-0f4d-24cf-83cc580fe08a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/quality-of-experience-review-guide.md
 ---
 
-# Use CQD to manage call and meeting quality in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Use CQD to manage call and meeting quality in Microsoft Teams - Microsoft Teams
 
 This article will help you - the Teams admin or support and helpdesk engineer - to develop a process for monitoring and maintaining call and meeting quality for your organization by using Microsoft Teams Call Quality Dashboard (CQD). Our guidance emphasizes audio-quality scenarios because any network improvements you make to improve the audio experience will translate to improvements in video and sharing.
 

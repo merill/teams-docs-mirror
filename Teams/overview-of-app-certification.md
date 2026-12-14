@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Know about high quality Microsoft certified Teams apps - Microsoft Teams | Microsoft Learn
+description: Learn about the Microsoft 365 app compliance program for security, compliance, and privacy of third-party apps.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/overview-of-app-certification
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 17dd7cf7-8cdd-9e1f-048b-148dbe9625de
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn about the Microsoft 365 app compliance program for security, compliance, and privacy of third-party apps.
 ms.topic: concept-article
 author: vikasalmal0201
 ms.author: vikasalmal
@@ -16,42 +18,29 @@ manager: prkosh
 audience: admin
 ms.subservice: teams-apps
 ms.service: msteams
-ms.date: 2025-10-07T00:00:00.0000000Z
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
+ms.date: 2025-10-07T00:00:00Z
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 ms.localizationpriority: high
 search.appverid: MET150
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 5e2745e9-5876-8469-7152-6d63a14f42e0
 document_version_independent_id: 5e2745e9-5876-8469-7152-6d63a14f42e0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/overview-of-app-certification.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: overview-of-app-certification
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/overview-of-app-certification.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d56bfe0c-ecd5-4d90-854f-35482bbb1314
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02e99b71-5808-477b-9387-4c6efa24e46b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 17dd7cf7-8cdd-9e1f-048b-148dbe9625de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/overview-of-app-certification.md
 ---
 
-# Know about high quality Microsoft certified Teams apps - Microsoft Teams | Microsoft Learn
+# Know about high quality Microsoft certified Teams apps - Microsoft Teams
 
 Microsoft 365 app compliance program checks and audits an app against controls that are derived from leading industry-standard frameworks. The program demonstrates that strong security and compliance practices are in place to protect customer data. The program has the following phases:
 

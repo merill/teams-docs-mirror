@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Teams recording policies for meetings and events - Microsoft Teams | Microsoft Learn
+description: Learn how to deploy features in Teams meetings to record audio, video, and screen sharing activity.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/meeting-recording
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e4e3f36a-825c-131c-d2b1-b0242d3590c1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -21,37 +24,28 @@ ms.collection:
 - highpri
 - Tier1
 ms.reviewer: ritikag,lisma
-ms.date: 2026-07-06T00:00:00.0000000Z
+ms.date: 2026-07-06T00:00:00Z
 search.appverid: MET150
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom: seo-marvel-apr2020
-description: Learn how to deploy features in Teams meetings to record audio, video, and screen sharing activity.
-locale: en-us
 document_id: 976b8a9b-5a3e-1f3b-b848-d1dfbfd3389d
 document_version_independent_id: 2b13a471-3baf-0086-439a-f94abb162fd6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/meeting-recording.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: meeting-recording
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/meeting-recording.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e4e3f36a-825c-131c-d2b1-b0242d3590c1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/meeting-recording.md
 ---
 
-# Manage Teams recording policies for meetings and events - Microsoft Teams | Microsoft Learn
+# Manage Teams recording policies for meetings and events - Microsoft Teams
 
 Note
 

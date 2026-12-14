@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Reference - Answer voice applications calls - Microsoft Teams | Microsoft Learn
+description: Learn how voice application calls are presented in the Teams client, and how to answer, transfer, and conference them.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-reference-answer-calls
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c34b151c-22fd-0598-03b9-055ebf78ccc8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,12 +16,11 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 audience: Admin
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: reference
 ms.service: msteams
 ms.subservice: teams-calling
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
@@ -28,33 +30,23 @@ ms.collection:
 - tier1
 ms.custom: seo-marvel-mar2020
 customer-intent: As a Teams Administrator, I want to understand how Teams Phone Agent, Auto Attendant, and Call Queue calls are presented to users and agents.
-description: Learn how voice application calls are presented in the Teams client, and how to answer, transfer, and conference them.
-locale: en-us
 document_id: e94dd85e-2ca7-23a6-90be-022ef5e08915
 document_version_independent_id: 59cd2a22-f1bb-0702-149a-f672e7878d71
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-reference-answer-calls.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-reference-answer-calls
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-reference-answer-calls.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c34b151c-22fd-0598-03b9-055ebf78ccc8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-reference-answer-calls.md
 ---
 
-# Reference - Answer voice applications calls - Microsoft Teams | Microsoft Learn
+# Reference - Answer voice applications calls - Microsoft Teams
 
 Important
 

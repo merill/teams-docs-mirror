@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage real-time text (RTT) in Teams for users in your organization - Microsoft Teams | Microsoft Learn
+description: Learn how to manage real-time text (rtt) for your users’ meetings and calls.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-real-time-text
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: de54ca0c-44db-dce3-5998-d16d4a264b97
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: csano, harinlee
-ms.date: 2025-06-24T00:00:00.0000000Z
+ms.date: 2025-06-24T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -20,39 +23,30 @@ ms.subservice: meetings
 audience: Admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - m365initiative-voice
 - highpri
 - Tier1
-description: Learn how to manage real-time text (rtt) for your users’ meetings and calls.
-locale: en-us
 document_id: 574821e7-60c4-fd5e-7dcf-aff4d8fb9e72
 document_version_independent_id: 574821e7-60c4-fd5e-7dcf-aff4d8fb9e72
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-real-time-text.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-real-time-text
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-real-time-text.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: de54ca0c-44db-dce3-5998-d16d4a264b97
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-real-time-text.md
 ---
 
-# Manage real-time text (RTT) in Teams for users in your organization - Microsoft Teams | Microsoft Learn
+# Manage real-time text (RTT) in Teams for users in your organization - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Meetings ![Image of a x for no](/en-us/office/media/icons/cancel-teams.png) Events ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) 1:1 and group VoIP calls
 

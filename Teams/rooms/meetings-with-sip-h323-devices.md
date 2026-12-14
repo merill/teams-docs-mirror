@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: SIP and H.323 dialing with Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Learn about how to set up Teams Rooms to receive and place calls using SIP and H.323.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/meetings-with-sip-h323-devices
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 62cdea62-2e96-3967-247a-a07e898d6d6f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: naforer
-ms.date: 2026-06-22T00:00:00.0000000Z
+ms.date: 2026-06-22T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -21,34 +24,25 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: Learn about how to set up Teams Rooms to receive and place calls using SIP and H.323.
-locale: en-us
 document_id: f6216c82-c12d-08f4-0db0-b56cad9f1a6f
 document_version_independent_id: f6216c82-c12d-08f4-0db0-b56cad9f1a6f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/meetings-with-sip-h323-devices.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/meetings-with-sip-h323-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/meetings-with-sip-h323-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 62cdea62-2e96-3967-247a-a07e898d6d6f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/meetings-with-sip-h323-devices.md
 ---
 
-# SIP and H.323 dialing with Teams Rooms - Microsoft Teams | Microsoft Learn
+# SIP and H.323 dialing with Teams Rooms - Microsoft Teams
 
 SIP and H.323 dialing is available on Microsoft Teams Rooms on Windows and Android devices licensed with a Microsoft Teams Rooms Pro license. This functionality uses a specific SIP-supporting plan from a Cloud Video Interop provider which you can enable in your tenant.
 

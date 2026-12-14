@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage custom dictionaries for Microsoft Teams meetings and events - Microsoft Teams | Microsoft Learn
+description: Learn about how to upload and manage a Copilot custom dictionary for Microsoft Teams meetings and events to enhance the quality of transcripts.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/copilot-custom-dictionary
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9d0ab103-ef7e-a200-1e68-f5575ab73342
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: fezuo
 author: wlibebe
 ms.reviewer: fei.zuo
 manager: pamgreen
-ms.date: 2026-04-16T00:00:00.0000000Z
+ms.date: 2026-04-16T00:00:00Z
 ms.update-cycle: 180-days
 audience: Admin
 ms.topic: how-to
@@ -23,35 +26,23 @@ ms.collection:
 - m365initiative-meetings
 - m365copilot
 - magic-ai-copilot
-description: Learn about how to upload and manage a Copilot custom dictionary for Microsoft Teams meetings and events to enhance the quality of transcripts.
-locale: en-us
 document_id: e630ff93-262e-7c86-a2eb-e935149c7c71
 document_version_independent_id: e630ff93-262e-7c86-a2eb-e935149c7c71
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/copilot-custom-dictionary.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-custom-dictionary
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/copilot-custom-dictionary.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: 9d0ab103-ef7e-a200-1e68-f5575ab73342
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/copilot-custom-dictionary.md
 ---
 
-# Manage custom dictionaries for Microsoft Teams meetings and events - Microsoft Teams | Microsoft Learn
+# Manage custom dictionaries for Microsoft Teams meetings and events - Microsoft Teams
 
 ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Events
 

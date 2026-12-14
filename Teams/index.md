@@ -1,22 +1,25 @@
 ---
-layout: Hub
 title: Microsoft Teams admin documentation - Microsoft Teams | Microsoft Learn
+description: Find documentation for Microsoft Teams admins and IT Professionals, and learn how to roll out and manage Teams, and prepare your users for Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/
-summary: Find documentation for Microsoft Teams admins and IT Professionals, and learn how to roll out and manage Teams, and prepare your users for Teams.
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2c8e9099-a0cc-8b59-97b2-79da13b481e8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: hub
+summary: Find documentation for Microsoft Teams admins and IT Professionals, and learn how to roll out and manage Teams, and prepare your users for Teams.
+schema: Hub
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Find documentation for Microsoft Teams admins and IT Professionals, and learn how to roll out and manage Teams, and prepare your users for Teams.
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.topic: hub-page
 audience: ITPro
-author: SerdarSoysal
-ms.author: serdars
-ms.date: 2026-02-26T00:00:00.0000000Z
+author: officedocspr5
+ms.author: odocspr
+ms.date: 2026-02-26T00:00:00Z
 ms.localizationpriority: high
 ms.collection:
 - M365-Teams-ITPro
@@ -24,25 +27,17 @@ ms.collection:
 ms.custom:
 - seo-marvel-apr2020
 - intro-hub-or-landing
-locale: en-us
 document_id: d7a2c70a-c7b1-27c0-f866-61c56ff1eb15
 document_version_independent_id: a08268b2-414c-abe1-fc9e-a2256684cd23
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/index.yml
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: hub
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 2c8e9099-a0cc-8b59-97b2-79da13b481e8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/index.yml
 ---
 
 # Microsoft Teams admin documentation

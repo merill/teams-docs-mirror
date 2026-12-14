@@ -1,55 +1,47 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Monitoring and Alerting - Microsoft Teams | Microsoft Learn
+description: Learn about the Teams alerts and notifications capabilities available in the Microsoft Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/alerts/teams-admin-alerts
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5e4c2e98-b385-4c3c-df6f-d2c3b8f364c7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: odocspr
-author: officedocspr5
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: snchatur
-ms.date: 2026-05-26T00:00:00.0000000Z
-f1.keywords: 
+ms.date: 2026-05-26T00:00:00Z
+f1.keywords: ''
 ms.localizationpriority: medium
-search.appverid: 
-ms.collection:
-- M365-collaboration
-description: Learn about the Teams alerts and notifications capabilities available in the Microsoft Teams admin center.
-ms.custom: 
-locale: en-us
+search.appverid: ''
+ms.collection: M365-collaboration
+ms.custom: ''
 document_id: ff254bd5-0d45-79c1-db9e-77768bbf1292
 document_version_independent_id: ad980209-879d-5ca1-03b4-178cdc6e3548
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/alerts/teams-admin-alerts.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: alerts/teams-admin-alerts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/alerts/teams-admin-alerts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 5e4c2e98-b385-4c3c-df6f-d2c3b8f364c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/alerts/teams-admin-alerts.md
 ---
 
-# Microsoft Teams Monitoring and Alerting - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Monitoring and Alerting - Microsoft Teams
 
 Monitoring and alerting capabilities for Microsoft Teams are available in the Teams admin center. Use different sets of rules available under the **Notifications & alerts** section in the Teams admin center to monitor Teams capabilities and receive alerts. For example, you can actively monitor the health of Teams devices such as IP Phones, Teams Rooms on Android, and others if they unexpectedly go offline.
 

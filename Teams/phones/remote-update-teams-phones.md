@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Updating Teams phones remotely - Microsoft Teams | Microsoft Learn
+description: Learn how to remotely update the firmware and apps for Teams phones using the Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/remote-update-teams-phones
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 039d113a-0bbf-9111-6c1f-b932074b66c8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: vapati
-ms.date: 2024-09-13T00:00:00.0000000Z
+ms.date: 2024-09-13T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,36 +24,25 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: Learn how to remotely update the firmware and apps for Teams phones using the Teams admin center.
-locale: en-us
 document_id: db1f3305-ea6f-a207-4c5f-8392516512ae
 document_version_independent_id: db1f3305-ea6f-a207-4c5f-8392516512ae
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/remote-update-teams-phones.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/remote-update-teams-phones
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/remote-update-teams-phones.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 039d113a-0bbf-9111-6c1f-b932074b66c8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/remote-update-teams-phones.md
 ---
 
-# Updating Teams phones remotely - Microsoft Teams | Microsoft Learn
+# Updating Teams phones remotely - Microsoft Teams
 
 Using Teams admin center, you can update your Teams devices, including Teams phones, remotely. The following software components on your device can be updated from within Teams admin center:
 

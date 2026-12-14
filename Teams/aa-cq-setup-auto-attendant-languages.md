@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setup - Microsoft Teams Auto attendant supported languages - Microsoft Teams | Microsoft Learn
+description: Microsoft Teams Auto attendant supported languages
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-auto-attendant-languages
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d0eaa506-976c-847e-93c4-d1ee53cced5e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,39 +28,28 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Phone System
 - ms.teamsadmincenter.autoattendants.overview
 - seo-marvel-apr2020
-description: Microsoft Teams Auto attendant supported languages
-locale: en-us
 document_id: ced21053-d5ae-6850-91a9-2da28b877f08
 document_version_independent_id: 30d683e1-11fd-ebec-3671-b9e599fac9eb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-setup-auto-attendant-languages.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-setup-auto-attendant-languages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-setup-auto-attendant-languages.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d0eaa506-976c-847e-93c4-d1ee53cced5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-setup-auto-attendant-languages.md
 ---
 
-# Setup - Microsoft Teams Auto attendant supported languages - Microsoft Teams | Microsoft Learn
+# Setup - Microsoft Teams Auto attendant supported languages - Microsoft Teams
 
 | # | Language | Text to Speech (TTS) | Speech Recognition |
 | --- | --- | --- | --- |

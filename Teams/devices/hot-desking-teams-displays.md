@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Hot desking Teams displays - Microsoft Teams | Microsoft Learn
+description: Learn how to set up and deploy hot desking for Teams Displays.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/hot-desking-teams-displays
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e0e3b260-7ef9-b65a-2cec-8c03ca86d6ff
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: eviegrimshaw
-ms.date: 2025-02-28T00:00:00.0000000Z
+ms.date: 2025-02-28T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn how to set up and deploy hot desking for Teams Displays.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-locale: en-us
 document_id: 9c840012-6d90-7851-dc56-aecd5f8d7e23
 document_version_independent_id: 9c840012-6d90-7851-dc56-aecd5f8d7e23
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/hot-desking-teams-displays.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/hot-desking-teams-displays
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/hot-desking-teams-displays.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e0e3b260-7ef9-b65a-2cec-8c03ca86d6ff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/hot-desking-teams-displays.md
 ---
 
-# Hot desking Teams displays - Microsoft Teams | Microsoft Learn
+# Hot desking Teams displays - Microsoft Teams
 
 Important
 

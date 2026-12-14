@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Avatars app for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to set up the avatars for Microsoft Teams app.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/meeting-avatars
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c4bf5559-f9c6-03d2-d00d-e2f67c9ba9ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,42 +16,33 @@ ms.author: vikasalmal
 manager: tyadams
 audience: ITPro
 ms.reviewer: sekerawa
-ms.date: 2026-10-09T00:00:00.0000000Z
+ms.date: 2026-10-09T00:00:00Z
 ms.topic: quickstart
 ms.service: msteams
 ms.subservice: teams-apps
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
 - teams-1p-app-admin
-description: Learn how to set up the avatars for Microsoft Teams app.
-locale: en-us
 document_id: 122d9ead-09d3-f605-1bfb-6ae0fce81636
 document_version_independent_id: 122d9ead-09d3-f605-1bfb-6ae0fce81636
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/meeting-avatars.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: meeting-avatars
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/meeting-avatars.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c4bf5559-f9c6-03d2-d00d-e2f67c9ba9ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/meeting-avatars.md
 ---
 
-# Manage the Avatars app for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage the Avatars app for Microsoft Teams - Microsoft Teams
 
 Important
 

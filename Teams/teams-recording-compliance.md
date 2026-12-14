@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams compliance recording (third-party) - Microsoft Teams | Microsoft Learn
+description: Learn about Teams third-party compliance recording for calling, meetings, events, and live events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-recording-compliance
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0db78243-a4c8-2d91-01e6-bab6f1fe14ae
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 ms.author: v-lanchin
 author: LanaChin8
 manager: yasmineh
-ms.date: 2026-07-20T00:00:00.0000000Z
+ms.date: 2026-07-20T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: msteams
@@ -19,9 +22,7 @@ ms.subservice: teams-calling
 ms.reviewer: kkodali
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about Teams third-party compliance recording for calling, meetings, events, and live events.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adopt
 - seo-marvel-mar2020
@@ -32,30 +33,23 @@ ms.collection:
 - m365initiative-meetings
 - m365initiative-voice
 - purview-compliance
-locale: en-us
 document_id: 509f3601-ed4e-c31d-a5db-6e558b155104
 document_version_independent_id: 509f3601-ed4e-c31d-a5db-6e558b155104
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-recording-compliance.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-recording-compliance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-recording-compliance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0db78243-a4c8-2d91-01e6-bab6f1fe14ae
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-recording-compliance.md
 ---
 
-# Microsoft Teams compliance recording (third-party) - Microsoft Teams | Microsoft Learn
+# Microsoft Teams compliance recording (third-party) - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Calls![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Call queues
 

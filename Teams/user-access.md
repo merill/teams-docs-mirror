@@ -1,16 +1,19 @@
 ---
-layout: Conceptual
 title: Manage user access to Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage user access to Teams by assigning or removing a Teams license to users in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/user-access
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d686542f-3b77-b145-709a-e30c2435dbfe
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 manager: pamgreen
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
@@ -19,9 +22,8 @@ ms.collection:
 - M365-collaboration
 - tier1
 ms.reviewer: ritikag
-ms.date: 2026-07-02T00:00:00.0000000Z
+ms.date: 2026-07-02T00:00:00Z
 search.appverid: MET150
-description: Learn how to manage user access to Teams by assigning or removing a Teams license to users in your organization.
 f1.keywords:
 - CSH
 - ms.teamsadmincenter.signin.domainerror.nolicensedusers
@@ -30,30 +32,23 @@ ms.custom:
 - seo-marvel-apr2020
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
-locale: en-us
 document_id: cccdd91a-7f05-abd5-ed94-e82152b86914
 document_version_independent_id: 3532d0a8-119c-f7d0-0d4f-a865ad32570f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/user-access.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: user-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/user-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d686542f-3b77-b145-709a-e30c2435dbfe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/user-access.md
 ---
 
-# Manage user access to Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage user access to Microsoft Teams - Microsoft Teams
 
 Important
 

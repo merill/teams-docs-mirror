@@ -1,56 +1,48 @@
 ---
-layout: Conceptual
 title: Connect Microsoft Teams Essentials (Microsoft Entra ID) to an existing email system with calendar - Microsoft Teams | Microsoft Learn
+description: Learn how to connect Microsoft Teams Essentials (Microsoft Entra ID) to an existing email system with calendar like Google Workspace
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/connect-teams-essentials-to-email
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e1d79059-bcbf-55b6-90f4-0e313ed44e20
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: jimmyw
-ms.date: 2021-11-13T00:00:00.0000000Z
+ms.date: 2021-11-13T00:00:00Z
 ms.topic: how-to
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
 search.appverid: MET150
-description: Learn how to connect Microsoft Teams Essentials (Microsoft Entra ID) to an existing email system with calendar like Google Workspace
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - tier1
-locale: en-us
 document_id: c7004ca1-0a4b-7189-4287-48dd8e968d00
 document_version_independent_id: c7004ca1-0a4b-7189-4287-48dd8e968d00
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/connect-teams-essentials-to-email.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: connect-teams-essentials-to-email
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/connect-teams-essentials-to-email.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: e1d79059-bcbf-55b6-90f4-0e313ed44e20
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/connect-teams-essentials-to-email.md
 ---
 
-# Connect Microsoft Teams Essentials (Microsoft Entra ID) to an existing email system with calendar - Microsoft Teams | Microsoft Learn
+# Connect Microsoft Teams Essentials (Microsoft Entra ID) to an existing email system with calendar - Microsoft Teams
 
 Important
 
@@ -98,7 +90,7 @@ The following section shows you how to connect Microsoft Teams to an existing em
 
 All email generated in Microsoft 365 is forwarded to Google Workspace so that users get Teams reminders and notifications. User identities, like the user's primary email, can be duplicated. Single sign-on is also possible, but not required. Users should be able to join Teams meetings from either the third-party calendar or Teams calendar. Another Teams features will work as expected.
 
-![Image depicting a diagram of the mail flow between EXO and Gmail](media/essentials-googleworkspace.png)
+![Diagram shows the mail flow between EXO and Gmail.](media/essentials-googleworkspace.png)
 
 These examples rely on the [Connect-ExchangeOnline](/en-us/powershell/module/exchange/connect-exchangeonline) PowerShell commandlet that is part of the [Exchange Online PowerShell V2 module](/en-us/powershell/exchange/exchange-online-powershell-v2?preserve-view=true&amp;view=exchange-ps). If you get an error when running Connect-ExchangeOnline, ensure that you've followed the recommended instructions for installing the module using [Install the EXO V2 module](/en-us/powershell/exchange/exchange-online-powershell-v2#install-and-maintain-EXO-v2-module). When Connect-ExchangeOnline prompts for credentials, be sure to use a tenant administrator account.
 
@@ -116,20 +108,20 @@ These examples rely on the [Connect-ExchangeOnline](/en-us/powershell/module/exc
 10. Using the checkbox, select your existing non-Microsoft domain (ex: TomislavK@thephone-company.com) from the current lists of domains.
 11. Select the button with **three vertical dots** to open a menu.
 12. From the menu, select **Set as default**
-13. **Confirm set as default** in the window that appears to set your existing domain as default. ![Image of the confirmation dialog for setting domain as default](media/essentials-internalrelay2.png)
+13. **Confirm set as default** in the window that appears to set your existing domain as default. ![Screenshot of the confirmation dialog for setting domain as default.](media/essentials-internalrelay2.png)
 
     For more guidance on adding a domain to Microsoft 365, follow the steps described in [Add a domain to Microsoft 365](https://support.office.com/article/add-a-domain-to-office-365-6383f56d-3d09-4dcb-9b41-b5f5a5efd611?ui=en-US&amp;rs=en-US&amp;ad=US).
 
 #### Step Two: Add users and assign Teams Essentials licenses
 
 1. Go to the admin center at https://admin.microsoft.com to add an individual user
-2. Go to **Users** &gt; **Active users**, and select **Add a user**
+2. Go to **Users** &gt; **Active users**, and select **Add a user**.
 3. In the **Set up the basics** pane, fill in the basic user information, then select **Next**.
 
     - **Name:** Fill in the first and last name, display name, and username.
     - **Domain:** Choose the domain for the user's account. For example, if the user's username is Jakob, and the domain is contoso.com, they'll sign in by using jakob@contoso.com.
     - **Password settings:** Choose to use the autogenerated password or to create your own strong password for the user. Determine whether you want to send the password in an email when the user is added.
-4. In the **Assign product licenses** pane, select the location and the appropriate license for the user. If you don't have any licenses available, you can still add a user and buy more licenses. Select Next.
+4. In the **Assign product licenses** pane, select the location and the appropriate license for the user. If you don't have any licenses available, you can still add a user and buy more licenses. Select **Next**.
 5. In the **Optional settings** pane, expand **Roles** if you would like to make this user an admin. Expand **Profile info** to add additional information about the user.
 6. Select **Next**, review your new user's settings, make any other changes if necessary, then select **Finish adding**, then close.
 
@@ -140,9 +132,9 @@ To add multiple users at the same time, follow the recommend steps at [Add users
 ***Configure email dual delivery to Microsoft 365 and strip attachments:***
 
 1. Follow Google's steps for setting up dual delivery: https://support.google.com/a/answer/9228551?hl=en
-2. Add route for Office 365
+2. Add route for Office 365.
 
-    - Go the Google Admin console at https://admin.google.com)
+    - Go the Google Admin console at https://admin.google.com
     - Go to Apps &gt; Google Workspace &gt; Gmail &gt; Hosts.
     - Enter a route name. (For example, Microsoft 365)
     - Choose ‘Single host' and enter the MX record specified for domain in Microsoft 365 (For example: ContosoLandscaping2-m365master-com.mail.protection.outlook.com)
@@ -151,75 +143,86 @@ To add multiple users at the same time, follow the recommend steps at [Add users
 
     - Choose ‘Single host' and enter the MX record for the initial domain of the tenant as the smart host. The initial domain is in the format GUID.onmicrosoft.com. A GUID is a unique value that's provided to every organization as part of their enrollment in the service. A GUID is a 128-bit integer (16 bytes) that can be used across all computers and networks wherever a unique identifier is required.
     - You can use command line: nslookup -type MX GUID.onmicrosoft.com to resolve the MX record (For example: contosolandscaping2.mail.protection.outlook.com)
-    - Choose **Port:25**
-    - Proceed with recommended options
+    - Choose **Port:25**.
+    - Proceed with recommended options.
 3. Configure route to Office 365
 
-    - Open the **Google Admin console** at https://admin.google.com
-    - Go to **Apps** &gt; **Google Workspace** &gt; **Gmail** &gt; **Routing**
-    - On the **Routing** tab, select **Configure**
-    - Enter **Name** for rule. (For example, Gmail to Office 365)
-    - For **email messages to affect**, select both **Inbound** and **Internal receiving**
-    - Under **For the above types of messages**, select **Modify message**
-    - Under **Also deliver to**, select **Add more recipients** then select **Add to add the secondary mail route.**
-    - Under **Recipients**, select the down arrow "" and select **Advanced.**
-    - Select **Change route.**
-    - From the list, select the secondary mail route you created earlier
-    - Under **Attachments**, select **Remove attachments from message**
-    - Scroll down and select **Save**.
+    a. Open the **Google Admin console** at https://admin.google.com
+
+    a. Go to **Apps** &gt; **Google Workspace** &gt; **Gmail** &gt; **Routing**
+
+    a. On the **Routing** tab, select **Configure**
+
+    a. Enter **Name** for rule. (For example, Gmail to Office 365)
+
+    a. For **email messages to affect**, select both **Inbound** and **Internal receiving**
+
+    a. Under **For the above types of messages**, select **Modify message**
+
+    a. Under **Also deliver to**, select **Add more recipients** then select **Add to add the secondary mail route.**
+
+    a. Under **Recipients**, select the down arrow "" and select **Advanced.**
+
+    a. Select **Change route.**
+
+    a. From the list, select the secondary mail route you created earlier
+
+    a. Under **Attachments**, select **Remove attachments from message**
+
+    a. Scroll down and select **Save**.
 
 ***Add your subdomain in Google workspace to receive email from Microsoft 365.***
 
 Next, you'll create forwarding rules on Microsoft 365 mailboxes to your subdomain. Choose a subdomain to use in Google Workspace to receive email from Microsoft 365 (For example, g.contosolandscaping2.m365master.com)
 
-1. Start at **Google Admin console** (at admin.google.com)
-2. Go to **Account** &gt; **Domains** &gt; **Manage Domains**
-3. Select **Add a domain**
-4. Enter the domain name you selected
-5. Select **user alias domain**
-6. Select **Add domain & start verification**
-7. Wait for verification to complete and refresh the page
-8. Select **Activate Gmail**
-9. Choose **Skip MX record setup** and then select **NEXT**
-10. On the **Route mail to another server** dialog, take note of the server to route mail to (For example, aspmx.l.google.com) and select **I use another mail server**
+1. Start at **Google Admin console** (at admin.google.com).
+2. Go to **Account** &gt; **Domains** &gt; **Manage Domains**.
+3. Select **Add a domain**.
+4. Enter the domain name you selected.
+5. Select **user alias domain**.
+6. Select **Add domain & start verification**.
+7. Wait for verification to complete and refresh the page.
+8. Select **Activate Gmail**.
+9. Choose **Skip MX record setup** and then select **NEXT**.
+10. On the **Route mail to another server** dialog, take note of the server to route mail to (For example, aspmx.l.google.com) and select **I use another mail server**.
 
 ***Allow email from Microsoft 365 to bypass SPAM filter***
 
 1. Find an appropriate header from the Microsoft 365 tenant by sending an email to a user on Google workspace.
-2. Open the message and select **Show Original**
-3. Choose an email header that uniquely identifies mail coming from your Microsoft 365 tenant. (For example, X-MS-Exchange-CrossTenant-id: 92f60fc7-eab3-403b-9d7d-9d683bf0a4b5)
-4. Go to **Google Admin console** at https://admin.google.com
-5. Go to **Apps** &gt; **Google Workspace** &gt; **Gmail** &gt; **Compliance**
-6. Navigate to **Content Compliance** and select **Configure**
+2. Open the message and select **Show Original**.
+3. Choose an email header that uniquely identifies mail coming from your Microsoft 365 tenant. (For example, X-MS-Exchange-CrossTenant-id: 92f60fc7-eab3-403b-9d7d-9d683bf0a4b5).
+4. Go to **Google Admin console** at https://admin.google.com.
+5. Go to **Apps** &gt; **Google Workspace** &gt; **Gmail** &gt; **Compliance**.
+6. Navigate to **Content Compliance** and select **Configure**.
 7. Give the setting a name. For example, Allowlist Microsoft 365 email.
-8. Under **email messages to affect** check Inbound
-9. Under **Add expressions that describe the content you want to search for in each message** select **if ANY of the following match the message**
-10. Under **Expressions**, select **Add** xi. Under **Add setting**, choose **Advanced content match**
-11. Under **Location** choose **Full Headers**
-12. Under **Match Type** choose **Full Text**
-13. Under content, enter the email header that uniquely identifies email coming from your Microsoft 365 tenant (For example, X-MS-Exchange-CrossTenant-id: 92f60fc7-eab3-403b-9d7d-9d683bf0a4b5)
-14. Select **Save**
+8. Under **email messages to affect** check Inbound.
+9. Under **Add expressions that describe the content you want to search for in each message** select **if ANY of the following match the message**.
+10. Under **Expressions**, select **Add**. xi. Under **Add setting**, choose **Advanced content match**.
+11. Under **Location** choose **Full Headers**.
+12. Under **Match Type** choose **Full Text**.
+13. Under content, enter the email header that uniquely identifies email coming from your Microsoft 365 tenant (For example, X-MS-Exchange-CrossTenant-id: 92f60fc7-eab3-403b-9d7d-9d683bf0a4b5).
+14. Select **Save**.
 15. In the **If the above expressions match, do the following** field &gt; **Modify Message** and check **Bypass spam filter for this message** under **Spam**.
-16. Select **Save**
+16. Select **Save**.
 
 #### Step Four: Configure Microsoft 365 settings for the integration
 
 *Configure connector to route mail from Microsoft 365 to Gmail:*
 
-1. Go to the **Microsoft Admin Center** at https://admin.microsoft.com/AdminPortal
+1. Go to the **Microsoft Admin Center** at https://admin.microsoft.com/AdminPortal.
 2. Select **Show all** in the left-hand navigation menu.
-3. Under **Admin centers**, select **Exchange** to open the Exchange admin center in a new tab
-4. In the **Exchange admin center**'s left-hand navigation menu, select **Mail flow** &gt; **Connectors**, open the overflow menu (...) and select Add a connector
-5. Under **Connection from** in the new connector window, select **Office 365**
-6. Under **Connection to** select your organization's email server then select **Next**
-7. Enter a **Name** for the new connector (Ex: To Gmail) and continue **Next**
+3. Under **Admin centers**, select **Exchange** to open the Exchange admin center in a new tab.
+4. In the **Exchange admin center**'s left-hand navigation menu, select **Mail flow** &gt; **Connectors**, open the overflow menu (...) and select **Add a connector**.
+5. Under **Connection from** in the new connector window, select **Office 365**.
+6. Under **Connection to** select your organization's email server then select **Next**.
+7. Enter a **Name** for the new connector (Ex: To Gmail) and continue **Next**.
 8. In the **Use of Connector** section, select **Only when I have a transport rule set up that redirects messages to this connector** and select **Next**.
 9. In the Routing section, enter the appropriate smart mail host (For example, aspmx.l.google.com), select **+**, and then continue **Next**.
-10. In the **Security restrictions** section, accept the default settings by selecting **Next**
+10. In the **Security restrictions** section, accept the default settings by selecting **Next**.
 11. In the **Validation email section**, enter a valid email address for the Gmail system (For example, johannal@g.contosolandscaping2.m365master.com), select the **plus sign (+)**, and then select **Validate**
-12. Wait for validation to complete and if successful press Next
-13. Under **Review connector**, verify configuration is correct and press Create Connector
-14. When you see the Connector created notification, press **Done**
+12. Wait for validation to complete and if successful press **Next**.
+13. Under **Review connector**, verify configuration is correct and press Create Connector.
+14. When you see the Connector created notification, press **Done**.
 
 *Forward mail from Microsoft 365 mailboxes to Gmail:*
 
@@ -261,7 +264,6 @@ Next, you'll create forwarding rules on Microsoft 365 mailboxes to your subdomai
     Connect-ExchangeOnline
     New-TransportRule -Name "Direct to Calendar" -MessageTypeMatches Calendaring -SetHeaderName "X-MS-Exchange-Organization-CalendarBooking-Response" -SetHeaderValue Tentative
     New-TransportRule -Name "Direct to Calendar triage action" -MessageTypeMatches Calendaring -SetHeaderName "X-MS-Exchange-Organization-CalendarBooking-TriageAction" -SetHeaderValue MoveToDeletedItems
-    
     ```
 
 *Disable Outlook on the web for mailboxes:*
@@ -281,16 +283,16 @@ Next, you'll create forwarding rules on Microsoft 365 mailboxes to your subdomai
 
 This step ensures that email is sent to third-party system for final resolution.
 
-1. Go to the **Microsoft Admin Center** at https://admin.microsoft.com/AdminPortal
-2. In left-hand navigation, select **Show all**
-3. Under **Admin Centers**, select **Exchange** to open Exchange admin center in a new tab
-4. In **Exchange admin center**, select **Mail flow** from the left-hand navigation menu, then select **Accepted domains**
-5. Tap on the domain name configured in the third-party system (For example, contosoLandscaping2.m365master.com)
+1. Go to the **Microsoft Admin Center** at https://admin.microsoft.com/AdminPortal.
+2. In left-hand navigation, select **Show all**.
+3. Under **Admin Centers**, select **Exchange** to open Exchange admin center in a new tab.
+4. In **Exchange admin center**, select **Mail flow** from the left-hand navigation menu, then select **Accepted domains**.
+5. Tap on the domain name configured in the third-party system (For example, contosoLandscaping2.m365master.com).
 
-    ![Image showing the Exchange admin center settings for Mail flow. ](media/essentials-internalrelay1.png)
+    ![Screenshot showing the Exchange admin center settings for Mail flow. ](media/essentials-internalrelay1.png)
 6. Select **Internal Relay**, then click **Save**
 
-    ![Image showing the act of saving internal relay setting.](media/essentials-internalrelay2.png)
+    ![Screenshot showing the act of saving internal relay setting.](media/essentials-internalrelay2.png)
 
 #### Step Six: Create a rule to delete all inbound mail to Exchange Online except for Calendaring
 
@@ -307,7 +309,7 @@ You can schedule and join a Teams meeting directly from Google Workspace by conn
 
 You will configure Gmail to pull email from Exchange Online to ensure mail generated in Microsoft 365 and Teams arrive successfully in Gmail. Security defaults may need to be disabled to accomplish this connection, which makes using a strong unique password essential. A custom domain isn't required for this scenario, but it can be configured in Microsoft 365 for use in Gmail if you'd like to use one.
 
-![Image depiciting the mail flow between Teams Essentials and Gmail](media/essentials-gmail.png)
+![Diagram depicting the mail flow between Teams Essentials and Gmail.](media/essentials-gmail.png)
 
 #### 1. Ensure that you have a Gmail account set up
 
@@ -317,27 +319,27 @@ If you already have an existing account, you can proceed to the next step. If no
 
 *Configure Teams Microsoft Entra users:*
 
-1. Follow the guidance at[Add users and assign licenses](/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide&amp;preserve-view=true) to add multiple users
+1. Follow the guidance at[Add users and assign licenses](/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide&amp;preserve-view=true) to add multiple users.
 
 *Configure identity protection:*
 
 1. Disable Security defaults if active.
-2. Configure multifactor authentication for users
-3. If using conditional access, be sure to make exception for POP access to mailbox
+2. Configure multifactor authentication for users.
+3. If using conditional access, be sure to make exception for POP access to mailbox.
 
 *Add domain to Microsoft 365 Admin Center (optional):*
 
-1. Under navigation, select Settings &gt; Domain, then select Add domain
-2. Enter your domain name in the appropriate field
-3. Follow the instructions on screen to verify your domain with TXT record
-4. When prompted, allow Microsoft to configure DNS
-5. Complete the instructions to verify MX record route to Microsoft 365
-6. Configure SPF TXT record to include Microsoft 365
-7. Complete the instructions for configuring DKIM TXT records for Microsoft 365
-8. Verify DKIM is enabled by logging out and signing back into the Admin center
+1. Under navigation, select Settings &gt; Domain, then select Add domain.
+2. Enter your domain name in the appropriate field.
+3. Follow the instructions on screen to verify your domain with TXT record.
+4. When prompted, allow Microsoft to configure DNS.
+5. Complete the instructions to verify MX record route to Microsoft 365.
+6. Configure SPF TXT record to include Microsoft 365.
+7. Complete the instructions for configuring DKIM TXT records for Microsoft 365.
+8. Verify DKIM is enabled by logging out and signing back into the Admin center.
 
 #### 3. Configure Gmail
 
-1. Configure Gmail to pull Exchange Online mail into its system
-2. Configure the Teams Calendar add-in
-3. Enable Gmail to use business domain (optional)
+1. Configure Gmail to pull Exchange Online mail into its system.
+2. Configure the Teams Calendar add-in.
+3. Enable Gmail to use business domain (optional).

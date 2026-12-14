@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Get started with Microsoft Teams for remote learning - Microsoft Teams | Microsoft Learn
+description: Remote learning startup guidance for Microsoft Teams for EDU.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/remote-learning-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: aa4dbb98-aa1b-76d8-05b0-7594e0c2d6da
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,40 +19,31 @@ ms.service: msteams
 ms.subservice: teams-education
 audience: admin
 ms.reviewer: lakuan
-ms.date: 2020-03-03T00:00:00.0000000Z
-description: Remote learning startup guidance for Microsoft Teams for EDU.
+ms.date: 2020-03-03T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
 - tier2
-locale: en-us
 document_id: f3a9f575-7a67-4d52-a2d7-41fca96d42d7
 document_version_independent_id: 1638ffdb-fd56-48b8-33a9-ad79c901b0c0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/remote-learning-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: remote-learning-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/remote-learning-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: aa4dbb98-aa1b-76d8-05b0-7594e0c2d6da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/remote-learning-edu.md
 ---
 
-# Get started with Microsoft Teams for remote learning - Microsoft Teams | Microsoft Learn
+# Get started with Microsoft Teams for remote learning - Microsoft Teams
 
 This article covers the IT administration steps to get your educational institution set up for remote learning using Microsoft Teams.
 

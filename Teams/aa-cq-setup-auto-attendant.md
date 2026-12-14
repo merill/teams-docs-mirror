@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setup - Auto Attendant - Microsoft Teams | Microsoft Learn
+description: Learn how to set up an auto attendant in Microsoft Teams using Quick or Advanced setup to route callers to the right people, call queues, and departments.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-auto-attendant
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ccb323ec-f511-c250-e46b-29053c24cb4d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,14 +15,13 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-12-10T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-calling
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.collection:
 - M365-voice
 - m365initiative-voice
@@ -32,67 +34,23 @@ ms.custom:
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to set up auto attendants to direct my callers to the correct users, call queues, and departments.
-description: Learn how to set up an auto attendant in Microsoft Teams using Quick or Advanced setup to route callers to the right people, call queues, and departments.
-locale: en-us
 document_id: a42f9e2c-aeee-76c4-620a-668cce21ba10
 document_version_independent_id: 6ff06eab-9c80-9c30-95ef-c17e157fbea1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-setup-auto-attendant.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-setup-auto-attendant
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-setup-auto-attendant.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: ccb323ec-f511-c250-e46b-29053c24cb4d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-setup-auto-attendant.md
 ---
 
-# Setup - Auto Attendant - Microsoft Teams | Microsoft Learn
-
-Caution
-
-**Daylight Savings Time changes – Manual changes to auto attendant time zones required by some customers.**
-
-On November 1, 2026, Daylight Savings Time will end in North America.
-
-In Canada, the provinces of Alberta, British Columbia, and Manitoba will remain on Daylight Savings Time and will not move the clocks back one hour.
-
-Customers with auto attendants serving these provinces that have time zone configurations that reference **(UTC-7:00) Mountain Time (US & Canada)**, **(UTC-8:00) Pacific Time (US & Canada)**, or **(UTC-05:00) Eastern Time (US & Canada)** must be updated as follows:
-
-- Alberta: Permanently moves to UTC-6:00.
-
-    - Change the auto attendant time zone selection from **(UTC-7:00) Mountain Time (US & Canada)** to **(UTC-6:00) Saskatchewan** as DST is not observed in Saskatchewan.
-- British Columbia: Permanently moves to UTC-7:00.
-
-    - Change the auto attendant time zone selection from **(UTC-8:00) Pacific Time (US & Canada)** to **(UTC-7:00) Arizona** as DST is not observed in Arizona.
-- Manitoba: Permanently moves to UTC-5:00.
-
-    - Change the auto attendant time zone selection from **(UTC-05:00) Eastern Time (US & Canada)** to **(UTC-05:00) Bogota, Lima, Quito, Rio Branco** or **(UTC-05:00) Chetumal** as DST is not observed in these areas.
-
-In Ontario, the following communities and areas will not turn clocks back and will remain on Central Daylight Time year‑round:
-
-- Kenora
-- Dryden
-- Fort Frances
-- Sioux Lookout
-- Red Lake
-- Rainy River
-- Other communities west of the 90th meridian that currently follow Central Time and change clocks seasonally
-
-Customers with auto attendants serving these areas that have time zone configurations that reference **(UTC-05:00) Eastern Time (US & Canada)** should change the time zone selection to **(UTC-05:00) Bogota, Lima, Quito, Rio Branco** or **(UTC-05:00) Chetumal** as DST is not observed in these areas.
+# Setup - Auto Attendant - Microsoft Teams
 
 This article is for IT pros and Teams administrators who want to set up auto attendants.
 
@@ -127,6 +85,8 @@ None.
 
 ## What's new in Auto Attendants (last six months)
 
+- December 10, 2026
+    - Selecting a [male or female voice](aa-cq-setup-auto-attendant#voice) is now available through Teams admin center.
 - November 16, 2026
     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-auto-attendant#multiple-users-with-the-same-name)
 - September 29, 2026
@@ -264,6 +224,18 @@ Auto attendant:
 
 When using Text to Speech, the text must be entered in the selected language as the system doesn't perform translation.
 
+###### Voice
+
+Indicate if the system voice should be male or female. This voice is used for all system prompts and all text-to-speech greetings.
+
+Some languages only support one voice.
+
+Tip
+
+Select the default voice if the auto attendant transfers calls to call queues configured with the same language so the voice doesn't change.
+
+Call queues use the default voice for the language.
+
 ##### Voice inputs
 
 Enable **Voice inputs** if you want menu options to become speech-recognition keywords.
@@ -376,8 +348,6 @@ For each menu option, specify the following settings:
 - **Destination**- the specific routing location for this option.
     - **Operator** - the operator defined for the Teams Phone Agent.
     - **Person in the organization** - a person in your organization who can receive voice calls.
-    - **Tools** - access Questions and Answers and Appointment
-    - **Agents & queues** - access Microsoft Copilot Studio (MCS) agents and third party IVRs
     - **Voice app** - Choose the Teams Phone Agent, Auto Attendant, or Call Queue when choosing this destination.
     - **Resource account** - Choose the resource account associated with the Teams Phone Agent, Auto Attendant or Call Queue when choosing this destination.
     - **Voicemail**- the voice mailbox associated with a Microsoft 365 group that you specify.
@@ -490,8 +460,6 @@ For each menu option, specify the following settings:
 - **Destination**- the specific routing location for this option.
     - **Operator** - the operator defined for the Teams Phone Agent.
     - **Person in the organization** - a person in your organization who can receive voice calls.
-    - **Tools** - access Questions and Answers and Appointment
-    - **Agents & queues** - access Microsoft Copilot Studio (MCS) agents and third party IVRs
     - **Voice app** - Choose the Teams Phone Agent, Auto Attendant, or Call Queue when choosing this destination.
     - **Resource account** - Choose the resource account associated with the Teams Phone Agent, Auto Attendant or Call Queue when choosing this destination.
     - **Voicemail**- the voice mailbox associated with a Microsoft 365 group that you specify.
@@ -617,8 +585,6 @@ For each menu option, specify the following settings:
 - **Destination**- the specific routing location for this option.
     - **Operator** - the operator defined for the Teams Phone Agent.
     - **Person in the organization** - a person in your organization who can receive voice calls.
-    - **Tools** - access Questions and Answers and Appointment
-    - **Agents & queues** - access Microsoft Copilot Studio (MCS) agents and third party IVRs
     - **Voice app** - Choose the Teams Phone Agent, Auto Attendant, or Call Queue when choosing this destination.
     - **Resource account** - Choose the resource account associated with the Teams Phone Agent, Auto Attendant or Call Queue when choosing this destination.
     - **Voicemail**- the voice mailbox associated with a Microsoft 365 group that you specify.

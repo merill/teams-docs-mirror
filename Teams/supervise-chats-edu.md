@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use supervised chats - Microsoft Teams | Microsoft Learn
+description: Learn about supervised chats in Microsoft Teams meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/supervise-chats-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 054d6ab9-01ee-cac4-4490-1349bb1d1cb4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,44 +15,35 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: angch
-ms.date: 2026-10-05T00:00:00.0000000Z
+ms.date: 2026-10-05T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-education
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about supervised chats in Microsoft Teams meetings.
 ms.collection:
 - M365-collaboration
 - tier2
-locale: en-us
 document_id: 464c5a33-c12e-ec70-adf1-2e83d2ea9cd9
 document_version_independent_id: cefecb3c-524a-0f13-ed7b-9f56cc434e13
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/supervise-chats-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: supervise-chats-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/supervise-chats-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 054d6ab9-01ee-cac4-4490-1349bb1d1cb4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/supervise-chats-edu.md
 ---
 
-# Use supervised chats - Microsoft Teams | Microsoft Learn
+# Use supervised chats - Microsoft Teams
 
 Education institutions provide a safe and healthy digital space for students. The digital space includes emails, online meetings and calls, and messaging in Teams. To prevent inappropriate messaging behavior, many schools disable private chat in Teams. Unfortunately, disabling chat also blocks the opportunity for teachers to reach out to students privately for personalized learning. With chat disabled, students can't reach out to teachers when they prefer not to post the messages publicly in class teams.
 

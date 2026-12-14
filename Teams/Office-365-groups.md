@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Microsoft 365 Groups and Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about how Microsoft 365 groups and group memberships work with Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/office-365-groups
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a02581f5-bfd0-beed-b996-76a1c662c5b6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: rahulnayak
-ms.date: 2026-02-26T00:00:00.0000000Z
-author: officedocspr5
-ms.author: odocspr
+ms.date: 2026-02-26T00:00:00Z
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: concept-article
 audience: admin
@@ -19,40 +22,28 @@ ms.service: msteams
 ms.subservice: msteams-admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-ms.collection:
-- M365-collaboration
+f1.keywords: NOCSH
+ms.collection: M365-collaboration
 ms.custom:
 - seo-marvel-apr2020
 - m365-groups
-description: Learn about how Microsoft 365 groups and group memberships work with Microsoft Teams.
-locale: en-us
 document_id: 3d86301b-ce9c-388c-e563-9e5e5c27132e
 document_version_independent_id: 07e4ae23-0966-e8f3-9b7c-4f6c02569eb0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/Office-365-groups.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: office-365-groups
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/Office-365-groups.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: a02581f5-bfd0-beed-b996-76a1c662c5b6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/Office-365-groups.md
 ---
 
-# Microsoft 365 Groups and Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Microsoft 365 Groups and Microsoft Teams - Microsoft Teams
 
 Microsoft 365 Groups is the cross-application membership service in Microsoft 365. At a basic level, a Microsoft 365 group is an object in Microsoft Entra ID with a list of members and a coupling to related workloads including a SharePoint team site, shared Exchange mailbox, Planner, and OneNote notebook. You can add or remove people to the group just as you would any other group-based security object in Active Directory.
 

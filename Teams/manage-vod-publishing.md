@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Manage VOD publishing for Teams events - Microsoft Teams | Microsoft Learn
+description: Learn how to manage Video on Demand (VOD) publishing for events in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-vod-publishing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9b33758f-435e-7fd2-daff-3ad834ca0acf
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.author: v-lanchin
 author: LanaChin8
 ms.topic: how-to
@@ -17,8 +20,7 @@ ms.reviewer: sachung, chbalaki
 ms.service: msteams
 ms.subservice: teams-events
 audience: admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
@@ -28,35 +30,23 @@ ms.collection:
 - highpri
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to manage Video on Demand (VOD) publishing for events in Microsoft Teams.
-locale: en-us
 document_id: 68a48ea8-979b-8506-5a15-d7f15643aa40
 document_version_independent_id: 68a48ea8-979b-8506-5a15-d7f15643aa40
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-vod-publishing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-vod-publishing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-vod-publishing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 9b33758f-435e-7fd2-daff-3ad834ca0acf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-vod-publishing.md
 ---
 
-# Manage VOD publishing for Teams events - Microsoft Teams | Microsoft Learn
+# Manage VOD publishing for Teams events - Microsoft Teams
 
 **APPLIES TO:**![Image of a x for no](/en-us/office/media/icons/cancel-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

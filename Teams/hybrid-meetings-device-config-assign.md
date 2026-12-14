@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Step 3 - Assign a meeting room license - Microsoft Teams | Microsoft Learn
+description: Assign a Teams Rooms Basic or Teams Rooms Pro license to a resource account.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-device-config-assign
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 65a7f1d9-6b8c-d190-2684-4c8342ab0b60
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -27,31 +30,23 @@ f1.keywords:
 - Teams hybrid
 - remote work
 - Teams meetings
-description: Assign a Teams Rooms Basic or Teams Rooms Pro license to a resource account.
-locale: en-us
 document_id: ce040534-7c70-67e2-4d14-b0f3238daad6
 document_version_independent_id: ce040534-7c70-67e2-4d14-b0f3238daad6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/hybrid-meetings-device-config-assign.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-meetings-device-config-assign
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/hybrid-meetings-device-config-assign.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 65a7f1d9-6b8c-d190-2684-4c8342ab0b60
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/hybrid-meetings-device-config-assign.md
 ---
 
-# Step 3 - Assign a meeting room license - Microsoft Teams | Microsoft Learn
+# Step 3 - Assign a meeting room license - Microsoft Teams
 
 ![IT Pro audience](media/hybrid-audience-itpro-small.png)
 

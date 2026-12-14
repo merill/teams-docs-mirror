@@ -1,23 +1,25 @@
 ---
-layout: Conceptual
 title: Get started upgrading Skype for Business to Teams - Microsoft Teams | Microsoft Learn
+description: This article will help you with getting started on upgrading from Skype for Business to Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/upgrade-start-here
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 337b1402-e095-663c-8c55-2f3b8a3ff345
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: upgrade-and-migration-article
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: landerl
-ms.date: 2018-12-17T00:00:00.0000000Z
+ms.date: 2018-12-17T00:00:00Z
 audience: admin
-description: This article will help you with getting started on upgrading from Skype for Business to Microsoft Teams.
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.custom:
@@ -38,32 +40,23 @@ f1.keywords:
 - ms.teamsadmincenter.dashboard.helparticle.quickstartteamsadmin
 - ms.teamsadmincenter.dashboard.helparticle.upgradetoteams
 - CSH
-locale: en-us
 document_id: 771de21a-2a47-b204-8904-cea84d64e6ed
 document_version_independent_id: d3d57584-d218-7ef2-996c-93a26f3a0f76
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/upgrade-start-here.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: upgrade-start-here
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/upgrade-start-here.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-platformId: 337b1402-e095-663c-8c55-2f3b8a3ff345
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/upgrade-start-here.md
 ---
 
-# Get started upgrading Skype for Business to Teams - Microsoft Teams | Microsoft Learn
+# Get started upgrading Skype for Business to Teams - Microsoft Teams
 
 Congratulations on your pending upgrade from Skype for Business to Microsoft Teams. Whether you’re just getting started with Teams, already using Teams alongside Skype for Business, or ready to upgrade, we want to ensure you have everything you need to navigate a successful journey to Teams.
 
@@ -125,9 +118,7 @@ Tip
 
 Watch the following sessions to learn about the Upgrade from Skype for Business to Microsoft Teams:
 
-> 
-> - [Introduction to upgrade](https://aka.ms/teams-upgrade-intro)
-> - [Plan your upgrade](https://aka.ms/teams-upgrade-plan)
-> - [Coexistence and interoperability](https://aka.ms/teams-upgrade-coexistence-interop)
-> - [Administrator experience](https://aka.ms/teams-upgrade-admin)
->
+- [Introduction to upgrade](https://aka.ms/teams-upgrade-intro)
+- [Plan your upgrade](https://aka.ms/teams-upgrade-plan)
+- [Coexistence and interoperability](https://aka.ms/teams-upgrade-coexistence-interop)
+- [Administrator experience](https://aka.ms/teams-upgrade-admin)

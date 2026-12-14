@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure dynamic emergency calling - Microsoft Teams | Microsoft Learn
+description: Learn how to configure the Teams Phone dynamic emergency calling feature.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/configure-dynamic-emergency-calling
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 12924534-5265-39f7-d6a0-f149e7c8f97b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -21,37 +24,28 @@ ms.collection:
 - highpri
 - Tier1
 ms.reviewer: roykuntz
-ms.date: 2026-09-23T00:00:00.0000000Z
+ms.date: 2026-09-23T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to configure the Teams Phone dynamic emergency calling feature.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: 358dfc73-9414-13e2-4682-c3e82603692f
 document_version_independent_id: 3faae1d9-efbe-c20c-6598-a5073c2306e2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/configure-dynamic-emergency-calling.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: configure-dynamic-emergency-calling
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/configure-dynamic-emergency-calling.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 12924534-5265-39f7-d6a0-f149e7c8f97b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/configure-dynamic-emergency-calling.md
 ---
 
-# Configure dynamic emergency calling - Microsoft Teams | Microsoft Learn
+# Configure dynamic emergency calling - Microsoft Teams
 
 Dynamic emergency calling for Microsoft Calling Plans, Operator Connect, Teams Phone Mobile, and Direct Routing supports routing emergency calls and notifying security personnel, based on the *connected location of the Teams client*.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up Microsoft Teams Rooms consoles through one-time passwords - Microsoft Teams | Microsoft Learn
+description: Read this article to learn about how to set up Microsoft Teams Rooms consoles for the first time.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/first-time-setup
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8219f770-8dfe-00c4-12d0-db46afdb07c0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,12 +16,11 @@ ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: altsou
 audience: ITPro
-ms.date: 2025-10-14T00:00:00.0000000Z
+ms.date: 2025-10-14T00:00:00Z
 ms.topic: quickstart
 ms.service: msteams
 ms.subservice: itpro-rooms
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.collection:
 - M365-collaboration
@@ -26,31 +28,23 @@ ms.collection:
 - Tier1
 ms.custom: seo-marvel-apr2020
 ms.assetid: 678689e4-d547-499b-be64-7d8f16dd8668
-description: Read this article to learn about how to set up Microsoft Teams Rooms consoles for the first time.
-locale: en-us
 document_id: 5db17a8c-7c61-d875-57d7-326eaf17363b
 document_version_independent_id: 5db17a8c-7c61-d875-57d7-326eaf17363b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/first-time-setup.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/first-time-setup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/first-time-setup.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8219f770-8dfe-00c4-12d0-db46afdb07c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/first-time-setup.md
 ---
 
-# Set up Microsoft Teams Rooms consoles through one-time passwords - Microsoft Teams | Microsoft Learn
+# Set up Microsoft Teams Rooms consoles through one-time passwords - Microsoft Teams
 
 This article describes how you can set up Microsoft Teams Rooms consoles for the first time.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Shared channels in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use and manage shared channels in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/shared-channels
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 80719ed7-a98c-692f-cffc-62689b80a283
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: aditisarangi
-ms.date: 2025-02-09T00:00:00.0000000Z
+ms.date: 2025-02-09T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,35 +27,26 @@ ms.custom:
 ms.collection:
 - M365-collaboration
 - m365initiative-securecollab
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to use and manage shared channels in Microsoft Teams.
-locale: en-us
 document_id: 82e6deaf-68f5-e3c9-7259-775ed7662d85
 document_version_independent_id: 82e6deaf-68f5-e3c9-7259-775ed7662d85
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/shared-channels.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: shared-channels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/shared-channels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 80719ed7-a98c-692f-cffc-62689b80a283
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/shared-channels.md
 ---
 
-# Shared channels in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Shared channels in Microsoft Teams - Microsoft Teams
 
 Shared channels in Microsoft Teams create collaboration spaces where you can invite people who aren't in the team. Only the users who are owners or members of the shared channel can access the channel. While guests (people with Microsoft Entra guest accounts in your organization) can't be added to a shared channel, you can invite people outside your organization to participate in a shared channel by using Microsoft Entra B2B direct connect.
 

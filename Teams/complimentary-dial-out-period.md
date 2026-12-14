@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Complimentary dial-out - Microsoft Teams | Microsoft Learn
+description: Learn about the complimentary dial-out for a Microsoft 365 calling plan and Audio Conferencing in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/complimentary-dial-out-period
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b11915e3-d2b2-dbcc-ee90-09ddf83bf749
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: mikedav, OscarR
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-10-08T00:00:00Z
 ms.topic: article
 ms.assetid: dc6e95cd-51e8-49ca-bcd3-78dc9dae486a
 ms.tgt.pltfrm: cloud
@@ -25,38 +28,27 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: Low
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Legal
 - seo-marvel-mar2020
-description: Learn about the complimentary dial-out for a Microsoft 365 calling plan and Audio Conferencing in Microsoft Teams.
-locale: en-us
 document_id: be7b92a3-be5b-fd38-fb9e-7811212386fa
 document_version_independent_id: da10315a-a190-4433-1e82-d22aef8ef1a0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/complimentary-dial-out-period.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: complimentary-dial-out-period
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/complimentary-dial-out-period.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: b11915e3-d2b2-dbcc-ee90-09ddf83bf749
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/complimentary-dial-out-period.md
 ---
 
-# Complimentary dial-out - Microsoft Teams | Microsoft Learn
+# Complimentary dial-out - Microsoft Teams
 
 ## Teams PSTN Services
 

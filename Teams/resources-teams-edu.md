@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Share Teams adoption resources - Microsoft Teams | Microsoft Learn
+description: Education admins will find resources for Microsoft Teams to help users adopt Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/resources-teams-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d4787189-f081-c53d-286d-e9017003bf1c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,41 +18,32 @@ ms.topic: reference
 ms.service: msteams
 ms.subservice: teams-education
 audience: admin
-ms.reviewer: 
-ms.date: 2018-06-14T00:00:00.0000000Z
-description: Education admins will find resources for Microsoft Teams to help users adopt Teams.
+ms.reviewer: ''
+ms.date: 2018-06-14T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - tier2
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 214c365c-3550-8fed-b6bf-e3543d504a2e
 document_version_independent_id: 9bdd0801-aace-a0a5-8b0a-ca48b3b3ee6d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/resources-teams-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: resources-teams-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/resources-teams-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d4787189-f081-c53d-286d-e9017003bf1c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/resources-teams-edu.md
 ---
 
-# Share Teams adoption resources - Microsoft Teams | Microsoft Learn
+# Share Teams adoption resources - Microsoft Teams
 
 ## Resources for remote learning
 

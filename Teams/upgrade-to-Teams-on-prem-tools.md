@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: Tools for upgrading to Teams from a Skype for Business on-premises deployment - Microsoft Teams | Microsoft Learn
+description: Tools for upgrade from Skype for Business to Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/upgrade-to-teams-on-prem-tools
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 928e8622-3c47-f61f-ff57-75835e4a7967
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: upgrade-and-migration-article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: bjwhalen
-ms.date: 2020-07-23T00:00:00.0000000Z
-description: Tools for upgrade from Skype for Business to Teams
+ms.date: 2020-07-23T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom: Teams-upgrade-guidance
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: cb777e8b-c228-1fbf-2331-01cb1eb3efb2
 document_version_independent_id: 24348d34-5e2c-251c-8768-9ddcf7be9af1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/upgrade-to-Teams-on-prem-tools.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: upgrade-to-teams-on-prem-tools
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/upgrade-to-Teams-on-prem-tools.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 928e8622-3c47-f61f-ff57-75835e4a7967
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/upgrade-to-Teams-on-prem-tools.md
 ---
 
-# Tools for upgrading to Teams from a Skype for Business on-premises deployment - Microsoft Teams | Microsoft Learn
+# Tools for upgrading to Teams from a Skype for Business on-premises deployment - Microsoft Teams
 
 This article describes tools for upgrading to Teams from Skype for Business.
 
@@ -70,7 +61,7 @@ If you are currently using Skype for Business Online Connector to manage your se
 
 Whether you perform a select capabilities transition using Skype for Business modes or upgrade to TeamsOnly mode from the default Islands configuration, TeamsUpgradePolicy is the primary tool. Like any other policy in Teams, you can assign TeamsUpgradePolicy directly to a user. You can also set the policy as the tenant-wide default. Any assignment to a user takes precedence over the tenant default setting. You can manage the policy in the Teams Admin Console and in PowerShell.
 
-You can assign any mode of TeamsUpgradePolicy, except for TeamsOnly mode, to users homed in Skype for Business on-premises. Conversely, users homed in the cloud can only be assigned TeamsOnly mode. **TeamsOnly mode can only be assigned to a user who is already homed in the cloud** because interop and federation with Skype for Business users and Microsoft 365 Phone System functionality are only possible if the user is homed in Skype for Business Online. Further, **you can't assign TeamsOnly mode as the tenant-wide default if you have a Skype for Business on-premises deployment** (which is detected by presence of a lyncdiscover DNS record that points to location other than Office 365. For details, see [Disable your hybrid configuration to complete migration to Teams Only](/en-us/SkypeForBusiness/hybrid/cloud-consolidation-disabling-hybrid).
+You can assign any mode of TeamsUpgradePolicy, except for TeamsOnly mode, to users homed in Skype for Business on-premises. Conversely, users homed in the cloud can only be assigned TeamsOnly mode. **TeamsOnly mode can only be assigned to a user who is already homed in the cloud** because interop and federation with Skype for Business users and Microsoft 365 Phone System functionality are only possible if the user is homed in Skype for Business Online. Further, **you can't assign TeamsOnly mode as the tenant-wide default if you have a Skype for Business on-premises deployment** which is detected by presence of a lyncdiscover DNS record that points to location other than Office 365. For details, see [Disable your hybrid configuration to complete migration to Teams Only](/en-us/SkypeForBusiness/hybrid/cloud-consolidation-disabling-hybrid).
 
 Users with Skype for Business accounts homed on-premises [must be moved online](/en-us/SkypeForBusiness/hybrid/move-users-from-on-premises-to-teams) to Teams Only mode using Move-CsUser in the Skype for Business on-premises toolset.
 
@@ -78,7 +69,9 @@ Unlike other policies, it isn't possible to create new instances of TeamsUpgrade
 
 Note
 
-The mode is a property within TeamsUpgradePolicy, rather than the name of a policy instance. In some--but not all--cases, the name of the policy instance is the same as mode. In particular, to assign TeamsOnly mode to a user, you'll grant the “UpgradeToTeams” instance of TeamsUpgradePolicy to that user. To see a list of all instances, you can run the following command:
+The mode is a property within TeamsUpgradePolicy, rather than the name of a policy instance.
+
+In some--but not all--cases, the name of the policy instance is the same as mode. In particular, to assign TeamsOnly mode to a user, you'll grant the “UpgradeToTeams” instance of TeamsUpgradePolicy to that user. To see a list of all instances, you can run the following command:
 
 ```PowerShell
 Get-CsTeamsUpgradePolicy|ft Identity, Mode, NotifySfbUsers

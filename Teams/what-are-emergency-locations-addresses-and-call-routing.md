@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan and manage emergency calling - Microsoft Teams | Microsoft Learn
+description: Learn about concepts for managing emergency calling, including information about emergency addresses, dynamic emergency calling, and emergency call routing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/what-are-emergency-locations-addresses-and-call-routing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 886c60a2-fb1f-a22d-0ee5-5e95cf9c3241
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2026-03-23T00:00:00.0000000Z
+ms.date: 2026-03-23T00:00:00Z
 ms.topic: article
 ms.assetid: 589bf5f5-490a-4215-8588-99bab7d33e31
 ms.tgt.pltfrm: cloud
@@ -26,41 +29,30 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.locations.emergencyaddresses.overview
 - ms.lync.lac.AddressAndLocation
 - Calling Plans
 - Direct Routing
 - seo-marvel-mar2020
-description: Learn about concepts for managing emergency calling, including information about emergency addresses, dynamic emergency calling, and emergency call routing.
-locale: en-us
 document_id: 634810fc-7a47-f794-7803-9f3941d664dd
 document_version_independent_id: 52587955-5054-a003-6d03-948ce02838dd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/what-are-emergency-locations-addresses-and-call-routing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: what-are-emergency-locations-addresses-and-call-routing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/what-are-emergency-locations-addresses-and-call-routing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 886c60a2-fb1f-a22d-0ee5-5e95cf9c3241
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/what-are-emergency-locations-addresses-and-call-routing.md
 ---
 
-# Plan and manage emergency calling - Microsoft Teams | Microsoft Learn
+# Plan and manage emergency calling - Microsoft Teams
 
 This article is for administrators and IT professionals who are managing emergency calling for their organization.
 

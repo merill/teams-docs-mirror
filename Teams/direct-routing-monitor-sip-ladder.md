@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: SIP call flow for Direct Routing in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Analyze Microsoft Teams Direct Routing calls with SIP call flow feature
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-monitor-sip-ladder
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 59320ce7-1d51-56c3-9c59-750e79eff0de
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: teddygyabaah
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
@@ -23,35 +26,24 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Analyze Microsoft Teams Direct Routing calls with SIP call flow feature
-locale: en-us
+f1.keywords: NOCSH
 document_id: 35edbabb-bec1-2a60-4f54-0560bf8ac3a1
 document_version_independent_id: 35edbabb-bec1-2a60-4f54-0560bf8ac3a1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-monitor-sip-ladder.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-monitor-sip-ladder
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-monitor-sip-ladder.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 59320ce7-1d51-56c3-9c59-750e79eff0de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-monitor-sip-ladder.md
 ---
 
-# SIP call flow for Direct Routing in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# SIP call flow for Direct Routing in Microsoft Teams - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Direct Routing
 

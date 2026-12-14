@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Teams policies for Microsoft Agent 365 agents - Microsoft Teams | Microsoft Learn
+description: This reference describes the key policy settings in Microsoft Teams that apply to agents, helping you configure their collaboration, meetings, and messaging behavior securely.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-policies-for-agents
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 513f8691-e289-ee6c-2e8f-443330bb3f4f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: mabond
-ms.date: 2025-11-14T00:00:00.0000000Z
+ms.date: 2025-11-14T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -23,37 +26,26 @@ ms.collection:
 - m365initiative-meetings
 - teams-rooms-devices
 - ContentFreshnessFY24
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: This reference describes the key policy settings in Microsoft Teams that apply to agents, helping you configure their collaboration, meetings, and messaging behavior securely.
-locale: en-us
 document_id: 94dfadff-2314-0006-a1d2-ef4f2227c18a
 document_version_independent_id: 94dfadff-2314-0006-a1d2-ef4f2227c18a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-policies-for-agents.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-policies-for-agents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-policies-for-agents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/302444b9-4a43-4841-8014-3d9e4251ff15
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bebd8809-dac1-4c22-83e2-66d98af8a94d
-platformId: 513f8691-e289-ee6c-2e8f-443330bb3f4f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-policies-for-agents.md
 ---
 
-# Manage Teams policies for Microsoft Agent 365 agents - Microsoft Teams | Microsoft Learn
+# Manage Teams policies for Microsoft Agent 365 agents - Microsoft Teams
 
 Agents created as part of Agent 365 are governed by the same policy framework used for new end users in Microsoft Teams. However, some settings require special attention due to security reasons. When an agent is created from an Agent Blueprint, it receives the default user policies that are automatically applied to new users in the organization.
 

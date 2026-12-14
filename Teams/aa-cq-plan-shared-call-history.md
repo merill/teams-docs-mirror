@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Planning - Shared Call History for voice applications - Microsoft Teams | Microsoft Learn
+description: Learn how Shared Call History gives representatives and authorized users a shared view of missed calls, voicemails, and call status.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-shared-call-history
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 93e6a831-d446-a68f-c77e-df3bd2f539c8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: concept-article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,43 +28,30 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn about Shared Call History for call queues and auto attendants so I know how to use it with Queues App.
-description: Learn how Shared Call History gives representatives and authorized users a shared view of missed calls, voicemails, and call status.
-locale: en-us
 document_id: 1686fc70-9916-8c0c-5d45-813567e7d25f
 document_version_independent_id: 1686fc70-9916-8c0c-5d45-813567e7d25f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-plan-shared-call-history.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-plan-shared-call-history
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-plan-shared-call-history.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 93e6a831-d446-a68f-c77e-df3bd2f539c8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-plan-shared-call-history.md
 ---
 
-# Planning - Shared Call History for voice applications - Microsoft Teams | Microsoft Learn
+# Planning - Shared Call History for voice applications - Microsoft Teams
 
 This article is for IT pros and administrators who want to learn about Shared Call History for call queues and auto attendants.
 

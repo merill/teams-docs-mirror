@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Emergency calling terms and conditions - Microsoft Teams | Microsoft Learn
+description: 'Learn how Emergency Services (911) differ from traditional telephone services and how to make a call. '
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/emergency-calling-terms-and-conditions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: cd917203-515f-cf07-71f9-5185f6c3cd87
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2026-09-17T00:00:00.0000000Z
+ms.date: 2026-09-17T00:00:00Z
 ms.topic: article
 ms.assetid: ca2c751b-53ab-42c7-aed9-cfe27e662940
 ms.tgt.pltfrm: cloud
@@ -26,39 +29,25 @@ search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
 ROBOTS: NOINEX, NOFOLLOW
-f1.keywords:
-- CSH
-ms.custom:
-- Calling Plans
-description: 'Learn how Emergency Services (911) differ from traditional telephone services and how to make a call. '
-locale: en-us
+f1.keywords: CSH
+ms.custom: Calling Plans
 document_id: f27be4a4-b19d-d7b7-f277-7e0c6f7a05d3
 document_version_independent_id: 5101bb44-e48b-a125-353e-5783f8b69cb4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/emergency-calling-terms-and-conditions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: emergency-calling-terms-and-conditions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/emergency-calling-terms-and-conditions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: cd917203-515f-cf07-71f9-5185f6c3cd87
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/emergency-calling-terms-and-conditions.md
 ---
 
-# Emergency calling terms and conditions - Microsoft Teams | Microsoft Learn
+# Emergency calling terms and conditions - Microsoft Teams
 
 ## IMPORTANT INFORMATION
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Considerations for Operator Connect - Microsoft Teams | Microsoft Learn
+description: Learn about emergency calling considerations for Microsoft Operator Connect.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/considerations-operator-connect
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 51b4754d-ea29-901e-9769-d23aec3b57bb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2026-03-25T00:00:00.0000000Z
+ms.date: 2026-03-25T00:00:00Z
 ms.topic: article
 ms.assetid: 589bf5f5-490a-4215-8588-99bab7d33e31
 ms.tgt.pltfrm: cloud
@@ -26,35 +29,24 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-description: Learn about emergency calling considerations for Microsoft Operator Connect.
-locale: en-us
+f1.keywords: CSH
 document_id: 84914163-eb36-a79f-33fe-f608e1cf0dcf
 document_version_independent_id: 84914163-eb36-a79f-33fe-f608e1cf0dcf
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/considerations-operator-connect.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: considerations-operator-connect
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/considerations-operator-connect.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-platformId: 51b4754d-ea29-901e-9769-d23aec3b57bb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/considerations-operator-connect.md
 ---
 
-# Considerations for Operator Connect - Microsoft Teams | Microsoft Learn
+# Considerations for Operator Connect - Microsoft Teams
 
 This article describes emergency calling considerations for Operator Connect users. Before reading this article, see emergency calling concepts and definitions in [Plan and manage emergency calling](what-are-emergency-locations-addresses-and-call-routing).
 

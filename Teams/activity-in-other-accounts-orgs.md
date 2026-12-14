@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Activity in other accounts and orgs - Microsoft Teams | Microsoft Learn
+description: How to use the activity in other accounts and orgs panel.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/activity-in-other-accounts-orgs
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 06b22e74-3535-7279-d881-32d99d225bb7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: How to use the activity in other accounts and orgs panel.
-author: sahibsingh2405
-ms.author: sasingh
+author: DivySri-RK
+ms.author: divyasrirk
 ms.service: msteams
 ms.subservice: msteams-admin
 manager: pamgreen
 ms.topic: end-user-help
-ms.date: 2025-11-11T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-12-04T00:00:00Z
 document_id: 60d42e65-6a29-5d01-bf96-6e3553a6e34e
 document_version_independent_id: 60d42e65-6a29-5d01-bf96-6e3553a6e34e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/activity-in-other-accounts-orgs.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: activity-in-other-accounts-orgs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/activity-in-other-accounts-orgs.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 06b22e74-3535-7279-d881-32d99d225bb7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/activity-in-other-accounts-orgs.md
 ---
 
-# Activity in other accounts and orgs - Microsoft Teams | Microsoft Learn
+# Activity in other accounts and orgs - Microsoft Teams
 
 Note
 
@@ -69,7 +62,7 @@ The panel for activity in other accounts and orgs empowers users to stay connect
 - **Counts Stay Until Interacted With:** Viewing activity notifications in the panel doesn’t mark items as read; they clear when clicked in the panel or viewed in that tenant’s main Activity app.
 - **Notifications per tenant:** Only 10 notifications are shown per tenant in the panel with an option to see all.
 
-![A screenshot showing the activity panel when opened.](media/activity-in-other-accounts-orgs/image-1.png)
+![Screenshot showing the activity panel when opened.](media/activity-in-other-accounts-orgs/image-1.png)
 
 #### Pinning Tenants
 
@@ -78,5 +71,9 @@ The panel for activity in other accounts and orgs empowers users to stay connect
 - Pinned tenants remain in the sidebar regardless of whether they have missed activity notifications or not.
 - Clicking a pinned tenant shows activity notifications for that tenant only.
 - Notifications from pinned tenants do not show in the Activity in other accounts and orgs panel.
+
+Note
+
+Guest accounts can be pinned only when the guest organization and the account’s home organization are in the same cloud. Cross-cloud guest accounts can’t be pinned, regardless of the cloud combination. This limitation applies to pinning, not to the availability of the activity panel.
 
 ![A screenshot showing two pinned tenants on the sidebar.](media/activity-in-other-accounts-orgs/image-2.png)

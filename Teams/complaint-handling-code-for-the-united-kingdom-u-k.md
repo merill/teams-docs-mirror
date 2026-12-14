@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Complaint handling code for U.K. - Microsoft 365 calling plans - Microsoft Teams | Microsoft Learn
+description: Make a complaint for Skype for business calling services (PSTN Calling in the UK), timelines for replies, and resolving disputes for unresolved complaints.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/complaint-handling-code-for-the-united-kingdom-u-k
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6f83de60-7498-5874-df2b-3b48fefe999e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: pamgreen
-ms.author: pamgreen
+author: officedocspr5
+ms.author: odocspr
 manager: pamgreen
 ms.reviewer: mikedav
-ms.date: 2017-11-28T00:00:00.0000000Z
+ms.date: 2017-11-28T00:00:00Z
 ms.topic: reference
 ms.assetid: 6f51ee4a-d939-4ba3-8659-ccf012d069f8
 ms.tgt.pltfrm: cloud
@@ -24,38 +27,27 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Legal
 - seo-marvel-mar2020
-description: Make a complaint for Skype for business calling services (PSTN Calling in the UK), timelines for replies, and resolving disputes for unresolved complaints.
-locale: en-us
 document_id: 1c805354-a03b-c3d2-4233-15fa3bfc364e
 document_version_independent_id: e9c6d010-fddc-7e1e-c908-e86e52beb794
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/complaint-handling-code-for-the-united-kingdom-u-k.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: complaint-handling-code-for-the-united-kingdom-u-k
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/complaint-handling-code-for-the-united-kingdom-u-k.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 6f83de60-7498-5874-df2b-3b48fefe999e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/complaint-handling-code-for-the-united-kingdom-u-k.md
 ---
 
-# Complaint handling code for U.K. - Microsoft 365 calling plans - Microsoft Teams | Microsoft Learn
+# Complaint handling code for U.K. - Microsoft 365 calling plans - Microsoft Teams
 
 This Code applies to small business customers (organizations with 10 employees or less) in the United Kingdom (UK) with respect to the Microsoft 365 Calling Plan service (the "Service") in accordance with UK communications regulations. Other Skype for Business services are governed by your service agreement with Microsoft and any other terms applicable to your use of the particular service.
 

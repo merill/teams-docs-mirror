@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage who can schedule and attend events in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage who can schedule and attend Teams events in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/set-up-events
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0a48bc2c-4214-f266-c53e-c91ee1387b8d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: v-lanchin
 author: LanaChin8
 manager: v-jesserowe
 ms.reviewer: chbalaki
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -20,38 +23,25 @@ ms.subservice: teams-events
 audience: admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
-ms.custom: 
-description: Learn how to manage who can schedule and attend Teams events in your organization.
-locale: en-us
+f1.keywords: CSH
+ms.custom: ''
 document_id: f34ef3f6-1e6e-aec1-bbee-629b33bccc5a
 document_version_independent_id: f34ef3f6-1e6e-aec1-bbee-629b33bccc5a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/set-up-events.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/set-up-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 0a48bc2c-4214-f266-c53e-c91ee1387b8d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/set-up-events.md
 ---
 
-# Manage who can schedule and attend events in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage who can schedule and attend events in Microsoft Teams - Microsoft Teams
 
 **APPLIES TO:**![Image of an x for no](/en-us/office/media/icons/cancel-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

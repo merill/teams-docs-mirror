@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up a Campaign for SMS in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to set up a Campaign to enable SMS in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/sms-setup-campaign
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7e2de2eb-59af-e5a9-189a-79c6c3e21636
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: nijait, julienp
-ms.date: 2026-05-29T00:00:00.0000000Z
+ms.date: 2026-05-29T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,33 +27,24 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-description: Learn how to set up a Campaign to enable SMS in Microsoft Teams.
-locale: en-us
+f1.keywords: CSH
 document_id: a6ef3a08-0692-27ee-569b-5e5287362d71
 document_version_independent_id: a6ef3a08-0692-27ee-569b-5e5287362d71
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/sms-setup-campaign.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sms-setup-campaign
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/sms-setup-campaign.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7e2de2eb-59af-e5a9-189a-79c6c3e21636
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/sms-setup-campaign.md
 ---
 
-# Set up a Campaign for SMS in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Set up a Campaign for SMS in Microsoft Teams - Microsoft Teams
 
 Note
 

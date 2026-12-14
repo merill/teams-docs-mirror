@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure external meetings and chat with Skype for Business Server - Microsoft Teams | Microsoft Learn
+description: Learn how to configure Skype for Business Server for external chat and meetings with other Microsoft 365 organizations and external chat and calls with Skype users.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/external-meetings-skype-for-business-server-hybrid
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 676f59f6-e916-feb9-49a4-440167965ae9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: jtremper
 author: jacktremper
 manager: pamgreen
 ms.reviewer: nas, pbafna
-ms.date: 2024-06-28T00:00:00.0000000Z
+ms.date: 2024-06-28T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
@@ -23,41 +26,28 @@ ms.collection:
 - m365initiative-externalcollab
 - Tier2
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.externalaccess.overview
 - chat-teams-channels-revamp
 ms.localizationpriority: Medium
-description: Learn how to configure Skype for Business Server for external chat and meetings with other Microsoft 365 organizations and external chat and calls with Skype users.
-locale: en-us
 document_id: f15e2650-bbcc-4ae2-5b37-1063d1cde47b
 document_version_independent_id: f15e2650-bbcc-4ae2-5b37-1063d1cde47b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/external-meetings-skype-for-business-server-hybrid.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: external-meetings-skype-for-business-server-hybrid
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/external-meetings-skype-for-business-server-hybrid.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 676f59f6-e916-feb9-49a4-440167965ae9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/external-meetings-skype-for-business-server-hybrid.md
 ---
 
-# Configure external meetings and chat with Skype for Business Server - Microsoft Teams | Microsoft Learn
+# Configure external meetings and chat with Skype for Business Server - Microsoft Teams
 
 If you're using Skype for Business Server by itself or in a hybrid configuration with Teams in Microsoft 365, you can configure chat and meetings with people in other Microsoft 365 organizations and chat and calling with Skype users.
 

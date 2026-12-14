@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Archive or delete a team in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: In this article, you learn about how to archive or permanently delete a team in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/archive-or-delete-a-team
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bfbeb3c1-3aa7-1904-fbe5-8080aad1c68e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,12 +19,10 @@ audience: admin
 ms.service: msteams
 ms.subservice: teams-chat
 ms.reviewer: divyasrirk
-ms.date: 2026-10-01T00:00:00.0000000Z
+ms.date: 2026-10-01T00:00:00Z
 search.appverid: MET150
-description: In this article, you learn about how to archive or permanently delete a team in Microsoft Teams.
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - seo-marvel-apr2020
@@ -29,32 +30,24 @@ ms.custom:
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
 - teams-chat-and-channels
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 5bf689b7-a7c1-121f-578e-029e8a89c4f0
 document_version_independent_id: 7e6b449e-bd77-2fc4-2c3d-1f2e364e1b76
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/archive-or-delete-a-team.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: archive-or-delete-a-team
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/archive-or-delete-a-team.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: bfbeb3c1-3aa7-1904-fbe5-8080aad1c68e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/archive-or-delete-a-team.md
 ---
 
-# Archive or delete a team in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Archive or delete a team in Microsoft Teams - Microsoft Teams
 
 Over time, a team created in Microsoft Teams might fall out of use or you might want to archive or delete a team at the end of a project. If you're a Microsoft Teams admin, follow the steps in this article to archive or delete a team that's no longer needed. (If you're a team owner, you can also [archive a team](https://support.microsoft.com/office/dc161cfd-b328-440f-974b-5da5bd98b5a7).)
 

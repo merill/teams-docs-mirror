@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams apps update experience and admin role - Microsoft Teams | Microsoft Learn
+description: Learn how third-party and custom apps get updated in Teams to a newer version and how admins can control the app updates.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/apps-update-experience
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0176c4cb-39d6-52fe-1874-3463c315582b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,39 +19,29 @@ ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-apps
 audience: Admin
-ms.date: 2026-06-01T00:00:00.0000000Z
+ms.date: 2026-06-01T00:00:00Z
 ms.reviewer: shmundra
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how third-party and custom apps get updated in Teams to a newer version and how admins can control the app updates.
-locale: en-us
 document_id: 307f3f54-bd2e-2b85-91fd-35c3cce97e8b
 document_version_independent_id: a9ec4bbb-64d7-718c-f585-cc496300123f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/apps-update-experience.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: apps-update-experience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/apps-update-experience.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0176c4cb-39d6-52fe-1874-3463c315582b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/apps-update-experience.md
 ---
 
-# Microsoft Teams apps update experience and admin role - Microsoft Teams | Microsoft Learn
+# Microsoft Teams apps update experience and admin role - Microsoft Teams
 
 When you install an app for the first time, it may require consent of an admin depending on the permissions that the app needs. When a new version of an app in use is made available, then the following app update scenarios can occur:
 

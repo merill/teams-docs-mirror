@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Audio Conferencing pay-per-minute - Microsoft Teams | Microsoft Learn
+description: Learn about the pay-per-minute option to set up Audio Conferencing capabilities for organizations using Microsoft Volume Licensing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/audio-conferencing-pay-per-minute
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 70c09b7c-4fd2-3765-a055-0fd4f1edec1e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: mikedav, oscarr
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-10-08T00:00:00Z
 ms.topic: concept-article
 ms.assetid: d050c8c3-1cd2-45c8-8a6d-2e86e938f356
 ms.tgt.pltfrm: cloud
@@ -26,38 +29,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Licensing
 - seo-marvel-mar2020
-description: Learn about the pay-per-minute option to set up Audio Conferencing capabilities for organizations using Microsoft Volume Licensing.
-locale: en-us
 document_id: 6fac515b-9c6b-c70c-330e-53557dc23fd2
 document_version_independent_id: d515841e-f412-286d-1a97-30507bb50040
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/audio-conferencing-pay-per-minute.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: audio-conferencing-pay-per-minute
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/audio-conferencing-pay-per-minute.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 70c09b7c-4fd2-3765-a055-0fd4f1edec1e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/audio-conferencing-pay-per-minute.md
 ---
 
-# Audio Conferencing pay-per-minute - Microsoft Teams | Microsoft Learn
+# Audio Conferencing pay-per-minute - Microsoft Teams
 
 In addition to the standard Audio Conferencing per-user license, Volume and Licensing organizations can also choose a pay-per-minute offer to enable Audio Conferencing capabilities for their organizations.
 

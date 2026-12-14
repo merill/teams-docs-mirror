@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Translate phone numbers for Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn how to configure Microsoft Phone System Direct Routing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-translate-numbers
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 451dfc1b-800a-a0e2-a1d6-51f8a727cec1
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: filippse
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
@@ -23,33 +26,24 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn how to configure Microsoft Phone System Direct Routing.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 6981866f-a685-d802-d64f-98685a5c658d
 document_version_independent_id: a1f83744-abb7-4c33-6f60-19ff2732871c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-translate-numbers.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-translate-numbers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-translate-numbers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 451dfc1b-800a-a0e2-a1d6-51f8a727cec1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-translate-numbers.md
 ---
 
-# Translate phone numbers for Direct Routing - Microsoft Teams | Microsoft Learn
+# Translate phone numbers for Direct Routing - Microsoft Teams
 
 This article describes how to translate numbers for outbound and inbound calls to an alternate format. This is step 4 of the following steps for configuring Direct Routing:
 

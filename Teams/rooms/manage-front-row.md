@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Front Row layout in Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Learn about Front Row layout capabilities and how to configure Front Row on Microsoft Teams Rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/manage-front-row
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 01d22094-1cbf-f41a-5f63-8cb606872e13
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: MSTonySmith
 ms.author: tonysmit
 ms.reviewer: yoojinjung
-ms.date: 2024-08-21T00:00:00.0000000Z
+ms.date: 2024-08-21T00:00:00Z
 manager: pamgreen
 ms.topic: article
 audience: Admin
@@ -21,34 +24,25 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: Learn about Front Row layout capabilities and how to configure Front Row on Microsoft Teams Rooms.
-locale: en-us
 document_id: 4ac71360-064a-4747-6da8-c9c32afd9de7
 document_version_independent_id: 4ac71360-064a-4747-6da8-c9c32afd9de7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/manage-front-row.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/manage-front-row
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/manage-front-row.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 01d22094-1cbf-f41a-5f63-8cb606872e13
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/manage-front-row.md
 ---
 
-# Front Row layout in Teams Rooms - Microsoft Teams | Microsoft Learn
+# Front Row layout in Teams Rooms - Microsoft Teams
 
 Front Row is an inclusive meeting layout for Microsoft Teams Rooms that creates a stronger connection between in-room and remote participants. Front Row places remote participants at eye level along the bottom of the front-of-room display while keeping meeting content, chat, and other meeting information visible. The layout helps in-room participants maintain a more natural line of sight between remote participants and people in the room.
 

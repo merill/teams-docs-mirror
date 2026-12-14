@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Create and manage meeting themes for Teams meetings - Microsoft Teams | Microsoft Learn
+description: Using approved corporate branding assets like images and logos to create custom meeting themes for Teams meetings within your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/meeting-themes
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9ac5dd84-dd75-af37-2a29-38ae6654fe5a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 ms.author: v-lanchin
 author: LanaChin8
 manager: anahitab
-ms.date: 2026-07-06T00:00:00.0000000Z
+ms.date: 2026-07-06T00:00:00Z
 ms.reviewer: margidesai
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
@@ -23,35 +26,26 @@ ms.collection:
 - m365initiative-meetings
 - highpri
 - Tier1
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Using approved corporate branding assets like images and logos to create custom meeting themes for Teams meetings within your organization.
-locale: en-us
 document_id: 117ecfa2-d4f0-f0dd-105f-d7203fe8a1ba
 document_version_independent_id: 117ecfa2-d4f0-f0dd-105f-d7203fe8a1ba
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/meeting-themes.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: meeting-themes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/meeting-themes.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 9ac5dd84-dd75-af37-2a29-38ae6654fe5a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/meeting-themes.md
 ---
 
-# Create and manage meeting themes for Teams meetings - Microsoft Teams | Microsoft Learn
+# Create and manage meeting themes for Teams meetings - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

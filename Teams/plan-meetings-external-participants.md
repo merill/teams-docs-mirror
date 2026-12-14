@@ -1,16 +1,19 @@
 ---
-layout: Conceptual
 title: Plan for meetings with external participants in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to plan for meetings with people outside your organization in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/plan-meetings-external-participants
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 62622ad1-c25f-daba-37c8-d67c1b9fddaa
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.date: 2025-03-24T00:00:00.0000000Z
-author: officedocspr5
-ms.author: odocspr
+ms.date: 2025-03-24T00:00:00Z
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: concept-article
 ms.service: msteams
@@ -19,8 +22,7 @@ ms.reviewer: manish.jaisinghani
 audience: admin
 search.appverid: MET150
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.orgwidesettings.guestaccess.overview
 - chat-teams-channels-revamp
@@ -29,33 +31,23 @@ ms.collection:
 - Teams_ITAdmin_GuestAccess
 - M365-collaboration
 - m365initiative-externalcollab
-description: Learn how to plan for meetings with people outside your organization in Microsoft Teams.
-locale: en-us
 document_id: c97ab6f5-4ca8-6116-a182-b418ccf4e523
 document_version_independent_id: c97ab6f5-4ca8-6116-a182-b418ccf4e523
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/plan-meetings-external-participants.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-meetings-external-participants
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/plan-meetings-external-participants.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 62622ad1-c25f-daba-37c8-d67c1b9fddaa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/plan-meetings-external-participants.md
 ---
 
-# Plan for meetings with external participants in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Plan for meetings with external participants in Microsoft Teams - Microsoft Teams
 
 You can allow people from outside your organization to join Teams meetings hosted by users in your organization. This article describes the options available for hosting meetings with people outside your organization, which types of external meeting participants can be verified, and which Teams features are used to control their access to meetings.
 

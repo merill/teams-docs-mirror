@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Plan for immersive events - Microsoft Teams | Microsoft Learn
+description: Immersive events in Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/immersive-events
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: fb8d0947-59e7-0cd3-e1d4-81772eb0b016
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Immersive events in Teams
 author: Sean-Kerawala
 ms.author: sekerawa
 manager: tyadams
@@ -18,32 +20,25 @@ ms.collection:
 ms.service: msteams
 ms.custom: intro-overview
 ms.topic: concept-article
-ms.date: 2026-10-09T00:00:00.0000000Z
+ms.date: 2026-10-09T00:00:00Z
 ms.subservice: teams-events
-locale: en-us
 document_id: fa9610ca-31ec-0f91-07e0-6b57becc9668
 document_version_independent_id: fa9610ca-31ec-0f91-07e0-6b57becc9668
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/immersive-events.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: immersive-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/immersive-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: fb8d0947-59e7-0cd3-e1d4-81772eb0b016
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/immersive-events.md
 ---
 
-# Plan for immersive events - Microsoft Teams | Microsoft Learn
+# Plan for immersive events - Microsoft Teams
 
 Important
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure calling policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to create, modify, and add users to custom calling policies in Microsoft Teams, and discover various calling policy settings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-calling-policy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 47054cb5-cb2b-aa01-efb1-4b3ffcbd54af
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,46 +18,37 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
 ms.reviewer: jastark
-ms.date: 2026-03-15T00:00:00.0000000Z
+ms.date: 2026-03-15T00:00:00Z
 audience: admin
 search.appverid: MET150
-description: Learn how to create, modify, and add users to custom calling policies in Microsoft Teams, and discover various calling policy settings.
 ms.localizationpriority: medium
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
 - ContentFreshnessFY24
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.callingpolicies.overview
 - seo-marvel-apr2020
 - NewAdminCenter_Update
-locale: en-us
 document_id: 410fc30b-f530-8443-0602-9150c9cba115
 document_version_independent_id: c5b33b25-147b-f7d4-056a-987088950e7c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-calling-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-calling-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-calling-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 47054cb5-cb2b-aa01-efb1-4b3ffcbd54af
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-calling-policy.md
 ---
 
-# Configure calling policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Configure calling policies in Microsoft Teams - Microsoft Teams
 
 In Microsoft Teams, calling policies control which calling and call forwarding features are available to users. Calling policies determine whether a user can make private calls, use call forwarding or simultaneous ringing to other users or external phone numbers, route calls to voicemail, send calls to call groups, use delegation for inbound and outbound calls, and so on.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use real-time telemetry to troubleshoot poor meeting quality - Microsoft Teams | Microsoft Learn
+description: Use real-time telemetry with details about devices, networks, and connectivity to troubleshoot user problems with Microsoft Teams scheduled meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/use-real-time-telemetry-to-troubleshoot-poor-meeting-quality
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 037a6905-14b0-3405-b241-58b665857a0f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: jacktremper
 ms.author: jtremper
 manager: pamgreen
 ms.reviewer: snchatur
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ms.topic: troubleshooting-general
 ms.assetid: 66945036-ae87-4c08-a0bb-984e50d6b009
 ms.tgt.pltfrm: cloud
@@ -24,39 +27,28 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.directrouting.callanalytics
 - ms.teamsadmincenter.users.activity.audioqualitycolumn
 - Reporting
-description: Use real-time telemetry with details about devices, networks, and connectivity to troubleshoot user problems with Microsoft Teams scheduled meetings.
-locale: en-us
 document_id: 3f17d399-d333-6ea4-785d-7f2b59020c01
 document_version_independent_id: 11278c58-7313-776f-2e5c-a482eef55468
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/use-real-time-telemetry-to-troubleshoot-poor-meeting-quality.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: use-real-time-telemetry-to-troubleshoot-poor-meeting-quality
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/use-real-time-telemetry-to-troubleshoot-poor-meeting-quality.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0e857f04-a3df-4ca1-a2b1-974e863ca385
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1ded9ced-b14e-446b-ab28-ea44c4e7ee3a
-platformId: 037a6905-14b0-3405-b241-58b665857a0f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/use-real-time-telemetry-to-troubleshoot-poor-meeting-quality.md
 ---
 
-# Use real-time telemetry to troubleshoot poor meeting quality - Microsoft Teams | Microsoft Learn
+# Use real-time telemetry to troubleshoot poor meeting quality - Microsoft Teams
 
 Note
 

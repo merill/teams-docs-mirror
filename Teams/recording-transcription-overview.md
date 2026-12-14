@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Overview- Recording and transcription for Teams meetings, events, and calls - Microsoft Teams | Microsoft Learn
+description: Understand recording and transcription policies available for meetings, events, and calls in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/recording-transcription-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 58b8b64d-d72e-7361-b488-9ead6d42b77c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: lisma, harinlee, wanqincao, yujin1
-ms.date: 2025-03-19T00:00:00.0000000Z
+ms.date: 2025-03-19T00:00:00Z
 ms.topic: article
 ms.author: wlibebe
 author: wlibebe
@@ -18,8 +21,7 @@ ms.service: msteams
 ms.subservice: meetings
 ms.custom: intro-overview
 audience: admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
@@ -30,31 +32,23 @@ ms.collection:
 - highpri
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Understand recording and transcription policies available for meetings, events, and calls in Microsoft Teams.
-locale: en-us
 document_id: 62a61816-d706-1d2d-7865-78b919d03c6a
 document_version_independent_id: 62a61816-d706-1d2d-7865-78b919d03c6a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/recording-transcription-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: recording-transcription-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/recording-transcription-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 58b8b64d-d72e-7361-b488-9ead6d42b77c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/recording-transcription-overview.md
 ---
 
-# Overview- Recording and transcription for Teams meetings, events, and calls - Microsoft Teams | Microsoft Learn
+# Overview- Recording and transcription for Teams meetings, events, and calls - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Events ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png) Group and 1:1 calls
 

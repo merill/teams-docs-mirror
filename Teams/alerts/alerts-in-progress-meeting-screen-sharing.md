@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Alerts for in-progress meeting screen sharing issues - Microsoft Teams | Microsoft Learn
+description: Learn how to set up alerts for screen sharing issues detected in in-progress meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/alerts/alerts-in-progress-meeting-screen-sharing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7d9988c7-d28d-10b6-31e9-35da28ce805f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,47 +15,36 @@ ms.author: jtremper
 author: jacktremper
 manager: pamgreen
 ms.reviewer: vapati
-ms.date: 2024-12-04T00:00:00.0000000Z
+ms.date: 2024-12-04T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: Admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-ms.custom: 
+f1.keywords: NOCSH
+ms.custom: ''
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - Tier2
-description: Learn how to set up alerts for screen sharing issues detected in in-progress meetings.
-locale: en-us
 document_id: 486f2c3f-00df-d65a-c785-9a0c76a5dfa1
 document_version_independent_id: 486f2c3f-00df-d65a-c785-9a0c76a5dfa1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/alerts/alerts-in-progress-meeting-screen-sharing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: alerts/alerts-in-progress-meeting-screen-sharing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/alerts/alerts-in-progress-meeting-screen-sharing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 7d9988c7-d28d-10b6-31e9-35da28ce805f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/alerts/alerts-in-progress-meeting-screen-sharing.md
 ---
 
-# Alerts for in-progress meeting screen sharing issues - Microsoft Teams | Microsoft Learn
+# Alerts for in-progress meeting screen sharing issues - Microsoft Teams
 
 ![Information icon.](../media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

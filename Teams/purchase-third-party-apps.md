@@ -1,54 +1,50 @@
 ---
-layout: Conceptual
 title: Purchase third-party apps and manage subscriptions and licenses - Microsoft Teams | Microsoft Learn
+description: Learn how to purchase paid app licenses in Teams store using a credit card, a debit card, or via invoice billing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/purchase-third-party-apps
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 96040d18-7d54-33de-ca3f-bd61a11aadef
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: SerdarSoysal
-ms.author: serdars
+author: NickWalk
+ms.author: nickwalk
 manager: prkosh
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-apps
 audience: admin
-ms.date: 2024-09-19T00:00:00.0000000Z
-ms.collection:
-- M365-collaboration
+ms.date: 2026-12-03T00:00:00Z
+ms.collection: M365-collaboration
 search.appverid: MET150
 ms.reviewer: shruti.dhir
-f1keywords: 
-description: Learn how to purchase paid app licenses in Teams store using a credit card, a debit card, or via invoice billing.
+f1keywords: ''
 ms.localizationpriority: medium
-locale: en-us
 document_id: 238a2222-3d53-dfa2-6d06-e69bc16daaa0
 document_version_independent_id: 65bc6c34-447b-72dc-2155-eaa44a4aba00
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/purchase-third-party-apps.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: purchase-third-party-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/purchase-third-party-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 96040d18-7d54-33de-ca3f-bd61a11aadef
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/purchase-third-party-apps.md
 ---
 
-# Purchase third-party apps and manage subscriptions and licenses - Microsoft Teams | Microsoft Learn
+# Purchase third-party apps and manage subscriptions and licenses - Microsoft Teams
+
+Important
+
+We’re retiring the embedded purchasing, subscription management, and license management experiences for third-party apps in Microsoft Teams and the Teams admin center. You can go to [Microsoft Marketplace](https://marketplace.microsoft.com/en-us/) to purchase third-party apps and to the [Microsoft 365 admin center](https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-administration) to manage subscriptions and licenses.
 
 Some Teams apps require purchasing a service subscription to use app functionality. These service subscriptions are called Software as a Service (SaaS) offers. A license is available for purchase from [AppSource](https://appsource.microsoft.com) and in the [Microsoft Teams admin center](https://admin.teams.microsoft.com).
 

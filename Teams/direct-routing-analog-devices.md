@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Direct Routing - Connecting analog devices - Microsoft Teams | Microsoft Learn
+description: Read this article to learn how to use analog devices with Microsoft Teams Phone System Direct Routing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-analog-devices
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6afa7c77-1c23-846d-54f1-df977de1ae8b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,7 +16,7 @@ author: officedocspr5
 manager: pamgreen
 audience: ITPro
 ms.reviewer: filippse
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
@@ -23,37 +26,24 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Read this article to learn how to use analog devices with Microsoft Teams Phone System Direct Routing.
-locale: en-us
+f1.keywords: NOCSH
 document_id: ea0bc170-d9d9-c17a-adc8-d37cb5fe3df5
 document_version_independent_id: 3c761043-bea5-0cfb-d85e-13671ed0fe9a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-analog-devices.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-analog-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-analog-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/58f888a4-3847-4473-ba35-882e789f0dbe
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/314a9abc-91dd-4683-8691-43005e929bb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-platformId: 6afa7c77-1c23-846d-54f1-df977de1ae8b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-analog-devices.md
 ---
 
-# Direct Routing - Connecting analog devices - Microsoft Teams | Microsoft Learn
+# Direct Routing - Connecting analog devices - Microsoft Teams
 
 This article describes how to use analog devices with Direct Routing. To connect analog devices to Direct Routing, you must use an Analog Telephony Adapter (ATA), and this adapter must be supported by the certified Session Border Controller (SBC) vendor.
 

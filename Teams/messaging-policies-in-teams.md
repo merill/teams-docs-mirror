@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage messaging policies in Teams - Microsoft Teams | Microsoft Learn
+description: Learn about Messaging policies and how they can be used to control chat messaging in Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/messaging-policies-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c0e315cf-6852-f167-fbb0-a575b2400701
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,48 +15,38 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: jastark
-ms.date: 2025-01-29T00:00:00.0000000Z
+ms.date: 2025-01-29T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-chat
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 audience: Admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.messagingpolicies.overview
 - seo-marvel-apr2020
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-description: Learn about Messaging policies and how they can be used to control chat messaging in Teams.
-locale: en-us
 document_id: f34f3188-0af5-f972-9d28-959f5f7866a2
 document_version_independent_id: fab26e11-a729-92a4-3ea6-8668dca55dd0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/messaging-policies-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: messaging-policies-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/messaging-policies-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c0e315cf-6852-f167-fbb0-a575b2400701
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/messaging-policies-in-teams.md
 ---
 
-# Manage messaging policies in Teams - Microsoft Teams | Microsoft Learn
+# Manage messaging policies in Teams - Microsoft Teams
 
 Messaging policies are used to control which chat and channel messaging features are available to [users (owners and members)](assign-roles-permissions) in Microsoft Teams. You can use the global (Org-wide default) policy that's created automatically or create and assign custom messaging policies.
 

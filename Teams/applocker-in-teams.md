@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: AppLocker control policies - Microsoft Teams | Microsoft Learn
+description: Learn how to enable the Teams desktop client application with AppLocker application control policies.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/applocker-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2faeb5fd-64f2-223d-52bb-d9cf140fa730
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -19,36 +22,27 @@ ms.collection:
 - M365-collaboration
 - trust-pod
 ms.reviewer: rafarhi
-ms.date: 2019-04-26T00:00:00.0000000Z
+ms.date: 2019-04-26T00:00:00Z
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn how to enable the Teams desktop client application with AppLocker application control policies.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: c25b1616-0c23-ede5-a6d5-657c1693b0b1
 document_version_independent_id: 9527060f-1870-4ddd-4578-586d636db0c7
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/applocker-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: applocker-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/applocker-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 2faeb5fd-64f2-223d-52bb-d9cf140fa730
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/applocker-in-teams.md
 ---
 
-# AppLocker control policies - Microsoft Teams | Microsoft Learn
+# AppLocker control policies - Microsoft Teams
 
 This article explains how to enable the Teams desktop client app with AppLocker application control policies. Use of AppLocker is designed to restrict program and script execution by non-administrative users. For more information and guidance on AppLocker, see [What is AppLocker?](/en-us/windows/security/threat-protection/windows-defender-application-control/applocker/what-is-applocker).
 

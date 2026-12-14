@@ -1,29 +1,30 @@
 ---
-layout: Conceptual
 title: Manage channel policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use and manage teams channel policies in your organization to control what users can do in teams and channels.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-policies
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 411a13c6-62d7-f71a-c86e-34d399159eb9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: jastark
-ms.date: 2026-07-14T00:00:00.0000000Z
+ms.date: 2026-07-14T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: Admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.teams.teamspolicies.new.tooltip.discoverteams
 - ms.teamsadmincenter.teams.teamspolicies.new.tooltip.createchannels
@@ -33,31 +34,23 @@ ms.custom:
 - ms.teamsadmincenter.teams.teamspolicies.new.tooltip.create
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-description: Learn how to use and manage teams channel policies in your organization to control what users can do in teams and channels.
-locale: en-us
 document_id: fd13cd2b-3dca-1b7c-9970-c0f8c2348712
 document_version_independent_id: 318c6208-531a-3600-e45b-c43ea845db86
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 411a13c6-62d7-f71a-c86e-34d399159eb9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-policies.md
 ---
 
-# Manage channel policies in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage channel policies in Microsoft Teams - Microsoft Teams
 
 As an admin, you can use policies in Microsoft Teams to control what users in your organization can do in teams and channels. For example, you can set whether users are allowed to create private or shared channels.
 

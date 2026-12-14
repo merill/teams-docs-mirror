@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up Microsoft Teams meeting add-on for Google Workspace - Microsoft Teams | Microsoft Learn
+description: Learn how to Set up Microsoft Teams meeting add-on for Google Workspace.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/google-workspace-addon-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7275b6f0-2884-0896-63a1-20b4bd3d8928
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,49 +14,44 @@ recommendations: true
 ms.author: wlibebe
 author: wlibebe
 ms.reviewer: jason.hochstadt
-ms.date: 2024-10-31T00:00:00.0000000Z
+ms.date: 2024-10-31T00:00:00Z
 manager: pamgreen
 ms.topic: install-set-up-deploy
 audience: admin
 ms.service: msteams
 ms.subservice: meetings
 search.appverid: MET150
-description: Learn how to Set up Microsoft Teams meeting add-on for Google Workspace.
 ms.localizationpriority: medium
 ms.custom:
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-locale: en-us
 document_id: 00c3be94-d640-a20c-ac06-2653f443b74e
 document_version_independent_id: 4760af98-c4e9-ab6a-6745-1381ffc068cc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/google-workspace-addon-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: google-workspace-addon-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/google-workspace-addon-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7275b6f0-2884-0896-63a1-20b4bd3d8928
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/google-workspace-addon-teams.md
 ---
 
-# Set up Microsoft Teams meeting add-on for Google Workspace - Microsoft Teams | Microsoft Learn
+# Set up Microsoft Teams meeting add-on for Google Workspace - Microsoft Teams
 
 The Microsoft Teams meeting add-on lets Google calendar users schedule and join a Microsoft Teams meeting directly from Google Workspace. These get access to Teams meetings features including video and audio conferencing, screen sharing, meeting chat, digital whiteboards, and more.
+
+Note
+
+The Microsoft Teams meeting add-on for Google Workspace doesn't support users in government cloud, including Government Community Cloud (GCC High) and Department of Defense (DoD).
 
 The Microsoft Teams meeting add-on for Google Workspace is on by default. To learn about how your users use the Microsoft Teams meeting add-on for Google Workspace, see [Install the Microsoft Teams meeting add-on for Google Workspace](https://support.microsoft.com/office/install-the-microsoft-teams-meeting-add-on-for-google-workspace-bba2dfbe-0b2b-4ee7-be10-261ad80ddb60).
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage phone numbers for users - Microsoft Teams | Microsoft Learn
+description: Learn how to assign, change, or remove a work phone number for your Teams users so outside businesses and clients can call in.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/assign-change-or-remove-a-phone-number-for-a-user
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f2325139-24c3-152d-fc63-7f3231081068
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: julienp, roykuntz, jastark
-ms.date: 2026-05-28T00:00:00.0000000Z
+ms.date: 2026-05-28T00:00:00Z
 ms.topic: article
 ms.assetid: 91089761-cb87-4119-885b-3713840dd9f7
 ms.tgt.pltfrm: cloud
@@ -25,37 +28,25 @@ ms.collection:
 - m365initiative-voice
 - Tier1
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Calling Plans
-description: Learn how to assign, change, or remove a work phone number for your Teams users so outside businesses and clients can call in.
-locale: en-us
+f1.keywords: CSH
+ms.custom: Calling Plans
 document_id: 69c67496-cace-f833-7cfc-dca7722fef3e
 document_version_independent_id: 5a14f81c-529c-4971-5ce8-39633834d4d3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/assign-change-or-remove-a-phone-number-for-a-user.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: assign-change-or-remove-a-phone-number-for-a-user
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/assign-change-or-remove-a-phone-number-for-a-user.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: f2325139-24c3-152d-fc63-7f3231081068
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/assign-change-or-remove-a-phone-number-for-a-user.md
 ---
 
-# Manage phone numbers for users - Microsoft Teams | Microsoft Learn
+# Manage phone numbers for users - Microsoft Teams
 
 This article provides guidance on assigning, changing, or removing a number for a user.
 

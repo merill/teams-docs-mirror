@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Search the audit logs of app management events - Microsoft Teams | Microsoft Learn
+description: Learn how to audit Teams app activities of users and administrators in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/audit-app-management-activities
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2e3b0160-8f3a-3f41-452f-970df9ab6e32
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,39 +18,28 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-apps
 audience: admin
-ms.date: 2026-06-01T00:00:00.0000000Z
-ms.collection:
-- M365-collaboration
+ms.date: 2026-06-01T00:00:00Z
+ms.collection: M365-collaboration
 search.appverid: MET150
-f1keywords: 
-description: Learn how to audit Teams app activities of users and administrators in your organization.
+f1keywords: ''
 ms.localizationpriority: medium
-locale: en-us
 document_id: 2bc431d8-32c4-957d-9b3b-84bee4778ca5
 document_version_independent_id: 2bc431d8-32c4-957d-9b3b-84bee4778ca5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/audit-app-management-activities.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: audit-app-management-activities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/audit-app-management-activities.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 2e3b0160-8f3a-3f41-452f-970df9ab6e32
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/audit-app-management-activities.md
 ---
 
-# Search the audit logs of app management events - Microsoft Teams | Microsoft Learn
+# Search the audit logs of app management events - Microsoft Teams
 
 Microsoft Purview Audit (Standard) in Microsoft 365 lets you log and search the audited activities performed in the various Microsoft 365 services by users and administrators.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up the Call me feature for your users - Microsoft Teams | Microsoft Learn
+description: Learn how to set up the Call me feature in Teams so that users can join the audio portion by phone when using their computer for audio might not be possible.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/set-up-the-call-me-feature-for-your-users
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 52f82522-72b3-2c51-2c66-8a73ba5f46e4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,45 +14,36 @@ recommendations: true
 ms.author: wlibebe
 author: wlibebe
 ms.reviewer: oscarr
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 manager: pamgreen
 ms.topic: install-set-up-deploy
 ms.service: msteams
 ms.subservice: teams-audio-conferencing
 audience: admin
 search.appverid: MET150
-description: Learn how to set up the Call me feature in Teams so that users can join the audio portion by phone when using their computer for audio might not be possible.
 ms.localizationpriority: medium
 ms.collection:
 - Tier1
 - m365initiative-meetings
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: b759f354-bf74-3cff-0c96-3b28a27ee997
 document_version_independent_id: fb2d8a68-f35a-bbee-a306-72ee20a450a3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/set-up-the-call-me-feature-for-your-users.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-the-call-me-feature-for-your-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/set-up-the-call-me-feature-for-your-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 52f82522-72b3-2c51-2c66-8a73ba5f46e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/set-up-the-call-me-feature-for-your-users.md
 ---
 
-# Set up the Call me feature for your users - Microsoft Teams | Microsoft Learn
+# Set up the Call me feature for your users - Microsoft Teams
 
 In Microsoft Teams, the **Call me** feature allows participants to join meeting audio through their phone, which is useful when they can't use computer audio. Participants listen to the meeting audio on their phone and watch the meeting content that others share through their computer.
 

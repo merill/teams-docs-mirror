@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Data and reports in Call Quality Dashboard (CQD) - Microsoft Teams | Microsoft Learn
+description: Learn about the data and reports available in Microsoft Call Quality Dashboard (CQD).
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/cqd-data-and-reports
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2aefbe0e-f687-254c-b815-74a2eb1f9912
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: jamp, siunies, mikedav, gageames
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,41 +27,28 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Reporting
 - ms.lync.lac.ToolsCallQualityDashboard
 - seo-marvel-apr2020
-description: Learn about the data and reports available in Microsoft Call Quality Dashboard (CQD).
-locale: en-us
 document_id: 718b597f-258b-3d61-17b8-1d41c8436d07
 document_version_independent_id: 78f3333e-36cd-384a-8b5b-29bae7e1ed88
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/cqd-data-and-reports.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cqd-data-and-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/cqd-data-and-reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-platformId: 2aefbe0e-f687-254c-b815-74a2eb1f9912
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/cqd-data-and-reports.md
 ---
 
-# Data and reports in Call Quality Dashboard (CQD) - Microsoft Teams | Microsoft Learn
+# Data and reports in Call Quality Dashboard (CQD) - Microsoft Teams
 
 Microsoft Call Quality Dashboard (CQD) uses a near-real-time (NRT) data feed. Call records are typically available in CQD within 30 minutes of the end of a call and remain in CQD for 12 months, except for end user identifiable information (EUII) fields, which are removed after 28 days. In rare cases, some calls may take longer than 30 minutes to appear in CQD.
 

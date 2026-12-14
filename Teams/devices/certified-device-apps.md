@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Release Notes for Teams Android Devices Management Apps - Microsoft Teams | Microsoft Learn
+description: Learn about the versions of Android-based management apps that are supported on Android-based Teams devices including the Teams admin agent app, the Intune app, and the Microsoft Authenticator app.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/certified-device-apps
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 116e29d6-848d-5835-c1fe-ceac6e0ef644
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: vapati
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-12-04T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier2
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: Learn about the versions of Android-based management apps that are supported on Android-based Teams devices including the Teams admin agent app, the Intune app, and the Microsoft Authenticator app.
-locale: en-us
 document_id: 0831124d-8f14-ac97-1d1f-2ccf9e635322
 document_version_independent_id: 0831124d-8f14-ac97-1d1f-2ccf9e635322
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/certified-device-apps.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/certified-device-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/certified-device-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 116e29d6-848d-5835-c1fe-ceac6e0ef644
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/certified-device-apps.md
 ---
 
-# Release Notes for Teams Android Devices Management Apps - Microsoft Teams | Microsoft Learn
+# Release Notes for Teams Android Devices Management Apps - Microsoft Teams
 
 For Teams Android devices to function, there are several applications required for functionality. All required applications are included in bundled firmware from the original equipment manufacturer (OEM). As an OEM releases a new firmware, new versions of required applications are bundled in if available. The certified firmware list includes the details on the specific application versions bundled into an OEM firmware. Outside of firmware releases the applications can also be updated individually, for more information on updating your Teams devices remotely, see [Update Microsoft Teams devices remotely](/en-us/microsoftteams/devices/remote-update).
 
@@ -72,6 +66,7 @@ The following releases are supported versions of the Teams admin agent app:
 
 | **Release date** | **App version** |
 | --- | --- |
+| Dec 2026 | 1.0.0.202611192311.product |
 | Nov 2026 | 1.0.0.202610190119.product |
 | October 2026 | 1.0.0.202610260205.product |
 | September 2026 | 1.0.0.202609172331.product |
@@ -84,6 +79,19 @@ The following releases are supported versions of the Teams admin agent app:
 | May 2025 | 1.0.0.202505080136.product |
 | February 2025 | 1.0.0.202412110504.product |
 | October 2024 | 1.0.0.202407050618.product |
+
+### 1.0.0.202611192311
+
+**This release, also known as Admin Agent 903, is available for all Teams-certified devices in the Public cloud only. It includes the following updates:**
+
+- Secure Teams communication: Adds signature-protected communication with the Teams app, duplicate-message filtering, and channel telemetry, while retaining compatibility with the previous Teams app communication flow.
+- Resiliency fixes for PMP enrollment flow: Prevents overlapping signed-in enrollment attempts and improves retry/backoff handling for temporary failures.
+- Resiliency fixes for PMP authentication flow: Reduces redundant authentication work.
+- Command and diagnostics reliability improvements.
+
+Note
+
+This update will be rolled out at an accelerated pace as the update includes critical fixes. Because this update is being rolled out at an accelerated pace, admins may see a package publication date that appears to be backdated. This is a mandatory app update required to manage devices in PMP, therefore this update **cannot be paused**. This update **will be released** to GCC/GCC-H/DoD clouds very soon.
 
 ### 1.0.0.202610190119
 
@@ -135,7 +143,7 @@ This update will be rolled out at an accelerated release cadence, the publish da
 
 Note
 
-This update **will not be released** to GCC/GCC-H/DoD clouds. For public cloud customers, this update will be rolled out at faster candance and admins may see the actual publish date of package backdated.
+This update **will not be released** to GCC/GCC-H/DoD clouds. For public cloud customers, this update will be rolled out at faster candence and admins may see the actual publish date of package backdated.
 
 ### 1.0.0.202607160723
 

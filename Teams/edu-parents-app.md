@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Admin setup of Parents in Teams for Education - Microsoft Teams | Microsoft Learn
+description: Microsoft Teams article documenting prerequisites and setup of Parents in Teams for Education.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/edu-parents-app
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9ab450ca-4680-2c5e-3f3f-9bbc3f142e8a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,39 +18,33 @@ ms.topic: reference
 ms.service: msteams
 ms.subservice: teams-education
 audience: admin
-ms.reviewer: 
-ms.date: 2026-02-27T00:00:00.0000000Z
-description: Microsoft Teams article documenting prerequisites and setup of Parents in Teams for Education.
+ms.reviewer: ''
+ms.date: 2026-02-27T00:00:00Z
 ms.localizationpriority: Medium
 ROBOTS: NOINDEX, NOFOLLOW
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - tier2
-ms.custom:
-- admindeeplinkTEAMS
-locale: en-us
+ms.custom: admindeeplinkTEAMS
 document_id: 2d84a498-f519-2828-4979-efd79ab86d86
 document_version_independent_id: b173c9d8-8cde-61a7-8a32-d74ce62af9bb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/edu-parents-app.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: edu-parents-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/edu-parents-app.md
-platformId: 9ab450ca-4680-2c5e-3f3f-9bbc3f142e8a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/edu-parents-app.md
 ---
 
-# Admin setup of Parents in Teams for Education - Microsoft Teams | Microsoft Learn
+# Admin setup of Parents in Teams for Education - Microsoft Teams
 
 The Parent Connection in Teams for Education helps educators securely connect and engage with the parents and guardians of the students in their class teams using Teams.
 

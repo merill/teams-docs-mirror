@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Alerts for new Teams desktop client releases - Microsoft Teams | Microsoft Learn
+description: This feature gives Teams admins the ability to receive an alert when a new Teams desktop client version is rolling out in their tenant.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/alerts-version-release
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d7cd2965-1d2e-24ae-050b-18c5d6cfe1f2
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: This feature gives Teams admins the ability to receive an alert when a new Teams desktop client version is rolling out in their tenant.
-ms.date: 2026-04-28T00:00:00.0000000Z
-author: dascottmsft
-ms.author: danielscott
+ms.date: 2026-04-28T00:00:00Z
+author: DivySri-RK
+ms.author: divyasrirk
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
-locale: en-us
 document_id: 9027b44c-ff6d-4dc5-f7d5-3ae500b680b1
 document_version_independent_id: 9027b44c-ff6d-4dc5-f7d5-3ae500b680b1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/alerts-version-release.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: alerts-version-release
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/alerts-version-release.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d7cd2965-1d2e-24ae-050b-18c5d6cfe1f2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/alerts-version-release.md
 ---
 
-# Alerts for new Teams desktop client releases - Microsoft Teams | Microsoft Learn
+# Alerts for new Teams desktop client releases - Microsoft Teams
 
 Adopting the latest updates is critical to keeping the Teams desktop client running in a healthy state. This feature allows admins to stay informed on when a new desktop client version is released, and helps them identify and mitigate any issues that impact the version rollout.
 

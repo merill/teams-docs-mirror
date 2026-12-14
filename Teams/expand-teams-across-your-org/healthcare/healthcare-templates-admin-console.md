@@ -1,23 +1,25 @@
 ---
-layout: Conceptual
 title: Use healthcare team templates - Microsoft Teams | Microsoft Learn
+description: Learn how to manage and use the healthcare team templates in the Teams admin center and with Microsoft Graph to quickly and easily create teams for your healthcare organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/expand-teams-across-your-org/healthcare/healthcare-templates-admin-console
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3d585620-911e-d704-65c1-41c968421b3e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: ITPro
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: high
 ms.collection:
 - M365-collaboration
@@ -25,33 +27,25 @@ ms.collection:
 - m365-frontline
 - highpri
 ms.reviewer: yinchang
-ms.date: 2020-09-10T00:00:00.0000000Z
-description: Learn how to manage and use the healthcare team templates in the Teams admin center and with Microsoft Graph to quickly and easily create teams for your healthcare organization.
+ms.date: 2020-09-10T00:00:00Z
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: eb17d752-d62d-1d41-fa98-5eafe2c057d9
 document_version_independent_id: 3ced31b7-2ac5-e140-b848-f97eee63a52f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/expand-teams-across-your-org/healthcare/healthcare-templates-admin-console.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: expand-teams-across-your-org/healthcare/healthcare-templates-admin-console
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/expand-teams-across-your-org/healthcare/healthcare-templates-admin-console.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3d585620-911e-d704-65c1-41c968421b3e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/expand-teams-across-your-org/healthcare/healthcare-templates-admin-console.md
 ---
 
-# Use healthcare team templates - Microsoft Teams | Microsoft Learn
+# Use healthcare team templates - Microsoft Teams
 
 Team templates in Microsoft Teams allow you to quickly and easily create teams by providing a predefined team structure of settings, channels, and pre-installed apps.
 
@@ -68,7 +62,7 @@ How you manage and work with team templates depends on whether you're an admin o
 
 ## Manage team templates in the Teams admin center
 
-As an admin, you can manage team templates in the Microsoft Teams admin center. Here, you can view details about each template. You can also [create and assign templates policies](../../templates-policies) to your staff to control which templates they see in Teams for [creating teams](https://support.microsoft.com/office/create-a-team-with-team-templates-702a2977-e662-4038-bef5-bdf8ee47b17b).
+As an admin, you can manage team templates in the Microsoft Teams admin center. Here, you can view details about each template. You can also [create and assign templates policies](../../templates-policies) to your staff to control which templates they see in Teams for [creating teams](https://support.microsoft.com/teams/teams-channels/create-a-team-from-a-template-in-microsoft-teams).
 
 To learn more about team templates in general, see [Get started with team templates in the Teams admin center](../../get-started-with-teams-templates-in-the-admin-console).
 
@@ -230,7 +224,7 @@ The channels in the template will be automatically created under the **General**
 
 ### Related articles
 
-- [Create a team from a template](https://support.microsoft.com/office/create-a-team-with-team-templates-702a2977-e662-4038-bef5-bdf8ee47b17b)
+- [Create a team from a template](https://support.microsoft.com/teams/teams-channels/create-a-team-from-a-template-in-microsoft-teams)
 - [Get started with team templates in the Teams admin center](../../get-started-with-teams-templates-in-the-admin-console)
 - [Get started with team templates using Microsoft Graph](../../get-started-with-teams-templates)
 - [Get started with Teams for Healthcare organizations](/en-us/microsoft-365/frontline/teams-in-hc?bc=%2fmicrosoftteams%2fbreadcrumb%2ftoc.json&amp;toc=%2fmicrosoftteams%2ftoc.json)

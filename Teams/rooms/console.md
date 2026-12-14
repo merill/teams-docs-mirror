@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: OEM image creation for Teams Rooms - Microsoft Teams | Microsoft Learn
+description: This article describes how an OEM creates an image for a Teams Rooms device.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/console
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3248b838-3c5d-8779-8fae-dec753357750
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 ms.reviewer: travis-snoozy
 manager: pamgreen
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -21,36 +24,25 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: This article describes how an OEM creates an image for a Teams Rooms device.
-locale: en-us
 document_id: 6f8b204f-9650-d268-8566-7a75ba0a1b6a
 document_version_independent_id: 9a963e63-6716-7522-8abe-c8a407d3a46d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/console.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/console
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/console.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 3248b838-3c5d-8779-8fae-dec753357750
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/console.md
 ---
 
-# OEM image creation for Teams Rooms - Microsoft Teams | Microsoft Learn
+# OEM image creation for Teams Rooms - Microsoft Teams
 
 Caution
 

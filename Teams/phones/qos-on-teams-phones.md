@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Quality of service (QoS) configuration on Teams phones - Microsoft Teams | Microsoft Learn
+description: Learn about the key considerations for deploying Quality of Service (QoS) on your network to support Teams phones.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/qos-on-teams-phones
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a8639165-7528-929d-1ec7-867a3c1207d2
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: mattslomka
-ms.date: 2024-10-17T00:00:00.0000000Z
+ms.date: 2024-10-17T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,37 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about the key considerations for deploying Quality of Service (QoS) on your network to support Teams phones.
-locale: en-us
 document_id: c082c969-03c8-1028-dc26-99d5364f4e6c
 document_version_independent_id: c082c969-03c8-1028-dc26-99d5364f4e6c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/qos-on-teams-phones.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/qos-on-teams-phones
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/qos-on-teams-phones.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-platformId: a8639165-7528-929d-1ec7-867a3c1207d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/qos-on-teams-phones.md
 ---
 
-# Quality of service (QoS) configuration on Teams phones - Microsoft Teams | Microsoft Learn
+# Quality of service (QoS) configuration on Teams phones - Microsoft Teams
 
 Deploying one or many Microsoft Teams phone devices requires planning. One of the key considerations is your organization's network capacity and quality of service (QoS) configuration.
 

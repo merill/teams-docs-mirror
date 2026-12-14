@@ -1,58 +1,51 @@
 ---
-layout: Conceptual
 title: Microsoft Teams information protection license report - Microsoft Teams | Microsoft Learn
+description: Learn how to use the Teams Information protection license report in the Microsoft Teams admin center to see how apps in your organization are using change notification events subscription APIs.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/information-protection-license-report
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5da2d879-3558-10f0-1464-526c30ba3a0e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.reviewer: 
-ms.date: 2024-11-12T00:00:00.0000000Z
-f1.keywords:
-- NOCSH
+ms.reviewer: ''
+ms.date: 2024-11-12T00:00:00Z
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-search.appverid: 
-ms.collection:
-- M365-collaboration
+search.appverid: ''
+ms.collection: M365-collaboration
 ms.custom:
 - seo-marvel-apr2020
 - Licensing
 - admindeeplinkMAC
 - admindeeplinkTEAMS
-description: Learn how to use the Teams Information protection license report in the Microsoft Teams admin center to see how apps in your organization are using change notification events subscription APIs.
-locale: en-us
 document_id: 48493968-9715-1d4b-c712-72b9eb5bc834
 document_version_independent_id: 958f2076-17b4-eb8d-49a3-86d5acb50055
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-analytics-and-reports/information-protection-license-report.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-analytics-and-reports/information-protection-license-report
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-analytics-and-reports/information-protection-license-report.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5da2d879-3558-10f0-1464-526c30ba3a0e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-analytics-and-reports/information-protection-license-report.md
 ---
 
-# Microsoft Teams information protection license report - Microsoft Teams | Microsoft Learn
+# Microsoft Teams information protection license report - Microsoft Teams
 
 Teams information protection license report gives API usage insight of [Microsoft Graph APIs that have license and payment requirements](/en-us/graph/teams-licenses). This report highlights all the apps that are using these APIs in [model=A](/en-us/graph/teams-licenses#modela-requirements). It doesn't show usage when APIs are used in [model=B](/en-us/graph/teams-licenses#modelb-requirements) or [evaluation mode](/en-us/graph/teams-licenses#evaluation-mode-default-requirements).
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Rooms Record an issue - Microsoft Teams | Microsoft Learn
+description: Partners or Customers can manually open an incident through "Record an issue" to ensure accurate reporting of Room health in the Pro Management portal.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/customer-reported-incidents
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3917fd75-516c-e123-6fc1-39d1be2cc567
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: srpall
 ms.author: srpall
 manager: pamgreen
 ms.reviewer: mattslomka
-ms.date: 2026-08-18T00:00:00.0000000Z
+ms.date: 2026-08-18T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -23,31 +26,23 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Partners or Customers can manually open an incident through "Record an issue" to ensure accurate reporting of Room health in the Pro Management portal.
-locale: en-us
 document_id: c6a98fa1-07c0-6ad6-0e71-5441af764a8d
 document_version_independent_id: c6a98fa1-07c0-6ad6-0e71-5441af764a8d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/customer-reported-incidents.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/customer-reported-incidents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/customer-reported-incidents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3917fd75-516c-e123-6fc1-39d1be2cc567
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/customer-reported-incidents.md
 ---
 
-# Microsoft Teams Rooms Record an issue - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Rooms Record an issue - Microsoft Teams
 
 For any type of issue that Teams Rooms Pro management service did not flag, customers or partners on behalf of customers can use the Record an issue feature. This is intended to facilitate tracking of issues with your **internal or partner** support.
 

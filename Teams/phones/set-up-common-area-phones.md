@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up the common area phones for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to set up common area phones for lobbies, reception areas, and conference rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/set-up-common-area-phones
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ae8dc260-6cff-135c-b7b3-0ac575a4e684
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: prashibadkur
-ms.date: 2026-08-11T00:00:00.0000000Z
+ms.date: 2026-08-11T00:00:00Z
 ms.topic: install-set-up-deploy
 audience: Admin
 ms.service: msteams
@@ -25,38 +28,29 @@ ms.collection:
 - Tier1
 search.appverid: MET150
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Phone System
 - seo-marvel-mar2020
 - admindeeplinkMAC
 - admindeeplinkTEAMS
-description: Learn how to set up common area phones for lobbies, reception areas, and conference rooms.
-locale: en-us
 document_id: a25e36ac-58d7-4fda-c920-ccf1e2be6069
 document_version_independent_id: a25e36ac-58d7-4fda-c920-ccf1e2be6069
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/set-up-common-area-phones.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/set-up-common-area-phones
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/set-up-common-area-phones.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ae8dc260-6cff-135c-b7b3-0ac575a4e684
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/set-up-common-area-phones.md
 ---
 
-# Set up the common area phones for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Set up the common area phones for Microsoft Teams - Microsoft Teams
 
 A common area phone is typically placed in an area like a lobby, reception area, or a conference room and is available to many people to make a call. Common area phones are not directly associated with an individual user and are instead signed in with common area phone resource account tied to a **Microsoft Teams Shared Space** license.
 

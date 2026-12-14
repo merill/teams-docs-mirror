@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Connect your Session Border Controller (SBC) to Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn how to configure and connect your SBC to Teams Phone Direct Routing.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-connect-the-sbc
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c712bff2-8e97-a314-ad30-6a30e7ed44c4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: filippse
-ms.date: 2026-04-26T00:00:00.0000000Z
+ms.date: 2026-04-26T00:00:00Z
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
@@ -23,35 +26,24 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn how to configure and connect your SBC to Teams Phone Direct Routing.
-locale: en-us
+f1.keywords: NOCSH
 document_id: ad7d5051-1177-c5cf-bf28-8639d7b6fbd1
 document_version_independent_id: 2a9aa4e1-3767-cd46-50fe-f9dd8b0997be
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-connect-the-sbc.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-connect-the-sbc
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-connect-the-sbc.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: c712bff2-8e97-a314-ad30-6a30e7ed44c4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-connect-the-sbc.md
 ---
 
-# Connect your Session Border Controller (SBC) to Direct Routing - Microsoft Teams | Microsoft Learn
+# Connect your Session Border Controller (SBC) to Direct Routing - Microsoft Teams
 
 This article describes how to configure a Session Border Controller (SBC) and connect it to Direct Routing. This is step 1 of the following steps to configure Direct Routing:
 

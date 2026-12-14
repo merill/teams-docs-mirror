@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: IT Admin Guide to Education Insights in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: An IT Admin guide to Insights in Microsoft Teams for Education.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/class-insights
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 70c84ee2-1a07-6fa4-b97d-c23b2c3db711
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,41 +18,32 @@ ms.topic: reference
 ms.service: msteams
 ms.subservice: teams-education
 audience: admin
-ms.reviewer: 
-ms.date: 2024-05-29T00:00:00.0000000Z
-description: An IT Admin guide to Insights in Microsoft Teams for Education.
+ms.reviewer: ''
+ms.date: 2024-05-29T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-edu
 - tier2
-locale: en-us
 document_id: 3501fde1-69ef-1908-876c-4f50e90649f5
 document_version_independent_id: e9c673d9-6c18-7440-da5d-cdeff4dd9b8b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/class-insights.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: class-insights
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/class-insights.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 70c84ee2-1a07-6fa4-b97d-c23b2c3db711
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/class-insights.md
 ---
 
-# IT Admin Guide to Education Insights in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# IT Admin Guide to Education Insights in Microsoft Teams - Microsoft Teams
 
 This document provides the steps required to get Education Insights in Microsoft Teams up and running and help educators and education leaders adopt the platform and successfully use the app.
 

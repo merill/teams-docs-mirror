@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan for Operator Connect Conferencing - Microsoft Teams | Microsoft Learn
+description: Learn more about Operator Connect Conferencing, such as requirements and planning for deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/operator-connect-conferencing-plan
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 98b3b05a-e0a4-dabc-f506-506e6345945a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2025-02-18T00:00:00.0000000Z
+ms.date: 2025-02-18T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-audio-conferencing
@@ -27,34 +30,26 @@ search.appverid: MET150
 f1.keywords:
 - NOCSH
 - ms.teamsadmincenter.directrouting.overview
-description: Learn more about Operator Connect Conferencing, such as requirements and planning for deployment.
 ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-jun2020
-locale: en-us
 document_id: 90af45ab-6698-a390-2769-2baf55f64b17
 document_version_independent_id: 90af45ab-6698-a390-2769-2baf55f64b17
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/operator-connect-conferencing-plan.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: operator-connect-conferencing-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/operator-connect-conferencing-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 98b3b05a-e0a4-dabc-f506-506e6345945a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/operator-connect-conferencing-plan.md
 ---
 
-# Plan for Operator Connect Conferencing - Microsoft Teams | Microsoft Learn
+# Plan for Operator Connect Conferencing - Microsoft Teams
 
 Microsoft Audio Conferencing allows users to dial into a conference and dial out from a conference using Public Switched Telephone Network (PSTN) phone numbers. These participants join Microsoft Teams meetings using an audio-only conferencing bridge.
 

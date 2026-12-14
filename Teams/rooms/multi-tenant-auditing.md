@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Audit logging in the MTR Pro Portal - Microsoft Teams | Microsoft Learn
+description: Audit logging for the MTR Pro Portal.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/multi-tenant-auditing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8f4ac41a-d619-e4e0-5df1-23369bb84f4e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: kimmatlock
-ms.date: 2025-01-27T00:00:00.0000000Z
+ms.date: 2025-01-27T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -23,34 +26,24 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Audit logging for the MTR Pro Portal.
-f1keywords: 
-locale: en-us
+f1keywords: ''
 document_id: 94a0c6f6-5838-f9ee-3276-570d211d86ed
 document_version_independent_id: 94a0c6f6-5838-f9ee-3276-570d211d86ed
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/multi-tenant-auditing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/multi-tenant-auditing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/multi-tenant-auditing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-platformId: 8f4ac41a-d619-e4e0-5df1-23369bb84f4e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/multi-tenant-auditing.md
 ---
 
-# Audit logging in the MTR Pro Portal - Microsoft Teams | Microsoft Learn
+# Audit logging in the MTR Pro Portal - Microsoft Teams
 
 Audit logs from the Teams Rooms Pro management portal let you search for audit records for activities performed by users and admins. This feature is enabled by default. Only Teams Rooms Pro Managers have permission to export and then view the logs.
 

@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Create your first teams in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to drive Teams adoption by managing your Microsoft 365 or Office 365 deployment with Teams, including how to pin key resources as tabs in the appropriate channels.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-your-first-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8d610383-21ee-b5d4-e4bf-014c648c3720
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2018-11-01T00:00:00.0000000Z
+ms.date: 2018-11-01T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: msteams
@@ -19,39 +22,30 @@ ms.subservice: msteams-admin
 ms.reviewer: karuanag
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to drive Teams adoption by managing your Microsoft 365 or Office 365 deployment with Teams, including how to pin key resources as tabs in the appropriate channels.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adopt
 - seo-marvel-apr2020
 ms.collection:
 - Teams_ITAdmin_Adopt
 - M365-collaboration
-locale: en-us
 document_id: 885bbb1b-81d6-b45e-80b3-335b1213bb23
 document_version_independent_id: 00b8e219-cd96-e8ce-bf06-96a03ab82ffc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-adoption-your-first-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-adoption-your-first-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-adoption-your-first-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8d610383-21ee-b5d4-e4bf-014c648c3720
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-adoption-your-first-teams.md
 ---
 
-# Create your first teams in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Create your first teams in Microsoft Teams - Microsoft Teams
 
 The best way to drive adoption of Teams is to use the product. We recommend that you manage your Microsoft 365 or Office 365 deployment with Teams. You should also create a community of employees who are focused on teamwork and productivity. (These initial teams may change over time.) Some suggested teams are:
 

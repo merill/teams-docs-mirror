@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Introduction to Microsoft 365 Plugins - Microsoft Teams | Microsoft Learn
+description: In this article, you'll have Microsoft 365 plugins, plugin list and labels, Microsoft 365, and One Note interaction and more.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/m365-plugins-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d41950d3-33ca-5f12-1465-38676497c6b5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -14,34 +17,24 @@ manager: joglocke
 ms.topic: article
 ms.service: msteams
 audience: admin
-ms.date: 2026-08-11T00:00:00.0000000Z
-description: In this article, you'll have Microsoft 365 plugins, plugin list and labels, Microsoft 365, and One Note interaction and more.
-locale: en-us
+ms.date: 2026-08-11T00:00:00Z
 document_id: 5208aa5d-71c1-e88e-b81b-18372ee2771f
 document_version_independent_id: 5208aa5d-71c1-e88e-b81b-18372ee2771f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/m365-plugins-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: m365-plugins-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/m365-plugins-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d41950d3-33ca-5f12-1465-38676497c6b5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/m365-plugins-overview.md
 ---
 
-# Introduction to Microsoft 365 Plugins - Microsoft Teams | Microsoft Learn
+# Introduction to Microsoft 365 Plugins - Microsoft Teams
 
 Microsoft 365 plugins provide integration between Moodle website and Teams. These plugins make it easy for user to schedule, deliver, and collaborate the course content. The plugins can be used independently, or in partnership as per the requirement.
 

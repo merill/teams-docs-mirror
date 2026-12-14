@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage Cloud Voicemail settings - Microsoft Teams | Microsoft Learn
+description: Manage Voicemail settings for your users.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-voicemail-settings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8254471d-c9bb-156f-b6b9-5d084a02b7a8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: vijurtse, colongma
-ms.date: 2026-03-15T00:00:00.0000000Z
+ms.date: 2026-03-15T00:00:00Z
 ms.topic: how-to
 ms.assetid: 9c590873-b014-4df3-9e27-1bb97322a79d
 ms.tgt.pltfrm: cloud
@@ -25,39 +28,25 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Phone System
-description: Manage Voicemail settings for your users.
-locale: en-us
+f1.keywords: CSH
+ms.custom: Phone System
 document_id: 13b2de67-48a2-5348-1185-88b4dfa1793d
 document_version_independent_id: 13b2de67-48a2-5348-1185-88b4dfa1793d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-voicemail-settings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-voicemail-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-voicemail-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 8254471d-c9bb-156f-b6b9-5d084a02b7a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-voicemail-settings.md
 ---
 
-# Manage Cloud Voicemail settings - Microsoft Teams | Microsoft Learn
+# Manage Cloud Voicemail settings - Microsoft Teams
 
 Voicemail settings allow you to configure voicemail settings for individual users.
 

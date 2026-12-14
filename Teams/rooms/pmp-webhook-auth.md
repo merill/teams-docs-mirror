@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Teams Rooms Pro Management Portal Webhook Authentication Guide - Microsoft Teams | Microsoft Learn
+description: This guide explains how to authentication and validate webhooks from the Pro Management Portal.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/pmp-webhook-auth
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ad39295f-c4ca-46e6-80ee-a903ac54425d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: This guide explains how to authentication and validate webhooks from the Pro Management Portal.
 author: MattSlomka
 ms.author: mattslomka
 manager: kimmatlock
 ms.service: msteams
 ms.topic: feature-guide
-ms.date: 2026-06-04T00:00:00.0000000Z
+ms.date: 2026-06-04T00:00:00Z
 ms.subservice: itpro-rooms
-locale: en-us
 document_id: eb3aacde-c939-6d4d-4799-436e51e7253a
 document_version_independent_id: eb3aacde-c939-6d4d-4799-436e51e7253a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/pmp-webhook-auth.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/pmp-webhook-auth
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/pmp-webhook-auth.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bf4dbf7f-261c-4ae9-9fee-5989668a780a
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1c4b5d48-3f26-4bd8-9592-816d9c1a3420
-platformId: ad39295f-c4ca-46e6-80ee-a903ac54425d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/pmp-webhook-auth.md
 ---
 
-# Teams Rooms Pro Management Portal Webhook Authentication Guide - Microsoft Teams | Microsoft Learn
+# Teams Rooms Pro Management Portal Webhook Authentication Guide - Microsoft Teams
 
 ## Overview
 
@@ -217,10 +208,10 @@ Apply the validate-jwt policy (reference [Azure API Management policy reference 
         ```xml
         (...)
         <validate-jwt header-name="Authorization" failed-validation-httpcode="401" failed-validation-error-message="Invalid token">
-          <openid-config url="https://devices.teams.cloud.microsoft/api/notifications/prd/noam/v1/.well-known/openidconfiguration" />
-          <audiences>
-            <audience>a1b2c3</audience>
-          </audiences>
+          <openid-config url="https://devices.teams.cloud.microsoft/api/notifications/prd/noam/v1/.well-known/openidconfiguration" />
+          <audiences>
+            <audience>a1b2c3</audience>
+          </audiences>
         </validate-jwt>
         <set-header name="Authorization" exists-action="delete" />
         (...)
@@ -238,15 +229,15 @@ An API operation in Azure API Management implies the integration with a downstre
 
     ```xml
     (...)
-     
+     
     <return-response>
-      <set-status code="200" reason="OK" />
-      <set-header name="Content-Type" exists-action="override">
-        <value>application/json</value>
-      </set-header>
-      <set-body>{ "message": "Teams Devices incident was received by Azure API Management (example)." }</set-body>
+      <set-status code="200" reason="OK" />
+      <set-header name="Content-Type" exists-action="override">
+        <value>application/json</value>
+      </set-header>
+      <set-body>{ "message": "Teams Devices incident was received by Azure API Management (example)." }</set-body>
     </return-response>
-     
+     
     (...)
     ```
 3. Press **Save**.
@@ -254,42 +245,42 @@ An API operation in Azure API Management implies the integration with a downstre
 
     ```xml
     <!--
-        - Policies are applied in the order they appear.
-        - Position <base/> inside a section to inherit policies from the outer scope.
-        - Comments within policies are not preserved.
+        - Policies are applied in the order they appear.
+        - Position <base/> inside a section to inherit policies from the outer scope.
+        - Comments within policies are not preserved.
     -->
     <!-- Add policies as children to the <inbound>, <outbound>, <backend>, and <on-error> elements -->
     <policies>
-      <!-- Throttle, authorize, validate, cache, or transform the requests -->
-      <inbound>
-        <base />
-        <validate-jwt header-name="Authorization" failed-validation-httpcode="401" failed-validation-error-message="Invalid token">
-          <openid-config url="https://devices.teams.cloud.microsoft/api/notifications/prd/noam/v1/.well-known/openidconfiguration" />
-          <audiences>
-            <audience>a1b2c3</audience>
-          </audiences>
-        </validate-jwt>
-        <set-header name="Authorization" exists-action="delete" />
-        <return-response>
-          <set-status code="200" reason="OK" />
-          <set-header name="Content-Type" exists-action="override">
-            <value>application/json</value>
-          </set-header>
-          <set-body>{ "message": "Teams Devices incident was received by Azure API Management (example)." }</set-body>
-        </return-response>
-      </inbound>
-      <!-- Control if and how the requests are forwarded to services  -->
-      <backend>
-        <base />
-      </backend>
-      <!-- Customize the responses -->
-      <outbound>
-        <base />
-      </outbound>
-      <!-- Handle exceptions and customize error responses  -->
-      <on-error>
-        <base />
-      </on-error>
+      <!-- Throttle, authorize, validate, cache, or transform the requests -->
+      <inbound>
+        <base />
+        <validate-jwt header-name="Authorization" failed-validation-httpcode="401" failed-validation-error-message="Invalid token">
+          <openid-config url="https://devices.teams.cloud.microsoft/api/notifications/prd/noam/v1/.well-known/openidconfiguration" />
+          <audiences>
+            <audience>a1b2c3</audience>
+          </audiences>
+        </validate-jwt>
+        <set-header name="Authorization" exists-action="delete" />
+        <return-response>
+          <set-status code="200" reason="OK" />
+          <set-header name="Content-Type" exists-action="override">
+            <value>application/json</value>
+          </set-header>
+          <set-body>{ "message": "Teams Devices incident was received by Azure API Management (example)." }</set-body>
+        </return-response>
+      </inbound>
+      <!-- Control if and how the requests are forwarded to services  -->
+      <backend>
+        <base />
+      </backend>
+      <!-- Customize the responses -->
+      <outbound>
+        <base />
+      </outbound>
+      <!-- Handle exceptions and customize error responses  -->
+      <on-error>
+        <base />
+      </on-error>
     </policies>
     ```
 5. Select the **Test** tab and take note/copy the *Request URL*, which will be configured in the Pro Management Portal (next steps). It should be similar to: *https://myapimtestservice.azure-api.net/mtrpro/notifications/incidents*

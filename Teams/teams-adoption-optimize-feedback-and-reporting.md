@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Optimize feedback and reporting for Microsoft Teams adoption - Microsoft Teams | Microsoft Learn
+description: Learn how to obtain user feedback and use service health reporting in your Teams adoption.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-optimize-feedback-and-reporting
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b283a3b4-060d-c693-76eb-f7e3454ba3e4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2018-11-01T00:00:00.0000000Z
+ms.date: 2018-11-01T00:00:00Z
 audience: Admin
 ms.topic: article
 ms.service: msteams
@@ -19,41 +22,30 @@ ms.subservice: msteams-admin
 ms.reviewer: karuanag
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to obtain user feedback and use service health reporting in your Teams adoption.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adopt
 - seo-marvel-mar2020
 ms.collection:
 - Teams_ITAdmin_Adopt
 - M365-collaboration
-locale: en-us
 document_id: eada6f8b-8359-e6bd-3d62-dd9fe3b1979c
 document_version_independent_id: 98574c04-55eb-edeb-9d8d-1e0ce2d1a4bc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-adoption-optimize-feedback-and-reporting.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-adoption-optimize-feedback-and-reporting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-adoption-optimize-feedback-and-reporting.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/c4c18c0c-090d-4c28-a4be-9e6214a0c4fb
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b22d517c-92cf-4ee3-8dca-36c6cd062217
-platformId: b283a3b4-060d-c693-76eb-f7e3454ba3e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-adoption-optimize-feedback-and-reporting.md
 ---
 
-# Optimize feedback and reporting for Microsoft Teams adoption - Microsoft Teams | Microsoft Learn
+# Optimize feedback and reporting for Microsoft Teams adoption - Microsoft Teams
 
 Ensure that you are getting signals back from your service and your employees by following our best practices for user feedback and service health reporting. In some cases, you may need administrator rights to access certain service usage and health reports. If you are not the Microsoft 365 or Office 365 administrator for your organization, work with that individual to be granted the report reader role in the Microsoft 365 admin center to access some of this data.
 

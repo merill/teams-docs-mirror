@@ -1,56 +1,47 @@
 ---
-layout: Conceptual
 title: Export content with Copilot - Microsoft Teams | Microsoft Learn
+description: In this article, you learn about how to export Teams content using Copilot.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/export-teams-content-copilot
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: bb94ea4a-3cb2-cdf5-0fc5-4a7dd9d5d69e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: dansimp
 ms.topic: article
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.date: 2025-06-04T00:00:00.0000000Z
-description: In this article, you learn about how to export Teams content using Copilot.
+ms.date: 2025-06-04T00:00:00Z
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - seo-marvel-apr2020
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 7539c5b0-24da-a073-7b27-13a234af8672
 document_version_independent_id: 7539c5b0-24da-a073-7b27-13a234af8672
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/export-teams-content-copilot.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: export-teams-content-copilot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/export-teams-content-copilot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: bb94ea4a-3cb2-cdf5-0fc5-4a7dd9d5d69e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/export-teams-content-copilot.md
 ---
 
-# Export content with Copilot - Microsoft Teams | Microsoft Learn
+# Export content with Copilot - Microsoft Teams
 
 The Copilot Activity Export API allows you to export Copilot interactions data, which includes the user prompt to Copilot and the Copilot response back to the user. This API captures the user intent and Copilot accessed resources and the response back to the user across Microsoft Copilot apps such as Teams, Word, and Outlook.
 

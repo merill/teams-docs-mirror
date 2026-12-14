@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Upload building and endpoint data - Microsoft Teams | Microsoft Learn
+description: Learn how to upload building and endpoint data in Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/cqd-upload-tenant-building-data
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0fd44ded-fbb9-7c90-8862-2c20263bd514
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: mikedav, siunies, gageames, jamp
-ms.date: 2026-07-01T00:00:00.0000000Z
+ms.date: 2026-07-01T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,38 +27,27 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom:
 - Reporting
 - seo-marvel-apr2020
-description: Learn how to upload building and endpoint data in Teams admin center.
-locale: en-us
 document_id: 200d8054-efa7-bdd3-8b13-d7d73924ecbd
 document_version_independent_id: 9972bece-abf2-8f48-ba07-b8a6097602e6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/CQD-upload-tenant-building-data.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cqd-upload-tenant-building-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/CQD-upload-tenant-building-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 0fd44ded-fbb9-7c90-8862-2c20263bd514
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/CQD-upload-tenant-building-data.md
 ---
 
-# Upload building and endpoint data - Microsoft Teams | Microsoft Learn
+# Upload building and endpoint data - Microsoft Teams
 
 To get the most out of Call Quality Dashboard (CQD) and other call reporting tools, we recommend that you upload your building and endpoint data. You can use building files to customize Teams call reports with information unique to your managed networks, such as network names and physical location details. You can use endpoint files to provide information on your managed device fleet like make, model, and asset tags.
 

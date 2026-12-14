@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: PowerShell script sample - Create security groups for educators and students in your school - Microsoft Teams | Microsoft Learn
+description: Use this PowerShell script to create the security groups that you need to manage Teams policies for educators and students in your school.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/scripts/powershell-script-security-groups-edu
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ffa64f77-74ec-e8a5-166c-e0fffe0c7ccb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -13,13 +16,11 @@ ms.author: odocspr
 manager: jtremper
 ms.topic: article
 ms.reviewer: angch
-ms.date: 2020-07-22T00:00:00.0000000Z
+ms.date: 2020-07-22T00:00:00Z
 ms.service: msteams
 ms.subservice: teams-education
 audience: admin
-description: Use this PowerShell script to create the security groups that you need to manage Teams policies for educators and students in your school.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
@@ -29,30 +30,23 @@ ms.custom:
 - seo-marvel-mar2020
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
-locale: en-us
 document_id: 1f60bf2b-97f5-81ef-c675-aeec1cce2979
 document_version_independent_id: 0a7ec412-71c5-0b67-e02b-7b211009d622
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/scripts/powershell-script-security-groups-edu.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: scripts/powershell-script-security-groups-edu
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/scripts/powershell-script-security-groups-edu.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ffa64f77-74ec-e8a5-166c-e0fffe0c7ccb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/scripts/powershell-script-security-groups-edu.md
 ---
 
-# PowerShell script sample - Create security groups for educators and students in your school - Microsoft Teams | Microsoft Learn
+# PowerShell script sample - Create security groups for educators and students in your school - Microsoft Teams
 
 Use this PowerShell script to create the security groups that you need to manage Microsoft Teams policies in your school. The [policy assignment to groups](../assign-policies-users-and-groups#assign-a-policy-to-a-group) feature in Teams lets you assign a policy to a group of users, such as a security group. The policy assignment is propagated to members of the group according to precedence rules. As members are added to or removed from a group, their inherited policy assignments are updated accordingly.
 

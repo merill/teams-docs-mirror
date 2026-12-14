@@ -1,61 +1,51 @@
 ---
-layout: Conceptual
 title: Define the project scope for your Skype for Business to Microsoft Teams upgrade - Microsoft Teams | Microsoft Learn
+description: Scope your upgrade project by refining your vision and goals to ensure all project stakeholders are aligned and working toward the same end results.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/upgrade-define-project-scope
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f5d5b8cf-1924-6027-e85a-dbe68bcb6ace
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: upgrade-and-migration-article
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: landerl
-ms.date: 2018-04-26T00:00:00.0000000Z
-description: Scope your upgrade project by refining your vision and goals to ensure all project stakeholders are aligned and working toward the same end results.
+ms.date: 2018-04-26T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Teams-upgrade-guidance
 - seo-marvel-apr2020
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
-locale: en-us
 document_id: 63673bb2-f7be-4830-8ea3-19202984aedb
 document_version_independent_id: 07ecc9df-688f-4dad-befa-3e5691658653
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/upgrade-define-project-scope.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: upgrade-define-project-scope
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/upgrade-define-project-scope.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d01d0bfd-3c23-4b54-82d6-f9d06ad11cbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d7f8710e-fbb0-4d09-b930-11c1b544a877
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/da7889d8-fed4-4c4c-a52d-b6a3ea4ce02a
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/deb137bf-5bfd-48db-9740-aeec6d9667dd
-platformId: f5d5b8cf-1924-6027-e85a-dbe68bcb6ace
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/upgrade-define-project-scope.md
 ---
 
-# Define the project scope for your Skype for Business to Microsoft Teams upgrade - Microsoft Teams | Microsoft Learn
+# Define the project scope for your Skype for Business to Microsoft Teams upgrade - Microsoft Teams
 
 ![Upgrade journey diagram, highlighting the Project Definition stage.](media/upgrade-banner-project-definition.png)
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams displays certified hardware - Microsoft Teams | Microsoft Learn
+description: Find lists of certified Teams displays that run on Android.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/teams-displays-certified-hardware
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a3515c0b-af3a-896c-1433-2b0cd157122b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: divank
-ms.date: 2024-09-26T00:00:00.0000000Z
+ms.date: 2024-09-26T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -21,36 +24,26 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier2
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-ms.custom:
-- seo-marvel-mar2020
-description: Find lists of certified Teams displays that run on Android.
-locale: en-us
+ms.custom: seo-marvel-mar2020
 document_id: fafe18ec-f53a-667e-aa5d-b3857dd82f8e
 document_version_independent_id: fafe18ec-f53a-667e-aa5d-b3857dd82f8e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/teams-displays-certified-hardware.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/teams-displays-certified-hardware
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/teams-displays-certified-hardware.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a3515c0b-af3a-896c-1433-2b0cd157122b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/teams-displays-certified-hardware.md
 ---
 
-# Teams displays certified hardware - Microsoft Teams | Microsoft Learn
+# Teams displays certified hardware - Microsoft Teams
 
 The category of Teams devices referred to as ‘Teams displays’ that was introduced in early 2023 will no longer be supported due to lack of market demand and evolving customer needs.
 

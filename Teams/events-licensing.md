@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams events licensing overview - Microsoft Teams | Microsoft Learn
+description: Learn about licensing for Teams events, including the event capabilities available to organizers based on their license.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/events-licensing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 712dd48b-0306-4bcf-9d26-1920f22422db
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,38 +15,29 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: preethir, guptaharsh, cmunden
-ms.date: 2026-09-28T00:00:00.0000000Z
+ms.date: 2026-09-28T00:00:00Z
 ms.topic: overview
 ms.service: msteams
 ms.subservice: teams-events
 audience: admin
-f1.keywords:
-- NOCSH
-description: Learn about licensing for Teams events, including the event capabilities available to organizers based on their license.
-locale: en-us
+f1.keywords: NOCSH
 document_id: 55d7e929-23dd-81db-0f5f-cf6ab2b423a1
 document_version_independent_id: 55d7e929-23dd-81db-0f5f-cf6ab2b423a1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/events-licensing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: events-licensing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/events-licensing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 712dd48b-0306-4bcf-9d26-1920f22422db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/events-licensing.md
 ---
 
-# Teams events licensing overview - Microsoft Teams | Microsoft Learn
+# Teams events licensing overview - Microsoft Teams
 
 Important
 

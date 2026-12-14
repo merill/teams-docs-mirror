@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setup - Automatic Recording for Teams Phone Agent - Microsoft Teams | Microsoft Learn
+description: Learn how to create an automatic recording template for Teams Phone Agent and apply it to record and transcribe inbound calls.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-teams-phone-agent-template-recording-automatic
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e0b51fb8-6e6e-d230-2924-448e7c1f4e22
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: pavellatif
 ms.author: pavellatif
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,74 +28,29 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams administrator, I want to set up an automatic recording template for Teams Phone Agent and apply it to record and transcribe inbound calls.
-description: Learn how to create an automatic recording template for Teams Phone Agent and apply it to record and transcribe inbound calls.
-locale: en-us
 document_id: 28188493-9052-1c56-a994-a4d3911de285
 document_version_independent_id: 28188493-9052-1c56-a994-a4d3911de285
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-setup-teams-phone-agent-template-recording-automatic.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-setup-teams-phone-agent-template-recording-automatic
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-setup-teams-phone-agent-template-recording-automatic.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e0b51fb8-6e6e-d230-2924-448e7c1f4e22
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-setup-teams-phone-agent-template-recording-automatic.md
 ---
 
-# Setup - Automatic Recording for Teams Phone Agent - Microsoft Teams | Microsoft Learn
-
-Caution
-
-**Daylight Savings Time changes – Manual changes to auto attendant time zones required by some customers.**
-
-On November 1, 2026, Daylight Savings Time will end in North America.
-
-In Canada, the provinces of Alberta, British Columbia, and Manitoba will remain on Daylight Savings Time and will not move the clocks back one hour.
-
-Customers with Teams Phone Agents serving these provinces that have time zone configurations that reference **(UTC-7:00) Mountain Time (US & Canada)**, **(UTC-8:00) Pacific Time (US & Canada)**, or **(UTC-05:00) Eastern Time (US & Canada)** must be updated as follows:
-
-- Alberta: Permanently moves to UTC-6:00.
-
-    - Change the auto attendant time zone selection from **(UTC-7:00) Mountain Time (US & Canada)** to **(UTC-6:00) Saskatchewan** as DST is not observed in Saskatchewan.
-- British Columbia: Permanently moves to UTC-7:00.
-
-    - Change the auto attendant time zone selection from **(UTC-8:00) Pacific Time (US & Canada)** to **(UTC-7:00) Arizona** as DST is not observed in Arizona.
-- Manitoba: Permanently moves to UTC-5:00.
-
-    - Change the auto attendant time zone selection from **(UTC-05:00) Eastern Time (US & Canada)** to **(UTC-05:00) Bogota, Lima, Quito, Rio Branco** or **(UTC-05:00) Chetumal** as DST is not observed in these areas.
-
-In Ontario, the following communities and areas will not turn clocks back and will remain on Central Daylight Time year‑round:
-
-- Kenora
-- Dryden
-- Fort Frances
-- Sioux Lookout
-- Red Lake
-- Rainy River
-- Other communities west of the 90th meridian that currently follow Central Time and change clocks seasonally
-
-Customers with Teams Phone Agents serving these areas that have time zone configurations that reference **(UTC-05:00) Eastern Time (US & Canada)** should change the time zone selection to **(UTC-05:00) Bogota, Lima, Quito, Rio Branco** or **(UTC-05:00) Chetumal** as DST is not observed in these areas.
+# Setup - Automatic Recording for Teams Phone Agent - Microsoft Teams
 
 This article is for IT pros and Teams administrators who want to create an automatic recording template for Teams Phone Agent and assign the template to a Teams Phone Agent to record and transcribe inbound calls.
 

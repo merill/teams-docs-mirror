@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Viewing Microsoft Teams Rooms events - Microsoft Teams | Microsoft Learn
+description: Read this article to learn more about the event feed in the Microsoft Teams Rooms Pro Management portal.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/view-events
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d88ad1ea-bf18-2432-3cf8-a7c6e6d22331
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: altsou
-ms.date: 2025-02-28T00:00:00.0000000Z
+ms.date: 2025-02-28T00:00:00Z
 ms.topic: article
 audience: admin
 ms.service: msteams
@@ -21,35 +24,26 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-consoles
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: Read this article to learn more about the event feed in the Microsoft Teams Rooms Pro Management portal.
-locale: en-us
 document_id: 8ea9d7a2-992f-abea-6309-251c7208a8b2
 document_version_independent_id: 8ea9d7a2-992f-abea-6309-251c7208a8b2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/view-events.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/view-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/view-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d88ad1ea-bf18-2432-3cf8-a7c6e6d22331
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/view-events.md
 ---
 
-# Viewing Microsoft Teams Rooms events - Microsoft Teams | Microsoft Learn
+# Viewing Microsoft Teams Rooms events - Microsoft Teams
 
 The Event feed in the Teams Rooms Pro Management portal is the way to view and highlight room events that have happened in the past. The event feed is the central place to view historical occurrences, like poor calls, user-reported issues, and other information.
 

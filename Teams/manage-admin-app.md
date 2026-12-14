@@ -1,59 +1,50 @@
 ---
-layout: Conceptual
 title: Manage Microsoft 365 for your organization with the Admin app in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage Microsoft 365 for your organization directly from the Admin app in Microsoft Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-admin-app
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a0cec583-b400-7ac7-1e32-42233b88d66a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.reviewer: 
-ms.date: 2026-07-20T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-07-20T00:00:00Z
 audience: Admin
-description: Learn how to manage Microsoft 365 for your organization directly from the Admin app in Microsoft Teams
 ms.collection:
 - M365-collaboration
 - Teams_ITAdmin_Help
 - teams-1p-app-admin
-f1.keywords:
-- CSH
-ms.custom:
-- M365-collaboration
+f1.keywords: CSH
+ms.custom: M365-collaboration
 ms.localizationpriority: high
 search.appverid: MET150
-locale: en-us
 document_id: 7d35393b-2e81-a3b8-69e1-5535f93b68b6
 document_version_independent_id: 7d35393b-2e81-a3b8-69e1-5535f93b68b6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-admin-app.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-admin-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-admin-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: a0cec583-b400-7ac7-1e32-42233b88d66a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-admin-app.md
 ---
 
-# Manage Microsoft 365 for your organization with the Admin app in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage Microsoft 365 for your organization with the Admin app in Microsoft Teams - Microsoft Teams
 
 Important
 

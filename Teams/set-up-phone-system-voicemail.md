@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up Cloud Voicemail - Microsoft Teams | Microsoft Learn
+description: Learn how to set up Cloud Voicemail for your users.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/set-up-phone-system-voicemail
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 58f8c487-3aa7-6ccf-6287-9ded624dc6fe
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: vijurtse
-ms.date: 2026-03-15T00:00:00.0000000Z
+ms.date: 2026-03-15T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.assetid: 9c590873-b014-4df3-9e27-1bb97322a79d
 ms.tgt.pltfrm: cloud
@@ -26,39 +29,25 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-ms.custom:
-- Phone System
-description: Learn how to set up Cloud Voicemail for your users.
-locale: en-us
+f1.keywords: CSH
+ms.custom: Phone System
 document_id: 8228f9b2-a7de-abb4-6f41-70db0b3af155
 document_version_independent_id: 8fd9fafb-dd76-59a8-e609-56f06d539a31
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/set-up-phone-system-voicemail.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-phone-system-voicemail
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/set-up-phone-system-voicemail.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf9b82c5-b6dc-45f3-b005-b1bc5fc03bea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0c85d34e-bfd2-4466-957c-f0b61e9692df
-platformId: 58f8c487-3aa7-6ccf-6287-9ded624dc6fe
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/set-up-phone-system-voicemail.md
 ---
 
-# Set up Cloud Voicemail - Microsoft Teams | Microsoft Learn
+# Set up Cloud Voicemail - Microsoft Teams
 
 This article is for Microsoft 365 administrators who want to set up Cloud Voicemail for their users.
 

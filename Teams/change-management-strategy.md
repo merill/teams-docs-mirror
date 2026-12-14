@@ -1,57 +1,46 @@
 ---
-layout: Conceptual
 title: Create a change management strategy - Microsoft Teams | Microsoft Learn
+description: Create a change management strategy for Microsoft Teams by identifying key stakeholders, business outcomes, success measures, and management of your campaign.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/change-management-strategy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: a5582f84-4fb7-f8ca-09aa-2ef6a82c883d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.reviewer: 
-author: officedocspr5
-ms.author: odocspr
+ms.reviewer: ''
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2017-09-25T00:00:00.0000000Z
+ms.date: 2017-09-25T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Create a change management strategy for Microsoft Teams by identifying key stakeholders, business outcomes, success measures, and management of your campaign.
+f1.keywords: NOCSH
 ms.custom: seo-marvel-mar2020
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 6ce8c247-53fc-cde1-0800-9f9f750ac3d0
 document_version_independent_id: 182e0230-1465-bd35-07ff-d9cc5e013104
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/change-management-strategy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: change-management-strategy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/change-management-strategy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: a5582f84-4fb7-f8ca-09aa-2ef6a82c883d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/change-management-strategy.md
 ---
 
-# Create a change management strategy - Microsoft Teams | Microsoft Learn
+# Create a change management strategy - Microsoft Teams
 
 A change management strategy for end-user awareness and adoption of new technologies is critical to the successful rollout of any new technology in an organization. Successful completion of this effort will ensure user adoption and satisfaction of the new experience. The steps identified below can be altered depending on the size of your organization but ensure a sustained level of communication with stakeholders, champions, IT administrators, and users is key to landing a successful change.
 

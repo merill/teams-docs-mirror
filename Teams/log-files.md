@@ -1,54 +1,46 @@
 ---
-layout: Conceptual
 title: Collect log files for monitoring and troubleshooting in Teams - Microsoft Teams | Microsoft Learn
+description: Learn about collecting Teams logs for support engineers, where they can be found, and how they can help with monitoring and troubleshooting.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/log-files
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b75c6931-6fea-9946-925e-9ab69efe560a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: mastank
-ms.date: 2024-09-11T00:00:00.0000000Z
+ms.date: 2024-09-11T00:00:00Z
 audience: admin
 ms.topic: troubleshooting
 ms.service: msteams
 ms.subservice: msteams-admin
-f1.keywords:
-- NOCSH
-ms.collection:
-- M365-collaboration
-ms.custom:
-- asset-status-active
+f1.keywords: NOCSH
+ms.collection: M365-collaboration
+ms.custom: asset-status-active
 search.appverid: MET150
-description: Learn about collecting Teams logs for support engineers, where they can be found, and how they can help with monitoring and troubleshooting.
-locale: en-us
 document_id: 97d5e6d3-b7e0-d79f-0dea-ed423186a157
 document_version_independent_id: ec6e68aa-552f-ab45-3c8e-92eff526b173
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/log-files.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: log-files
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/log-files.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b75c6931-6fea-9946-925e-9ab69efe560a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/log-files.md
 ---
 
-# Collect log files for monitoring and troubleshooting in Teams - Microsoft Teams | Microsoft Learn
+# Collect log files for monitoring and troubleshooting in Teams - Microsoft Teams
 
 There are two types of logs that are automatically created upon request, which can be used to assist Microsoft support in troubleshooting Teams.
 

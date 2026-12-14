@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Configure Teams Phone Mobile - Microsoft Teams | Microsoft Learn
+description: Learn how to configure Teams Phone Mobile.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/operator-connect-mobile-configure
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 10f318f8-3c65-05e5-b1bc-591d2efc79ca
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
-ms.date: 2026-08-21T00:00:00.0000000Z
+ms.date: 2026-08-21T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
@@ -23,34 +26,26 @@ ms.collection:
 - Tier1
 ms.reviewer: odocspr
 search.appverid: MET150
-description: Learn how to configure Teams Phone Mobile.
 ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-jun2020
-locale: en-us
 document_id: f1078542-b649-6ce2-786a-c527babadc3c
 document_version_independent_id: f1078542-b649-6ce2-786a-c527babadc3c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/operator-connect-mobile-configure.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: operator-connect-mobile-configure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/operator-connect-mobile-configure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 10f318f8-3c65-05e5-b1bc-591d2efc79ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/operator-connect-mobile-configure.md
 ---
 
-# Configure Teams Phone Mobile - Microsoft Teams | Microsoft Learn
+# Configure Teams Phone Mobile - Microsoft Teams
 
 This article is for administrators and IT professionals who are configuring Microsoft Teams Phone Mobile. Before configuring Teams Phone Mobile, be sure to read [Plan for Teams Phone Mobile](operator-connect-mobile-plan) for information about benefits, requirements, and licensing.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Remove an external chat from a user's view in Microsoft Teams (admin) - Microsoft Teams | Microsoft Learn
+description: Admin instructions for how to remove chat from a user external to an organization
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/security-remove-external-chat
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2f4b01cc-bcc2-eb30-1b1f-439ad7e9e1dc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,45 +14,33 @@ recommendations: true
 author: Dansimp
 ms.author: dansimp
 manager: dansimp
-ms.date: 2023-12-01T00:00:00.0000000Z
+ms.date: 2023-12-01T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.reviewer: 
+ms.reviewer: ''
 audience: admin
-ms.collection:
-- trust-pod
-description: Admin instructions for how to remove chat from a user external to an organization
+ms.collection: trust-pod
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
-locale: en-us
+f1.keywords: CSH
 document_id: 92132c8d-8a5f-7e78-313a-c2521b248c3d
 document_version_independent_id: 92132c8d-8a5f-7e78-313a-c2521b248c3d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/security-remove-external-chat.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: security-remove-external-chat
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/security-remove-external-chat.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/12ed19f9-ebdf-4c8a-8bcd-7a681836774d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3a764584-4f97-452b-8f1d-36f19b12f6ae
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 2f4b01cc-bcc2-eb30-1b1f-439ad7e9e1dc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/security-remove-external-chat.md
 ---
 
-# Remove an external chat from a user's view in Microsoft Teams (admin) - Microsoft Teams | Microsoft Learn
+# Remove an external chat from a user's view in Microsoft Teams (admin) - Microsoft Teams
 
 As a tenant administrator, you can use the new [RemoveAllAccessForUser](/en-us/graph/api/chat-removeallaccessforuser) Graph API to remove an externally initiated chat from your user’s view.
 
@@ -186,7 +177,9 @@ Connect-MgGraph -Scopes "Application.ReadWrite.All", "DelegatedPermissionGrant.R
 # Get client app info
 $App = Get-MgApplication -Filter "DisplayName eq 'RemoveAllAccessForUserApp'"
 $createAppParams = @{
-    publicClient = @{	redirectUris = "https://login.microsoftonline.com/common/oauth2/nativeclient"}
+    publicClient = @{
+		redirectUris = "https://login.microsoftonline.com/common/oauth2/nativeclient"
+	}
 }
  
 # If client app is not found. Create it
@@ -226,7 +219,11 @@ $AuthHeader = @{
 $apiUrl = "https://graph.microsoft.com/beta/chats/$ThreadId/removeAllAccessForUser"
  
 # Prepare request body
-$Body = @{user = @{	id = "$UserId"	tenantId = "$TenantId"}
+$Body = @{
+	user = @{
+		id = "$UserId"
+		tenantId = "$TenantId"
+	}
 }
  
 $Body = $Body | ConvertTo-Json

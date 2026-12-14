@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Migrating from Skype for Business Online Connector to the Teams PowerShell module - Microsoft Teams | Microsoft Learn
+description: Learn how to move from Skype for Business Online Connector to the Teams PowerShell module to manage Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-powershell-move-from-sfbo
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3e607939-dbc0-063c-fc2c-4c2ee11e328b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,41 +14,30 @@ recommendations: true
 author: pbafna03
 ms.author: pbafna
 ms.reviewer: pbafna
-ms.date: 2020-10-14T00:00:00.0000000Z
+ms.date: 2020-10-14T00:00:00Z
 manager: sshastri
 ms.topic: upgrade-and-migration-article
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.collection:
-- M365-collaboration
-description: Learn how to move from Skype for Business Online Connector to the Teams PowerShell module to manage Teams.
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 09f27c0e-15db-920c-dee9-824bcab166cc
 document_version_independent_id: c0bd47ae-da8c-b466-4e05-5c97b055ee9b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-powershell-move-from-sfbo.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-powershell-move-from-sfbo
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-powershell-move-from-sfbo.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-platformId: 3e607939-dbc0-063c-fc2c-4c2ee11e328b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-powershell-move-from-sfbo.md
 ---
 
-# Migrating from Skype for Business Online Connector to the Teams PowerShell module - Microsoft Teams | Microsoft Learn
+# Migrating from Skype for Business Online Connector to the Teams PowerShell module - Microsoft Teams
 
 Teams PowerShell Module provides a complete set of cmdlets for managing Teams directly from the PowerShell command line. Administrators don't require Skype For Business Online Connector for their Teams administration.
 

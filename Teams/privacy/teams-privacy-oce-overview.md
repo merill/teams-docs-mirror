@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Optional Connected Experiences - Microsoft Teams | Microsoft Learn
+description: This article outlines the optional connected experiences you see in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/privacy/teams-privacy-oce-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ee10791b-d388-0c35-f681-10e47086f30c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -20,34 +23,26 @@ ms.collection:
 - privacy-teams
 - must-keep
 ms.reviewer: stbyer
-ms.date: 2024-10-18T00:00:00.0000000Z
+ms.date: 2024-10-18T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-description: This article outlines the optional connected experiences you see in Microsoft Teams.
-locale: en-us
 document_id: cacc4104-a554-02ee-144e-d9d290b0d0ae
 document_version_independent_id: 1451de57-ddf8-38b9-7878-6a58f325a6d3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/privacy/teams-privacy-oce-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/teams-privacy-oce-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/privacy/teams-privacy-oce-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ee10791b-d388-0c35-f681-10e47086f30c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/privacy/teams-privacy-oce-overview.md
 ---
 
-# Teams Optional Connected Experiences - Microsoft Teams | Microsoft Learn
+# Teams Optional Connected Experiences - Microsoft Teams
 
 If you have a work or school account, your organization's admin may have provided you with the ability to use one or more cloud-backed services (also referred to as "optional connected experiences") while using Microsoft Teams, like GIPHY and/or URL Preview service. These cloud-backed services are optional. Whether you use them is up to you. They're offered to you under terms that differ from the [Microsoft Product Terms](https://www.microsoft.com/licensing/docs/view/Product-Terms), as described separately for each optional service. This article lists our Teams cloud-backed services.
 

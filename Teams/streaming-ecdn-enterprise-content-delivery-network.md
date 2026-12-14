@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Enterprise content delivery networks for streaming Microsoft Teams events - Microsoft Teams | Microsoft Learn
+description: Learn about scale video delivery and enterprise content delivery networks (eCDNs) for Microsoft Teams streaming events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/streaming-ecdn-enterprise-content-delivery-network
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 35670f54-dd75-0fcb-bc2b-29414f742ab2
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,43 +18,32 @@ ms.topic: concept-article
 ms.service: msteams
 ms.subservice: teams-events
 audience: admin
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 ms.reviewer: gaurav.chawla, nguyendavid
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-ms.custom: 
-description: Learn about scale video delivery and enterprise content delivery networks (eCDNs) for Microsoft Teams streaming events.
-locale: en-us
+ms.custom: ''
 document_id: e1cd8ee0-0f3b-4c25-1221-305bd18e557a
 document_version_independent_id: e1cd8ee0-0f3b-4c25-1221-305bd18e557a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/streaming-ecdn-enterprise-content-delivery-network.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: streaming-ecdn-enterprise-content-delivery-network
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/streaming-ecdn-enterprise-content-delivery-network.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 35670f54-dd75-0fcb-bc2b-29414f742ab2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/streaming-ecdn-enterprise-content-delivery-network.md
 ---
 
-# Enterprise content delivery networks for streaming Microsoft Teams events - Microsoft Teams | Microsoft Learn
+# Enterprise content delivery networks for streaming Microsoft Teams events - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Live events
 

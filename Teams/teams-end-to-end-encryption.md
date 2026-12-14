@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage end-to-end encryption for Microsoft Teams meetings and one-to-one calls - Microsoft Teams | Microsoft Learn
+description: Learn how to manage end-to-end encryption for Microsoft Teams meetings and one-to-one calls in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-end-to-end-encryption
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 90fcbe66-852c-4efd-2cc3-e4618b685f52
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,47 +14,37 @@ recommendations: true
 author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
-ms.date: 2026-08-28T00:00:00.0000000Z
+ms.date: 2026-08-28T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: willdixon
-description: Learn how to manage end-to-end encryption for Microsoft Teams meetings and one-to-one calls in your organization.
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - purview-compliance
 - trust-pod
-ms.custom:
-- Security
-locale: en-us
+ms.custom: Security
 document_id: b601b72a-bcaa-2afd-22f7-8123856d2a97
 document_version_independent_id: b601b72a-bcaa-2afd-22f7-8123856d2a97
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-end-to-end-encryption.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-end-to-end-encryption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-end-to-end-encryption.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 90fcbe66-852c-4efd-2cc3-e4618b685f52
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-end-to-end-encryption.md
 ---
 
-# Manage end-to-end encryption for Microsoft Teams meetings and one-to-one calls - Microsoft Teams | Microsoft Learn
+# Manage end-to-end encryption for Microsoft Teams meetings and one-to-one calls - Microsoft Teams
 
 This article describes how to enable and manage end-to-end encryption (E2EE) for Teams meetings and one-to-one calls.
 

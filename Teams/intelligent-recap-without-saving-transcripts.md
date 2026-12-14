@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Intelligent recap in Teams meetings without saving transcripts - Microsoft Teams | Microsoft Learn
+description: Learn how to manage intelligent recap without transcript retention. This feature lets Copilot-licensed organizers generate AI meeting summaries without saving transcripts.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/intelligent-recap-without-saving-transcripts
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 885eedf8-382d-ed44-7ce9-c88126e433aa
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,42 +15,30 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: xiale
-ms.date: 2026-12-02T00:00:00.0000000Z
+ms.date: 2026-12-02T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 audience: admin
-ms.collection:
-- magic-ai-copilot
-f1.keywords:
-- NOCSH
-description: Learn how to manage intelligent recap without transcript retention. This feature lets Copilot-licensed organizers generate AI meeting summaries without saving transcripts.
-locale: en-us
+ms.collection: magic-ai-copilot
+f1.keywords: NOCSH
 document_id: 46f17cec-5072-318c-96e4-9e9ab0cd9ab1
 document_version_independent_id: 46f17cec-5072-318c-96e4-9e9ab0cd9ab1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/intelligent-recap-without-saving-transcripts.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: intelligent-recap-without-saving-transcripts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/intelligent-recap-without-saving-transcripts.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 885eedf8-382d-ed44-7ce9-c88126e433aa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/intelligent-recap-without-saving-transcripts.md
 ---
 
-# Intelligent recap in Teams meetings without saving transcripts - Microsoft Teams | Microsoft Learn
+# Intelligent recap in Teams meetings without saving transcripts - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Events ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Calls
 

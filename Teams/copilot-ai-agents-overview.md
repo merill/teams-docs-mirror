@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Overview of AI in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Discover which AI features are available in Microsoft Teams for your organization and how to set them up.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/copilot-ai-agents-overview
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8cc92a6f-889e-f8a8-95f4-d7ebaf4ae5fb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.reviewer: sophiapeng
-ms.date: 2025-04-02T00:00:00.0000000Z
+ms.date: 2025-04-02T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: overview
 ms.tgt.pltfrm: cloud
@@ -23,38 +26,27 @@ ms.collection:
 - M365-collaboration
 - magic-ai-copilot
 - teams-copilot
-ms.custom: 
-f1.keywords:
-- NOCSH
+ms.custom: ''
+f1.keywords: NOCSH
 ms.localizationpriority: high
 search.appverid: MET150
-description: Discover which AI features are available in Microsoft Teams for your organization and how to set them up.
-locale: en-us
 document_id: f5f739fd-c98f-1ffa-5444-63588f32d556
 document_version_independent_id: f5f739fd-c98f-1ffa-5444-63588f32d556
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/copilot-ai-agents-overview.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: copilot-ai-agents-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/copilot-ai-agents-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 8cc92a6f-889e-f8a8-95f4-d7ebaf4ae5fb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/copilot-ai-agents-overview.md
 ---
 
-# Overview of AI in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Overview of AI in Microsoft Teams - Microsoft Teams
 
 Microsoft has introduced an ever-growing catalog of AI tools and features for Microsoft Teams, starting with features like voice isolation and suggested replies. Today, this catalog includes a powerful, personal AI assistant called Copilot in Teams and task-tailored agents like Facilitator and Channel Agent.
 

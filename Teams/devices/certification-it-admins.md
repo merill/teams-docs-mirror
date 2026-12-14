@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Certification for Teams devices for IT admins and decision makers - Microsoft Teams | Microsoft Learn
+description: Learn more about certification for Teams devices for IT admins and decision makers.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/certification-it-admins
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c8d57d68-f219-21cc-5d99-24c1d3f3d4e7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: slamprianou
-ms.date: 2025-02-28T00:00:00.0000000Z
+ms.date: 2025-02-28T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: Learn more about certification for Teams devices for IT admins and decision makers.
-locale: en-us
 document_id: df23b21e-8308-c64b-c1f7-f5019a59cc3e
 document_version_independent_id: df23b21e-8308-c64b-c1f7-f5019a59cc3e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/certification-it-admins.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/certification-it-admins
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/certification-it-admins.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c8d57d68-f219-21cc-5d99-24c1d3f3d4e7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/certification-it-admins.md
 ---
 
-# Certification for Teams devices for IT admins and decision makers - Microsoft Teams | Microsoft Learn
+# Certification for Teams devices for IT admins and decision makers - Microsoft Teams
 
 ## Connect and collaborate
 

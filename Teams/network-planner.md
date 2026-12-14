@@ -1,58 +1,52 @@
 ---
-layout: Conceptual
 title: Use the Network planner for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Admin can learn how to use the Network Planner to determine network requirements for Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/network-planner
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7553c3d4-a3a1-f5d9-7801-ad41fc334805
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2026-05-26T00:00:00.0000000Z
+ms.date: 2026-05-26T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: snchatur
 audience: admin
-description: Admin can learn how to use the Network Planner to determine network requirements for Microsoft Teams.
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.networkplanner.overview
 - ms.teamsadmincenter.networkplanner.personas
 - seo-marvel-apr2020
-locale: en-us
 document_id: 18f0a6ad-85d4-1d26-2e7c-496f0699e418
 document_version_independent_id: c1283d82-a691-19aa-9fb9-be51031f0f39
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/network-planner.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: network-planner
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/network-planner.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7553c3d4-a3a1-f5d9-7801-ad41fc334805
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/network-planner.md
 ---
 
-# Use the Network planner for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Use the Network planner for Microsoft Teams - Microsoft Teams
 
 Network Planner is a new tool that is available in the Teams admin center. It can be found by going to **Planning** &gt; **Network planner**. In just a few steps, the Network Planner can help you determine and organize network requirements for connecting Microsoft Teams users across your organization. When you provide your network details and Teams usage, the Network Planner calculates your network requirements for deploying Teams and cloud voice across your organization's physical locations.
 

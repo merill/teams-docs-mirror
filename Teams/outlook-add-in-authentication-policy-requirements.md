@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Admin - Authentication requirements and functionality of the Teams Meeting add-in in Outlook - Microsoft Teams | Microsoft Learn
+description: IT Admins - Learn about the requirements and policy settings for the Teams Meeting add-in in Outlook
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/outlook-add-in-authentication-policy-requirements
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 23245b85-a087-8b6b-b9d6-44c256958870
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,44 +19,32 @@ ms.topic: article
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: jessica.wilczek, mfoland
-ms.date: 2025-06-25T00:00:00.0000000Z
+ms.date: 2025-06-25T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-description: IT Admins - Learn about the requirements and policy settings for the Teams Meeting add-in in Outlook
-f1.keywords:
-- CSH
-ms.custom:
-- NewAdminCenter_Update
+f1.keywords: CSH
+ms.custom: NewAdminCenter_Update
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - Tier2
-locale: en-us
 document_id: 5f21f255-fc67-ccb2-d786-795b902678c5
 document_version_independent_id: 5f21f255-fc67-ccb2-d786-795b902678c5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/outlook-add-in-authentication-policy-requirements.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: outlook-add-in-authentication-policy-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/outlook-add-in-authentication-policy-requirements.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: 23245b85-a087-8b6b-b9d6-44c256958870
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/outlook-add-in-authentication-policy-requirements.md
 ---
 
-# Admin - Authentication requirements and functionality of the Teams Meeting add-in in Outlook - Microsoft Teams | Microsoft Learn
+# Admin - Authentication requirements and functionality of the Teams Meeting add-in in Outlook - Microsoft Teams
 
 The Teams Meeting add-in lets users schedule a Teams meeting from Outlook. This add-in is available for Outlook on Windows, Mac, web, and mobile. The add-in is for scheduled meetings with specific participants, not for meetings in a channel. Your users must schedule channel meetings within Teams.
 

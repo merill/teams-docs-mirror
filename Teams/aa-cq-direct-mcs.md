@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Setup - Voice enable Microsoft Copilot Studio agents - Microsoft Teams | Microsoft Learn
+description: Learn how to voice enable Microsoft Copilot Studio agents through Teams Phone by setting up an AI Agent resource account in the Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-direct-mcs
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b395d135-7481-fe0b-75df-942e41400b1a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: iris-su
 ms.author: irisasu
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,42 +28,29 @@ ms.collection:
 - tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - Phone System
 - seo-marvel-apr2020
 customer-intent: As a Teams Administrator, I want to learn about voice enabling my Microsoft Copilot Studio agents through Microsoft Teams Phone so I know when and how to use them within my organization.
-description: Learn how to voice enable Microsoft Copilot Studio agents through Teams Phone by setting up an AI Agent resource account in the Teams admin center.
-locale: en-us
 document_id: 6873e8c6-7bcd-1509-0394-a60c8f2666e4
 document_version_independent_id: 6873e8c6-7bcd-1509-0394-a60c8f2666e4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-direct-mcs.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-direct-mcs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-direct-mcs.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c389ea6b-b6a0-46df-93a1-1e21f25e19e7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ada1b6-705b-4ed7-aad0-bffd1bd03dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-platformId: b395d135-7481-fe0b-75df-942e41400b1a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-direct-mcs.md
 ---
 
-# Setup - Voice enable Microsoft Copilot Studio agents - Microsoft Teams | Microsoft Learn
+# Setup - Voice enable Microsoft Copilot Studio agents - Microsoft Teams
 
 ## Planning and licensing review
 

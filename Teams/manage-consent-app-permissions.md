@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Grant and manage consent to Teams app permissions - Microsoft Teams | Microsoft Learn
+description: Manage consent to Teams apps permissions to access the required org information.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-consent-app-permissions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c86aba17-452e-4de2-e1e5-dc92a9e45fe3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -21,39 +24,28 @@ ms.collection:
 - M365-collaboration
 - Tier1
 search.appverid: MET150
-ms.date: 2026-09-07T00:00:00.0000000Z
+ms.date: 2026-09-07T00:00:00Z
 ms.reviewer: Orion.OMalley
-description: Manage consent to Teams apps permissions to access the required org information.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: bf5cd6bd-409d-109e-b928-7d69b265e2ad
 document_version_independent_id: bf5cd6bd-409d-109e-b928-7d69b265e2ad
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-consent-app-permissions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-consent-app-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-consent-app-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: c86aba17-452e-4de2-e1e5-dc92a9e45fe3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-consent-app-permissions.md
 ---
 
-# Grant and manage consent to Teams app permissions - Microsoft Teams | Microsoft Learn
+# Grant and manage consent to Teams app permissions - Microsoft Teams
 
 Using Teams apps can provide an incredible boost to the productivity of and collaboration between your organization's users. Teams apps bring information to your users without any context switching and help them do great work. As an admin, you play a critical role in empowering your users with the right type of apps while balancing your company's need for security and compliance. Once you decide to approve the use of an app, ensure that the app adoption is smooth for the users.
 

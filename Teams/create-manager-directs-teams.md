@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Create people manager teams in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use a PowerShell script to create a team for each manager with their directs as team members.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/create-manager-directs-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: af76d0a2-c2d8-e888-d616-4a57de9f1c77
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: pbethi
-ms.date: 2025-03-13T00:00:00.0000000Z
+ms.date: 2025-03-13T00:00:00Z
 author: officedocspr5
 ms.author: odocspr
 manager: jtremper
@@ -17,41 +20,31 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-chat
 audience: admin
-description: Learn how to use a PowerShell script to create a team for each manager with their directs as team members.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.custom:
 - chat-teams-channels-revamp
 - has-azure-ad-ps-ref, azure-ad-ref-level-one-done
 - teams-chat-and-channels
-ms.collection:
-- M365-collaboration
-locale: en-us
+ms.collection: M365-collaboration
 document_id: 6599136d-7882-4a01-e00c-600ea3c7acbb
 document_version_independent_id: 824a153c-285f-ba54-a478-141b9502386b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/create-manager-directs-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: create-manager-directs-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/create-manager-directs-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: af76d0a2-c2d8-e888-d616-4a57de9f1c77
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/create-manager-directs-teams.md
 ---
 
-# Create people manager teams in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Create people manager teams in Microsoft Teams - Microsoft Teams
 
 When you roll out Microsoft Teams, rather than launching with a "blank slate" (no teams or channels), we strongly recommend that you set up a base framework of teams and channels. This helps to prevent "team sprawl," where users create numerous teams when they should be creating channels in existing teams.
 

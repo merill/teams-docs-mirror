@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Outbound call restrictions - Audio Conferencing & PSTN calls - Microsoft Teams | Microsoft Learn
+description: Administrators can control the type of audio conferencing and end-user PSTN calls that users can make.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/outbound-calling-restriction-policies
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0f3e8830-2b67-b3c5-1d7c-dc730f894763
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: oscarr
-ms.date: 2026-11-03T00:00:00.0000000Z
+ms.date: 2026-11-03T00:00:00Z
 ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
@@ -23,40 +26,27 @@ ms.collection:
 - m365initiative-meetings
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - seo-marvel-mar2020
-description: Administrators can control the type of audio conferencing and end-user PSTN calls that users can make.
-locale: en-us
 document_id: 305a21ef-6e99-3f0d-99a0-990489a93715
 document_version_independent_id: 5edc67ee-0d68-50a3-fafd-f764d8762fa5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/outbound-calling-restriction-policies.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: outbound-calling-restriction-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/outbound-calling-restriction-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 0f3e8830-2b67-b3c5-1d7c-dc730f894763
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/outbound-calling-restriction-policies.md
 ---
 
-# Outbound call restrictions - Audio Conferencing & PSTN calls - Microsoft Teams | Microsoft Learn
+# Outbound call restrictions - Audio Conferencing & PSTN calls - Microsoft Teams
 
 As an admin, you can use outbound call controls to restrict the types of audio conferencing and end-user Public Switched Telephone Network (PSTN) calls that users in your organization can make.
 

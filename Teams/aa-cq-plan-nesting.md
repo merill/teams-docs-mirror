@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Planning - Nested Call Flows - Microsoft Teams | Microsoft Learn
+description: Learn how to nest Teams Phone Agents, auto attendants, and call queues to build multi-level call flows, with or without resource accounts.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-nesting
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 02345430-8b3a-1621-5c1f-8c11f13bab89
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -17,14 +20,13 @@ ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-calling
 audience: Admin
-ms.date: 2026-11-30T00:00:00.0000000Z
+ms.date: 2026-11-30T00:00:00Z
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - highpri
 - tier1
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.autoattendants.overview
 - ms.teamsadmincenter.callqueues.overview
@@ -33,33 +35,23 @@ ms.custom:
 ms.localizationpriority: medium
 search.appverid: MET150
 customer-intent: As a Teams Administrator, I want to learn how to nest Teams Phone Agents, Auto Attendants, and Call Queues within my organization, and the implications of the various methods.
-description: Learn how to nest Teams Phone Agents, auto attendants, and call queues to build multi-level call flows, with or without resource accounts.
-locale: en-us
 document_id: 8c9acdb2-1fea-fa50-72e2-22c8eebc3b44
 document_version_independent_id: 8c9acdb2-1fea-fa50-72e2-22c8eebc3b44
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-plan-nesting.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: aa-cq-plan-nesting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/aa-cq-plan-nesting.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b5267373-9b61-4d5a-a4ac-5d03f8f8800f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bcd4f3ef-c612-47a8-aa4a-7f9bedc3a98c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 02345430-8b3a-1621-5c1f-8c11f13bab89
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/aa-cq-plan-nesting.md
 ---
 
-# Planning - Nested Call Flows - Microsoft Teams | Microsoft Learn
+# Planning - Nested Call Flows - Microsoft Teams
 
 This article is for IT pros and administrators who want to link Teams Phone Agents, Auto Attendants, and Call Queues to build multi-level call flows.
 

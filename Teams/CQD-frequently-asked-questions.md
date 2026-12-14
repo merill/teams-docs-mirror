@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Call Quality Dashboard (CQD) Frequently asked questions (FAQ) - Microsoft Teams | Microsoft Learn
+description: Read frequently asked questions (FAQ) and answers about Microsoft Teams Call Quality Dashboard (CQD).
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/cqd-frequently-asked-questions
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4e327a68-8589-e78b-9880-0b23698b93ce
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: mikedav, siunies, gageames, jamp
-ms.date: 2026-06-16T00:00:00.0000000Z
+ms.date: 2026-06-16T00:00:00Z
 ms.topic: faq
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,38 +27,27 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom:
 - Reporting
 - seo-marvel-apr2020
-description: Read frequently asked questions (FAQ) and answers about Microsoft Teams Call Quality Dashboard (CQD).
-locale: en-us
 document_id: 5de72ba4-417f-b90d-6cf4-1af9fbbce5f1
 document_version_independent_id: 94abea2e-541a-3d3c-c9da-f8544bbc98d1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/CQD-frequently-asked-questions.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cqd-frequently-asked-questions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/CQD-frequently-asked-questions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 4e327a68-8589-e78b-9880-0b23698b93ce
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/CQD-frequently-asked-questions.md
 ---
 
-# Call Quality Dashboard (CQD) Frequently asked questions (FAQ) - Microsoft Teams | Microsoft Learn
+# Call Quality Dashboard (CQD) Frequently asked questions (FAQ) - Microsoft Teams
 
 ## Frequently asked questions
 

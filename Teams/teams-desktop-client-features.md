@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams desktop client features not available in the web client - Microsoft Teams | Microsoft Learn
+description: Learn about the features differences between the Teams client for desktop and the Teams web client, what's available in the desktop client and unavailable in the web client.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-desktop-client-features
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7de4c53b-54bb-c5f8-33f5-4a5290d3b215
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,42 +15,32 @@ author: MicrosoftHeidi
 ms.author: heidip
 manager: jtremper
 ms.topic: article
-ms.date: 2026-09-01T00:00:00.0000000Z
+ms.date: 2026-09-01T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.reviewer: sburkman
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn about the features differences between the Teams client for desktop and the Teams web client, what's available in the desktop client and unavailable in the web client.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-locale: en-us
 document_id: 58f02f36-39dd-c01b-94bb-2f1cd63638d1
 document_version_independent_id: 58f02f36-39dd-c01b-94bb-2f1cd63638d1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-desktop-client-features.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-desktop-client-features
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-desktop-client-features.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7de4c53b-54bb-c5f8-33f5-4a5290d3b215
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-desktop-client-features.md
 ---
 
-# Teams desktop client features not available in the web client - Microsoft Teams | Microsoft Learn
+# Teams desktop client features not available in the web client - Microsoft Teams
 
 Not all features available in Microsoft Teams desktop clients are available on Teams for Web. Here are the primary features currently unavailable on the web client.
 

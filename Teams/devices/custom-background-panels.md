@@ -1,9 +1,11 @@
 ---
-layout: Conceptual
 title: Set up and manage custom backgrounds on Teams panels - Microsoft Teams | Microsoft Learn
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/custom-background-panels
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 185c347c-baf1-59d2-ff9a-141c9d2308dd
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +14,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: eviegrimshaw
-ms.date: 2026-09-29T00:00:00.0000000Z
+ms.date: 2026-09-29T00:00:00Z
 ms.topic: install-set-up-deploy
 audience: Admin
 ms.service: msteams
@@ -21,35 +23,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: ''
-locale: en-us
 document_id: 5f160b25-ca9f-0cfd-fd60-5e05e4520c1a
 document_version_independent_id: 5f160b25-ca9f-0cfd-fd60-5e05e4520c1a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/custom-background-panels.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/custom-background-panels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/custom-background-panels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 185c347c-baf1-59d2-ff9a-141c9d2308dd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/custom-background-panels.md
 ---
 
-# Set up and manage custom backgrounds on Teams panels - Microsoft Teams | Microsoft Learn
+# Set up and manage custom backgrounds on Teams panels - Microsoft Teams
 
 You can create custom background images for your Teams panel devices to showcase your brand or to provide instructions and support information to Teams panels users. For example, you can add your company logo, custom QR codes, a help URL link, or other organization information.
 

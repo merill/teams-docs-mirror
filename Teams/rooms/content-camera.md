@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Learn how to set up content cameras - Microsoft Teams | Microsoft Learn
+description: Use a content camera in Microsoft Teams Rooms that interacts with image-processing software to allow presenters to draw on an analog whiteboard.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/content-camera
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2fb5495e-8d11-785e-5ada-3725f59ce387
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: leungsam
-ms.date: 2024-08-20T00:00:00.0000000Z
+ms.date: 2024-08-20T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -21,36 +24,26 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-ms.custom:
-- seo-marvel-mar2020
-description: Use a content camera in Microsoft Teams Rooms that interacts with image-processing software to allow presenters to draw on an analog whiteboard.
-locale: en-us
+ms.custom: seo-marvel-mar2020
 document_id: b06af4b9-8034-c287-b30c-ca009b8549c1
 document_version_independent_id: bf2e1bd9-9b86-68a9-42dd-89001bedf0cd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/content-camera.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/content-camera
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/content-camera.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 2fb5495e-8d11-785e-5ada-3725f59ce387
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/content-camera.md
 ---
 
-# Learn how to set up content cameras - Microsoft Teams | Microsoft Learn
+# Learn how to set up content cameras - Microsoft Teams
 
 You can now use a content camera with a Microsoft Teams Rooms system. A content camera interacts with special image-processing software and a whiteboard to allow a presenter to draw on an analog whiteboard and share the content with remote participants.
 

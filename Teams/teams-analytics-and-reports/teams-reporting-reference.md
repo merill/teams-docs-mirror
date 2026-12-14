@@ -1,21 +1,24 @@
 ---
-layout: Conceptual
 title: Microsoft Teams analytics and reporting - Microsoft Teams | Microsoft Learn
+description: In this article, learn about the Teams reports that are available in the Microsoft Teams admin center.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/teams-reporting-reference
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e32510e0-59dc-52f2-d806-873c7c82e95f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: odocspr
-author: officedocspr5
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.date: 2026-08-03T00:00:00.0000000Z
+ms.date: 2026-08-03T00:00:00Z
 f1.keywords:
 - NOCSH
 - ms.teamsadmincenter.analyticsandreports.overview
@@ -24,32 +27,24 @@ search.appverid: MET150
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-description: In this article, learn about the Teams reports that are available in the Microsoft Teams admin center.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 78ade1a4-092c-1132-44df-ee2c683fdd33
 document_version_independent_id: 396b1aee-2f40-9895-9b00-07e38d11d31b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-analytics-and-reports/teams-reporting-reference.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-analytics-and-reports/teams-reporting-reference
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-analytics-and-reports/teams-reporting-reference.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e32510e0-59dc-52f2-d806-873c7c82e95f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-analytics-and-reports/teams-reporting-reference.md
 ---
 
-# Microsoft Teams analytics and reporting - Microsoft Teams | Microsoft Learn
+# Microsoft Teams analytics and reporting - Microsoft Teams
 
 An analytics and reporting experience for Microsoft Teams is available in the Microsoft Teams admin center. You can run different reports to get insights into how users in your organization are using Teams. For example, you can see how many users communicate through channel and chat messages and the kinds of devices they use to connect to Teams. Your organization can use the information from the reports to better understand usage patterns, help make business decisions, and inform training and communication efforts.
 

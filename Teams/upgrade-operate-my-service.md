@@ -1,55 +1,49 @@
 ---
-layout: Conceptual
 title: Operations for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Tasks and activities required for Teams service management, including monitoring service health, and assessing and ensuring network quality and usage
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/upgrade-operate-my-service
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3b797fe7-e60d-7b7d-6ecf-a23cb85bcf91
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: landerl
-ms.date: 2018-06-04T00:00:00.0000000Z
-description: Tasks and activities required for Teams service management, including monitoring service health, and assessing and ensuring network quality and usage
+ms.date: 2018-06-04T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom: Teams-upgrade-guidance
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
-locale: en-us
 document_id: 0d740bef-f87f-3120-a11b-8b0a9f54ebc6
 document_version_independent_id: b7baaf84-dfac-cfd2-d3fa-1c130e97e926
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/upgrade-operate-my-service.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: upgrade-operate-my-service
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/upgrade-operate-my-service.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3b797fe7-e60d-7b7d-6ecf-a23cb85bcf91
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/upgrade-operate-my-service.md
 ---
 
-# Operations for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Operations for Microsoft Teams - Microsoft Teams
 
 ![Upgrade journey diagram, emphasizing the Operational Excellence stage.](media/upgrade-banner-op-excellence.png)
 

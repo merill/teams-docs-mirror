@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Adobe Acrobat as a default PDF viewer in Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to set Adobe Acrobat as a default PDF viewer to view and edit PDF files in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/adobe-acrobat-pdf-viewer-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 17e65db4-b4e0-d5c3-ba19-35fd94f1e860
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -15,39 +18,31 @@ ms.topic: how-to
 ms.service: msteams
 audience: admin
 ms.subservice: teams-apps
-ms.date: 2026-05-29T00:00:00.0000000Z
+ms.date: 2026-05-29T00:00:00Z
 ms.collection:
 - Teams_ITAdmin_Help
 - M365-collaboration
 ms.reviewer: mbmanoj
-search.appverid: 
-f1keywords: 
-description: Learn how to set Adobe Acrobat as a default PDF viewer to view and edit PDF files in Microsoft Teams.
+search.appverid: ''
+f1keywords: ''
 ms.localizationpriority: medium
-locale: en-us
 document_id: 6e4c946e-ec50-995e-87ec-4de4ec9009fd
 document_version_independent_id: 6e4c946e-ec50-995e-87ec-4de4ec9009fd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/adobe-acrobat-pdf-viewer-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: adobe-acrobat-pdf-viewer-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/adobe-acrobat-pdf-viewer-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 17e65db4-b4e0-d5c3-ba19-35fd94f1e860
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/adobe-acrobat-pdf-viewer-teams.md
 ---
 
-# Adobe Acrobat as a default PDF viewer in Teams - Microsoft Teams | Microsoft Learn
+# Adobe Acrobat as a default PDF viewer in Teams - Microsoft Teams
 
 Note
 

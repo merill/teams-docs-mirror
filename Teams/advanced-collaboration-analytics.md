@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Advanced collaboration analytics for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about the collaboration activity reports in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/advanced-collaboration-analytics
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d984177b-a10d-5b06-bbfa-ccd3bcdbddaf
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,43 +15,34 @@ ms.author: jtremper
 author: jacktremper
 manager: pamgreen
 ms.reviewer: izzychun, charup
-ms.date: 2023-11-10T00:00:00.0000000Z
+ms.date: 2023-11-10T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: meetings
 audience: Admin
-ms.collection: 
-f1.keywords:
-- NOCSH
-ms.custom: 
+ms.collection: ''
+f1.keywords: NOCSH
+ms.custom: ''
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about the collaboration activity reports in Microsoft Teams.
-locale: en-us
 document_id: 017ec31e-d060-ba0f-2463-4383cae6e596
 document_version_independent_id: 017ec31e-d060-ba0f-2463-4383cae6e596
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/advanced-collaboration-analytics.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: advanced-collaboration-analytics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/advanced-collaboration-analytics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d984177b-a10d-5b06-bbfa-ccd3bcdbddaf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/advanced-collaboration-analytics.md
 ---
 
-# Advanced collaboration analytics for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Advanced collaboration analytics for Microsoft Teams - Microsoft Teams
 
 ![Information icon.](media/info.png)**Some features described in this article require [Teams Premium](/en-us/MicrosoftTeams/enhanced-teams-experience).**
 

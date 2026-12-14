@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams dial pad access - Microsoft Teams | Microsoft Learn
+description: Learn about how to validate configuration requirements to display a dial pad in the Teams client so that users can make telephone calls.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/dial-pad-configuration
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2398392f-6348-a5d7-1125-672243206a80
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: roykuntz
-ms.date: 2025-05-08T00:00:00.0000000Z
+ms.date: 2025-05-08T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,33 +27,24 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: Learn about how to validate configuration requirements to display a dial pad in the Teams client so that users can make telephone calls.
-locale: en-us
+f1.keywords: NOCSH
 document_id: e994851c-2be6-6a89-fce5-f9238ce4796b
 document_version_independent_id: e4e6be9d-1128-31b8-be3e-adfd9817b4d8
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/dial-pad-configuration.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dial-pad-configuration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/dial-pad-configuration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 2398392f-6348-a5d7-1125-672243206a80
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/dial-pad-configuration.md
 ---
 
-# Teams dial pad access - Microsoft Teams | Microsoft Learn
+# Teams dial pad access - Microsoft Teams
 
 In the Calls app of the Teams client, a dial pad enables users to enter phone numbers to make external telephone calls. The dial pad is available for users with a Teams Phone license, provided they're configured properly.
 

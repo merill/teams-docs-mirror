@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Shared Calling scenario - Microsoft Teams | Microsoft Learn
+description: This article provides an example scenario for configuring Shared Calling.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/shared-calling-scenario
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ae442249-da28-825a-6794-ff8f84287a75
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: roykuntz, jastark
-ms.date: 2025-04-01T00:00:00.0000000Z
+ms.date: 2025-04-01T00:00:00Z
 author: mkbond007
 ms.author: mabond
 manager: pamgreen
@@ -25,35 +28,24 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-ms.custom:
-- Phone System
-description: This article provides an example scenario for configuring Shared Calling.
-locale: en-us
+ms.custom: Phone System
 document_id: e46588c3-1978-1499-370d-d068bc15058e
 document_version_independent_id: e46588c3-1978-1499-370d-d068bc15058e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/shared-calling-scenario.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: shared-calling-scenario
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/shared-calling-scenario.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: ae442249-da28-825a-6794-ff8f84287a75
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/shared-calling-scenario.md
 ---
 
-# Shared Calling scenario - Microsoft Teams | Microsoft Learn
+# Shared Calling scenario - Microsoft Teams
 
 Before reading this article, be sure you've read [Plan for Shared Calling](shared-calling-plan) and [Configure Shared Calling](shared-calling-setup). These articles describe licensing requirements, prerequisite configuration, and how to configure a Shared Calling policy.
 

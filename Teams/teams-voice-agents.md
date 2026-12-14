@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams Voice Agents integration - Microsoft Teams | Microsoft Learn
+description: An overview of the integrated Unified model for third party voice agents solution for Microsoft Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-voice-agents
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d672eb03-ae0f-03ae-21e3-56667a5d0605
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,39 +19,30 @@ ms.service: msteams
 ms.subservice: teams-calling
 audience: admin
 ms.reviewer: jessiewa
-ms.date: 2026-04-26T00:00:00.0000000Z
+ms.date: 2026-04-26T00:00:00Z
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: An overview of the integrated Unified model for third party voice agents solution for Microsoft Teams
+f1.keywords: NOCSH
 ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-locale: en-us
 document_id: 5d7a80f2-2a4c-8fe9-cbbb-f0a56fdf2f46
 document_version_independent_id: 5d7a80f2-2a4c-8fe9-cbbb-f0a56fdf2f46
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-voice-agents.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-voice-agents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-voice-agents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d672eb03-ae0f-03ae-21e3-56667a5d0605
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-voice-agents.md
 ---
 
-# Teams Voice Agents integration - Microsoft Teams | Microsoft Learn
+# Teams Voice Agents integration - Microsoft Teams
 
 This article provides an overview of how third party voice agents solutions can be integrated with Microsoft Teams and the solution providers participating in the Microsoft Teams Unify Integration Model for voice agents Certification program.
 

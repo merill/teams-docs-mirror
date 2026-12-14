@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Use financial team templates - Microsoft Teams | Microsoft Learn
+description: Learn how to manage and use financial team templates in the Teams admin center and with Microsoft Graph to quickly and easily create teams for your financial services organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/financial-teams-templates-in-the-admin-console
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: fced3e59-04af-917a-e9a7-77576a9921d9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: Admin
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.date: 2025-03-13T00:00:00.0000000Z
-ms.collection:
-- M365-collaboration
+ms.date: 2025-03-13T00:00:00Z
+ms.collection: M365-collaboration
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn how to manage and use financial team templates in the Teams admin center and with Microsoft Graph to quickly and easily create teams for your financial services organization.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - NewAdminCenter_Update
 - seo-marvel-apr2020
 - chat-teams-channels-revamp
 - teams-chat-and-channels
-locale: en-us
 document_id: e551a2a9-95b6-1ab1-b210-8ec82d55da39
 document_version_independent_id: c46f35cc-ee5c-3370-82df-3f9efc7a37ad
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/financial-teams-templates-in-the-admin-console.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: financial-teams-templates-in-the-admin-console
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/financial-teams-templates-in-the-admin-console.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: fced3e59-04af-917a-e9a7-77576a9921d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/financial-teams-templates-in-the-admin-console.md
 ---
 
-# Use financial team templates - Microsoft Teams | Microsoft Learn
+# Use financial team templates - Microsoft Teams
 
 Team templates in Microsoft Teams allow you to quickly and easily create teams by providing a predefined team structure of settings, channels, and preinstalled apps.
 

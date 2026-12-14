@@ -1,55 +1,48 @@
 ---
-layout: Conceptual
 title: Admin training resources - Microsoft Teams | Microsoft Learn
+description: Training videos, PowerPoint decks, tutorials, and other resources for admins on how to plan, deploy, and run Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/itadmin-readiness
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1e960546-42b5-cdb8-b762-5f2f54163e9f
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: jhwang
-ms.date: 2024-03-27T00:00:00.0000000Z
-author: officedocspr5
-ms.author: odocspr
+ms.date: 2024-03-27T00:00:00Z
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: get-started
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.dashboard.trainingvideos.admintrainingteams
 - seo-marvel-mar2020
-description: Training videos, PowerPoint decks, tutorials, and other resources for admins on how to plan, deploy, and run Microsoft Teams.
-locale: en-us
 document_id: 692c2cb5-d740-26a5-3470-18d25762e874
 document_version_independent_id: f126d364-5695-ac15-179a-afd6f1b86d05
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/ITAdmin-readiness.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: itadmin-readiness
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/ITAdmin-readiness.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 1e960546-42b5-cdb8-b762-5f2f54163e9f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/ITAdmin-readiness.md
 ---
 
-# Admin training resources - Microsoft Teams | Microsoft Learn
+# Admin training resources - Microsoft Teams
 
 Use the training resources to educate yourself about Teams, teach others or run workshops. Check back here often for new content.
 

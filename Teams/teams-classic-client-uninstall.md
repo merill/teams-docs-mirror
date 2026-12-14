@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: How to uninstall the classic Teams client - Microsoft Teams | Microsoft Learn
+description: Uninstalling classic Teams client from client machines. Take this action if the automatic uninstall doesn't work. This article also helps if an admin needs to do a manual removal after the end of availability for classic Teams client and the upgrade to new Teams client.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-classic-client-uninstall
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: fb8b9379-63c4-9a4e-60d4-dc6ad74fc553
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.author: odocspr
-author: officedocspr5
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: install-set-up-deploy
-ms.date: 2026-02-23T00:00:00.0000000Z
+ms.date: 2026-02-23T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -20,34 +23,25 @@ ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Uninstalling classic Teams client from client machines. Take this action if the automatic uninstall doesn't work. This article also helps if an admin needs to do a manual removal after the end of availability for classic Teams client and the upgrade to new Teams client.
+f1.keywords: NOCSH
 ms.localizationpriority: high
-locale: en-us
 document_id: 92fe55c7-8180-b137-73a7-59f232ef116d
 document_version_independent_id: 92fe55c7-8180-b137-73a7-59f232ef116d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-classic-client-uninstall.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-classic-client-uninstall
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-classic-client-uninstall.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: fb8b9379-63c4-9a4e-60d4-dc6ad74fc553
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-classic-client-uninstall.md
 ---
 
-# How to uninstall the classic Teams client - Microsoft Teams | Microsoft Learn
+# How to uninstall the classic Teams client - Microsoft Teams
 
 After you install the new Teams client and setting the **New Teams Only** policy (or reaching the end of life period for classic Teams), there's an attempt to remove classic Teams client application after a period of time. Microsoft attempts this removal, but in some cases, due to permissions or other settings, the removal may fail. This article outlines the steps and considerations for IT administrators to uninstall the classic Teams client manually.
 

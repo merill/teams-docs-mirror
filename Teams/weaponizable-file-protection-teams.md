@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Weaponizable file protection in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage weaponizable file protection for your users in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/weaponizable-file-protection-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 19557364-f1bb-904f-9f54-c4ee347e5fe2
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,47 +15,37 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: yilyang
-ms.date: 2026-12-03T00:00:00.0000000Z
+ms.date: 2026-12-03T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
-description: Learn how to manage weaponizable file protection for your users in Microsoft Teams.
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
 - teams-security
 - trust-pod
-ms.custom:
-- Security
-locale: en-us
+ms.custom: Security
 document_id: d9eda956-a869-7b4a-2b25-d2a6418a9cde
 document_version_independent_id: d9eda956-a869-7b4a-2b25-d2a6418a9cde
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/weaponizable-file-protection-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: weaponizable-file-protection-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/weaponizable-file-protection-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 19557364-f1bb-904f-9f54-c4ee347e5fe2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/weaponizable-file-protection-teams.md
 ---
 
-# Weaponizable file protection in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Weaponizable file protection in Microsoft Teams - Microsoft Teams
 
 Enhanced security protection in Microsoft Teams automatically blocks messages that contain potentially weaponizable file types in chats and channels. This feature helps protect your organization from file-based attacks by preventing unsafe content from being shared in Teams conversations.
 

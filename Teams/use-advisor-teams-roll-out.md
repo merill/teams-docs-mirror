@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Use Advisor for Teams to help you roll out Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Use Advisor for Teams to help you plan and complete your Microsoft Teams deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/use-advisor-teams-roll-out
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ade15a1d-111a-4dd9-828e-24e915c947cb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.reviewer: 
-ms.date: 2019-10-11T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2019-10-11T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: msteams-admin
@@ -22,38 +25,27 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: high
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.deploymentadvisor.overview
 - chat-teams-channels-revamp
-description: Use Advisor for Teams to help you plan and complete your Microsoft Teams deployment.
-locale: en-us
 document_id: d8837c1c-ea62-4ac9-5187-3da28ff2086c
 document_version_independent_id: 1ae9e143-9895-521f-a3e4-42c9dd8436c0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/use-advisor-teams-roll-out.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: use-advisor-teams-roll-out
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/use-advisor-teams-roll-out.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d9dfd2a0-aa13-46ef-a37d-ed697b490607
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06404839-4766-4799-8cab-c0e1c3b55e48
-platformId: ade15a1d-111a-4dd9-828e-24e915c947cb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/use-advisor-teams-roll-out.md
 ---
 
-# Use Advisor for Teams to help you roll out Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Use Advisor for Teams to help you roll out Microsoft Teams - Microsoft Teams
 
 Advisor for Teams walks you through your Microsoft Teams rollout. It assesses your Microsoft 365 organization environment and identifies the most common configurations that you may need to update or modify before you can successfully roll out Teams. Then, Advisor for Teams creates a Deployment team (in Teams), with channels for each workload you want to roll out. Each workload in the Deployment team comes with a comprehensive Planner plan that includes all the rollout tasks for each workload. Using this Planner plan, you assign tasks to the people responsible for each phase of the rollout - including the project manager, Teams admins, support people, and your adoption and user readiness team. Each rollout task contains all the guidance and resources you need to successfully complete the task.
 

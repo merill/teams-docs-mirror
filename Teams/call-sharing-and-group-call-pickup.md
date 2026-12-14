@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Call sharing and group call pickup - Microsoft Teams | Microsoft Learn
+description: Call sharing and group call pickup in Microsoft Teams let users share incoming calls with colleagues so that calls can be captured when the user is unavailable.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/call-sharing-and-group-call-pickup
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b2b27f8f-3701-524d-bd24-c916aa215be8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: mkbond007
 ms.author: mabond
 manager: pamgreen
-ms.date: 2026-03-24T00:00:00.0000000Z
+ms.date: 2026-03-24T00:00:00Z
 ms.reviewer: jastark
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
@@ -24,38 +27,29 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.users.voice.groupcallpickup.tooltip
 - ms.teamsadmincenter.users.voice.callorderanddelay.tooltip
 - Phone System
 - seo-marvel-mar2020
-description: Call sharing and group call pickup in Microsoft Teams let users share incoming calls with colleagues so that calls can be captured when the user is unavailable.
-locale: en-us
 document_id: a82f953e-22d5-e4af-71e2-4ed4e9d0550a
 document_version_independent_id: f6a80581-d145-f2d4-5ae2-95f7faac4aaa
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/call-sharing-and-group-call-pickup.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: call-sharing-and-group-call-pickup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/call-sharing-and-group-call-pickup.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b2b27f8f-3701-524d-bd24-c916aa215be8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/call-sharing-and-group-call-pickup.md
 ---
 
-# Call sharing and group call pickup - Microsoft Teams | Microsoft Learn
+# Call sharing and group call pickup - Microsoft Teams
 
 The call sharing and group call pickup features of Microsoft Teams let users share their incoming calls with colleagues so that the colleagues can answer calls that occur while the user is unavailable.
 

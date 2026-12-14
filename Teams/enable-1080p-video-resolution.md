@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Enable 1080p video resolution for Teams events - Microsoft Teams | Microsoft Learn
+description: Describes how admins can set up 1080p video quality for Teams events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/enable-1080p-video-resolution
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8d2e79a9-18ca-653d-4df7-3eb2d9c950da
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Describes how admins can set up 1080p video quality for Teams events.
 author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
@@ -16,34 +18,26 @@ ms.reviewer: cmunden, gavinhewitt
 ms.service: msteams
 ms.subservice: teams-events
 ms.topic: how-to
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 audience: admin
-f1.keywords:
-- NOCSH
-locale: en-us
+f1.keywords: NOCSH
 document_id: 7ebc35ce-8510-8fbd-7b16-2b01aab15941
 document_version_independent_id: 7ebc35ce-8510-8fbd-7b16-2b01aab15941
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/enable-1080p-video-resolution.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: enable-1080p-video-resolution
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/enable-1080p-video-resolution.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8d2e79a9-18ca-653d-4df7-3eb2d9c950da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/enable-1080p-video-resolution.md
 ---
 
-# Enable 1080p video resolution for Teams events - Microsoft Teams | Microsoft Learn
+# Enable 1080p video resolution for Teams events - Microsoft Teams
 
 **APPLIES TO:**![Image of a x for no](/en-us/office/media/icons/cancel-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

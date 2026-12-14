@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams displays - Microsoft Teams | Microsoft Learn
+description: This article provides an overview of and features supported by Microsoft Teams displays.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/teams-displays
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 112b734a-d367-e922-2ea7-43a3bff83dab
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: eviegrimshaw
-ms.date: 2025-02-28T00:00:00.0000000Z
+ms.date: 2025-02-28T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: This article provides an overview of and features supported by Microsoft Teams displays.
-locale: en-us
 document_id: 006adec0-78ea-ed8c-07c0-ecf811ef023c
 document_version_independent_id: d7c830df-9964-c066-8686-8f9e359f5e96
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/teams-displays.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/teams-displays
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/teams-displays.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 112b734a-d367-e922-2ea7-43a3bff83dab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/teams-displays.md
 ---
 
-# Microsoft Teams displays - Microsoft Teams | Microsoft Learn
+# Microsoft Teams displays - Microsoft Teams
 
 Important
 

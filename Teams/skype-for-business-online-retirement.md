@@ -1,57 +1,49 @@
 ---
-layout: Conceptual
 title: Skype for Business Online retirement - Microsoft Teams | Microsoft Learn
+description: Learn about the retirement plan for Skype for Business Online, and how Microsoft is helping customers migrate to Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/skype-for-business-online-retirement
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7d72c8e0-ba1c-c9aa-975f-495ce08b9b86
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: landerl
-ms.date: 2019-09-06T00:00:00.0000000Z
+ms.date: 2019-09-06T00:00:00Z
 audience: admin
-description: Learn about the retirement plan for Skype for Business Online, and how Microsoft is helping customers migrate to Teams.
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: a2cea1cc-731d-bfba-3ed5-63a6339ecf88
 document_version_independent_id: 7681956e-e442-07a3-7f7b-f086a0aff173
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/skype-for-business-online-retirement.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: skype-for-business-online-retirement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/skype-for-business-online-retirement.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7d72c8e0-ba1c-c9aa-975f-495ce08b9b86
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/skype-for-business-online-retirement.md
 ---
 
-# Skype for Business Online retirement - Microsoft Teams | Microsoft Learn
+# Skype for Business Online retirement - Microsoft Teams
 
 On July 31, 2021, Microsoft retired Skype for Business Online. This retirement was announced in July 2019 to give customers two years advance notice to plan their upgrades to Microsoft Teams. With Skype for Business Online being retired, Microsoft wants to ensure customers have the required information and resources to plan and execute a successful upgrade to Teams. The Skype consumer service isn't affected by this retirement. For background on why Skype for Business Online was retired, see [FAQ—Upgrading from Skype for Business to Microsoft Teams](faq-journey).
 

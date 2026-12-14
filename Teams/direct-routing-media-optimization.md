@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Local Media Optimization for Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn about feature functionality, customer scenarios, and solutions for Local Media Optimization for Direct Routing
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-media-optimization
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 56f2ade4-9740-5cdc-3acc-0be358ada199
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: mkbond007
 ms.author: mabond
 manager: pamgreen
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-calling
@@ -22,35 +25,24 @@ ms.collection:
 - Tier1
 ms.reviewer: filippse
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn about feature functionality, customer scenarios, and solutions for Local Media Optimization for Direct Routing
-locale: en-us
+f1.keywords: NOCSH
 document_id: dbab466f-88f8-302a-7cda-d53bc743e831
 document_version_independent_id: b5634fb3-6627-3fcd-101c-0ebc419d7b19
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-media-optimization.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-media-optimization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-media-optimization.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 56f2ade4-9740-5cdc-3acc-0be358ada199
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-media-optimization.md
 ---
 
-# Local Media Optimization for Direct Routing - Microsoft Teams | Microsoft Learn
+# Local Media Optimization for Direct Routing - Microsoft Teams
 
 Public Switched Telephone Network (PSTN) voice is considered a business-critical application with high expectations for voice quality. Direct Routing for Microsoft Teams Phone lets you control media traffic flows to accommodate a multitude of network topologies and local telephony setups for various enterprises all over the world.
 

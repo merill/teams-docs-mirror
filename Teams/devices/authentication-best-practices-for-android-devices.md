@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Authentication best practices for Microsoft Teams shared device management of Android devices. - Microsoft Teams | Microsoft Learn
+description: Best practices on shared android device management in Teams. This features Conditional Access, password policy, multifactor authentication advice and more.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/authentication-best-practices-for-android-devices
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3db8a993-2e1e-c375-bfb1-0211dc13b0d3
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: dimehta
-ms.date: 2026-09-29T00:00:00.0000000Z
+ms.date: 2026-09-29T00:00:00Z
 ms.topic: best-practice
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -22,34 +25,25 @@ ms.collection:
 - Teams_ITAdmin_Devices
 - Tier1
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: Medium
-description: Best practices on shared android device management in Teams. This features Conditional Access, password policy, multifactor authentication advice and more.
-locale: en-us
 document_id: 8b4dfad5-d887-fe13-344b-f2bd8c7833dd
 document_version_independent_id: 8b4dfad5-d887-fe13-344b-f2bd8c7833dd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/authentication-best-practices-for-android-devices.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/authentication-best-practices-for-android-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/authentication-best-practices-for-android-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3db8a993-2e1e-c375-bfb1-0211dc13b0d3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/authentication-best-practices-for-android-devices.md
 ---
 
-# Authentication best practices for Microsoft Teams shared device management of Android devices. - Microsoft Teams | Microsoft Learn
+# Authentication best practices for Microsoft Teams shared device management of Android devices. - Microsoft Teams
 
 The goals of devices used with Teams make different device management and security strategies necessary. For example, a personal business tablet used by a single sales person has a different set of needs from an on-call phone shared by many customer service people. Security administrators and operations teams must plan for the devices that are used in the organization. They must implement security measures best suited to each purpose. This article's recommendations make some of those decisions easier. Commonly, Teams Rooms on Android and Teams panel devices are deployed with resource accounts which should be configured specifically for their function. If, there are users in your organization using Teams Rooms on Android in a *personal mode*, specific security configurations must be made to ensure they can sign in to the device successfully.
 

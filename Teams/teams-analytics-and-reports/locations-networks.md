@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Locations and Networks report - Microsoft Teams | Microsoft Learn
+description: describes the locations and networks report for Microsoft Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/locations-networks
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5cf64e1f-c986-3e56-a79b-4f4c8efc3bec
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: describes the locations and networks report for Microsoft Teams
 author: nomorephones
 ms.author: pavellatif
 manager: roykuntz
 ms.service: msteams
 ms.topic: article
-ms.date: 2026-09-23T00:00:00.0000000Z
+ms.date: 2026-09-23T00:00:00Z
 ms.subservice: teams-calling
-locale: en-us
 document_id: fd495d7d-850d-6839-0b02-d3ab39c3dcdd
 document_version_independent_id: fd495d7d-850d-6839-0b02-d3ab39c3dcdd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-analytics-and-reports/locations-networks.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-analytics-and-reports/locations-networks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-analytics-and-reports/locations-networks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5cf64e1f-c986-3e56-a79b-4f4c8efc3bec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-analytics-and-reports/locations-networks.md
 ---
 
-# Locations and Networks report - Microsoft Teams | Microsoft Learn
+# Locations and Networks report - Microsoft Teams
 
 Applies to: Microsoft Teams
 

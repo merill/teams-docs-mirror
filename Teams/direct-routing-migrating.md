@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Migrate to Direct Routing - Microsoft Teams | Microsoft Learn
+description: Learn what is needed to migrate to Direct Routing from a Skype for Business Online and Teams configuration perspective.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-migrating
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c993551d-7961-e994-eb94-77cd0f2891ed
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: filippse
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
@@ -26,35 +29,24 @@ ms.collection:
 - M365-voice
 - m365initiative-voice
 - Tier1
-f1.keywords:
-- NOCSH
-description: Learn what is needed to migrate to Direct Routing from a Skype for Business Online and Teams configuration perspective.
-locale: en-us
+f1.keywords: NOCSH
 document_id: a67f6690-eb59-153f-a6b1-4bb14398a05c
 document_version_independent_id: 9cddeb98-498a-8c5b-2690-5d0f79da795e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-migrating.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-migrating
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-migrating.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-platformId: c993551d-7961-e994-eb94-77cd0f2891ed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-migrating.md
 ---
 
-# Migrate to Direct Routing - Microsoft Teams | Microsoft Learn
+# Migrate to Direct Routing - Microsoft Teams
 
 This article describes what is needed to migrate to Direct Routing from a Skype for Business Online and Microsoft Teams configuration perspective. This article covers migrating from the following:
 

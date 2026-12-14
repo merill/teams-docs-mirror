@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Start Audio Conference over the phone without a PIN in Teams - Microsoft Teams | Microsoft Learn
+description: 'Learn how to enable or disable anonymous callers from joining a meeting from the Teams admin center. '
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/start-an-audio-conference-over-the-phone-without-a-pin-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 090fa74f-60fe-0b38-d361-23faeb8af43c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-09T00:00:00.0000000Z
+ms.date: 2026-10-09T00:00:00Z
 ms.topic: how-to
 ms.assetid: d5b1f775-d7ed-4d30-853a-1d49f81e8fde
 ms.tgt.pltfrm: cloud
@@ -25,38 +28,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - seo-marvel-mar2020
-description: 'Learn how to enable or disable anonymous callers from joining a meeting from the Teams admin center. '
-locale: en-us
 document_id: 72b4d417-8a1f-daca-381a-b1beed2dbdac
 document_version_independent_id: d3e59d94-b0b7-fdfc-3a04-00dc4188e63d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/start-an-audio-conference-over-the-phone-without-a-pin-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: start-an-audio-conference-over-the-phone-without-a-pin-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/start-an-audio-conference-over-the-phone-without-a-pin-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 090fa74f-60fe-0b38-d361-23faeb8af43c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/start-an-audio-conference-over-the-phone-without-a-pin-in-teams.md
 ---
 
-# Start Audio Conference over the phone without a PIN in Teams - Microsoft Teams | Microsoft Learn
+# Start Audio Conference over the phone without a PIN in Teams - Microsoft Teams
 
 Users dialing into a meeting might feel frustrated as they wait in the lobby, listening to music, because the Microsoft Teams meeting organizer hasn't started the meeting.
 

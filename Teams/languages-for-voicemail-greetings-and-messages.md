@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams languages for voicemail greetings and messages - Microsoft Teams | Microsoft Learn
+description: Learn which languages you can set in Microsoft Teams for the default system messages and voicemail greetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/languages-for-voicemail-greetings-and-messages
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c1c8794d-e057-dce0-0540-86171f68a7f0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: colongma
-ms.date: 2026-04-26T00:00:00.0000000Z
+ms.date: 2026-04-26T00:00:00Z
 ms.topic: article
 ms.assetid: 4a57e3d0-8b08-494f-a195-b44afa9cbc0d
 ms.tgt.pltfrm: cloud
@@ -25,38 +28,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Phone System
 - seo-marvel-apr2020
-description: Learn which languages you can set in Microsoft Teams for the default system messages and voicemail greetings.
-locale: en-us
 document_id: 33545d5e-50cb-f152-8c8c-06669d5c5ab5
 document_version_independent_id: bb8924d5-89e8-396b-7bf3-e20fce69e0db
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/languages-for-voicemail-greetings-and-messages.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: languages-for-voicemail-greetings-and-messages
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/languages-for-voicemail-greetings-and-messages.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c1c8794d-e057-dce0-0540-86171f68a7f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/languages-for-voicemail-greetings-and-messages.md
 ---
 
-# Teams languages for voicemail greetings and messages - Microsoft Teams | Microsoft Learn
+# Teams languages for voicemail greetings and messages - Microsoft Teams
 
 When you set up voicemail in Microsoft Teams, you can choose the language for the default system messages and voicemail greetings.
 

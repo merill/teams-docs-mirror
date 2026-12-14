@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Manage updates for Teams Android devices in Pro Management Portal (PMP) - Microsoft Teams | Microsoft Learn
+description: Summary document describing how to manage updates for Android devices in new pro management portal from TAC
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/androidupdatemanagementinpmp
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6f38d9e4-458e-b816-fcd6-5931fd8563da
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Summary document describing how to manage updates for Android devices in new pro management portal from TAC
 author: Vapati
 ms.author: vapati
 ms.service: skype-for-business-online
 ms.topic: how-to
-ms.date: 2026-06-26T00:00:00.0000000Z
+ms.date: 2026-06-26T00:00:00Z
 ms.manager: srpall
 manager: srpall
-locale: en-us
 document_id: fb72b963-651f-c912-a216-c142ca1566b1
 document_version_independent_id: 5de26e2f-f97c-cac2-25a8-25326cca5a73
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/androidupdatemanagementinpmp.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/androidupdatemanagementinpmp
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/androidupdatemanagementinpmp.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6f38d9e4-458e-b816-fcd6-5931fd8563da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/androidupdatemanagementinpmp.md
 ---
 
-# Manage updates for Teams Android devices in Pro Management Portal (PMP) - Microsoft Teams | Microsoft Learn
+# Manage updates for Teams Android devices in Pro Management Portal (PMP) - Microsoft Teams
 
 Guidance for Teams device admins on transitioning update management capabilities for Teams Android devices from the Teams admin center (TAC) to the Teams Rooms Pro Management Portal (PMP).
 

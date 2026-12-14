@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Step 3 - Design and build a Signature Teams Rooms meeting space or update an existing space - Microsoft Teams | Microsoft Learn
+description: Learn about the different types of meeting spaces you can set up for Teams Rooms meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/hybrid-meetings-room-design
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ec7aca23-c134-3aae-0611-bec8ec4cf88a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: tonysmit
 author: MSTonySmith
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: how-to
 audience: Admin
 ms.service: msteams
@@ -27,31 +30,23 @@ f1.keywords:
 - remote work
 - Teams meetings
 ms.localizationpriority: high
-description: Learn about the different types of meeting spaces you can set up for Teams Rooms meetings.
-locale: en-us
 document_id: cdf3ac8b-5c59-71b0-623b-befabf4ef99d
 document_version_independent_id: cdf3ac8b-5c59-71b0-623b-befabf4ef99d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/hybrid-meetings-room-design.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: hybrid-meetings-room-design
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/hybrid-meetings-room-design.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ec7aca23-c134-3aae-0611-bec8ec4cf88a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/hybrid-meetings-room-design.md
 ---
 
-# Step 3 - Design and build a Signature Teams Rooms meeting space or update an existing space - Microsoft Teams | Microsoft Learn
+# Step 3 - Design and build a Signature Teams Rooms meeting space or update an existing space - Microsoft Teams
 
 This article is intended to guide users on how to optimize meeting spaces with Microsoft Teams Rooms solutions and devices. It includes information on Teams Rooms device and solution uses, layouts, and specifications.
 

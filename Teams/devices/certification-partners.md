@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Certification for Teams device partners - Microsoft Teams | Microsoft Learn
+description: Learn more about certification for Teams device partners.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/certification-partners
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 95d65164-6b78-dc8b-5c53-8bf6d3d54fa0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: slamprianou
-ms.date: 2025-02-28T00:00:00.0000000Z
+ms.date: 2025-02-28T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: Learn more about certification for Teams device partners.
-locale: en-us
 document_id: 0d4d6c64-46a9-10e2-ae0b-6bedbfd51a9f
 document_version_independent_id: 0d4d6c64-46a9-10e2-ae0b-6bedbfd51a9f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/certification-partners.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/certification-partners
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/certification-partners.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 95d65164-6b78-dc8b-5c53-8bf6d3d54fa0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/certification-partners.md
 ---
 
-# Certification for Teams device partners - Microsoft Teams | Microsoft Learn
+# Certification for Teams device partners - Microsoft Teams
 
 ## Connect and collaborate
 

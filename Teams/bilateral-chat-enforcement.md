@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up a bilateral chat policy - Microsoft Teams | Microsoft Learn
+description: Learn about how to set up bilateral chat restrictions for your organization's users.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/bilateral-chat-enforcement
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: ce44de4d-d264-a72c-5e3b-1b18149eb4eb
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,46 +15,36 @@ author: officedocspr5
 ms.author: odocspr
 manager: jtremper
 ms.reviewer: anpraka
-ms.date: 2025-05-09T00:00:00.0000000Z
+ms.date: 2025-05-09T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-chat
 audience: Admin
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.custom:
 - admindeeplinkTEAMS
 - teams-chat-and-channels
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn about how to set up bilateral chat restrictions for your organization's users.
-locale: en-us
 document_id: 0d708924-6692-046a-446f-d675fd72d200
 document_version_independent_id: 0d708924-6692-046a-446f-d675fd72d200
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/bilateral-chat-enforcement.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: bilateral-chat-enforcement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/bilateral-chat-enforcement.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: ce44de4d-d264-a72c-5e3b-1b18149eb4eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/bilateral-chat-enforcement.md
 ---
 
-# Set up a bilateral chat policy - Microsoft Teams | Microsoft Learn
+# Set up a bilateral chat policy - Microsoft Teams
 
 Some organizations may need to restrict who users are able to message in Teams. While organizations have always been able to limit users' chats to only other internal users, organizations can now limit users' chat ability to only chat other internal users and users in one other organization.
 

@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Plan for Shared Calling - Microsoft Teams | Microsoft Learn
+description: In this article, you'll learn about Teams Phone Shared Calling.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/shared-calling-plan
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3a451963-b192-ce47-f7c9-200cb606cace
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: roykuntz, jastark
-ms.date: 2024-09-17T00:00:00.0000000Z
+ms.date: 2024-09-17T00:00:00Z
 author: mkbond007
 ms.author: mabond
 manager: pamgreen
@@ -25,33 +28,24 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-ms.custom:
-- Phone System
-description: In this article, you'll learn about Teams Phone Shared Calling.
-locale: en-us
+ms.custom: Phone System
 document_id: dae4f3dc-c617-d8b8-8a6b-bda47a6e9755
 document_version_independent_id: dae4f3dc-c617-d8b8-8a6b-bda47a6e9755
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/shared-calling-plan.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: shared-calling-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/shared-calling-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3a451963-b192-ce47-f7c9-200cb606cace
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/shared-calling-plan.md
 ---
 
-# Plan for Shared Calling - Microsoft Teams | Microsoft Learn
+# Plan for Shared Calling - Microsoft Teams
 
 This article describes what you need to know before configuring Shared Calling for Teams Phone.
 

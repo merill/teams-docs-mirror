@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Direct Routing support for media bypass - Microsoft Teams | Microsoft Learn
+description: How Direct Routing supports media bypass with a Session Border Controller enabled for ICE Lite.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/direct-routing-protocols-media
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 02bf7c11-3855-10e2-7f53-8d70552de83a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
-ms.date: 2026-09-10T00:00:00.0000000Z
+ms.date: 2026-09-10T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
@@ -22,35 +25,24 @@ ms.collection:
 - Tier1
 ms.reviewer: filippse
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: How Direct Routing supports media bypass with a Session Border Controller enabled for ICE Lite.
-locale: en-us
+f1.keywords: NOCSH
 document_id: a1f66b84-7f79-41c5-5971-25c7fd93827a
 document_version_independent_id: edb14139-6bf7-e8f9-f0e5-1b85a1cb79f9
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/direct-routing-protocols-media.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: direct-routing-protocols-media
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/direct-routing-protocols-media.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 02bf7c11-3855-10e2-7f53-8d70552de83a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/direct-routing-protocols-media.md
 ---
 
-# Direct Routing support for media bypass - Microsoft Teams | Microsoft Learn
+# Direct Routing support for media bypass - Microsoft Teams
 
 This article describes how Direct Routing supports media bypass with a Session Border Controller (SBC) enabled for ICE Lite as described in [RFC 5245](https://tools.ietf.org/html/rfc5245). This article is intended for voice administrators who are responsible for configuring the connection between the on-premises SBC and the SIP proxy service.
 

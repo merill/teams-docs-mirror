@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: How to use Microsoft Teams panels devices - Microsoft Teams | Microsoft Learn
+description: This article provides guidance on how to use Teams panels devices.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/use-teams-panels
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 32dae8c2-1e55-7a16-8d18-5f25e1fa1caa
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: eviegrimshaw
-ms.date: 2025-01-17T00:00:00.0000000Z
+ms.date: 2025-01-17T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: This article provides guidance on how to use Teams panels devices.
-locale: en-us
 document_id: 7aba0f31-c5ad-5e3d-d630-ea2a7966fc3a
 document_version_independent_id: fd7573c5-a9ba-5dea-3375-691548d1c971
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/use-teams-panels.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/use-teams-panels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/use-teams-panels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 32dae8c2-1e55-7a16-8d18-5f25e1fa1caa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/use-teams-panels.md
 ---
 
-# How to use Microsoft Teams panels devices - Microsoft Teams | Microsoft Learn
+# How to use Microsoft Teams panels devices - Microsoft Teams
 
 Microsoft Teams panels are compact digital display devices that are mounted right outside of your meeting spaces, typically next to entrances. These touchscreen panels are dedicated Microsoft Teams devices that provide at-a-glance view about your meeting space and the scheduled meeting. With the vibrant color-coded LED and Home screen indicators, you can determine if the space is available or reserved from a distance. You can use Teams panels to reserve an available meeting space for an ad hoc meeting, on the spot.
 
@@ -233,6 +227,10 @@ This feature is enabled by default, but it can be disabled per device. To disabl
 When room reservation extensions are enabled, end users can use a Teams panel to extend a room's existing reservation if the room is available after the reservation's original end time. Reservations can be extended in 15-minute increments up to the start time of the next meeting, or up until midnight, whichever is sooner.
 
 This feature is disabled by default, but it can be enabled per device. To enable the feature, go to **Settings &gt; Device settings &gt; Teams admin settings &gt; Meetings** and then turn on **Allow room reservation extensions**.
+
+Note
+
+When Allow room reservations is turned off, the Teams panel home screen displays “Reservations cannot be made from this device” above the calendar tiles. This is expected behavior and indicates that reservations from the panel have been disabled.
 
 #### Enable or disable room capacity warnings
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Identity models and authentication for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about the different identity models for Microsoft Teams such as cloud-only and hybrid. Also learn about multifactor authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/identify-models-authentication
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: dc050cf5-fa7f-d945-1699-17d3dcce6d21
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,49 +14,36 @@ recommendations: true
 author: DivySri-RK
 ms.author: divyasrirk
 manager: prgholve
-ms.date: 2020-09-25T00:00:00.0000000Z
+ms.date: 2020-09-25T00:00:00Z
 ms.topic: reference
 ms.service: msteams
 ms.subservice: msteams-admin
-ms.reviewer: 
+ms.reviewer: ''
 audience: admin
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - trust-pod
-description: Learn about the different identity models for Microsoft Teams such as cloud-only and hybrid. Also learn about multifactor authentication.
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: e6383162-7bcd-70cc-f7dd-b818d236bfdf
 document_version_independent_id: 34c9897a-29ae-0048-30ce-da5abaffb76a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/identify-models-authentication.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: identify-models-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/identify-models-authentication.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: dc050cf5-fa7f-d945-1699-17d3dcce6d21
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/identify-models-authentication.md
 ---
 
-# Identity models and authentication for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Identity models and authentication for Microsoft Teams - Microsoft Teams
 
 Microsoft Teams supports all the identity models that are available with Microsoft 365 and Office 365, which include:
 

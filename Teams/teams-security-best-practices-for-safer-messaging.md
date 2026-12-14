@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Teams security best practices for safer messaging - Microsoft Teams | Microsoft Learn
+description: A quick reference on how to securely use Teams, this article acts as a primer on general security best practices and tips for training users on safe messaging.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-security-best-practices-for-safer-messaging
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8bd9a663-d800-6c55-ccab-fe9bab5131f7
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,46 +14,36 @@ recommendations: true
 author: DivySri-RK
 ms.author: divyasrirk
 manager: prgholve
-ms.date: 2023-10-30T00:00:00.0000000Z
+ms.date: 2023-10-30T00:00:00Z
 ms.topic: reference
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: pawa
-description: A quick reference on how to securely use Teams, this article acts as a primer on general security best practices and tips for training users on safe messaging.
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - remotework
-ms.custom:
-- Security
-locale: en-us
+ms.custom: Security
 document_id: c0501c7c-a450-6b8c-3552-458a81c8078b
 document_version_independent_id: c0501c7c-a450-6b8c-3552-458a81c8078b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-security-best-practices-for-safer-messaging.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-security-best-practices-for-safer-messaging
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-security-best-practices-for-safer-messaging.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8bd9a663-d800-6c55-ccab-fe9bab5131f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-security-best-practices-for-safer-messaging.md
 ---
 
-# Teams security best practices for safer messaging - Microsoft Teams | Microsoft Learn
+# Teams security best practices for safer messaging - Microsoft Teams
 
 Collaboration through instant messaging and video conferencing has allowed many industries and schools to move their interactions online. However, online real-time collaboration at such a broad scale also comes with *risks* that must be addressed. Otherwise, bad actors take advantage of this change in work and life with **phishing** and **spam** campaigns.
 

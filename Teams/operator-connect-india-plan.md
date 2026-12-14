@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan for Operator Connect for India - Microsoft Teams | Microsoft Learn
+description: Learn more about Operator Connect for India, such as requirements and planning for deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/operator-connect-india-plan
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 52bbc28c-d833-4882-f0b6-b56b94d21646
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,7 +14,7 @@ recommendations: true
 author: pavellatif
 ms.author: pavellatif
 manager: roykuntz
-ms.date: 2026-08-07T00:00:00.0000000Z
+ms.date: 2026-08-07T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-calling
@@ -23,36 +26,27 @@ ms.collection:
 - Tier1
 ms.reviewer: roykuntz
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn more about Operator Connect for India, such as requirements and planning for deployment.
+f1.keywords: NOCSH
 ms.custom:
 - seo-marvel-apr2020
 - seo-marvel-jun2020
-locale: en-us
 document_id: 7bf9215f-0c26-cb14-6992-70b263f14f30
 document_version_independent_id: 7bf9215f-0c26-cb14-6992-70b263f14f30
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/operator-connect-india-plan.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: operator-connect-india-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/operator-connect-india-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 52bbc28c-d833-4882-f0b6-b56b94d21646
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/operator-connect-india-plan.md
 ---
 
-# Plan for Operator Connect for India - Microsoft Teams | Microsoft Learn
+# Plan for Operator Connect for India - Microsoft Teams
 
 Operator Connect for India is a country-specific PSTN connectivity option for Teams Phone. It connects your tenant to an Indian telecommunications operator and is designed to meet India's telephony regulatory requirements. Use this article to plan licensing, choose the appropriate number type, and understand the client and device requirements before you deploy Operator Connect for India.
 

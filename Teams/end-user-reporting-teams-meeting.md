@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Report suspicious Teams Meetings - Microsoft Teams | Microsoft Learn
+description: Learn how users can report suspicious or scam meetings or participants in Microsoft Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/end-user-reporting-teams-meeting
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f5921383-ad93-e426-548f-ebfdb35645a4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how users can report suspicious or scam meetings or participants in Microsoft Teams
 author: smahadevan
 ms.author: smahadevan
 ms.reviewer: smahade
@@ -16,29 +18,25 @@ manager: charup
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.topic: how-to
-ms.date: 2026-09-17T00:00:00.0000000Z
-ms.custom:
-- Security
-locale: en-us
+ms.date: 2026-09-17T00:00:00Z
+ms.custom: Security
 document_id: cd25c921-6089-ee2f-2b74-92828be211bb
 document_version_independent_id: cd25c921-6089-ee2f-2b74-92828be211bb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/end-user-reporting-teams-meeting.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: end-user-reporting-teams-meeting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/end-user-reporting-teams-meeting.md
-platformId: f5921383-ad93-e426-548f-ebfdb35645a4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/end-user-reporting-teams-meeting.md
 ---
 
-# Report suspicious Teams Meetings - Microsoft Teams | Microsoft Learn
+# Report suspicious Teams Meetings - Microsoft Teams
 
 In organizations with Microsoft Defender for Office 365 or Microsoft Defender XDR, users can report suspicious meetings or meeting participants in Microsoft Teams. These reports give security administrators visibility into meetings and participants that users believe might represent a security concern.
 

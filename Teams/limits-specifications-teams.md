@@ -1,55 +1,49 @@
 ---
-layout: Conceptual
 title: Limits and specifications for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: This article describes the limits, specifications, and other requirements that apply to Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8b184768-29c4-38d4-6110-90f7b8cd5a80
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: reference
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: siunies
-ms.date: 2026-07-16T00:00:00.0000000Z
-description: This article describes the limits, specifications, and other requirements that apply to Microsoft Teams.
+ms.date: 2026-07-16T00:00:00Z
 ms.localizationpriority: high
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
 search.appverid: MET150
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 905e2c09-ef3e-07cc-0809-6ff171157c47
 document_version_independent_id: c0d33162-183d-fff8-32e9-a999f391ea51
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/limits-specifications-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: limits-specifications-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/limits-specifications-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8b184768-29c4-38d4-6110-90f7b8cd5a80
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/limits-specifications-teams.md
 ---
 
-# Limits and specifications for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Limits and specifications for Microsoft Teams - Microsoft Teams
 
 This article describes some of the limits, specifications, and other requirements that apply to Teams.
 

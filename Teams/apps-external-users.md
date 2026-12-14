@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: Availability and use of Teams apps by different types of users from outside an organization - Microsoft Teams | Microsoft Learn
+description: Learn how apps in Microsoft Teams work for guests, external access users, and anonymous users.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/apps-external-users
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6c81771f-7b09-598b-2630-ebdfa0ae0a52
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: SerdarSoysal
-ms.author: serdars
+author: officedocspr5
+ms.author: odocspr
 ms.reviewer: shmundra
 manager: prkosh
 ms.topic: article
@@ -17,39 +20,30 @@ audience: admin
 ms.service: msteams
 ms.subservice: teams-apps
 search.appverid: MET150
-description: Learn how apps in Microsoft Teams work for guests, external access users, and anonymous users.
 ms.localizationpriority: high
-ms.date: 2026-05-22T00:00:00.0000000Z
-f1.keywords:
-- NOCSH
+ms.date: 2026-05-22T00:00:00Z
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 - highpri
-locale: en-us
 document_id: 0735d322-f6f5-7cc8-9994-1420e3fb7baa
 document_version_independent_id: f9b25b51-eb9c-63fa-b30e-e1490c8d31b6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/apps-external-users.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: apps-external-users
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/apps-external-users.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6c81771f-7b09-598b-2630-ebdfa0ae0a52
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/apps-external-users.md
 ---
 
-# Availability and use of Teams apps by different types of users from outside an organization - Microsoft Teams | Microsoft Learn
+# Availability and use of Teams apps by different types of users from outside an organization - Microsoft Teams
 
 Teams apps allow collaboration with people outside your organization. As an admin, you control who can access Teams chats, meetings, and channel to collaborate with your organization's users. For detailed information, see [how to allow collaboration with external attendees](manage-external-access) and [what can guests do in Teams](guest-access). This article focuses on use of apps by people outside your organization.
 

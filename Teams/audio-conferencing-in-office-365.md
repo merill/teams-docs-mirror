@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Plan Audio Conferencing for Teams meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to plan your Audio Conferencing service for Teams meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/audio-conferencing-in-office-365
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 574d7edb-5de5-a0ff-66b4-0268310d05e4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how to plan your Audio Conferencing service for Teams meetings.
 ms.topic: article
 ms.author: wlibebe
 author: wlibebe
 ms.reviewer: oscarr
 manager: pamgreen
 audience: admin
-ms.date: 2026-03-30T00:00:00.0000000Z
+ms.date: 2026-03-30T00:00:00Z
 ms.service: msteams
 ms.subservice: teams-audio-conferencing
 ms.collection:
@@ -24,36 +26,27 @@ ms.collection:
 - M365-collaboration
 - Tier1
 - m365initiative-meetings
-ms.custom:
-- seo-marvel-mar2020
-f1.keywords:
-- NOCSH
+ms.custom: seo-marvel-mar2020
+f1.keywords: NOCSH
 ms.localizationpriority: high
 search.appverid: MET150
-locale: en-us
 document_id: 9e640245-6d25-2165-3792-9bb386a73184
 document_version_independent_id: 28951938-7e00-16fd-c216-a569ba94b041
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/audio-conferencing-in-office-365.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: audio-conferencing-in-office-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/audio-conferencing-in-office-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 574d7edb-5de5-a0ff-66b4-0268310d05e4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/audio-conferencing-in-office-365.md
 ---
 
-# Plan Audio Conferencing for Teams meetings - Microsoft Teams | Microsoft Learn
+# Plan Audio Conferencing for Teams meetings - Microsoft Teams
 
 This article is for administrators and IT professionals who are evaluating Audio Conferencing for Microsoft Teams meetings.
 

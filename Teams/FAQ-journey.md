@@ -1,59 +1,51 @@
 ---
-layout: FAQ
 title: Upgrading from Skype for Business to Teams FAQ - Microsoft Teams | Microsoft Learn
+description: Frequently asked questions about the upgrade journey from Skype for Business to Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/faq-journey
-summary: ''
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 78f097e3-e521-881d-6799-1c9871081af8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: faq
+summary: ''
+schema: FAQ
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: faq
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: landerl
-ms.date: 2020-12-17T00:00:00.0000000Z
-description: Frequently asked questions about the upgrade journey from Skype for Business to Microsoft Teams.
+ms.date: 2020-12-17T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Teams-upgrade-guidance
 - seo-marvel-apr2020
 ms.collection:
 - Teams_ITAdmin_JourneyFromSfB
 - M365-collaboration
-locale: en-us
 document_id: fbeb59c4-349f-944c-5183-4fb26a34c22b
 document_version_independent_id: 2beb18af-35a6-de0a-d90f-89c94533b8da
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/FAQ-journey.yml
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: faq
 toc_rel: toc.json
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: faq-journey
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/FAQ-journey.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/74b1e9df-8124-4d0c-b310-50c3bf3ff02b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7c78426a-2d2c-4bce-8e97-c1c9ab1c453e
-platformId: 78f097e3-e521-881d-6799-1c9871081af8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/FAQ-journey.yml
 ---
 
-# Upgrading from Skype for Business to Teams FAQ - Microsoft Teams | Microsoft Learn
+# Upgrading from Skype for Business to Teams FAQ - Microsoft Teams
 
 ## Skype for Business Online retirement
 

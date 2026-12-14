@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Block inbound calls in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to use PowerShell to manage inbound call blocking.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/block-inbound-calls
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b26179f8-0940-2ab3-3dbb-2b45a4755a9b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -21,33 +24,25 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.reviewer: jastark, roykuntz
-ms.date: 2026-03-12T00:00:00.0000000Z
+ms.date: 2026-03-12T00:00:00Z
 ms.localizationpriority: medium
-description: Learn how to use PowerShell to manage inbound call blocking.
-locale: en-us
 document_id: 91c40ca3-c19e-eac3-3adb-815e45ce2388
 document_version_independent_id: 1193b36e-8870-aca9-cb9c-59c5fb1f5412
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/block-inbound-calls.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: block-inbound-calls
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/block-inbound-calls.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b26179f8-0940-2ab3-3dbb-2b45a4755a9b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/block-inbound-calls.md
 ---
 
-# Block inbound calls in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Block inbound calls in Microsoft Teams - Microsoft Teams
 
 Microsoft Calling Plans, Direct Routing, and Operator Connect all support blocking inbound calls from the Public Switched Telephone Network (PSTN). This feature allows an administrator to define a list of number patterns and exceptions at the tenant global level so that the caller ID of every incoming PSTN call to the tenant can be checked against the list for a match. If a match is made, an incoming call is either rejected or routed to a resource account.
 

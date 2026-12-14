@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Mask phone numbers in Microsoft Teams meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to mask phone numbers in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/ptsn-mask-phone-numbers
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 923d96b2-ddf9-3511-3750-2f329ce722bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-10-08T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -21,35 +24,26 @@ audience: Admin
 ms.collection:
 - M365-collaboration
 - m365initiative-meetings
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to mask phone numbers in Microsoft Teams.
-locale: en-us
 document_id: b9fb3d9f-f423-3612-cd8c-2c2450c8b574
 document_version_independent_id: c4f5717f-3c0b-0491-ca3f-3ab0add94ebc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/ptsn-mask-phone-numbers.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: ptsn-mask-phone-numbers
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/ptsn-mask-phone-numbers.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 923d96b2-ddf9-3511-3750-2f329ce722bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/ptsn-mask-phone-numbers.md
 ---
 
-# Mask phone numbers in Microsoft Teams meetings - Microsoft Teams | Microsoft Learn
+# Mask phone numbers in Microsoft Teams meetings - Microsoft Teams
 
 When participants dial in to a Teams meeting using Audio Conferencing, only internal participants can see their full phone number. By default, participants outside of your organization can't see other participants' phone numbers. Here's an example of how external participants see phone numbers:
 

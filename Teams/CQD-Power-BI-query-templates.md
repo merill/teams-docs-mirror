@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use Power BI to analyze CQD data for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Use Quality of Experience (QER) Power BI templates to analyze CQD data for Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/cqd-power-bi-query-templates
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 13d05388-17df-3776-bf0d-342d9660e853
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: mkbond007
 ms.author: mabond
 manager: pamgreen
 ms.reviewer: siunies, jamp
-ms.date: 2026-08-03T00:00:00.0000000Z
+ms.date: 2026-08-03T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -26,33 +29,23 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-description: Use Quality of Experience (QER) Power BI templates to analyze CQD data for Microsoft Teams.
-locale: en-us
 document_id: dfbb1a90-d5f1-217e-1880-59afe121d979
 document_version_independent_id: 7f6c85ae-f2c6-4b0b-6c8a-9bfcbe394328
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/CQD-Power-BI-query-templates.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cqd-power-bi-query-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/CQD-Power-BI-query-templates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d3197845-b4ce-44c6-a237-cd4be160e76c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aea905fb-0a9d-4d46-b30f-e9cbaf772d1b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 13d05388-17df-3776-bf0d-342d9660e853
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/CQD-Power-BI-query-templates.md
 ---
 
-# Use Power BI to analyze CQD data for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Use Power BI to analyze CQD data for Microsoft Teams - Microsoft Teams
 
 The Quality of Experience (QER) template is available in the [Power BI query templates for CQD download](https://www.microsoft.com/download/details.aspx?id=102291). The QER is a powerful reporting template that supersedes the original CQD Power BI query templates released in 2020. While the original templates remain available for demonstration purposes, they're no longer supported or updated and we recommend customers switch to the QER template, which continues to receive updates. The CQD Teams Auto Attendant & Call Queue Historical Reports have been replaced with the new [Auto Attendant & Call Queue Historical Report](aa-cq-report-historical) which continues to receive updates.
 

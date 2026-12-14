@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Email options when Audio Conferencing settings change - Microsoft Teams | Microsoft Learn
+description: 'Learn how to enable or disable Microsoft Teams from sending emails to users when settings such as pin changes or the default conferencing number changes in Teams. '
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/enable-or-disable-sending-emails-when-their-settings-change-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5d99fc9f-1633-cc2e-f0ec-9c8014b1263d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,47 +15,37 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2024-02-21T00:00:00.0000000Z
+ms.date: 2024-02-21T00:00:00Z
 ms.topic: how-to
 ms.assetid: 26ea19d3-e420-4fc1-baa3-2692d17e5e1d
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-audio-conferencing
 search.appverid: MET150
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - seo-marvel-mar2020
-description: 'Learn how to enable or disable Microsoft Teams from sending emails to users when settings such as pin changes or the default conferencing number changes in Teams. '
-locale: en-us
 document_id: 7aebda07-e7a4-163c-bf2e-255fe77f975d
 document_version_independent_id: e25ce13d-3b29-53ef-1bd2-eb11d20fbc36
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/enable-or-disable-sending-emails-when-their-settings-change-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: enable-or-disable-sending-emails-when-their-settings-change-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/enable-or-disable-sending-emails-when-their-settings-change-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5d99fc9f-1633-cc2e-f0ec-9c8014b1263d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/enable-or-disable-sending-emails-when-their-settings-change-in-teams.md
 ---
 
-# Email options when Audio Conferencing settings change - Microsoft Teams | Microsoft Learn
+# Email options when Audio Conferencing settings change - Microsoft Teams
 
 An email is sent to users when they're enabled for Audio Conferencing. There might be times when you want to reduce the number of emails that are sent to Microsoft Teams users. In these cases, you can disable sending emails.
 

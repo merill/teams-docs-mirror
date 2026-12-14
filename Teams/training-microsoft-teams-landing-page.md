@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Microsoft Teams admin training - Microsoft Teams | Microsoft Learn
+description: Use these end user, admin, and instructor-led training resources and tutorial videos to help you get the most out of Microsoft Teams in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/training-microsoft-teams-landing-page
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 61995a49-b7d3-3b7c-0b35-a8a09bce6420
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.reviewer: 
-ms.date: 2018-12-13T00:00:00.0000000Z
-description: Use these end user, admin, and instructor-led training resources and tutorial videos to help you get the most out of Microsoft Teams in your organization.
+ms.reviewer: ''
+ms.date: 2018-12-13T00:00:00Z
 ms.topic: overview
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: admin
 ms.service: msteams
@@ -23,33 +25,25 @@ ms.collection:
 - M365-collaboration
 - remotework
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom: seo-marvel-may2020
-locale: en-us
 document_id: ce10162c-1adc-147d-c93b-b0d94b76303b
 document_version_independent_id: e6b665b4-c57b-52bc-5de4-156145b9f43a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/training-microsoft-teams-landing-page.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: training-microsoft-teams-landing-page
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/training-microsoft-teams-landing-page.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 61995a49-b7d3-3b7c-0b35-a8a09bce6420
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/training-microsoft-teams-landing-page.md
 ---
 
-# Microsoft Teams admin training - Microsoft Teams | Microsoft Learn
+# Microsoft Teams admin training - Microsoft Teams
 
 | Icon | Training type and description |
 | --- | --- |

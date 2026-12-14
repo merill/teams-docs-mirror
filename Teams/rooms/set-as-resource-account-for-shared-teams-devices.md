@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Set as a Resource Accounts for Shared Devices in Teams Rooms Pro Management - Microsoft Teams | Microsoft Learn
+description: Set as a Resource Accounts for Shared Devices in Teams Rooms Pro Management
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/set-as-resource-account-for-shared-teams-devices
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d0d200b3-0138-8681-5d4d-2f825a44d6e6
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Set as a Resource Accounts for Shared Devices in Teams Rooms Pro Management
 author: Dimehta
 ms.author: dimehta
 manager: srpall
 ms.service: msteams
 ms.topic: article
-ms.date: 2026-11-25T00:00:00.0000000Z
+ms.date: 2026-11-25T00:00:00Z
 ms.subservice: msteams-admin
-locale: en-us
 document_id: 2931510a-9c3f-d3be-8ec9-8632021114c0
 document_version_independent_id: 2931510a-9c3f-d3be-8ec9-8632021114c0
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/set-as-resource-account-for-shared-teams-devices.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/set-as-resource-account-for-shared-teams-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/set-as-resource-account-for-shared-teams-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d0d200b3-0138-8681-5d4d-2f825a44d6e6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/set-as-resource-account-for-shared-teams-devices.md
 ---
 
-# Set as a Resource Accounts for Shared Devices in Teams Rooms Pro Management - Microsoft Teams | Microsoft Learn
+# Set as a Resource Accounts for Shared Devices in Teams Rooms Pro Management - Microsoft Teams
 
 ## Overview
 

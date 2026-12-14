@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Phone numbers for Audio Conferencing - Microsoft Teams | Microsoft Learn
+description: Learn which countries and regions have dial-in conferencing numbers, and how they're automatically assigned.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phone-numbers-for-audio-conferencing-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d1534127-72b4-ff8d-67fa-8730efc0db3b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ms.topic: concept-article
 ms.assetid: 95a08f84-04e5-4f72-88a8-d6472a7c89d7
 ms.tgt.pltfrm: cloud
@@ -26,37 +29,28 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - LIL_Placement
 - seo-marvel-mar2020
-description: Learn which countries and regions have dial-in conferencing numbers, and how they're automatically assigned.
-locale: en-us
 document_id: 5c6e2b61-656c-a4f8-94a7-ec3c14e4d65e
 document_version_independent_id: 77932de0-0312-95c5-f356-89ece9b3aabd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phone-numbers-for-audio-conferencing-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phone-numbers-for-audio-conferencing-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phone-numbers-for-audio-conferencing-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d1534127-72b4-ff8d-67fa-8730efc0db3b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phone-numbers-for-audio-conferencing-in-teams.md
 ---
 
-# Phone numbers for Audio Conferencing - Microsoft Teams | Microsoft Learn
+# Phone numbers for Audio Conferencing - Microsoft Teams
 
 When you're setting up **Audio Conferencing** for Microsoft Teams, dial-in phone numbers are automatically assigned to your organization. To see the phone numbers that are assigned to your audio conferencing bridge, in the Microsoft Teams admin center, go to **Meetings** &gt; **Conference bridges**. For more information, go to [See a list of Audio Conferencing numbers](see-a-list-of-audio-conferencing-numbers-in-teams).
 

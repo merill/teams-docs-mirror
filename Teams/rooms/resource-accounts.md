@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Rooms Resource Accounts - Microsoft Teams | Microsoft Learn
+description: Learn how to see the status of your resource accounts information; and the information pertaining to mailbox settings, location, and license.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/resource-accounts
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: eb97da9c-4f3c-7bf6-aa93-0edf45b3fe19
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: sohailta
-ms.date: 2026-04-28T00:00:00.0000000Z
+ms.date: 2026-04-28T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -23,37 +26,28 @@ ms.collection:
 - Tier1
 search.appverid: MET150
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.custom:
 - Licensing
 - LIL_Placement
 - seo-marvel-apr2020
-description: Learn how to see the status of your resource accounts information; and the information pertaining to mailbox settings, location, and license.
-locale: en-us
 document_id: 1c45b8a6-0a93-e50a-44e7-9f5f7a812410
 document_version_independent_id: 1c45b8a6-0a93-e50a-44e7-9f5f7a812410
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/resource-accounts.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/resource-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/resource-accounts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: eb97da9c-4f3c-7bf6-aa93-0edf45b3fe19
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/resource-accounts.md
 ---
 
-# Microsoft Teams Rooms Resource Accounts - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Rooms Resource Accounts - Microsoft Teams
 
 Resource accounts is a feature that enables you to see the status of your resource accounts for Teams Rooms; and the information pertaining to mailbox settings, location, and license.
 

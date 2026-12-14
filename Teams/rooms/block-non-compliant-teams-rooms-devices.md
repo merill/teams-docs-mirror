@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Restrict Teams Resource Accounts Sign In to only Teams Rooms with Conditional Access - Microsoft Teams | Microsoft Learn
+description: Follow this guide to learn how to restrict Teams Rooms resource accounts to only function on organization joined Teams Rooms devices.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/block-non-compliant-teams-rooms-devices
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 30ce2956-9b7f-1f73-5415-2aa36f66948c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Follow this guide to learn how to restrict Teams Rooms resource accounts to only function on organization joined Teams Rooms devices.
-author: kwekuako
-ms.author: kwekua
+author: officedocspr5
+ms.author: odocspr
 manager: scotv
-ms.date: 2026-05-28T00:00:00.0000000Z
+ms.date: 2026-05-28T00:00:00Z
 ms.topic: how-to
 ms.service: skype-for-business-server
 ms.collection: RestrictedMode
@@ -20,34 +22,23 @@ ms.localizationpriority: medium
 ms.reviewer: kwekua;
 search.appverid: MET150
 audience: Admin
-locale: en-us
 document_id: 577a856f-61dd-e532-809c-f963612a8fe4
 document_version_independent_id: 577a856f-61dd-e532-809c-f963612a8fe4
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/block-non-compliant-teams-rooms-devices.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/block-non-compliant-teams-rooms-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/block-non-compliant-teams-rooms-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 30ce2956-9b7f-1f73-5415-2aa36f66948c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/block-non-compliant-teams-rooms-devices.md
 ---
 
-# Restrict Teams Resource Accounts Sign In to only Teams Rooms with Conditional Access - Microsoft Teams | Microsoft Learn
+# Restrict Teams Resource Accounts Sign In to only Teams Rooms with Conditional Access - Microsoft Teams
 
 In this article, you learn how to restrict Teams Rooms resource account authentication using conditional access policies to ensure accounts authenticate only on organization managed Teams Rooms on Windows devices.
 
@@ -102,7 +93,7 @@ For this security control to work, the Teams Rooms on Windows devices must be En
     - **Requests**: Require two-step approval (local IT manager + global admin).
     - **Duration**: Access package assignments expire = "Never"
     - **Users who can request access**: For users in your directory and select **Specific users and groups**.
-    - **Select users and groups**: set to **MTR\_Resource\_Accounts** dynamic group.
+    - **Select users and groups**: Set to **MTR\_Resource\_Accounts** dynamic group.
 
 ## Step 3: Tag approved devices via extension attributes
 

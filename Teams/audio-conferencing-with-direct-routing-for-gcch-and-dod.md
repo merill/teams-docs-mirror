@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Audio Conferencing with Direct Routing, GCC High and DoD - Microsoft Teams | Microsoft Learn
+description: Admin can learn about how to use Audio Conferencing with Direct Routing in GCC High and DoD environments.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/audio-conferencing-with-direct-routing-for-gcch-and-dod
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 8dc31624-5951-6031-dbee-9a8b10f7b6e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2024-05-22T00:00:00.0000000Z
+ms.date: 2024-05-22T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -23,35 +26,26 @@ ms.collection:
 - Tier1
 search.appverid: MET150
 audience: Admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: Admin can learn about how to use Audio Conferencing with Direct Routing in GCC High and DoD environments.
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: baeaf242-70a7-c9c2-1cf3-d66534768235
 document_version_independent_id: 53d14d92-8827-72eb-5c7d-8533c37cd6d6
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/audio-conferencing-with-direct-routing-for-gcch-and-dod.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: audio-conferencing-with-direct-routing-for-gcch-and-dod
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/audio-conferencing-with-direct-routing-for-gcch-and-dod.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8dc31624-5951-6031-dbee-9a8b10f7b6e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/audio-conferencing-with-direct-routing-for-gcch-and-dod.md
 ---
 
-# Audio Conferencing with Direct Routing, GCC High and DoD - Microsoft Teams | Microsoft Learn
+# Audio Conferencing with Direct Routing, GCC High and DoD - Microsoft Teams
 
 Audio Conferencing with Direct Routing for GCC High and DoD enables participants to join Teams meetings in your GCC High or DoD organization by using a phone device. Meeting participants might prefer to use a phone device to join Teams meetings in scenarios such as when internet connectivity is limited or when users are on the road and don't have access to Teams. Participants can choose to join meetings by either dialing into a dial-in phone number for your organization or by having the meeting dial out to their phone device.
 

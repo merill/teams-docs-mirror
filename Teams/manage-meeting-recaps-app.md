@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Manage the Meeting Recaps app for your organization in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage the Meeting Recaps app in Microsoft Teams for users in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-meeting-recaps-app
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4dbf3540-0ae6-ebd1-33f9-72975cc2593c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.date: 2026-08-05T00:00:00.0000000Z
+ms.date: 2026-08-05T00:00:00Z
 ms.author: v-lanchin
 author: LanaChin8
 ms.reviewer: chenanqi
@@ -17,34 +20,25 @@ ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 audience: admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
-description: Learn how to manage the Meeting Recaps app in Microsoft Teams for users in your organization.
-locale: en-us
 document_id: 02214fc4-5c8a-760a-39e4-4a69717d2c0a
 document_version_independent_id: 02214fc4-5c8a-760a-39e4-4a69717d2c0a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-meeting-recaps-app.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-meeting-recaps-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-meeting-recaps-app.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4dbf3540-0ae6-ebd1-33f9-72975cc2593c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-meeting-recaps-app.md
 ---
 
-# Manage the Meeting Recaps app for your organization in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage the Meeting Recaps app for your organization in Microsoft Teams - Microsoft Teams
 
 ## Overview
 

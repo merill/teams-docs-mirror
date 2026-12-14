@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Moodle frequently asked questions - Microsoft Teams | Microsoft Learn
+description: In this article, check FAQS and answers on Moodle LMS with Microsoft Teams, including synchronization issues, SSO, user sync, and troubleshoot sign-in issues.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/moodle-faqs
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d9873acc-252e-febc-e664-47e753704527
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -14,28 +17,24 @@ manager: joglocke
 ms.topic: article
 ms.service: msteams
 audience: admin
-ms.date: 2026-08-11T00:00:00.0000000Z
-description: In this article, check FAQS and answers on Moodle LMS with Microsoft Teams, including synchronization issues, SSO, user sync, and troubleshoot sign-in issues.
-locale: en-us
+ms.date: 2026-08-11T00:00:00Z
 document_id: 2ae00055-f4b1-bed2-3c52-949d2167841b
 document_version_independent_id: 2ae00055-f4b1-bed2-3c52-949d2167841b
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/moodle-faqs.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: moodle-faqs
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/moodle-faqs.md
-platformId: d9873acc-252e-febc-e664-47e753704527
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/moodle-faqs.md
 ---
 
-# Moodle frequently asked questions - Microsoft Teams | Microsoft Learn
+# Moodle frequently asked questions - Microsoft Teams
 
 Get answers to some of your queries when using Moodle LMS.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Audio Conferencing settings for a user in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: An admin can edit the Teams Audio Conferencing settings, including provider, default toll or toll-free number, conference ID, or PIN for a user.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-the-audio-conferencing-settings-for-a-user-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 16466e7b-48ef-662d-e757-2c88d879d03e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ms.topic: how-to
 ms.assetid: 0f39dc9d-eb60-4c5a-9ae3-e34a01834d9b
 ms.tgt.pltfrm: cloud
@@ -25,36 +28,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - seo-marvel-mar2020
-description: An admin can edit the Teams Audio Conferencing settings, including provider, default toll or toll-free number, conference ID, or PIN for a user.
-locale: en-us
 document_id: 2167d5b2-c4c4-3164-2ed2-9582c8a0f95b
 document_version_independent_id: cbbf9c78-5708-a0a9-31c3-d2cb4b31f6d3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-the-audio-conferencing-settings-for-a-user-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-the-audio-conferencing-settings-for-a-user-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-the-audio-conferencing-settings-for-a-user-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 16466e7b-48ef-662d-e757-2c88d879d03e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-the-audio-conferencing-settings-for-a-user-in-teams.md
 ---
 
-# Manage the Audio Conferencing settings for a user in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage the Audio Conferencing settings for a user in Microsoft Teams - Microsoft Teams
 
 As an admin, you can edit Audio Conferencing settings for each user in your organization. To edit settings for your organization, see [Manage the Audio Conferencing settings for your organization](manage-the-audio-conferencing-settings-for-my-organization-in-teams).
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Data, privacy, and security for intelligent recap in Teams Premium - Microsoft Teams | Microsoft Learn
+description: Learn about what content is used to provide intelligent recap and how intelligent recap uses AI
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/privacy/intelligent-recap
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0b29b3b8-325c-b89d-2176-9c7075e0c7a5
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -19,33 +22,25 @@ audience: ITPro
 ms.collection:
 - privacy-teams
 - must-keep
-description: Learn about what content is used to provide intelligent recap and how intelligent recap uses AI
 ms.localizationpriority: medium
-ms.date: 2023-11-08T00:00:00.0000000Z
-locale: en-us
+ms.date: 2023-11-08T00:00:00Z
 document_id: d5ccc00b-dc6f-a2f3-4a4e-5bb55a308dd5
 document_version_independent_id: d5ccc00b-dc6f-a2f3-4a4e-5bb55a308dd5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/privacy/intelligent-recap.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/intelligent-recap
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/privacy/intelligent-recap.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0b29b3b8-325c-b89d-2176-9c7075e0c7a5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/privacy/intelligent-recap.md
 ---
 
-# Data, privacy, and security for intelligent recap in Teams Premium - Microsoft Teams | Microsoft Learn
+# Data, privacy, and security for intelligent recap in Teams Premium - Microsoft Teams
 
 Intelligent recap uses AI to automatically provide a comprehensive overview of your meeting, helping users save time catching up and coordinating next steps. Found on the **Recap** tab in Teams calendar, meeting chat, and in the Meeting Recaps app, users see AI-powered insights like automatic generated meeting notes, suggested tasks, and personalized highlights to help them quickly find the most important information, even if they miss the meeting.
 

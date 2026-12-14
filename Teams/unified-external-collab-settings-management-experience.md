@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Unified external collab settings management - Microsoft Teams | Microsoft Learn
+description: Manage external collab org settings using a guided setup
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/unified-external-collab-settings-management-experience
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c8a8ccfc-f659-9313-eb5b-45cab17df715
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Manage external collab org settings using a guided setup
 author: MJMicrosoft
 ms.author: majaisin
 manager: daro
 ms.service: msteams
 ms.subservice: teams-chat
 ms.topic: module-guided-project
-ms.date: 2025-11-07T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-11-07T00:00:00Z
 document_id: 528478aa-575c-9eeb-f524-6db86689faa1
 document_version_independent_id: 528478aa-575c-9eeb-f524-6db86689faa1
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/unified-external-collab-settings-management-experience.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: unified-external-collab-settings-management-experience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/unified-external-collab-settings-management-experience.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c8a8ccfc-f659-9313-eb5b-45cab17df715
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/unified-external-collab-settings-management-experience.md
 ---
 
-# Unified external collab settings management - Microsoft Teams | Microsoft Learn
+# Unified external collab settings management - Microsoft Teams
 
 Microsoft Teams now offers a streamlined experience for configuring external collaboration settings through Teams Admin Center. This update enables IT admins to configure external collaboration for all users securely and efficiently. Admins can select from predefined modes for quick set up or customize settings when more flexibility is required.
 

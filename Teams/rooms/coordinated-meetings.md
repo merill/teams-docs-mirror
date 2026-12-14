@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up coordinated meetings between multiple Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+description: Configure multiple Teams Rooms devices to join meetings when one device or the other joins a meeting.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/coordinated-meetings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 669fc2f5-ff13-f324-28b7-9d4af619ae24
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: kramachandra
-ms.date: 2026-04-30T00:00:00.0000000Z
+ms.date: 2026-04-30T00:00:00Z
 audience: Admin
 ms.topic: install-set-up-deploy
 ms.service: msteams
@@ -21,36 +24,25 @@ ms.collection:
 - M365-collaboration
 - teams-rooms-devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-description: Configure multiple Teams Rooms devices to join meetings when one device or the other joins a meeting.
-locale: en-us
 document_id: 94992f4d-eb18-400e-5979-5301f9b4a6d7
 document_version_independent_id: 403c8366-9324-cf9e-332a-f55a554375dd
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/coordinated-meetings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/coordinated-meetings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/coordinated-meetings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 669fc2f5-ff13-f324-28b7-9d4af619ae24
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/coordinated-meetings.md
 ---
 
-# Set up coordinated meetings between multiple Microsoft Teams Rooms - Microsoft Teams | Microsoft Learn
+# Set up coordinated meetings between multiple Microsoft Teams Rooms - Microsoft Teams
 
 If you have one or more Microsoft Teams Rooms on Windows devices in a meeting room, you can set up Coordinated Meetings. Coordinated Meetings lets you set up your Teams Rooms on Windows devices so that when you join a meeting on one device, the other devices in the room are also joined to the same meeting. Configure your cameras, speakers, and microphones so that the ones that give participants the best experience are enabled to avoid echo and feedback noise participants can experience when adding multiple devices to a meeting.
 

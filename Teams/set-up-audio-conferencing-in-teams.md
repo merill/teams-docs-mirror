@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set up Audio Conferencing for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: 'Learn how to set up dial-in or Audio Conferencing for the users in your business who need to use a phone to join conference calls. '
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/set-up-audio-conferencing-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7d485370-3330-88b6-5964-4d3f42e16eb8
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-03-30T00:00:00.0000000Z
+ms.date: 2026-03-30T00:00:00Z
 ms.topic: install-set-up-deploy
 ms.assetid: d01954f1-4f37-4cf5-a636-20039e5c59e9
 ms.tgt.pltfrm: cloud
@@ -26,36 +29,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - LIL_Placement
-description: 'Learn how to set up dial-in or Audio Conferencing for the users in your business who need to use a phone to join conference calls. '
-locale: en-us
 document_id: 8ed33488-1a24-f443-dd56-c5327188b5a4
 document_version_independent_id: 8da32180-396d-c7a8-6410-472beabff9ce
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/set-up-audio-conferencing-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: set-up-audio-conferencing-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/set-up-audio-conferencing-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7d485370-3330-88b6-5964-4d3f42e16eb8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/set-up-audio-conferencing-in-teams.md
 ---
 
-# Set up Audio Conferencing for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Set up Audio Conferencing for Microsoft Teams - Microsoft Teams
 
 This article is for administrators and IT professionals who are deploying Audio Conferencing for Teams meetings. Before reading this article, see [Plan for Audio Conferencing](deploy-audio-conferencing-teams-landing-page) for information about Audio Conferencing concepts and prerequisites.
 

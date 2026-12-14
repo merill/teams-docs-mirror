@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Encryption in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how Microsoft Teams uses multiple layers of encryption to help protect business communications, including standard encryption and end-to-end encryption (E2EE).
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-encryption
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5cf461ba-0866-b56d-8dc1-d48eb29a412e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how Microsoft Teams uses multiple layers of encryption to help protect business communications, including standard encryption and end-to-end encryption (E2EE).
 author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: v-bilchenko, willdixon
-ms.date: 2026-08-28T00:00:00.0000000Z
+ms.date: 2026-08-28T00:00:00Z
 ms.topic: concept-article
 ms.service: msteams
 ms.subservice: msteams-admin
@@ -24,30 +26,23 @@ ms.custom: security
 search.appverid: MET150
 f1.keywords: NOCSH
 audience: admin
-locale: en-us
 document_id: 35eff1e7-d892-4dc8-d907-2a551b1673d2
 document_version_independent_id: 35eff1e7-d892-4dc8-d907-2a551b1673d2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-encryption.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-encryption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-encryption.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5cf461ba-0866-b56d-8dc1-d48eb29a412e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-encryption.md
 ---
 
-# Encryption in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Encryption in Microsoft Teams - Microsoft Teams
 
 ## Overview
 

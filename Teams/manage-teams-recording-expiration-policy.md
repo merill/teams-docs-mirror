@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Manage Teams recording expiration policy - Microsoft Teams | Microsoft Learn
+description: Learn how to manage Teams recording expiration policies.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-teams-recording-expiration-policy
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 457e7d92-e76e-5936-3c58-d9dfd189f006
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how to manage Teams recording expiration policies.
 author: dj1298
 manager: adam
 ms.author: djball
 ms.service: msteams
 ms.topic: article
-ms.date: 2026-05-06T00:00:00.0000000Z
+ms.date: 2026-05-06T00:00:00Z
 ms.subservice: meetings
-locale: en-us
 document_id: 7bb309d5-750a-f266-95e4-1825e6ca4f92
 document_version_independent_id: 7bb309d5-750a-f266-95e4-1825e6ca4f92
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-teams-recording-expiration-policy.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-teams-recording-expiration-policy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-teams-recording-expiration-policy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 457e7d92-e76e-5936-3c58-d9dfd189f006
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-teams-recording-expiration-policy.md
 ---
 
-# Manage Teams recording expiration policy - Microsoft Teams | Microsoft Learn
+# Manage Teams recording expiration policy - Microsoft Teams
 
 Note
 

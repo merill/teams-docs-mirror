@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Prepare for your Kaizala to Teams move - Microsoft Teams | Microsoft Learn
+description: This article describes how to prepare for a move from Kaizala to Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/prepare-for-teams-kaizala
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f23b6931-9851-96bf-30ed-f37cce8d2bc4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -14,39 +17,30 @@ manager: jtremper
 ms.topic: reference
 ms.service: msteams
 audience: admin
-ms.reviewer: 
-ms.date: 2022-01-28T00:00:00.0000000Z
-description: This article describes how to prepare for a move from Kaizala to Microsoft Teams.
-f1.keywords: 
+ms.reviewer: ''
+ms.date: 2022-01-28T00:00:00Z
+f1.keywords: ''
 ms.localizationpriority: medium
-search.appverid: 
-ms.collection:
-- M365-collaboration
-ms.custom: 
-locale: en-us
+search.appverid: ''
+ms.collection: M365-collaboration
+ms.custom: ''
 document_id: 9191406c-6793-dd41-556c-0f2a4e7474bb
 document_version_independent_id: 9191406c-6793-dd41-556c-0f2a4e7474bb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/prepare-for-teams-kaizala.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: prepare-for-teams-kaizala
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/prepare-for-teams-kaizala.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f23b6931-9851-96bf-30ed-f37cce8d2bc4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/prepare-for-teams-kaizala.md
 ---
 
-# Prepare for your Kaizala to Teams move - Microsoft Teams | Microsoft Learn
+# Prepare for your Kaizala to Teams move - Microsoft Teams
 
 Important
 

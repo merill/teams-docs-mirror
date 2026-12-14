@@ -1,57 +1,50 @@
 ---
-layout: Conceptual
 title: Manage the Microsoft Teams Exploratory license - Microsoft Teams | Microsoft Learn
+description: Microsoft 365 or Office 365 users who aren't licensed for Microsoft Teams can initiate an Exploratory Teams license.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-exploratory
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 9d717a06-30e5-8c57-2dcc-60fa796a8117
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: reference
 audience: Admin
 ms.reviewer: janebo
-ms.date: 2026-07-16T00:00:00.0000000Z
+ms.date: 2026-07-16T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 search.appverid: MET150
 ms.localizationpriority: high
-description: Microsoft 365 or Office 365 users who aren't licensed for Microsoft Teams can initiate an Exploratory Teams license.
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
 - tier1
-ms.custom:
-- admindeeplinkMAC
-locale: en-us
+ms.custom: admindeeplinkMAC
 document_id: 28550025-fde2-9a83-a826-f7e3ccb313db
 document_version_independent_id: 2a304432-b10c-220f-3453-e19e7a155c67
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-exploratory.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-exploratory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-exploratory.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 9d717a06-30e5-8c57-2dcc-60fa796a8117
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-exploratory.md
 ---
 
-# Manage the Microsoft Teams Exploratory license - Microsoft Teams | Microsoft Learn
+# Manage the Microsoft Teams Exploratory license - Microsoft Teams
 
 The Microsoft Teams Exploratory experience lets users in your organization who have Microsoft Entra ID and aren't licensed for Teams initiate an exploratory experience of Teams. Admins can switch this feature on or off for users in their organization.
 

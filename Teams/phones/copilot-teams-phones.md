@@ -1,21 +1,23 @@
 ---
-layout: Conceptual
 title: Manage Copilot for Teams phones - Microsoft Teams | Microsoft Learn
+description: Learn how to manage Microsoft Copilot in Teams for Teams phone devices with summarized call transfers and in-call Copilot.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/copilot-teams-phones
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 73ce45eb-2334-e63b-2307-ea7e0490379a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn how to manage Microsoft Copilot in Teams for Teams phone devices with summarized call transfers and in-call Copilot.
 author: mkbond007
 manager: dansimp
 ms.author: mabond
 ms.reviewer: prashibadkur
 ms.service: msteams
 ms.topic: tutorial
-ms.date: 2025-07-30T00:00:00.0000000Z
+ms.date: 2025-07-30T00:00:00Z
 ms.subservice: itpro-devices
 audience: Admin
 ms.collection:
@@ -24,32 +26,23 @@ ms.collection:
 - Tier1
 - teams-copilot
 - magic-ai-copilot
-locale: en-us
 document_id: 88e53fbd-cea1-73b6-0eca-9d6bb5b2ccae
 document_version_independent_id: 88e53fbd-cea1-73b6-0eca-9d6bb5b2ccae
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/copilot-teams-phones.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/copilot-teams-phones
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/copilot-teams-phones.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 73ce45eb-2334-e63b-2307-ea7e0490379a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/copilot-teams-phones.md
 ---
 
-# Manage Copilot for Teams phones - Microsoft Teams | Microsoft Learn
+# Manage Copilot for Teams phones - Microsoft Teams
 
 Microsoft Copilot on Teams phone devices brings AI-powered assistance directly into your calling experience. Copilot is supported in:
 

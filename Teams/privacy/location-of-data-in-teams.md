@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Location of data in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: In this article, you will learn about where does the data resides geographically in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/privacy/location-of-data-in-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 7f972131-fef5-f2a1-f20a-b1cb8a50a876
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,41 +19,32 @@ audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: kehardy,stbyer
-ms.date: 2018-09-24T00:00:00.0000000Z
-description: In this article, you will learn about where does the data resides geographically in Microsoft Teams.
+ms.date: 2018-09-24T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - privacy-teams
 - must-keep
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 84f319aa-94de-bed1-2e5d-c6fe24436dac
 document_version_independent_id: ee6daf32-7e03-801c-dd1b-50bf35e4635e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/privacy/location-of-data-in-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: privacy/location-of-data-in-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/privacy/location-of-data-in-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 7f972131-fef5-f2a1-f20a-b1cb8a50a876
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/privacy/location-of-data-in-teams.md
 ---
 
-# Location of data in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Location of data in Microsoft Teams - Microsoft Teams
 
 Data in Teams resides in the geographic region associated with your Microsoft 365 or Office 365 organization. Currently, Teams supports the Australia, Brazil, Canada, France, Germany, India, Italy, Japan, Norway, Poland, Qatar, South Africa, South Korea, Sweden, Switzerland (which includes Liechtenstein), the United Arab Emirates, United Kingdom, Americas, APAC, and EMEA regions.
 

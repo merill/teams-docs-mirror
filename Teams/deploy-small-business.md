@@ -1,55 +1,49 @@
 ---
-layout: Conceptual
 title: Set up Microsoft Teams in your small or medium business - Microsoft Teams | Microsoft Learn
+description: Set up Teams in your small or medium business to enable your users to collaborate using chat and file sharing, set up and attend small and large meetings, and talk via video and voice.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/deploy-small-business
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c7782346-b388-f0b4-0275-0c24b470c93e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: install-set-up-deploy
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: angch
-ms.date: 2025-03-18T00:00:00.0000000Z
-description: Set up Teams in your small or medium business to enable your users to collaborate using chat and file sharing, set up and attend small and large meetings, and talk via video and voice.
+ms.date: 2025-03-18T00:00:00Z
 ms.localizationpriority: high
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.collection:
 - M365-collaboration
 - m365initiative-deployteams
 ms.custom: seo-marvel-mar2020
-locale: en-us
 document_id: cb816695-b1fb-ab8f-9c70-05d80e65deb7
 document_version_independent_id: db7a67a7-a1bb-a7f5-8761-daa4e5bb0d0a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/deploy-small-business.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: deploy-small-business
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/deploy-small-business.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c7782346-b388-f0b4-0275-0c24b470c93e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/deploy-small-business.md
 ---
 
-# Set up Microsoft Teams in your small or medium business - Microsoft Teams | Microsoft Learn
+# Set up Microsoft Teams in your small or medium business - Microsoft Teams
 
 This guide helps IT administrators in small and medium businesses learn about and set up Teams. By default, the person who signs up for and buys a Microsoft 365 for business subscription gets admin permissions. That person can assign admin permissions to other people to help them manage Microsoft 365 for their organization.
 

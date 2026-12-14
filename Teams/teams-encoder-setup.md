@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Use an encoder for streaming with Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about encoder-based RTMP and SRT setup and supported encoders for Microsoft Teams streaming events.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-encoder-setup
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 6cbcad19-db83-c3d1-fd9c-0dc8cc67682d
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -19,39 +22,28 @@ ms.collection:
 - M365-collaboration
 - m365initiative-meetings
 ms.reviewer: chbalaki, cmunden
-ms.date: 2026-09-18T00:00:00.0000000Z
+ms.date: 2026-09-18T00:00:00Z
 search.appverid: MET150
-f1.keywords:
-- NOCSH
-description: Learn about encoder-based RTMP and SRT setup and supported encoders for Microsoft Teams streaming events.
+f1.keywords: NOCSH
 ms.localizationpriority: medium
-ms.custom: 
-locale: en-us
+ms.custom: ''
 document_id: 6b808097-6ba9-b0b7-e48e-0ff395ff1dfb
 document_version_independent_id: 6b808097-6ba9-b0b7-e48e-0ff395ff1dfb
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-encoder-setup.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-encoder-setup
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-encoder-setup.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d774b87-7dcb-40bf-a0b9-5a7a9efff0d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/89dc5f37-0e4e-4b05-ad87-5fcd2b941a8a
-platformId: 6cbcad19-db83-c3d1-fd9c-0dc8cc67682d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-encoder-setup.md
 ---
 
-# Use an encoder for streaming with Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Use an encoder for streaming with Microsoft Teams - Microsoft Teams
 
 Important
 

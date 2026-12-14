@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: AI Assistant for the Teams Pro Management Portal - Microsoft Teams | Microsoft Learn
+description: Learn what the AI assistant can do and how to use it.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-pro-aiassistant
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 382b17fd-c4b8-6ce0-959d-e8be48c6603e
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn what the AI assistant can do and how to use it.
 author: altsou
 ms.author: altsou
 manager: srpall
 ms.service: msteams
 ms.topic: article
-ms.date: 2025-06-03T00:00:00.0000000Z
+ms.date: 2025-06-03T00:00:00Z
 ms.subservice: itpro-rooms
-locale: en-us
 document_id: 7c714ccb-0580-5de6-a9d7-30f402fd457d
 document_version_independent_id: 7c714ccb-0580-5de6-a9d7-30f402fd457d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/rooms-pro-aiassistant.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/rooms-pro-aiassistant
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/rooms-pro-aiassistant.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 382b17fd-c4b8-6ce0-959d-e8be48c6603e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/rooms-pro-aiassistant.md
 ---
 
-# AI Assistant for the Teams Pro Management Portal - Microsoft Teams | Microsoft Learn
+# AI Assistant for the Teams Pro Management Portal - Microsoft Teams
 
 Admins can save time and effort using the new AI-powered assistant in Teams Rooms Pro Management Portal. It can help you answer questions using the latest Teams documentation and provides data and insights specific to your organization’s environment.
 

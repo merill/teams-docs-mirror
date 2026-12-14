@@ -1,18 +1,21 @@
 ---
-layout: Conceptual
 title: Manage Q&A in Teams meetings and events - Microsoft Teams | Microsoft Learn
+description: Learn about how IT Admins can set up, use, and manage Q&A in Q&A for Teams meetings and events. Learn about Q&A, a structured approach to gathering questions and organizing discussions. Learn how to delete individual Q&A messages. Learn about using available languages for Q&A. Understand the data lifecycle and data retention and deletion policies for Q&A.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-qna-for-teams
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: aa84cb7a-674d-8620-0251-28f09f693d62
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: v-rgrace
-ms.author: wlibebe
-ms.reviewer: sameer.sitaram, pallaviverma, jserna
-ms.date: 2026-04-30T00:00:00.0000000Z
-manager: pamgreen
+author: kafkadesign
+ms.author: v-lilkafka
+ms.reviewer: sameer.sitaram, pallaviverma, jserna, rajjain
+ms.date: 2026-12-07T00:00:00Z
+manager: v-jesserowe
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
@@ -22,35 +25,23 @@ ms.collection:
 - Tier2
 - m365initiative-meetings
 audience: Admin
-description: Learn about how IT Admins can set up, use, and manage Q&A in Q&A for Teams meetings and events. Learn about Q&A, a structured approach to gathering questions and organizing discussions. Learn how to delete individual Q&A messages. Learn about using available languages for Q&A. Understand the data lifecycle and data retention and deletion policies for Q&A.
-locale: en-us
 document_id: e3b814e8-f9e4-7396-b016-62b8bd385585
 document_version_independent_id: e3b814e8-f9e4-7396-b016-62b8bd385585
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-qna-for-teams.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-qna-for-teams
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-qna-for-teams.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e4f48d48-dfb7-4973-a019-e504674667cb
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/495840e0-c52f-49d2-a584-185aefeb98c7
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: aa84cb7a-674d-8620-0251-28f09f693d62
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-qna-for-teams.md
 ---
 
-# Manage Q&A in Teams meetings and events - Microsoft Teams | Microsoft Learn
+# Manage Q&A in Teams meetings and events - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 
@@ -82,13 +73,11 @@ When you enable Q&A, organizers can turn on Q&A in their Meeting options when cr
 
 Follow these steps to control which organizers can use Q&A in their meetings and events:
 
-1. Open the Teams admin center.
-2. Expand **Meetings** from the navigation pane.
-3. Under **Meetings**, select **Meeting policies**.
-4. Either select an existing policy or create a new one.
-5. Navigate to the **Meeting Engagement** section and toggle the **Q&A** setting **On** or **Off**.
-6. Select **Save**.
-7. Assign the policy to specific groups, users, or subscriptions that you want to allow or prevent from setting up Q&A.
+1. In the left navigation of the Teams admin center, go to **Meetings** &gt; **Meeting policies**.
+2. Select an existing policy or create a new one.
+3. Under **Meeting Engagement**, turn on or turn off **Q&A**.
+4. Select **Save**.
+5. Assign the policy to specific groups, users, or subscriptions that you want to allow or prevent from setting up Q&A.
 
 ### PowerShell
 
@@ -123,7 +112,7 @@ eDiscovery for Q&A works the same as eDiscovery for any other Viva Engage conten
 - If the meeting organizer enables anonymous posting, the questions attendees post are ingested into the organizer’s mailbox for eDiscovery.
 - When external participants from a different organization (users from an external organization using external access), or guests join a Teams meeting hosted in your organization, any questions they post into Q&A are ingested within your organization.
 
-## Data Storage
+## Data storage
 
 Q&A messages created as part of the meeting are stored as Viva Engage messages. These messages are stored in Viva Engage and ingested for eDiscovery. Files are always stored in SharePoint, which handles all the data rest policies and locations.
 
@@ -138,6 +127,52 @@ The following guidance explains how messaging data is stored:
 - Similar to OneNote tabs, removing the Q&A from a meeting doesn't delete the meeting data. Removing Q&A from the meeting only removes access to the data from the meeting. If your users add the Q&A tab back, they can see the meeting conversations again.
 
 For details on the Advanced Data Residency (ADR) add-on license, see [Advanced Data Residency in Microsoft 365](/en-us/microsoft-365/enterprise/advanced-data-residency).
+
+## Where Q&A content is stored
+
+Where Q&A content is stored, and which policies govern it, depends on whether Q&A is used in a Teams meeting or event (Teams Q&A) or in a Viva Engage event.
+
+| Content | Teams Q&A | Viva Engage events |
+| --- | --- | --- |
+| **Questions, answers, and comments** | Stored in the Microsoft 365 substrate. They aren't stored as Viva Engage message files in SharePoint. | Stored as messages in Viva Engage storage. |
+| **Files attached to posts** | SharePoint | SharePoint |
+| **eDiscovery and compliance** | Ingested for eDiscovery. | Ingested for eDiscovery and retained through Exchange-based compliance copies by using Microsoft Purview. |
+
+### Anonymous questions and comments
+
+Anonymous posting is a Q&A setting that the organizer or moderator controls. Admins can't control it through policy. An anonymous question or comment isn't associated with the attendee who posted it, and your organization can't trace it back to them. eDiscovery keeps the content, but it doesn't recover the author's identity.
+
+### Information barriers
+
+- **Teams Q&A** doesn't support information barriers (IB).
+- **Viva Engage events** support IB in an informational way only: users are told that the post they're creating will be visible to others. IB policies aren't enforced on Q&A content.
+
+### Moderation
+
+Moderation is a Q&A setting that the organizer or moderator controls. Admins can't control it through policy. Organizers can turn on moderation in Q&A settings so that questions and discussions are reviewed before they're published.
+
+- Moderation applies to questions and discussions from all attendees.
+- Replies to published questions aren't moderated.
+- Organizers can turn off comments on posts in Q&A settings.
+
+### External participants and guests
+
+Questions and comments from external participants or guests are ingested and stored in the organizer's tenant, because these users are guest users in that tenant.
+
+| Scenario | Teams Q&A | Viva Engage events |
+| --- | --- | --- |
+| **External participants and guests** | Can take part in Q&A. | Not supported. |
+| **External presenters** | Can take part in Q&A. | Can be invited, but can't moderate Q&A. |
+
+### Retention policies
+
+Your organization's admins set the retention policies that apply to Q&A content.
+
+| Q&A type | Retention policy that applies |
+| --- | --- |
+| **Teams Q&A** | The organizer's retention policy |
+| **Viva Engage events based on a storyline** | The organizer's retention policy |
+| **Viva Engage events based on a community** | The community's retention policy |
 
 ## Data subject requests and Q&A
 

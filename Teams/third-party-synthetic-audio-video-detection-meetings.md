@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Certified third-party synthetic audio and video detection in Microsoft Teams meetings - Microsoft Teams | Microsoft Learn
+description: Learn how to set up and configure third-party synthetic audio and video detection for Teams meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/third-party-synthetic-audio-video-detection-meetings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5f68e1e7-e86e-b1ab-4252-bcaedee62ef4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,40 +15,30 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: smahadevan
-ms.date: 2026-11-18T00:00:00.0000000Z
+ms.date: 2026-11-18T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: meetings
 audience: admin
-f1.keywords:
-- NOCSH
-ms.custom:
-- security
-description: Learn how to set up and configure third-party synthetic audio and video detection for Teams meetings.
-locale: en-us
+f1.keywords: NOCSH
+ms.custom: security
 document_id: 2b3d74b3-ca2c-b2a3-47a7-992fbf638549
 document_version_independent_id: 2b3d74b3-ca2c-b2a3-47a7-992fbf638549
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/third-party-synthetic-audio-video-detection-meetings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: third-party-synthetic-audio-video-detection-meetings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/third-party-synthetic-audio-video-detection-meetings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 5f68e1e7-e86e-b1ab-4252-bcaedee62ef4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/third-party-synthetic-audio-video-detection-meetings.md
 ---
 
-# Certified third-party synthetic audio and video detection in Microsoft Teams meetings - Microsoft Teams | Microsoft Learn
+# Certified third-party synthetic audio and video detection in Microsoft Teams meetings - Microsoft Teams
 
 **APPLIES TO:**![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Meetings ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Events ![Image of an x for No](/en-us/office/media/icons/cancel-teams.png)Calls
 
@@ -110,6 +103,7 @@ The following partners are in the process of certifying their solutions for Team
 | --- | --- |
 | [GetReal Security](https://www.getrealsecurity.com/) | GetReal Security |
 | [Reality Defender](https://www.realitydefender.com/) | Reality Defender RealMeeting |
+| [Resemble AI](https://www.resemble.ai/) | Resemble Detect |
 
 Each provider has its own licensing, service activation, data handling, and support model. Contact the provider directly to purchase or activate its service.
 

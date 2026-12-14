@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage the Walkie Talkie app in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: How to manage the Walkie Talkie app in Microsoft Teams, which provides push-to-talk communication for teams on Android and iOS devices.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/walkie-talkie
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 57d62e9e-6fc2-b62f-cf3d-406dcf877e41
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,7 +19,6 @@ ms.service: msteams
 audience: admin
 ms.reviewer: yinchang
 ms.subservice: teams-apps
-description: How to manage the Walkie Talkie app in Microsoft Teams, which provides push-to-talk communication for teams on Android and iOS devices.
 ms.localizationpriority: medium
 search.appverid: MET150
 f1.keywords: NOCSH
@@ -25,31 +27,24 @@ ms.collection:
 - m365-frontline
 - teams-1p-app-admin
 - highpri
-ms.date: 2026-05-29T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-05-29T00:00:00Z
 document_id: d91ddefc-3722-8bc2-bd9b-4a90ede28944
 document_version_independent_id: 35e56a9d-a01c-4126-3750-aae1ed984f55
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/walkie-talkie.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: walkie-talkie
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/walkie-talkie.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 57d62e9e-6fc2-b62f-cf3d-406dcf877e41
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/walkie-talkie.md
 ---
 
-# Manage the Walkie Talkie app in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage the Walkie Talkie app in Microsoft Teams - Microsoft Teams
 
 ## Overview of Walkie Talkie
 
@@ -174,7 +169,7 @@ Walkie Talkie is integrated with a range of specialized headsets and devices tha
 
 | Manufacturer | Model | Wired or wireless | Platform |
 | --- | --- | --- | --- |
-| [BlueParrott](https://www.blueparrott.com/microsoft-teams-walkie-talkie) | - [B450-XT](https://www.blueparrott.ca/on-the-road-headsets/blueparrott-b450-xt), firmware version 1.09<br>- [C300-XT](https://www.blueparrott.ca/on-the-road-headsets/blueparrott-c300-xt), firmware version 1.30 | Wireless | Android, iOS |
+| [BlueParrott](https://www.blueparrott.com/en-ca/supportpages/blueparrott-c300-xt) | - [B450-XT](https://www.blueparrott.ca/on-the-road-headsets/blueparrott-b450-xt), firmware version 1.09<br>- [C300-XT](https://www.blueparrott.ca/on-the-road-headsets/blueparrott-c300-xt), firmware version 1.30 | Wireless | Android, iOS |
 | Jabra | - [Perform 45](https://www.jabra.com/business/frontline-headsets/jabra-perform-45), firmware version 1.09<br><br><br>- [Perform 45 SE](https://www.jabra.com/business/frontline-headsets/jabra-perform-45-SE), firmware version 1.20<br><br><br>- [Perform 75](https://www.jabra.com/business/frontline-headsets/jabra-perform-75) | Wireless | Android, iOS |
 | Jabra | - [Perform 10](https://www.jabra.com/business/frontline-headsets/jabra-perform-10), firmware version 1.1.0 | Wired | Android |
 | [Klein Electronics](https://www.kleinelectronics.com/poc-accessories/mtwt/) | - 3.5 mm<br>- USB-C | Wired | Android |

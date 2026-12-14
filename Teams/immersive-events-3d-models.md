@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: 3D model guidance - Microsoft Teams | Microsoft Learn
+description: Guidance for creating and adding 3D models to immersive events in Teams
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/immersive-events-3d-models
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 64569f76-4872-9dfa-186e-0f07500c34c0
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Guidance for creating and adding 3D models to immersive events in Teams
 author: Sean-Kerawala
 ms.author: sekerawa
 manager: tyadams
 ms.service: msteams
 ms.topic: concept-article
-ms.date: 2025-11-13T00:00:00.0000000Z
+ms.date: 2025-11-13T00:00:00Z
 ms.subservice: teams-events
-locale: en-us
 document_id: 69347c56-23fb-c0bd-fd81-0b3f86e70250
 document_version_independent_id: 69347c56-23fb-c0bd-fd81-0b3f86e70250
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/immersive-events-3d-models.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: immersive-events-3d-models
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/immersive-events-3d-models.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 64569f76-4872-9dfa-186e-0f07500c34c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/immersive-events-3d-models.md
 ---
 
-# 3D model guidance - Microsoft Teams | Microsoft Learn
+# 3D model guidance - Microsoft Teams
 
 ## Overview
 

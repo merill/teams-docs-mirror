@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Set Microsoft Teams Android devices user interface - Microsoft Teams | Microsoft Learn
+description: Learn how to set the user interface on Teams Android devices.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/phones/teams-android-devices-user-interface
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: b8f03cac-585e-3347-78eb-7e322d36c8f4
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: prashibadkur
-ms.date: 2025-02-28T00:00:00.0000000Z
+ms.date: 2025-02-28T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -22,31 +25,23 @@ ms.collection:
 - Teams_ITAdmin_Devices
 - Tier1
 ms.localizationpriority: medium
-description: Learn how to set the user interface on Teams Android devices.
-locale: en-us
 document_id: 17782a76-3151-67ea-1a29-44613c1ab3f2
 document_version_independent_id: 17782a76-3151-67ea-1a29-44613c1ab3f2
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/phones/teams-android-devices-user-interface.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: phones/teams-android-devices-user-interface
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/phones/teams-android-devices-user-interface.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: b8f03cac-585e-3347-78eb-7e322d36c8f4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/phones/teams-android-devices-user-interface.md
 ---
 
-# Set Microsoft Teams Android devices user interface - Microsoft Teams | Microsoft Learn
+# Set Microsoft Teams Android devices user interface - Microsoft Teams
 
 Microsoft Teams Android devices can display a specific user interface based on the type of license assigned to the signed-in account. You can override this behavior and control which interface is shown. This article details how the default user interface is chosen and how you can change the interface using a Powershell policy.
 

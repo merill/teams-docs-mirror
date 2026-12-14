@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage custom app policies and settings - Microsoft Teams | Microsoft Learn
+description: Learn how to manage policies and settings to control who in your organization can upload custom apps.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-custom-app-policies-and-settings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 021ccb99-fb2a-f474-6256-6936e8072636
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -16,45 +19,35 @@ ms.tgt.pltfrm: cloud
 ms.subservice: teams-apps
 ms.service: msteams
 audience: Admin
-ms.date: 2026-04-14T00:00:00.0000000Z
+ms.date: 2026-04-14T00:00:00Z
 ms.reviewer: mhayrapetyan
-ms.collection:
-- M365-collaboration
+ms.collection: M365-collaboration
 ms.localizationpriority: high
 search.appverid: MET150
-description: Learn how to manage policies and settings to control who in your organization can upload custom apps.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.apppermspolicies.orgwideapps.customapps
 - ms.teamsadmincenter.appsetuppolicies.allowsideloading
 - ms.teamsadmincenter.appsetuppolicies.tooltip.allowsideloading
 - ms.teamsadmincenter.apppermspolicies.orgwideapps.customapps
 - seo-marvel-mar2020
-locale: en-us
 document_id: 632a367f-0c30-fc21-5040-d2d80f184bdb
 document_version_independent_id: 6cab37af-6dcf-d2c1-3d68-14fc7375f1f5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-custom-app-policies-and-settings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-custom-app-policies-and-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-custom-app-policies-and-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 021ccb99-fb2a-f474-6256-6936e8072636
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-custom-app-policies-and-settings.md
 ---
 
-# Manage custom app policies and settings - Microsoft Teams | Microsoft Learn
+# Manage custom app policies and settings - Microsoft Teams
 
 Your organization can commission creation of Teams apps that work only within your organization. Such apps are available within your organizations or tenant but aren't available on the Teams store. Users can discover and use such apps from Teams client and admins can govern such apps from the admin centers, but such apps aren't available on [AppSource](https://appsource.microsoft.com/). Such apps are called custom apps.
 

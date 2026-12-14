@@ -1,19 +1,21 @@
 ---
-layout: Conceptual
 title: Adopt Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn about the adoption resources available to help you plan and deploy Microsoft Teams in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/adopt-microsoft-teams-landing-page
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 540a3cf4-6728-f2db-e323-b8c2b61df961
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: karuanag
-ms.date: 2018-10-30T00:00:00.0000000Z
-description: Learn about the adoption resources available to help you plan and deploy Microsoft Teams in your organization.
+ms.date: 2018-10-30T00:00:00Z
 ms.topic: overview
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 audience: admin
 ms.service: msteams
@@ -21,36 +23,28 @@ ms.subservice: msteams-admin
 ms.collection:
 - Teams_ITAdmin_Adopt
 - M365-collaboration
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - ms.teamsadmincenter.dashboard.helparticle.adoption
 - Adopt
 search.appverid: MET150
-locale: en-us
 document_id: a8953df3-0aec-6efc-65cd-a2a23ea11005
 document_version_independent_id: 00a3ec90-2ddf-1772-5d85-45235d55e5e5
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/adopt-microsoft-teams-landing-page.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: adopt-microsoft-teams-landing-page
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/adopt-microsoft-teams-landing-page.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 540a3cf4-6728-f2db-e323-b8c2b61df961
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/adopt-microsoft-teams-landing-page.md
 ---
 
-# Adopt Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Adopt Microsoft Teams - Microsoft Teams
 
 Note
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Manage bridge settings in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to manage bridge settings in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/manage-bridge-settings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: e172db39-7438-0693-6675-b7bf9b2f7d89
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -11,44 +14,34 @@ recommendations: true
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
-ms.reviewer: 
-ms.date: 2026-03-30T00:00:00.0000000Z
+ms.reviewer: ''
+ms.date: 2026-03-30T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
 ms.subservice: teams-calling
 audience: Admin
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to manage bridge settings in Microsoft Teams.
-locale: en-us
 document_id: f4746560-0390-ea94-73bf-ad57f5926199
 document_version_independent_id: 84db6582-cf8f-9a5a-eac1-09461db4c798
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/manage-bridge-settings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: manage-bridge-settings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/manage-bridge-settings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: e172db39-7438-0693-6675-b7bf9b2f7d89
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/manage-bridge-settings.md
 ---
 
-# Manage bridge settings in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Manage bridge settings in Microsoft Teams - Microsoft Teams
 
 Before and during a Microsoft Teams meeting or phone call, the meeting organizer has several options for choosing the bridge settings. For more information, see the following articles:
 

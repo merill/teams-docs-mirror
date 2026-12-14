@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Explicit recording and transcription consent for Audio Conferencing - Microsoft Teams | Microsoft Learn
+description: Learn how to manage Explicit recording and transcription consent for Audio Conferencing in Microsoft Teams. Learn how to require participants to require consent to being recorded and transcribed when dialing into Microsoft Teams meetings.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/conferencing-recording-consent
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 5681488f-1a0f-732f-d161-92d0cc54126b
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: simonibssa
-ms.date: 2026-10-06T00:00:00.0000000Z
+ms.date: 2026-10-06T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -25,38 +28,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - ms.teamsadmincenter.audioconferencing
-description: Learn how to manage Explicit recording and transcription consent for Audio Conferencing in Microsoft Teams. Learn how to require participants to require consent to being recorded and transcribed when dialing into Microsoft Teams meetings.
-locale: en-us
 document_id: f8bd365c-9281-b561-ed53-37580e042e63
 document_version_independent_id: f8bd365c-9281-b561-ed53-37580e042e63
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/conferencing-recording-consent.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: conferencing-recording-consent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/conferencing-recording-consent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 5681488f-1a0f-732f-d161-92d0cc54126b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/conferencing-recording-consent.md
 ---
 
-# Explicit recording and transcription consent for Audio Conferencing - Microsoft Teams | Microsoft Learn
+# Explicit recording and transcription consent for Audio Conferencing - Microsoft Teams
 
 Explicit recording and transcription consent for Microsoft Teams Audio Conferencing lets you, as an admin, control whether meetings created by organizers with this policy can require participants to explicitly consent to being recorded and transcribed.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Dialing out from a meeting so other people can join - Microsoft Teams | Microsoft Learn
+description: Meeting organizers can learn how to dial out using the Teams app to let other people join the same meeting using their phones.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/dialing-out-from-a-teams-meeting-so-other-people-can-join-it
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 2ab120c7-76b6-2297-4f32-c7eee38d23be
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ ms.author: wlibebe
 author: wlibebe
 manager: pamgreen
 ms.reviewer: oscarr
-ms.date: 2026-10-08T00:00:00.0000000Z
+ms.date: 2026-10-08T00:00:00Z
 ms.topic: article
 ms.assetid: 3c2db9a5-3a19-4e19-b59e-8e5587f25d31
 ms.tgt.pltfrm: cloud
@@ -25,36 +28,27 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Audio Conferencing
 - seo-marvel-apr2020
-description: Meeting organizers can learn how to dial out using the Teams app to let other people join the same meeting using their phones.
-locale: en-us
 document_id: 5cf7bbd2-ebf4-48e6-c157-8035f976259e
 document_version_independent_id: a6897ddf-473b-0109-9f4e-72c59981b631
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/dialing-out-from-a-teams-meeting-so-other-people-can-join-it.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: dialing-out-from-a-teams-meeting-so-other-people-can-join-it
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/dialing-out-from-a-teams-meeting-so-other-people-can-join-it.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 2ab120c7-76b6-2297-4f32-c7eee38d23be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/dialing-out-from-a-teams-meeting-so-other-people-can-join-it.md
 ---
 
-# Dialing out from a meeting so other people can join - Microsoft Teams | Microsoft Learn
+# Dialing out from a meeting so other people can join - Microsoft Teams
 
 As the meeting organizer, you can dial out using the Teams app to let other people join the same meeting using their phones.
 

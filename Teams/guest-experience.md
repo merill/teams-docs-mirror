@@ -1,25 +1,27 @@
 ---
-layout: Conceptual
 title: Guest experience in Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: This article describes the Microsoft Teams functionality available to guests.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/guest-experience
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 4b7febb6-208b-e018-732f-973b3f82f88a
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
 audience: admin
 ms.service: msteams
 ms.subservice: msteams-admin
 ms.reviewer: manish.jaisinghani
-ms.date: 2025-03-24T00:00:00.0000000Z
+ms.date: 2025-03-24T00:00:00Z
 search.appverid: MET150
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 ms.localizationpriority: medium
 ms.collection:
 - Teams_ITAdmin_GuestAccess
@@ -29,31 +31,23 @@ ms.custom:
 - seo-marvel-apr2020
 - chat-teams-channels-revamp
 - guest-access-external-collab
-description: This article describes the Microsoft Teams functionality available to guests.
-locale: en-us
 document_id: 048930a4-fdf2-9a90-3b47-46af66db3db4
 document_version_independent_id: 8d6a2c84-94e9-b17e-f5c1-91191187ce4e
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/guest-experience.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: guest-experience
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/guest-experience.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 4b7febb6-208b-e018-732f-973b3f82f88a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/guest-experience.md
 ---
 
-# Guest experience in Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Guest experience in Microsoft Teams - Microsoft Teams
 
 When a guest is invited to join a team, they receive a welcome email message. This message includes some information about the team and what to expect now that they're a member. The guest must accept the invitation before they can access the team and its channels. They can accept the invite in the Teams client or by selecting **Open Microsoft Teams** in the email message.
 

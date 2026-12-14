@@ -1,17 +1,20 @@
 ---
-layout: Conceptual
 title: Define usage scenarios for Microsoft Teams - Microsoft Teams | Microsoft Learn
+description: Learn how to choose the best applicable usage scenarios for the experiment phase of your Teams adoption.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/teams-adoption-define-usage-scenarios
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 3bb0a0c0-f2df-f182-9fa4-e36bfe7edeaa
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-author: officedocspr5
-ms.author: odocspr
+author: DivySri-RK
+ms.author: divyasrirk
 manager: jtremper
-ms.date: 2018-10-31T00:00:00.0000000Z
+ms.date: 2018-10-31T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ms.service: msteams
@@ -19,39 +22,30 @@ ms.subservice: msteams-admin
 ms.reviewer: karuanag
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Learn how to choose the best applicable usage scenarios for the experiment phase of your Teams adoption.
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Adopt
 - seo-marvel-apr2020
 ms.collection:
 - Teams_ITAdmin_Adopt
 - M365-collaboration
-locale: en-us
 document_id: 72378e70-dd41-4e1a-0aec-ff436edbe6dc
 document_version_independent_id: 726b7cd9-32a2-5da2-2502-14f233707490
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/teams-adoption-define-usage-scenarios.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: teams-adoption-define-usage-scenarios
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/teams-adoption-define-usage-scenarios.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 3bb0a0c0-f2df-f182-9fa4-e36bfe7edeaa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/teams-adoption-define-usage-scenarios.md
 ---
 
-# Define usage scenarios for Microsoft Teams - Microsoft Teams | Microsoft Learn
+# Define usage scenarios for Microsoft Teams - Microsoft Teams
 
 Make sure that you understand the business projects (scenarios) that will be in scope for this phase of your implementation. Take a look at this list of example scenarios that are great candidates for an early adopter program. You can get started with easy wins such as:
 

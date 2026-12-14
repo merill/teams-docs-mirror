@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Overview of app validation and app testing by Microsoft - Microsoft Teams | Microsoft Learn
+description: Learn about Teams app validation guidelines based on marketplace certification policies. Understand how Microsoft ensures that Teams apps adhere to high standards of privacy and security.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/overview-of-app-validation
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: d73df706-4e30-e406-12a1-3113da5ca484
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Learn about Teams app validation guidelines based on marketplace certification policies. Understand how Microsoft ensures that Teams apps adhere to high standards of privacy and security.
 ms.topic: concept-article
 author: vikasalmal0201
 ms.author: vikasalmal
@@ -17,38 +19,29 @@ audience: admin
 ms.subservice: teams-apps
 ms.service: msteams
 ms.reviewer: sujai
-ms.date: 2026-05-22T00:00:00.0000000Z
-ms.collection:
-- M365-collaboration
-f1.keywords:
-- NOCSH
+ms.date: 2026-05-22T00:00:00Z
+ms.collection: M365-collaboration
+f1.keywords: NOCSH
 ms.localizationpriority: high
 search.appverid: MET150
 ms.custom: seo-marvel-apr2020
-locale: en-us
 document_id: 667936ab-077e-3bdb-679e-9f0e487f5c8c
 document_version_independent_id: 667936ab-077e-3bdb-679e-9f0e487f5c8c
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/overview-of-app-validation.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: overview-of-app-validation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/overview-of-app-validation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: d73df706-4e30-e406-12a1-3113da5ca484
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/overview-of-app-validation.md
 ---
 
-# Overview of app validation and app testing by Microsoft - Microsoft Teams | Microsoft Learn
+# Overview of app validation and app testing by Microsoft - Microsoft Teams
 
 Microsoft requires an app to pass mandatory and strict validation tests before listing it in the [AppStore](https://appsource.microsoft.com/marketplace/apps) for users to use. The testing applies to all apps in the Teams app store. In addition, Microsoft strongly encourages app developers to participate in an optional certification of apps that indicates enhanced compliance, security, and privacy controls.
 

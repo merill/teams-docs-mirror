@@ -1,14 +1,17 @@
 ---
-layout: Conceptual
 title: Plan for Teams events - Microsoft Teams | Microsoft Learn
+description: Admin guidance for Teams events. Get an overview of Teams events, including planning considerations, policy controls, and guidance to help prepare for events in your organization..
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/plan-events
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: c4b91c59-4609-b040-09cb-f3ee4bbd71da
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-ms.date: 2026-07-10T00:00:00.0000000Z
+ms.date: 2026-07-10T00:00:00Z
 ms.author: v-lanchin
 author: LanaChin8
 manager: v-jesserowe
@@ -17,34 +20,25 @@ ms.topic: concept-article
 ms.service: msteams
 ms.subservice: teams-events
 audience: admin
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
-description: Admin guidance for Teams events. Get an overview of Teams events, including planning considerations, policy controls, and guidance to help prepare for events in your organization..
-locale: en-us
 document_id: 01169806-ed52-75a5-78b2-de3d0fd10cc3
 document_version_independent_id: 01169806-ed52-75a5-78b2-de3d0fd10cc3
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/plan-events.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: plan-events
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/plan-events.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c4b91c59-4609-b040-09cb-f3ee4bbd71da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/plan-events.md
 ---
 
-# Plan for Teams events - Microsoft Teams | Microsoft Learn
+# Plan for Teams events - Microsoft Teams
 
 **APPLIES TO:**![Image of a x for no](/en-us/office/media/icons/cancel-teams.png)Meetings ![Image of a checkmark for yes](/en-us/office/media/icons/success-teams.png)Events
 

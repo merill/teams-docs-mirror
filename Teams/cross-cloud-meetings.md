@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Meet with people in other Microsoft 365 cloud environments - Microsoft Teams | Microsoft Learn
+description: Learn how to set up Teams meetings with organizations in other Microsoft 365 cloud environments (for example, between commercial and DoD).
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/cross-cloud-meetings
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 53ea7436-4477-a077-042c-a247f4fa71ca
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -21,40 +24,27 @@ ms.collection:
 - M365-collaboration
 - m365initiative-externalcollab
 ms.reviewer: dacarrol
-ms.date: 2025-04-03T00:00:00.0000000Z
+ms.date: 2025-04-03T00:00:00Z
 search.appverid: MET150
 ms.localizationpriority: medium
-f1.keywords:
-- NOCSH
-description: Learn how to set up Teams meetings with organizations in other Microsoft 365 cloud environments (for example, between commercial and DoD).
-locale: en-us
+f1.keywords: NOCSH
 document_id: eff72ce6-0c30-1104-7e37-fd1211bd1155
 document_version_independent_id: eff72ce6-0c30-1104-7e37-fd1211bd1155
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/cross-cloud-meetings.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: cross-cloud-meetings
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/cross-cloud-meetings.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 53ea7436-4477-a077-042c-a247f4fa71ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/cross-cloud-meetings.md
 ---
 
-# Meet with people in other Microsoft 365 cloud environments - Microsoft Teams | Microsoft Learn
+# Meet with people in other Microsoft 365 cloud environments - Microsoft Teams
 
 There are three options for users to join meetings between your organization and an organization in a different Microsoft 365 cloud environment (such as commercial and GCC):
 

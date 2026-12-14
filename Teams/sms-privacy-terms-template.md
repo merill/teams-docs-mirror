@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Example privacy policy and terms and conditions template - Microsoft Teams | Microsoft Learn
+description: A privacy policy and terms and conditions template for SMS messaging in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/sms-privacy-terms-template
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: dbbc3351-f965-d569-469d-585a6a24a9a9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
 ms.reviewer: annagentry, julienp
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -24,33 +27,24 @@ ms.collection:
 search.appverid: MET150
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
-description: A privacy policy and terms and conditions template for SMS messaging in Microsoft Teams.
-locale: en-us
+f1.keywords: CSH
 document_id: feae80fa-0f7d-890f-fcce-8a8cfe4d723f
 document_version_independent_id: feae80fa-0f7d-890f-fcce-8a8cfe4d723f
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/sms-privacy-terms-template.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: sms-privacy-terms-template
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/sms-privacy-terms-template.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: dbbc3351-f965-d569-469d-585a6a24a9a9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/sms-privacy-terms-template.md
 ---
 
-# Example privacy policy and terms and conditions template - Microsoft Teams | Microsoft Learn
+# Example privacy policy and terms and conditions template - Microsoft Teams
 
 This article is for IT administrators and IT professionals who are enabling Short Message Service (SMS) in Teams. It's an example template that you can use when creating your company's privacy policy with terms and conditions related to SMS messaging in Teams.
 

@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Microsoft Teams Rooms Pro Management Portal - Microsoft Teams | Microsoft Learn
+description: Provide a view of the health of your meeting rooms.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/rooms/managed-meeting-rooms-portal
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 1e37aa86-2a4c-57c8-9256-fd4e80421e3c
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: srpall
-ms.date: 2025-01-27T00:00:00.0000000Z
+ms.date: 2025-01-27T00:00:00Z
 ms.topic: article
 audience: Admin
 ms.service: msteams
@@ -23,34 +26,24 @@ ms.collection:
 - Tier1
 ms.localizationpriority: medium
 search.appverid: MET150
-description: Provide a view of the health of your meeting rooms.
-f1keywords: 
-locale: en-us
+f1keywords: ''
 document_id: b01dff81-f785-6949-4660-50f59f107f85
 document_version_independent_id: b01dff81-f785-6949-4660-50f59f107f85
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/rooms/managed-meeting-rooms-portal.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: rooms/managed-meeting-rooms-portal
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/rooms/managed-meeting-rooms-portal.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 1e37aa86-2a4c-57c8-9256-fd4e80421e3c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/rooms/managed-meeting-rooms-portal.md
 ---
 
-# Microsoft Teams Rooms Pro Management Portal - Microsoft Teams | Microsoft Learn
+# Microsoft Teams Rooms Pro Management Portal - Microsoft Teams
 
 ## Overview
 

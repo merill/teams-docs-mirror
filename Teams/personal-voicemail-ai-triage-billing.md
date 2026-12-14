@@ -1,51 +1,42 @@
 ---
-layout: Conceptual
 title: Personal voicemail AI triage billing - Microsoft Teams | Microsoft Learn
+description: Configure usage-based billing and spending policies for personal voicemail AI triage in Microsoft Teams.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/personal-voicemail-ai-triage-billing
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 46af9445-94aa-c7e1-9dd0-e9438bd56fba
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
-description: Configure usage-based billing and spending policies for personal voicemail AI triage in Microsoft Teams.
 author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.topic: how-to
 ms.service: msteams
 ms.subservice: teams-calling
 audience: Admin
-locale: en-us
 document_id: 5c561735-32ac-d18d-42f9-16cd594f7499
 document_version_independent_id: 5c561735-32ac-d18d-42f9-16cd594f7499
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/personal-voicemail-ai-triage-billing.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: personal-voicemail-ai-triage-billing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/personal-voicemail-ai-triage-billing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 46af9445-94aa-c7e1-9dd0-e9438bd56fba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/personal-voicemail-ai-triage-billing.md
 ---
 
-# Personal voicemail AI triage billing - Microsoft Teams | Microsoft Learn
+# Personal voicemail AI triage billing - Microsoft Teams
 
 This article is for IT pros and Teams administrators who want to set up usage-based billing for personal voicemail AI triage.
 

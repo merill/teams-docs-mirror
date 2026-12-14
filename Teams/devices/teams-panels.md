@@ -1,9 +1,12 @@
 ---
-layout: Conceptual
 title: Plan for Teams panels - Microsoft Teams | Microsoft Learn
+description: This article provides the information required when you are planning to deploy and manage Microsoft Teams panels.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/devices/teams-panels
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: 0116e9fe-2a5f-0e8c-28e6-72b28f3453e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
@@ -12,7 +15,7 @@ author: MSTonySmith
 ms.author: tonysmit
 manager: pamgreen
 ms.reviewer: eviegrimshaw
-ms.date: 2026-04-28T00:00:00.0000000Z
+ms.date: 2026-04-28T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: itpro-devices
@@ -21,35 +24,26 @@ ms.collection:
 - teams-rooms-devices
 - Teams_ITAdmin_Devices
 - Tier1
-f1.keywords:
-- NOCSH
+f1.keywords: NOCSH
 search.appverid: MET150
 ms.localizationpriority: medium
-description: This article provides the information required when you are planning to deploy and manage Microsoft Teams panels.
-locale: en-us
 document_id: 6f6d4313-70e2-ac40-0e73-85bdb815c38b
 document_version_independent_id: 78f8d192-8018-2988-db5c-44900a60833a
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/devices/teams-panels.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: devices/teams-panels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/devices/teams-panels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0116e9fe-2a5f-0e8c-28e6-72b28f3453e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/devices/teams-panels.md
 ---
 
-# Plan for Teams panels - Microsoft Teams | Microsoft Learn
+# Plan for Teams panels - Microsoft Teams
 
 Microsoft Teams panels are the compact touchscreen devices that are mounted right outside of your meeting spaces, typically next to entrances. Teams panels provide you the ability to view location and meeting details at a glance—and reserve an available meeting space on the spot. With rich, large text and color-coded indicators, you can see the meeting space’s availability from a distance.
 

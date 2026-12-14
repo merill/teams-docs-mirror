@@ -1,15 +1,18 @@
 ---
-layout: Conceptual
 title: What is Teams Phone - Microsoft Teams | Microsoft Learn
+description: Learn about Microsoft Teams Phone System in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/microsoftteams/what-is-phone-system-in-office-365
-breadcrumb_path: /microsoftteams/breadcrumb/toc.json
+platformId: f96278dd-2ad7-df7b-2399-fb855f1cf6fc
+locale: en-us
 uhfHeaderId: MSDocsHeader-MicrosoftTeams
+page_type: conceptual
+breadcrumb_path: /microsoftteams/breadcrumb/toc.json
 ms.suite: office
 feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: roykuntz
-ms.date: 2026-03-02T00:00:00.0000000Z
+ms.date: 2026-03-02T00:00:00Z
 author: officedocspr5
 ms.author: odocspr
 manager: pamgreen
@@ -25,37 +28,28 @@ ms.collection:
 - Tier1
 audience: Admin
 ms.localizationpriority: medium
-f1.keywords:
-- CSH
+f1.keywords: CSH
 ms.custom:
 - Phone System
 - seo-marvel-apr2020
 - intro-overview
-description: Learn about Microsoft Teams Phone System in Microsoft 365.
-locale: en-us
 document_id: d45becfa-69d7-b956-cf97-4b14c97ad92c
 document_version_independent_id: 81d5bad1-fc63-26dc-5c08-31c8d07c828d
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/what-is-phone-system-in-office-365.md
 site_name: Docs
 depot_name: office.OfficeDocs-MicrosoftTeams
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-MicrosoftTeams/{branchName}{pdfName}
 feedback_help_link_type: ''
 feedback_help_link_url: ''
 asset_id: what-is-phone-system-in-office-365
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: Teams/what-is-phone-system-in-office-365.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f96278dd-2ad7-df7b-2399-fb855f1cf6fc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness/blob/public/Teams/what-is-phone-system-in-office-365.md
 ---
 
-# What is Teams Phone - Microsoft Teams | Microsoft Learn
+# What is Teams Phone - Microsoft Teams
 
 This article is for administrators and IT professionals who are evaluating Microsoft Teams Phone--Microsoft's technology for enabling call control and Private Branch Exchange (PBX) capabilities in the Microsoft 365 cloud.
 
