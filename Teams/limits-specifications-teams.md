@@ -19,7 +19,7 @@ ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
 ms.reviewer: siunies
-ms.date: 2026-07-16T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 ms.localizationpriority: high
 f1.keywords: NOCSH
 ms.collection:
@@ -183,6 +183,8 @@ Channel names also can't start with an underscore (\_) or period (.), or end wit
 | Max PowerPoint File Size | 2 GB |
 | Teams keeps [meeting recordings](/en-us/microsoftteams/meeting-recording) that don't get uploaded to Microsoft Stream, available for local download | 20 days |
 | Meeting recording maximum length | 4 hours or 1.5 GB. When this limit is reached, the recording ends and automatically restarts. |
+| [Dial plans](dial-plans-routing-overview#tenant-dial-plan-limits) per tenant in the public cloud | 5,000, including the Global dial plan |
+| [Normalization rules](phone-normalization-rules#normalization-rule-limits) per tenant dial plan in the public cloud | 400 |
 
 For more information, see [Overview of meetings and events in Microsoft Teams](overview-meetings-events).
 

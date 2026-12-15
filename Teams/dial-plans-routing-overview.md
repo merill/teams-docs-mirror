@@ -12,10 +12,10 @@ feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 author: officedocspr5
-ms.author: odocspr
-manager: pamgreen
+ms.author: pavellatif
+manager: roykuntz
 ms.reviewer: roykuntz
-ms.date: 2025-04-25T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 ms.topic: article
 ms.assetid: aa2ec464-3481-4bbb-8c14-e13e18093df5
 ms.tgt.pltfrm: cloud
@@ -113,9 +113,13 @@ To plan custom dial plans, follow these steps:
 - **Step 3** Identify valid number patterns for each required dial plan. Only the number patterns that aren't defined in the service level country/region dial plans are required.
 - **Step 4** Develop an organization-wide scheme for naming dial plans. Adopting a standard naming scheme assures consistency across an organization and makes maintenance and updates easier.
 
-## Dial plans and routing considerations
+### Tenant dial plan limits
 
-There can be a maximum of 1,000 tenant dial plans per tenant.
+In the public cloud, a tenant can have up to 5,000 dial plans, including the Global dial plan. Each tenant dial plan can contain up to 400 [normalization rules](phone-normalization-rules#normalization-rule-limits).
+
+The 400-rule limit applies to the rules you configure in the tenant dial plan. It doesn't include the rules from the service dial plan that Teams adds to a user's effective dial plan.
+
+## Dial plans and routing considerations
 
 Number normalization in user effective dial plans behaves different than number translation in route-based rules. For example,
 

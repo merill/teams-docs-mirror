@@ -12,10 +12,10 @@ feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 author: officedocspr5
-ms.author: odocspr
-manager: pamgreen
+ms.author: pavellatif
+manager: roykuntz
 ms.reviewer: mikedav, roykuntz, jastark
-ms.date: 2025-04-25T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 ms.topic: how-to
 ms.assetid: 7af17c94-5f8f-4452-ae1d-01f495b4dc94
 ms.tgt.pltfrm: cloud
@@ -83,6 +83,8 @@ You assign a dial plan in the same way you assign policies. You can assign a pol
 
 ## Using PowerShell
 
+In the public cloud, you can use Teams PowerShell to manage up to 5,000 dial plans per tenant, including the Global dial plan. Each plan supports up to 400 normalization rules. Before you add or import rules, check the [character limits for each rule field](phone-normalization-rules#normalization-rule-limits).
+
 ### Start PowerShell
 
 Open a Windows PowerShell command prompt and run the following commands:
@@ -128,7 +130,7 @@ You can either use a single cmdlet or a PowerShell script to create and manage t
     Get-CsTenantDialPlan -Identity RedmondDialPlan
     ```
 
-    For other examples and parameters, see [Get-CsTenantDialPlan](/en-us/powershell/module/teams/get-cstenantdialplan).
+    To count dial plans and the rules in each plan, see [Get-CsTenantDialPlan](/en-us/powershell/module/microsoftteams/get-cstenantdialplan).
 - To delete a dial plan, run the following script:
 
     ```PowerShell

@@ -12,10 +12,11 @@ feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 author: officedocspr5
-ms.author: odocspr
-manager: pamgreen
+ms.author: pavellatif
+manager: roykuntz
 ms.reviewer: roykuntz
-ms.date: 2025-04-25T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
+ai-usage: ai-assisted
 ms.topic: article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -56,11 +57,22 @@ For more on Teams dial plans, see [Routing with dial plans](dial-plans-routing-o
 
 Normalization rules are the translation properties of a Teams dial plan and define how phone numbers expressed in various formats are to be translated. The same number string may be interpreted and translated differently, depending on the locale from which it's dialed. Normalization rules may be necessary if users need to be able to dial abbreviated internal or external numbers.
 
-One or more normalization rules must be assigned to the dial plan. Normalization rules are matched from top to bottom, so the order in which they appear in a tenant dial plan is important. For example, if a tenant dial plan has 10 normalization rules, the dialed number matching logic is tried starting with the first normalization rule. If there isn't a match with the first rule, then a match is attempted with the second rule, and so forth. If a match is made, that rule is used and there's no effort to match any other rules that are defined.
+## Configure normalization rules
 
-Note
+Assign at least one normalization rule to the dial plan. Teams checks the rules from top to bottom and uses the first rule that matches the dialed number. Put more specific rules before more general rules.
 
-Microsoft now enforces the rule that there can be no more than 50 normalization rules in a given dial plan.
+### Normalization rule limits
+
+In the public cloud, each tenant dial plan can contain up to 400 normalization rules. When you save a dial plan, the following character limits apply to each rule.
+
+| Rule field | Teams PowerShell parameter | Maximum characters |
+| --- | --- | --- |
+| Name | `-Name` | 175 |
+| Description | `-Description` | 200 |
+| Number pattern | `-Pattern` | 1,024 |
+| Translation | `-Translation` | 100 |
+
+When you use [New-CsVoiceNormalizationRule](/en-us/powershell/module/microsoftteams/new-csvoicenormalizationrule), the 175-character limit applies to the rule name whether you specify it with `-Name` or as part of `-Identity`.
 
 ### Determining the required normalization rules
 

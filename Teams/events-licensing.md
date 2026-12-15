@@ -15,7 +15,7 @@ author: LanaChin8
 ms.author: v-lanchin
 manager: v-jesserowe
 ms.reviewer: preethir, guptaharsh, cmunden
-ms.date: 2026-09-28T00:00:00Z
+ms.date: 2026-12-15T00:00:00Z
 ms.topic: overview
 ms.service: msteams
 ms.subservice: teams-events
@@ -49,7 +49,7 @@ Customers who purchased Teams Premium licenses before April 1, 2026 will continu
 
 To manage Teams Premium features, your tenant must have at least one active [Teams Premium license](/en-us/microsoftteams/teams-add-on-licensing/licensing-enhance-teams).
 
-This article provides an overview of Microsoft Teams events licensing. It describes Teams events capabilities by license and summarizes the April 1, 2026 licensing changes that moved event features previously included in Teams Premium to Teams Enterprise.
+This article provides an overview of Microsoft Teams events licensing. It describes Teams events capabilities by license and summarizes the April 1, 2026, licensing changes that moved event features previously included in Teams Premium to Teams Enterprise.
 
 ## Teams events capabilities by license
 
@@ -58,17 +58,19 @@ All eligible Teams licenses include the foundational capabilities needed to crea
 Event capabilities and attendee capacity vary based on the organizer's license. For Teams events, licenses fall into two categories:
 
 - **Foundational event features**: These licenses provide the foundational capabilities required to create and run events.
-- **Advanced event features**: These licenses provide the full Teams events feature set. They include the foundational capabilities plus advanced features such as event workflows, customization, production controls, monitoring, insights, and higher engagement event capacity.
+- **Advanced event features**: These licenses provide the full Teams events feature set. They include the foundational capabilities plus advanced features such as event workflows, customization, production controls, monitoring, insights, and higher engagement event capacity. To use advanced event features, the Microsoft Teams Events service plan must be enabled.
 
 The following table lists licenses based on these categories.
 
-| - | Foundational event features | Advanced event features |
+| - | Foundational event features | Advanced event features^1^ |
 | --- | --- | --- |
 | SMB | Microsoft 365 Business Basic, Business Standard, Business Premium | Not applicable |
 | Frontline (FLW) | Microsoft 365 F1, F3Office 365 F3 | Not applicable |
 | Enterprise | Not applicable | Office 365 E1, E3, E5Microsoft 365 E3, E5, E7 |
 | EDU | Office 365 A1, A3 for Students, A5 for StudentsMicrosoft 365 A1, A3 for Students, A5 for Students | Office 365 A3 for Faculty, A5 for FacultyMicrosoft 365 A3 for Faculty, A5 for Faculty |
 | Other | Microsoft Teams ExploratoryMicrosoft Teams TrialMicrosoft Teams Essentials | Teams Premium Legacy |
+
+^1^The Microsoft Teams Events service plan must be enabled to use advanced event features.
 
 Note
 
