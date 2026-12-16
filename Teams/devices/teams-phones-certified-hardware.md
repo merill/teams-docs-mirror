@@ -182,6 +182,8 @@ Devices must be updated to newer application releases (when available) to remain
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
+| MP54/MP56/MP58 | `122.15.0.246 (AOSP)` | Firmware :`122.15.0.166` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 15, 2026 |
+| CP965 | `143.15.0.147 (AOSP)` | Firmware:`143.15.0.74` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 15, 2026 |
 | MP52 E2/MP54 E2/MP55 E2/MP56 E2/MP58 E2 | `176.15.0.200 (AOSP)` | Firmware: `176.15.0.160` | Teams client: `1449/1.0.94.2026226711` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)`MDEP: `VPA0.250418.193` | December 11, 2026 |
 | MP66 W | `202.15.0.16` | `N/A` | Teams client: `1449/1.0.94.2026220406` Microsoft Intune: `26.03.1` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product  (856)` | September 02, 2026 |
 | MP52 E2/MP54 E2/MP55 E2/MP56 E2/MP58 E2 | `176.15.0.194 (AOSP)` | `176.15.0.160` | Teams client: `1449/1.0.94.2025443703` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | May 12, 2026 |
