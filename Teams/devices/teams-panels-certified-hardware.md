@@ -64,6 +64,7 @@ For updates regarding certification and/or Microsoft support end dates, see [And
 
 | Device model | Firmware version | Current certification end date | Android OS version |
 | --- | --- | --- | --- |
+| AudioCodes RX-Panel-ES | `4.0.146` | October 15, 2029 | 15 |
 | AudioCodes RX-Panel | `3.0.573` | August 15, 2028 | 13 |
 | Cisco Navigator | `CiscoOS 11.20` | August 15, 2028 | 13 |
 | Crestron TSS-770 | `3.000.0110` | August 15, 2028 | 12 |

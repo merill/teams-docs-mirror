@@ -240,6 +240,7 @@ The following devices are certified under the Microsoft Teams Rooms peripherals 
 | [Logitech Brio](https://www.logitech.com/product/brio) | V2.2.50 | ✔ |  |  |  |
 | [Logitech 930e](https://www.logitech.com/product/c930e-webcam) | 8.0.914 | ✔ |  |  |  |
 | [Logitech Rally](https://www.logitech.com/product/rally-ultra-hd-conferencecam) | 1.2.142 |  |  |  |  |
+| [Logitech Rally AI Camera](http://logitech.com/RallyAICamera) | Logi CollabOS: 2.2.123 |  |  |  |  |
 | [Logitech Rally Bar](https://www.logitech.com/products/video-conferencing/room-solutions/rallybar.960-001308.html) | 1.15.165 |  |  |  |  |
 | [Logitech Rally Bar](https://www.logitech.com/products/video-conferencing/room-solutions/rallybar.html) with [Mic Pods](https://www.logitech.com/products/video-conferencing/accessories/mic-pod-for-rally.html) | Logi CollabOS: 1.10.425  Mic pods: 2.1.4 |  |  |  |  |
 | [Logitech Rally Bar No Radio](https://www.logitech.com/products/video-conferencing/room-solutions/rallybar.960-001669.html) | Logi CollabOS: 1.15.165 |  |  |  |  |

@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-12-10T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -245,7 +245,7 @@ try { $accessKey = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr) }
 finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($ptr) }
 
 $body = '{"principalType":"teamsResourceAccount"}'
-$path = "/access/teamsExtension/tenants/$teamsTenantId/assignments/$resourceAccountId?api-version=$apiVersion"
+$path = "/access/teamsExtension/tenants/$teamsTenantId/assignments/${resourceAccountId}?api-version=$apiVersion"
 $date = [DateTime]::UtcNow.ToString("r",[Globalization.CultureInfo]::InvariantCulture)
 $bodyBytes = [Text.Encoding]::UTF8.GetBytes($body)
 $sha = [Security.Cryptography.SHA256]::Create()
