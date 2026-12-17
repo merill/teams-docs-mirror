@@ -252,6 +252,9 @@ Devices must be updated to newer application releases (when available) to remain
 | Barco ClickShare Hub Core (C-100RS) | `04.02.01.0034 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2505.3166` Admin Agent: `1.0.0.202505080136.product (784)` | March 3, 2026 |
 | Barco ClickShare Hub Pro (C-300RS) | `04.02.01.0034 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2505.3166` Admin Agent: `1.0.0.202505080136.product (784)` | March 3, 2026 |
 
+ **Biamp** 
+ | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date | |:----------------|:-------------------|:----------------------------|:---------------------------------------------------------------|:----------------------------| | Biamp Devio UCX 1000 | `1.0.3+5.1ee17103 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026100103 `  Microsoft Intune: `25.02.1`  Authenticator: `6.2601.0189`  Admin Agent: `1.0.0.202609172331.product (820)` MDEP: `VPA2.251111.090 `| December 17, 2026 | Biamp Apprimo Touch 10 UCX-T| `1.0.3+5.1ee17103 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026100103 `  Microsoft Intune: `25.02.1`  Authenticator: `6.2601.0189`  Admin Agent: `1.0.0.202609172331.product (820)` MDEP: `VPA2.251111.090 `| December 17, 2026| 
+
  **Cisco** 
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
@@ -696,6 +699,14 @@ Devices must be updated to newer application releases (when available) to remain
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
+| Logi Rallybar (VR0019) | `2.2.189 (AOSP)` | Firmware: `2.1.204` | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202608280411.product (865)` | December 17, 2026 |
+| Logi Rallybar Mini (VR0020) | `2.2.189 (AOSP)` | Firmware: `2.1.204` | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202608280411.product (865)` | December 17, 2026 |
+| Logi TAP IP (VR0029) | `2.2.155 (AOSP)` | Firmware: `2.1.328` | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202608280411.product (865)` | December 17, 2026 |
+| Logi RoomMate (VR0030) | `2.2.151 (AOSP)` | Firmware: `2.1.186` | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202608280411.product (865)` | December 17, 2026 |
+| Logi Rallybar Huddle (VR0034) | `2.2.136 (AOSP)` | Firmware: `2.1.209` | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202608280411.product (865)` | December 17, 2026 |
+| Logitech Rally Board 65 (VR0039) | `2.2.155 (AOSP)` | Firmware: `2.1.268` | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202608280411.product (865)` | December 17, 2026 |
+| Logi Rallybar 2 (VR0050) | `2.2.97 (AOSP)` | NA | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202608280411.product (865)` | December 17, 2026 |
+| Logi TAP IP 2 (VR0053) | `2.2.11 (AOSP)` | NA | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202608280411.product (865)` | December 17, 2026 |
 | Logi Rallybar (VR0019) | `2.2.181 (AOSP)` | Firmware: `2.1.204` | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202608280411.product (865)` | November 19, 2026 |
 | Logi Rallybar Mini (VR0020) | `2.2.181 (AOSP)` | Firmware: `2.1.204` | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202608280411.product (865)` | November 19, 2026 |
 | Logi TAP IP (VR0029) | `2.2.154 (AOSP)` | Firmware: `2.1.328` | Teams client: `1449/1.0.96.2026264504` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202608280411.product (865)` | November 19, 2026 |

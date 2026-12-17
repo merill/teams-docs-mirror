@@ -15,7 +15,7 @@ author: pavellatif
 ms.author: pavellatif
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -124,5 +124,5 @@ To create an **Automatic Recording** template in the [Teams admin center](https:
 1. In the [Teams admin center](https://go.microsoft.com/fwlink/p/?linkid=2066851), go to **Voice** &gt; **Auto attendants**.
 2. Select the Teams Phone Agent you want to have automatic recording for.
 3. On the **Templates** tab, scroll to find the **Automatic recording template** section.
-4. Select the automatic recoding template template from the dropdown.
+4. Select the automatic recording template from the dropdown.
 5. Select **Submit**.

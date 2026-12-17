@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -105,12 +105,12 @@ When a compliance recording for call queue template is changed, all the call que
 
 Each call queue configures the compliance recording **Default greeting** and **Default failure greeting** individually. Changing the compliance recording call queue template doesn't affect these greetings.
 
-### Create the compliance Recoding for call queue template
+### Create the Compliance Recording for call queue template
 
 1. In the [Teams admin center](https://go.microsoft.com/fwlink/p/?linkid=2066851), go to **Voice** &gt; **Templates and resources**.
 2. Select **Templates**.
 3. Select **Compliance Recording for Call Queue** as the template type.
-4. Select **Add** to create a new Compliancde Recording for Call Queue template.
+4. Select **Add** to create a new Compliance Recording for Call Queue template.
 5. Enter a **Name** for the template.
 6. Enter a **Description** for the template.
 7. Select the **Compliance Recording Bot** resource account from the dropdown list.

@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -334,7 +334,7 @@ Note: Not all of the voices in the Voice Gallery are available in Teams Phone Ag
 | 41 | 🎵 [Yunfan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ae8a9d8e9887231e.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
 | 42 | 🎵 [Yunxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d7132d65af0021a.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
 
-1. Ava is the default voice and is recommended for all langauges that don't have an optimized voice.
+1. Ava is the default voice and is recommended for all languages that don't have an optimized voice.
 
 ##### Voice inputs
 

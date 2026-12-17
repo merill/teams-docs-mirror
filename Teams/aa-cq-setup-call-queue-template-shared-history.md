@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -33,7 +33,7 @@ ms.custom:
 - ms.teamsadmincenter.callqueues.overview
 - Phone System
 - seo-marvel-apr2020
-customer-intent: As a Teams Administrator, I want to learn how to set up a shared call queue history template and apply it to call queues so representatives and authorized users can view missed, answred, and outbound call activity.
+customer-intent: As a Teams Administrator, I want to learn how to set up a shared call queue history template and apply it to call queues so representatives and authorized users can view missed, answered, and outbound call activity.
 document_id: 0aac0b6b-2a0b-af50-5fe4-f02b4674b8cc
 document_version_independent_id: 0aac0b6b-2a0b-af50-5fe4-f02b4674b8cc
 original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SkypeForBusiness-pr/blob/live/Teams/aa-cq-setup-call-queue-template-shared-history.md

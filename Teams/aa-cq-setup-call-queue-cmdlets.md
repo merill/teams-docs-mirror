@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -92,7 +92,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Sky
 
     Proceed to Step 2.
 
-    If the `MicrosoftTeams` PowerShell model is not already installed, proceed to Step 3.
+    If the `MicrosoftTeams` PowerShell module is not already installed, proceed to Step 3.
 2. Update the `MicrosoftTeams` module
 
     ```powershell
@@ -100,7 +100,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Sky
     ```
 
     Proceed to the Scenarios
-3. Install the `MicrosoftTeams` PowerShell modeule on your computer.
+3. Install the `MicrosoftTeams` PowerShell module on your computer.
 
     - Set up your computer for [Windows PowerShell](/en-us/SkypeForBusiness/set-up-your-computer-for-windows-powershell/set-up-your-computer-for-windows-powershell)
     - MSTeams Module Installed

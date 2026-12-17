@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -56,7 +56,7 @@ Caution
 
 All customers should use V3.x.x of [Voice Applications Historical Reports](aa-cq-report-historical).
 
-Support for the v1.xx templates for Government Community Cloud High (GCCH) and Department of Defense (DoD) customers ended on July 8,2026
+Support for the v1.xx templates for Government Community Cloud High (GCCH) and Department of Defense (DoD) customers ended on July 8, 2026
 
 This documentation will be removed on December 28, 2026.
 

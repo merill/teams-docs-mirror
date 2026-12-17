@@ -187,7 +187,7 @@ This article is for IT pros and administrators who want to understand the suppor
 | 41 | 🎵 [Yunfan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ae8a9d8e9887231e.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
 | 42 | 🎵 [Yunxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d7132d65af0021a.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
 
-1. Ava is the default voice and is recommended for all langauges that don't have an optimized voice.
+1. Ava is the default voice and is recommended for all languages that don't have an optimized voice.
 
 ## Auto Attendants
 

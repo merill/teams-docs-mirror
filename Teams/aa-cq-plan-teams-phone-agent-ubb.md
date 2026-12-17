@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: concept-article
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -81,7 +81,7 @@ For more information, see [Understand usage-based billing and cost management fo
 
 Use the [Copilot Credit Estimator](https://go.microsoft.com/fwlink/?LinkId=2390400) to understand Teams Phone Agent costs.
 
-## Teams Phone Agent and Copliot credits
+## Teams Phone Agent and Copilot Credits
 
 Teams Phone Agent requires an assigned, funded Copilot spending policy.
 

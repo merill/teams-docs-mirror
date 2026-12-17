@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -809,7 +809,7 @@ Use the [Teams Voice Applications Historical Reporting Feedback](https://go.micr
         - Voice
         - Schedule
         - Menu Option and Menu Option Description
-            - These comes from the Voice Commmand and Description configuration
+            - These comes from the Voice Command and Description configuration
 
     Issues 2-6 are limitations of file naming conventions, screens in Power BI, and how browsers work. These issues won't be addressed.
 
@@ -1029,7 +1029,7 @@ Refer to Teams Auto Attendant & Call Queue Historical Reports - Change Log.docx 
 
 | Version | Date Published | Supported | Filename | Description |
 | --- | --- | --- | --- | --- |
-| 3.3.2 | Sepetember 29, 2026 | Yes | Teams Voice Applications Historical Reports V3.3.2 | New Call Flow Details report, new Teams Phone Agent Usage Details report, simplified report color customization, report feedback option, performance enhancements, four new langauges/locales supported, bug fixes. |
+| 3.3.2 | September 29, 2026 | Yes | Teams Voice Applications Historical Reports V3.3.2 | New Call Flow Details report, new Teams Phone Agent Usage Details report, simplified report color customization, report feedback option, performance enhancements, four new languages/locales supported, bug fixes. |
 | 3.3.1 | July 20, 2026 | No | Teams Auto Attendant & Call Queue Historical Reports V3.3.1 | Support for Teams Phone Agent, Power BI desktop users can report by agent name instead of username, bug fixes. |
 | 3.3.0 | July 6, 2026 | No | Teams Auto Attendant & Call Queue Historical Reports V3.3.0 | Support for Government Community Cloud High (GCCH) and Department of Defense (DoD) tenants. |
 | 3.2.6 | March 5, 2026 | No | Teams Auto Attendant & Call Queue Historical Reports V3.2.6 | Corrected a problem that prevented scheduling on the Power BI service, accessibility improvements. |

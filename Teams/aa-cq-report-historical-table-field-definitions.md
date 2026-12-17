@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -86,7 +86,7 @@ This article is for IT pros and Teams administrators who want to report on the c
 | AACallDurationSeconds |  |  |
 | AACallResultLegendCode | Whole number | See `AutoAttendantCallResult` in [Auto Attendant dimensions -&gt; AutoAttendantCallResult](aa-cq-report-historical-custom#auto-attendant-dimensions) - converted to numeric codes |
 | AACallResultLegendString | Text | Localized string for AACallResultLegendCodeEnglish values are:<br>- **Terminated (No Caller Action)** - Call was disconnected - the caller didn't make any selections<br>- **Terminated (With Caller Action)** - Call was disconnected - the caller made selections<br>- **Terminated (Disconnected)** - Call was disconnected per the auto attendant configuration<br>- **Terminated (No Operator)** - Call was disconnected as there was no operator to transfer the call to<br>- **Terminated (Transfer Failed)** - Call was disconnected as the configured transfer failed<br>- **Transferred (AA)** - Call was transferred to another Auto Attendant<br>- **Transferred (CQ)** - Call was transferred to a Call Queue<br>- **Transferred (Operator)** - Call was transferred to the Operator<br>- **Transferred (Voicemail)** - Call was transferred to Shared Voicemail<br>- **Transferred (External)** - Call was transferred to an External Number<br>- **Transferred (User)** - Call was transferred to a Person in the organization<br>- **Other** - Some other condition occurred |
-| AAChainDurationSeconds | Decimal number | Teams Phone Agent + Microsoft Copilot Studio total call duraiton |
+| AAChainDurationSeconds | Decimal number | Teams Phone Agent + Microsoft Copilot Studio total call duration |
 | AAConnectivityTypeCode | Whole number | See `PSTNConnectivityType` in [Common dimensions -&gt; PSTNConnectivityType](aa-cq-report-historical-custom#common-dimensions) - converted to numeric codes |
 | AAConnectivityTypeString | Text | Localized string for AAConnectivityTypeCodeEnglish values are: <br>- **Calling Plan** - Calling Plan<br>- **Direct Routing** - Direct Routing<br>- **Teams Phone Mobile** - Teams Phone Mobile<br>- **ACS Call** - ACS |
 | AADirectorySearchMethodLegendCode | Whole number | See `AutoAttendantDirectorySearchMethod` in [Auto Attendant dimensions -&gt; AutoAttendantDirectorySearchMethod](aa-cq-report-historical-custom#auto-attendant-dimensions) - converted to numeric codes |

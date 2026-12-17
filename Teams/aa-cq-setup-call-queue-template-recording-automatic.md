@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -84,7 +84,7 @@ Users require [Queues App](manage-queues-app) to access the features described i
 - [Call answering](aa-cq-setup-call-queue#step-3-call-answering)must use a group or channel.
     - Users and Shifts are not supported
 - [Shared Call History](aa-cq-setup-call-queue-template-shared-history)in enabled on the call queue.
-    - With Shared Call History enabled, authorized users and representatives (agents) will be able to access the recordings and transcriptons through Queues App.
+    - With Shared Call History enabled, authorized users and representatives (agents) will be able to access the recordings and transcriptions through Queues App.
 
 ## What's new in Call Queues (last six months)
 
@@ -148,5 +148,5 @@ An automatic recording template for Call Queue can be reused across multiple cal
 1. In the [Teams admin center](https://go.microsoft.com/fwlink/p/?linkid=2066851), go to **Voice** &gt; **Call queue**.
 2. Select the call queue you want to have automatic recording for.
 3. On the **Templates** tab, scroll to find the **Automatic recording template** section.
-4. Select the automatic recoding template template from the dropdown.
+4. Select the automatic recording template from the dropdown.
 5. Select **Submit**.

@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -452,7 +452,7 @@ Representatives whose availability status is set to **Available** are included i
 
 You can enable **presence-based call routing** with any of the routing methods.
 
-If an representative opts out of getting calls, they can't receive calls regardless of their availability status.
+If a representative opts out of getting calls, they can't receive calls regardless of their availability status.
 
 Tip
 
@@ -519,15 +519,15 @@ Additionally, for a caller to become *eligible* for callback, their inbound phon
 
 ##### Greeting
 
-Set the messaging an caller hears when they become *eligible* for callback. Make sure to include instructions on which key to press.
+Set the message a caller hears when they become *eligible* for callback. Make sure to include instructions on which key to press.
 
 ##### Key to press
 
-Select the key that *eligible* callers must press to request the callback. This information shoudl be included in the Greeting.
+Select the key that *eligible* callers must press to request the callback. This information should be included in the Greeting.
 
 ##### When callback could not be completed
 
-Like regular calls, callbacks can timeout if no agent becomes available. When this happens, an email is sent to the configured group. The email includes all the information required for someone to manually call the caller back.
+Like regular calls, callbacks can time out if no agent becomes available. When this happens, an email is sent to the configured group. The email includes all the information required for someone to manually call the caller back.
 
 ##### Callback and call queue timeouts
 
