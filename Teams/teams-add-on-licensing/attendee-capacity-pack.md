@@ -15,7 +15,7 @@ ms.author: v-lanchin
 author: LanaChin8
 manager: v-jesserowe
 ms.reviewer: guptaharsh
-ms.date: 2026-10-20T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-events
@@ -57,6 +57,10 @@ With Teams Enterprise, event organizers can:
 - Host events for up to 10,000 attendees in view-only mode (with Q&A).
 
 Attendee packs enable organizers to host events beyond the 3,000-attendee limit. They can be purchased to support 5,000, 10,000, 20,000, 35,000, 50,000, 75,000, and 100,000 event attendees. Choose the pack or packs that best meet the capacity needs of events hosted by your organization.
+
+Note
+
+Your organization must have a base license from the [advanced event features category](../events-licensing#teams-events-capabilities-by-license) to purchase attendee packs.
 
 Attendee packs are available in commercial, worldwide public sector, EDU, GCC, GCC High, DoD, and nonprofit environments.
 

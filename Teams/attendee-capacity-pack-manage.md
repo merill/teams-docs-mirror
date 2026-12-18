@@ -15,7 +15,7 @@ ms.author: v-lanchin
 author: LanaChin8
 manager: v-jesserowe
 ms.reviewer: divyasrirk
-ms.date: 2026-12-15T00:00:00Z
+ms.date: 2026-12-17T00:00:00Z
 ms.topic: article
 ms.service: msteams
 ms.subservice: teams-events
@@ -89,7 +89,7 @@ Before you manage attendee packs in the Teams admin center, make sure the follow
     Note
 
     Users assigned the Teams Administrator role can access the License Management section in read-only mode and can't create, modify, or remove license assignments or settings.
-- Your organization enabled the Microsoft Teams Events service plan for users who are assigned an attendee pack.
+- Your organization assigned a base license from the [advanced event features category](events-licensing#teams-events-capabilities-by-license) and enabled the Microsoft Teams Events service plan for users who are assigned an attendee pack.
 
 ## View your attendee pack inventory
 

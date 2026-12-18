@@ -907,6 +907,12 @@ There can be a delay between when features are released by Microsoft and when th
 
 Features with ![](../media/mtr-pro-icon.png) are only available with Teams Rooms Pro license.
 
+### 1449/1.0.96.2026347503 (December 2026)
+
+Introduced in this update:
+
+- Security and reliability fixes.
+
 ### 1449/1.0.96.2026344105 (November 2026)
 
 Introduced in this update:
