@@ -885,6 +885,7 @@ Introduced in this update:
 
 | Release | Release date |
 | --- | --- |
+| 1449/1.0.96.2026347503 | december 2026 |
 | 1449/1.0.96.2026344105 | November 2026 |
 | 1449/1.0.96.2026264504 | October 2026 |
 | 1449/1.0.96.2026261804 | September 2026 |

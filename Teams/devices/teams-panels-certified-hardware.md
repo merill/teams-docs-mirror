@@ -272,6 +272,7 @@ Devices must be updated to newer application releases (when available) to remain
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
 | Room Scheduling Panel QSP 11 | `AVP201.00.20260611.1043 (AOSP)` | `N/A` | Teams client: `1449/1.0.97.2026164101` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202604060507.product (820)` | July 27, 2026 |
+| Room Scheduling Panel QSP 11 | `AVP201.00.20261110.2249 (AOSP)` | `N/A` | Teams client: `1449/1.0.97.2026369007` Microsoft Intune: `26.6.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202610190119.product (901)` MDEP: `VPA0.250418.193` | December 18, 2026 |
 
 **Yealink**
 
@@ -315,6 +316,7 @@ Devices must be updated to newer application releases (when available) to remain
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date | Cloud |
 | --- | --- | --- | --- | --- | --- |
+| Cisco Navigator | `ce 27.0.1.5  (AOSP)` | N/A | Teams client: `1449/1.0.97.2026286706 ` Microsoft Intune: `26.06.4` Authenticator: `6.2609.6407` Admin Agent: `1.0.0.202609172331.product (870)` | December 18, 2026 | GCCH |
 | Cisco Navigator | `ce 26.7.1.12  (AOSP)` | N/A | Teams client: `1449/1.0.97.2025385601` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202604060507.product (820)` | July 29, 2026 | GCCH |
 | Cisco Room Navigator | `ce26.4.1.4 (AOSP)` | N/A | Teams client: `1449/1.0.97.2025364207` Microsoft Intune: `25.02.1` Authenticator: `6.2512.8111` Admin Agent: `1.0.0.202511230136.product (803)` | April 07, 2026 | GCCH |
 | Cisco Room Navigator | `ce26.0.1.2 (AOSP) ` | N/A | Teams client: `1449/1.0.97.2025120101` Microsoft Intune: `25.02.1` Authenticator: `6.2503.2060` Admin Agent: `1.0.0.202505080136.product (784)` | January 8, 2026 | GCCH |
