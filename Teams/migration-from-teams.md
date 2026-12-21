@@ -46,7 +46,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Sky
 
 Microsoft supports customer choice, including enabling the export of data at no charge when switching from Teams to another provider. For any customer who prefers to use Teams Export APIs, refer to Access the Teams Export APIs.
 
-In addition to the APIs, Teams now offers a brand-new data export tool for small to medium-sized customers to export data when switching. This tool allows for unlimited exports during a 90-day period with just a single action in the Teams admin center. For more information about how to use the tool, see Steps to access the Teams data export tool.
+In addition to the APIs, Teams now offers a brand-new data export tool for small- to medium-sized customers to export data when switching. This tool allows for unlimited exports during a 90-day period with just a single action in the Teams admin center. For more information about how to use the tool, see Steps to access the Teams data export tool.
 
 Note
 
@@ -80,25 +80,71 @@ When you start exporting data or when an export is in progress, any new data cre
 
 ### Step-by-step: Using the Teams data export tool
 
-Note
+Using the new Teams Admin Center dashboard
 
-The **Teams data export tool** widget is only available for the classic Microsoft Teams admin center dashboard. To switch to the classic portal, toggle off the 'New Dashboard' option:
+[![Screenshot of the Microsoft Teams admin center, showing the New dashboard option toggled on.](media/export/teams-data-export-toggle-to-disable-classic-portal.png)](media/export/teams-data-export-toggle-to-disable-classic-portal.png#lightbox)
 
-[![Screenshot of the Microsoft Teams admin center, showing the New dashboard toggle.](media/export/teams-data-export-toggle-to-disable-classic-portal.png)](media/export/teams-data-export-toggle-to-disable-classic-portal.png#lightbox)
+1. Locate the **Teams data export tool** in the **Teams admin center**.
+
+    Sign in to the **Microsoft Teams admin center** as a Global Administrator. On the **Dashboard**, locate the **Edit** option inside the **Quick links** section.
+
+    [![Screenshot of the Microsoft Teams admin center, highlighting the edit section inside the quick links section for the new dashboard.](media/export/teams-export-v2-edit-button.png)](media/export/teams-export-v2-edit-button.png#lightbox)
+2. Add the **Teams data export** quick link to the dashboard.
+
+    In the **Quick links** right-side panel, click on the + icon next to **Teams data export** under **Quick links available to add** and click on **Close**.
+
+    [![Screenshot of the Microsoft Teams admin center, showing the quick links right-side panel, highlighting the Teams data export option under the Quick links available to add section.](media/export/teams-v2-quick-links-to-add.png)](media/export/teams-v2-quick-links-to-add.png#lightbox)
+3. Open the **Teams data export tool** panel.
+
+    Click on **Teams data export** inside the **Quick links section**.
+
+    [![Screenshot of the Microsoft Teams admin center, highlighting the Teams Data Export option inside the quick links section for the new dashboard.](media/export/teams-export-v2-export-panel.png)](media/export/teams-export-v2-export-panel.png#lightbox)
+4. Select the export scope and start the export.
+
+    In the **Teams data export** right-side panel, select the desired **date range** (for example, *Entire history*), and then select **Export** to begin the data export process.
+
+    [![Screenshot of the Microsoft Teams data export panel and date range experience.](media/export/teams-export-v2-entire-history.png)](media/export/teams-export-v2-entire-history.png#lightbox)
+5. Review the permissions prompt.
+
+    When initiating the export, you will see a **permissions request** screen for the *Teams Data Export Tool*. The tool requests read-only access required to export **Teams** data, such as chats, channels, meetings, and related metadata.
+
+    [![Screenshot of the Microsoft Teams data export panel and permissions experience.](media/export/teams-export-v2-permissions-screen.png)](media/export/teams-export-v2-permissions-screen.png#lightbox)
+6. Monitor export progress.
+
+    After the export is initiated, the **Teams data export** panel shows the current status (for example, *Preparing the data*). Once the export is complete, a download button will be made available for a limited time.
+
+    [![Screenshot of the Microsoft Teams data export status experience in the new dashboard.](media/export/teams-data-export-v2-preparing-data.png)](media/export/teams-data-export-v2-preparing-data.png#lightbox)
+7. Download the exported data.
+
+    Once the export is complete, a **Download** button appears with the export file (in .zip format). Select **Download** to retrieve the exported data.
+
+    [![Screenshot of the Microsoft Teams data export download button.](media/export/teams-export-v2-download-ready.png)](media/export/teams-export-v2-download-ready.png#lightbox)
+
+Using the legacy Teams Admin Center dashboard
+
+[![Screenshot of the Microsoft Teams admin center, showing the New dashboard option toggled off.](media/export/teams-admin-center-legacy-dashboard.png)](media/export/teams-admin-center-legacy-dashboard.png#lightbox)
 
 1. Locate the **Teams data export tool** in the **Teams admin center**. Sign in to the **Microsoft Teams admin center** as a Global Administrator. On the **Dashboard**, locate the **Teams data export card**.
 
     [![Screenshot of the Microsoft Teams admin center, showing the Teams data export experience.](media/export/teams-data-export-1.png)](media/export/teams-data-export-1.png#lightbox)
-2. Select the export scope and start the export In the **Teams data export card**, select the desired **date range** (for example, *Entire history*), and then select **Export** to begin the data export process.
+2. Select the export scope and start the export.
+
+    In the **Teams data export card**, select the desired **date range** (for example, *Entire history*), and then select **Export** to begin the data export process.
 
     [![Screenshot of the Microsoft Teams data export card and date range experience.](media/export/teams-data-export-button-2.png)](media/export/teams-data-export-button-2.png#lightbox)
-3. Review the permissions prompt When initiating the export, you will see a **permissions request** screen for the *Teams Data Export Tool*. The tool requests read-only access required to export **Teams** data, such as chats, channels, meetings, and related metadata.
+3. Review the permissions prompt.
+
+    When initiating the export, you will see a **permissions request** screen for the *Teams Data Export Tool*. The tool requests read-only access required to export **Teams** data, such as chats, channels, meetings, and related metadata.
 
     [![Screenshot of the Microsoft Teams data export card and permissions and accept experience.](media/migration-from-teams/teams-data-export-accept-3.png)](media/migration-from-teams/teams-data-export-accept-3.png#lightbox)
-4. Monitor export progress After the export is initiated, the **Teams data export** card shows the current status (for example, *Preparing the data*). Once the export is complete, a download link will be made available for a limited time.
+4. Monitor export progress.
 
-    [![Screenshot of the Microsoft Teams data export status experience.](media/export/teams-data-export-progress-4.png)](media/export/teams-data-export-progress-4.png#lightbox)
-5. Download the exported data Once the export is complete, navigate to **Analytics & reports** &gt; **Usage reports**, and select the **Downloads** tab. When the export is ready, a **Download link** appears with the export file (in .zip format). Select **Download** to retrieve the exported data.
+    After the export is initiated, the **Teams data export** card shows the current status (for example, *Preparing the data*). Once the export is complete, a download link will be made available for a limited time.
+
+    [![Screenshot of the Microsoft Teams data export status experience in the legacy dashboard.](media/export/teams-data-export-progress-4.png)](media/export/teams-data-export-progress-4.png#lightbox)
+5. Download the exported data.
+
+    Once the export is complete, navigate to **Analytics & reports** &gt; **Usage reports**, and select the **Downloads** tab. When the export is ready, a **Download link** appears with the export file (in .zip format). Select **Download** to retrieve the exported data.
 
     [![Screenshot of the Microsoft Teams data export download link.](media/export/teams-data-export-files-5.png)](media/export/teams-data-export-files-5.png#lightbox)
 
@@ -143,7 +189,7 @@ To export meeting transcript links, an administrator must enable Microsoft Graph
 | /teams/{teamId}/teamInstalledApps\_{teamId}.json | List of installed apps of a team | [List apps in team](/en-us/graph/api/team-list-installedapps) |
 | /teams/{teamId}/groupEvents\_{teamdId}.json | List of meetings for a team | [List calendarView](/en-us/graph/api/calendar-list-calendarview) |
 | /teams/{teamId}/channels\_{teamId}.json | List of channels for a team | [List allChannels](/en-us/graph/api/team-list-allchannels) |
-| /teams/{teamId}/channels/{channelId}/channelMembers.json | List of members of a channel (Only available for shared and private channels; standard channel members are the same as teams member.) | [List members of a channel](/en-us/graph/api/channel-list-members) |
+| /teams/{teamId}/channels/{channelId}/channelMembers.json | List of members of a channel. (Only available for shared and private channels; standard channel members are the same as teams member.) | [List members of a channel](/en-us/graph/api/channel-list-members) |
 | /meetings/questionsAndAnswers.json | List of questions, answers, and reactions from meetings | [List Q&A Messages in a Meeting](/en-us/graph/api/resources/onlinemeetingengagementconversation) |
 
 ## Access the Teams Export APIs

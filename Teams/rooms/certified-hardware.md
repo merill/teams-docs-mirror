@@ -274,6 +274,7 @@ The following devices are certified under the Microsoft Teams Rooms peripherals 
 | [Owl Labs Meeting Owl 5 Pro](https://owllabs.com/products/meeting-owl-5-pro) | 6.9.36.7 |  |  |  |  |
 | [Panasonic 360 degree camera speakerphone PressIT360](https://docs.connect.panasonic.com/prodisplays/products/ty-csp1/) | 0.0.7904.54 |  |  |  |  |
 | [Panasonic AW-UE4 camera](https://pro-av.panasonic.net/products/aw-ue4/) | 02.03 |  |  |  |  |
+| [Panasonic AW-UE20 camera](https://pro-av.panasonic.net/products/aw-ue20/) | V1.47 |  |  |  |  |
 | [Polycom Studio Soundbar](https://www.polycom.com/hd-video-conferencing/room-video-systems/polycom-studio.html) | 1.1.2.000570 |  |  |  |  |
 | [Poly Sync 40](https://www.poly.com/us/en/products/phones/sync/sync-40) | 0.0.94.1461 |  |  |  |  |
 | [Poly Sync 60](https://www.poly.com/us/en/products/phones/sync/sync-60) | 0.0.150.1671 |  |  |  |  |

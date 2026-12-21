@@ -15,7 +15,7 @@ author: DivySri-RK
 ms.author: divyasrirk
 manager: jtremper
 ms.topic: article
-ms.date: 2026-12-14T00:00:00Z
+ms.date: 2026-12-18T00:00:00Z
 ms.service: msteams
 ms.subservice: msteams-admin
 audience: admin
@@ -54,7 +54,7 @@ The new VDI solution for Teams is a new architecture for optimizing the delivery
 | Azure Virtual Desktop/Windows 365 | -Windows App for Windows: 2.0.352.0-Remote Desktop Client for Windows: No longer supported. Upgrade to the latest Windows App.-Windows App for MAC: 11.3.4 Non-App Store version. Users must use the stand-alone .pkg file, which can auto-update. Store version isn't supported.-Evergreen link to the latest MAU client: https://aka.ms/RDMacMAU |
 | Citrix | -Virtual Desktop Agent (VDA): 2203 Long Term Service Release (LTSR) Cumulative Update (CU) 3 or 2305 Current Release (CR)-Citrix Workspace app (CWA) for Windows: 2203 LTSR (any cumulative update), 2402 LTSR, or 2302 CR.-MsTeamsPluginCitrix: 2024.41.1.1 (for Windows)-Citrix Workspace app for MAC: 2508.10 -MsTeamsPluginCitrix: 2025.49.x.x (for MAC) https://aka.ms/macplugin-[Only CWA versions not at End of Life are supported](https://www.citrix.com/support/product-lifecycle/workspace-app.html) |
 | Amazon WorkSpaces | Client 5.31.0.5733. WSP (Server Agent) 2.1.0.1840 |
-| Omnissa Horizon | Client for Windows 8.17 or higher |
+| Omnissa Horizon | Client for Windows 8.17 or higherClient for MAC 2609.1 |
 | Endpoint | -Windows 10 1809 (SlimCore minimum requirement)-[Windows Enterprise Long Term Service Channel](/en-us/windows/whats-new/ltsc/overview#the-long-term-servicing-channel-ltsc) Thin clients on Windows 10 2019/2021, or Windows 11 2024 are supported-GPOs must not block MSIX installations (see Step 3: SlimCore MSIX staging and registration on the endpoint) -Minimum CPU: Intel Celeron (or equivalent) @ 1.10 GHz, four Cores, Minimum RAM: 4 GB-macOS 14, 15 or 26 (requires CWA 2511) |
 
 ## Components
@@ -215,13 +215,15 @@ For **App Control for Business and AppLocker**, make sure there's no blocking co
 
 Note
 
-Mac is now rolled out 100% to General Availability for AVD/W365 and Citrix environments.
+Mac is now rolled out 100% to General Availability for AVD/W365 and Citrix environments, and public preview for Omnissa.
 
 Users that meet the minimum requirements described earlier in this article can be optimized using the new architecture (SlimCore-based).
 
 AVD and Windows 365 customers must use the nonstore Windows App version (also known as the Microsoft AutoUpdate or MAU client), since only that version bundles the Plugin. App Store Windows App doesn't include the Plugin, therefore users will remain in the WebRTC-based optimization. Evergreen link to the latest MAU client: https://aka.ms/RDMacMAU
 
 For Citrix customers, CWA 2508.10 can present a User Interface upon installation that prompts the user to install the Plugin, but this flow requires user action. CWA 2603 also supports plugin deployment via Global App Config Service, or the Virtual Channel Plugin Download Manager policy in Citrix Studio. CWA 2609 will automatically install the Plugin. Administrators can also deploy the Plugin using other tools like JAMF.
+
+For Omnissa customers, Horizon Client 2609.1 bundles the Teams Plugin and can optimize users in Public Preview ring.
 
 Important
 
@@ -792,6 +794,7 @@ If both endpoints are the same type (for example, a person-to-person call), firs
 ## Known issues
 
 - For Omnissa (Windows), Citrix/AVD (Mac) and Citrix/AVD (Windows endpoints in Public Preview), Presenter (and by extension, the viewer) might experience mouse dragging or cursor lag while app sharing. If the presenter stops and reinitiates app sharing, the lag is not present anymore. This is fixed in Teams 26149.x.x.x or higher.
+- Coexistence of Citrix HDX Plus and Windows 365 on the same virtual machine is not supported (in other words, the presence of the VDA stack and RD Agent stack in the same vm will cause Teams to fail to optimize if the user switches from Workspace app to Windows app or vice versa).
 - For Omnissa (Windows), Citrix/AVD (Mac) and Citrix/AVD (Windows endpoints in Public Preview), anonymous VDI users trying to join a meeting that has Captcha enabled are not able to share their screens.
 - For voice or face recognition enrollment (Teams/Settings/Recognition), users can't change the camera/mic from the drop-down menu. It will always use the default system devices that are available to the Virtual Desktop through the RDP/HDX/Blast/DCV protocol itself. Therefore, Administrators have to ensure the VM/Teams has access to them by configuring the respective policies for peripheral redirection.
 - Volume mixer under System/Settings/Sound in the virtual machine can't control volume levels if Teams is optimized. Users must rely on the built-in volume sliders in Teams audio settings, or the volume mixer on the endpoint itself.

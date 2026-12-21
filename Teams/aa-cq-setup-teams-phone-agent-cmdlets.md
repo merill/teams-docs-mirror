@@ -65,6 +65,8 @@ Help us improve Teams Phone Agent. [Share your feedback](https://go.microsoft.co
 
 ## What's new in Teams Phone Agent (last six months)
 
+- December 21, 2026
+    - Teams Phone Agent now supports [83 voices](aa-cq-reference-limits-supported-configurations#teams-phone-agent-voices), including 42 new ones.
 - November 16, 2026
     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-teams-phone-agent#multiple-users-with-the-same-name)
 - October 21, 2026

@@ -134,6 +134,8 @@ None.
 
 ## What's new in Teams Phone Agent (last six months)
 
+- December 21, 2026
+    - Teams Phone Agent now supports [83 voices](aa-cq-reference-limits-supported-configurations#teams-phone-agent-voices), including 42 new ones.
 - November 16, 2026
     - Dial by name enhanced search context for [multiple users with the same name](aa-cq-setup-teams-phone-agent#multiple-users-with-the-same-name)
 - October 21, 2026
@@ -213,69 +215,69 @@ Specify a supported language for this Teams Phone Agent. This is the default lan
 
 | # | Locale | Language | Optimized Voice |
 | --- | --- | --- | --- |
-| 01 | ar-EG | Arabic (Egypt) |  |
-| 02 | ar-SA | Arabic (Saudi Arabia) |  |
-| 03 | hy-AM | Armenian (Armenia) |  |
-| 04 | bg-BG | Bulgarian (Bulgaria) |  |
-| 05 | ca-ES | Catalan (Spain) |  |
+| 01 | ar-EG | Arabic (Egypt) | Hoda |
+| 02 | ar-SA | Arabic (Saudi Arabia) | Hamed |
+| 03 | hy-AM | Armenian (Armenia) | Anahit |
+| 04 | bg-BG | Bulgarian (Bulgaria) | Kalina |
+| 05 | ca-ES | Catalan (Spain) | Joana |
 | 06 | zh-CN | Chinese (Simplified, PRC) | 🎵 [Xiaoqi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2557618e5d7ef0fb.wav), 🎵 [Xiaoxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5386fbd85fec2a30.wav), 🎵 [Yunfan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ae8a9d8e9887231e.wav), 🎵 [Yunxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d7132d65af0021a.wav) |
-| 07 | zh-HK | Chinese (Traditional, Hong Kong SAR) |  |
-| 08 | zh-TW | Chinese (Traditional, Taiwan) |  |
-| 09 | hr-HR | Croatian (Croatia) |  |
-| 10 | cs-CZ | Czech (Czechia) |  |
+| 07 | zh-HK | Chinese (Traditional, Hong Kong SAR) | PerlaCourante |
+| 08 | zh-TW | Chinese (Traditional, Taiwan) | HsiaoChen |
+| 09 | hr-HR | Croatian (Croatia) | Gabrijela |
+| 10 | cs-CZ | Czech (Czechia) | Vlasta |
 | 11 | da-BE | Danish (Belgium) |  |
-| 12 | da-DK | Danish (Denmark) |  |
-| 13 | nl-NL | Dutch (Netherlands) |  |
+| 12 | da-DK | Danish (Denmark) | Christel |
+| 13 | nl-NL | Dutch (Netherlands) | Fenna |
 | 14 | en-AU | English (Australia) | 🎵 [Siennatopaz](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7ca1b390392076cb.wav) |
-| 15 | en-CA | English (Canada) |  |
+| 15 | en-CA | English (Canada) | Emma |
 | 16 | en-GB | English (United Kingdom) | 🎵 [Ollie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/9381153e68254f72.wav) |
-| 17 | en-IE | English (Ireland) |  |
+| 17 | en-IE | English (Ireland) | Emily |
 | 18 | en-IN | English (India) | 🎵 [Aarti](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/b5b6793994cc8297.wav) |
-| 19 | en-PH | English (Philippines) |  |
+| 19 | en-PH | English (Philippines) | Rosa |
 | 20 | en-US | English (United States) | 🎵 [Andrew](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d788fa6d3b13b1d.wav), 🎵 [Ava](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/76dc76cf370e8d30.wav), Tessa |
-| 21 | en-ZA | English (South Africa) |  |
-| 22 | et-EE | Estonian (Estonia) |  |
-| 23 | fi-FI | Finnish (Finland) |  |
-| 24 | fr-BE | French (Belgium) |  |
-| 25 | fr-CA | French (Canada) |  |
+| 21 | en-ZA | English (South Africa) | Leah |
+| 22 | et-EE | Estonian (Estonia) | Anu |
+| 23 | fi-FI | Finnish (Finland) | Selma |
+| 24 | fr-BE | French (Belgium) | Anne |
+| 25 | fr-CA | French (Canada) | 🎵 [Thierry](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7fd3fe8bb32c6c4d.wav) |
 | 26 | fr-CH | French (Switzerland) |  |
 | 27 | fr-FR | French (France) | 🎵 [Remy](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/845af550721d91bd.wav) |
 | 28 | gl-ES | Galician (Spain) |  |
-| 29 | de-AT | German (Austria) |  |
-| 30 | de-CH | German (Switzerland) |  |
+| 29 | de-AT | German (Austria) | Ingrid |
+| 30 | de-CH | German (Switzerland) | Leni |
 | 31 | de-DE | German (Germany) | 🎵 [Florian](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/a9dcb83eef8018e5.wav), 🎵 [Seraphina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2be05baa1a93d733.wav) |
 | 32 | el-GR | Greek (Greece) |  |
-| 33 | he-IL | Hebrew (Israel) |  |
+| 33 | he-IL | Hebrew (Israel) | Hila |
 | 34 | hi-IN | Hindi (India) | 🎵 [Diya](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5908b5cfd1247ee1.wav), 🎵 [Meera](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/6fd584f9d50c9a45.wav) |
-| 35 | hu-HU | Hungarian (Hungary) |  |
-| 36 | is-IS | Icelandic (Iceland) |  |
+| 35 | hu-HU | Hungarian (Hungary) | Noemi |
+| 36 | is-IS | Icelandic (Iceland) | Gudrun |
 | 37 | id-ID | Indonesian (Indonesia) |  |
 | 38 | it-IT | Italian (Italy) | 🎵 [Isabella](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ba55a9d5c9d78e3d.wav) |
 | 39 | ja-JP | Japanese (Japan) |  |
-| 40 | kn-IN | Kannada (India) |  |
+| 40 | kn-IN | Kannada (India) | Sapna |
 | 41 | ko-KR | Korean (Korea) |  |
-| 42 | lv-LV | Latvian (Latvia) |  |
-| 43 | lt-LT | Lithuanian (Lithuania) |  |
+| 42 | lv-LV | Latvian (Latvia) | Everita |
+| 43 | lt-LT | Lithuanian (Lithuania) | Ona |
 | 44 | mr-IN | Marathi (India) |  |
-| 45 | nb-NO | Norwegian Bokmål (Norway) |  |
-| 46 | fa-IR | Persian (Iran) |  |
-| 47 | pl-PL | Polish (Poland) |  |
+| 45 | nb-NO | Norwegian Bokmål (Norway) | Iselin |
+| 46 | fa-IR | Persian (Iran) | Dila |
+| 47 | pl-PL | Polish (Poland) | Agnieszka |
 | 48 | pt-BR | Portuguese (Brazil) | 🎵 [Thalita](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c401a47404d465bb.wav) |
-| 49 | pt-PT | Portuguese (Portugal) |  |
-| 50 | ro-RO | Romanian (Romania) |  |
+| 49 | pt-PT | Portuguese (Portugal) | Sofia |
+| 50 | ro-RO | Romanian (Romania) | Alina |
 | 51 | ru-RU | Russian (Russia) |  |
-| 52 | sr-RS | Serbian (Serbia) |  |
-| 53 | sk-SK | Slovak (Slovakia) |  |
-| 54 | sl-SI | Slovenian (Slovenia) |  |
+| 52 | sr-RS | Serbian (Serbia) | Sophie |
+| 53 | sk-SK | Slovak (Slovakia) | Viktoria |
+| 54 | sl-SI | Slovenian (Slovenia) | Petra |
 | 55 | es-MX | Spanish (Mexico) |  |
-| 56 | es-ES | Spanish (Spain, International) | 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) |
-| 57 | sv-SE | Swedish (Sweden) |  |
-| 58 | ta-IN | Tamil (India) |  |
-| 59 | th-TH | Thai (Thailand) |  |
-| 60 | tr-TR | Turkish (Turkey) |  |
+| 56 | es-ES | Spanish (Spain, International) | Arabella, 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) |
+| 57 | sv-SE | Swedish (Sweden) | Sofie |
+| 58 | ta-IN | Tamil (India) | Valluvar |
+| 59 | th-TH | Thai (Thailand) | Premwadee |
+| 60 | tr-TR | Turkish (Turkey) | Seda |
 | 61 | uk-UA | Ukrainian (Ukraine) |  |
-| 62 | ur-PK | Urdu (Pakistan) |  |
-| 63 | vi-VN | Vietnamese (Vietnam) |  |
+| 62 | ur-PK | Urdu (Pakistan) | Ghalib |
+| 63 | vi-VN | Vietnamese (Vietnam) | HoaiMy |
 
 ##### Voice
 
@@ -292,49 +294,92 @@ Note: Not all of the voices in the Voice Gallery are available in Teams Phone Ag
 | # | Name | Available for all languages | Optimized for |
 | --- | --- | --- | --- |
 | 01 | 🎵 [Aarti](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/b5b6793994cc8297.wav) | Y | en-IN - English (India) |
-| 02 | 🎵 [Andrew](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d788fa6d3b13b1d.wav) | Y | en-US - English (US) |
-| 03 | 🎵 [Angelo](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/f0c42d76d5138945.wav) | Y |  |
-| 04 | 🎵 [Ardi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/e4324afae88363bc.wav) | Y |  |
-| 05 | 🎵 [Arjun](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/cd8534eb02d4e295.wav) | Y |  |
-| 06 | 🎵 [Athina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/59f1771897da72d1.wav) | Y |  |
-| 07 | 🎵 [Ava](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/76dc76cf370e8d30.wav)^1 ^ | Y | en-US - English (US) |
-| 08 | 🎵 [Blessica](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ce2bdba0b5b80105.wav) | Y |  |
-| 09 | 🎵 [Dalia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2e85733b5c851222.wav) | Y |  |
-| 10 | 🎵 [Diya](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5908b5cfd1247ee1.wav) | Y | hi-IN - Hindi (India) |
-| 11 | 🎵 [Florian](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/a9dcb83eef8018e5.wav) | Y | de-DE - German (Germany) |
-| 12 | 🎵 [Gadis](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/edb0f7db412e1bb6.wav) | Y |  |
-| 13 | 🎵 [Giuseppe](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/8ea04653132d2b6a.wav) | Y |  |
-| 14 | 🎵 [Hyunsu](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24a766ff9e761466.wav) | Y |  |
-| 15 | 🎵 [Isabella](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ba55a9d5c9d78e3d.wav) | Y | it-IT - Italian (Italy) |
-| 16 | 🎵 [Jorge](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/403575a451ca3bf2.wav) | Y |  |
-| 17 | Mariela | Y |  |
-| 18 | 🎵 [Masaru](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/91d84257457e6efc.wav) | Y |  |
-| 19 | 🎵 [Meera](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/6fd584f9d50c9a45.wav) | Y | hi-IN - Hindi |
-| 20 | Nadira | Y |  |
-| 21 | 🎵 [Nanami](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1900643fce2d9968.wav) | Y |  |
-| 22 | 🎵 [Ollie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/9381153e68254f72.wav) | Y | en-GB - English (United Kingdom) |
-| 23 | 🎵 [Osman](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/4a1f3c0b0d6744a5.wav) | Y |  |
-| 24 | 🎵 [Remy](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/845af550721d91bd.wav) | Y | fr-FR - French (France) |
-| 25 | 🎵 [Seraphina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2be05baa1a93d733.wav) | Y | de-DE - German (Germany) |
-| 26 | 🎵 [Siennatopaz](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7ca1b390392076cb.wav) | N | en-AU - English (Australia) |
-| 27 | 🎵 [Sonia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/313967fd6dce703a.wav) | Y |  |
-| 28 | 🎵 [SunHi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/bf0f9feea4890a67.wav) | Y |  |
-| 29 | 🎵 [Sylvie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/224d84b1abc2ca72.wav) | Y |  |
-| 30 | Tessa | N | en-US - English (United States) |
-| 31 | 🎵 [Thalita](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c401a47404d465bb.wav) | Y | pt-BR - Portuguese (Brazil) |
-| 32 | 🎵 [Thierry](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7fd3fe8bb32c6c4d.wav) | Y |  |
-| 33 | 🎵 [Tristan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24c5decabb66554c.wav) | Y |  |
-| 34 | 🎵 [Tyler](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c5e80be5762456ea.wav) | Y |  |
-| 35 | 🎵 [Vivienne](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/fc1381f6f4ad5878.wav) | Y |  |
-| 36 | 🎵 [William](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1a6341780b08d409.wav) | Y |  |
-| 37 | 🎵 [Xiaoqi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2557618e5d7ef0fb.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
-| 38 | 🎵 [Xiaoxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5386fbd85fec2a30.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
-| 39 | 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) | Y | es-ES - Spanish (Spain) |
-| 40 | 🎵 [Yasmin](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/3cd089d65d1d3cab.wav) | Y |  |
-| 41 | 🎵 [Yunfan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ae8a9d8e9887231e.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
-| 42 | 🎵 [Yunxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d7132d65af0021a.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
+| 02 | Agnieszka | Y | pl-PL - Polish (Poland) |
+| 03 | Alina | Y | ro-RO - Romanian (Romania) |
+| 04 | Anahit | Y | hy-AM - Armenian (Armenia) |
+| 05 | 🎵 [Andrew](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d788fa6d3b13b1d.wav) | Y | en-US - English (US) |
+| 06 | 🎵 [Angelo](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/f0c42d76d5138945.wav) | Y |  |
+| 07 | Anne | Y | fr-BE - French (Belgium) |
+| 08 | Anu | Y | et-EE - Estonian (Estonia) |
+| 09 | Arabella | Y | es-ES - Spanish (Spain, International) |
+| 10 | 🎵 [Ardi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/e4324afae88363bc.wav) | Y |  |
+| 11 | 🎵 [Arjun](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/cd8534eb02d4e295.wav) | Y |  |
+| 12 | 🎵 [Athina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/59f1771897da72d1.wav) | Y |  |
+| 13 | 🎵 [Ava](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/76dc76cf370e8d30.wav)^See Note 1^ | Y | en-US - English (US) |
+| 14 | 🎵 [Blessica](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ce2bdba0b5b80105.wav) | Y |  |
+| 15 | Christel | Y | da-DK - Danish (Denmark) |
+| 16 | 🎵 [Dalia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2e85733b5c851222.wav) | Y |  |
+| 17 | Dila | Y | fa-IR - Persian (Iran) |
+| 18 | 🎵 [Diya](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5908b5cfd1247ee1.wav) | Y | hi-IN - Hindi (India) |
+| 19 | Emily | Y | en-IE - English (Ireland) |
+| 20 | Emma | Y | en-CA - English (Canada) |
+| 21 | Everita | Y | lv-LV - Latvian (Latvia) |
+| 22 | Fenna | Y | nl-NL - Dutch (Netherlands) |
+| 23 | 🎵 [Florian](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/a9dcb83eef8018e5.wav) | Y | de-DE - German (Germany) |
+| 24 | Gabrijela | Y | hr-HR - Croatian (Croatia) |
+| 25 | 🎵 [Gadis](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/edb0f7db412e1bb6.wav) | Y |  |
+| 26 | Ghalib | Y | ur-PK - Urdu (Pakistan) |
+| 27 | 🎵 [Giuseppe](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/8ea04653132d2b6a.wav) | Y |  |
+| 28 | Gudrun | Y | is-IS - Icelandic (Iceland) |
+| 29 | Hamed | Y | ar-SA - Arabic (Saudi Arabia) |
+| 30 | Hila | Y | he-IL - Hebrew (Israel) |
+| 31 | HoaiMy | Y | vi-VN - Vietnamese (Vietnam) |
+| 32 | Hoda | Y | ar-EG - Arabic (Egypt) |
+| 33 | HsiaoChen | Y | zh-TW - Chinese (Traditional, Taiwan) |
+| 34 | 🎵 [Hyunsu](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24a766ff9e761466.wav) | Y |  |
+| 35 | Ingrid | Y | de-AT - German (Austria) |
+| 36 | 🎵 [Isabella](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ba55a9d5c9d78e3d.wav) | Y | it-IT - Italian (Italy) |
+| 37 | Iselin | Y | nb-NO - Norwegian Bokmål (Norway) |
+| 38 | Joana | Y | ca-ES - Catalan (Spain) |
+| 39 | 🎵 [Jorge](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/403575a451ca3bf2.wav) | Y |  |
+| 40 | Kalina | Y | bg-BG - Bulgarian (Bulgaria) |
+| 41 | Leah | Y | en-ZA - English (South Africa) |
+| 42 | Leni | Y | de-CH - German (Switzerland) |
+| 43 | Mariela | Y |  |
+| 44 | 🎵 [Masaru](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/91d84257457e6efc.wav) | Y |  |
+| 45 | 🎵 [Meera](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/6fd584f9d50c9a45.wav) | Y | hi-IN - Hindi |
+| 46 | Nadira | Y |  |
+| 47 | 🎵 [Nanami](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1900643fce2d9968.wav) | Y |  |
+| 48 | Noemi | Y | hu-HU - Hungarian (Hungary) |
+| 49 | 🎵 [Ollie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/9381153e68254f72.wav) | Y | en-GB - English (United Kingdom) |
+| 50 | Ona | Y | lt-LT - Lithuanian (Lithuania) |
+| 51 | 🎵 [Osman](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/4a1f3c0b0d6744a5.wav) | Y |  |
+| 52 | PerlaCourante | Y | zh-HK - Chinese (Traditional, Hong Kong SAR) |
+| 53 | Petra | Y | sl-SI - Slovenian (Slovenia) |
+| 54 | Premwadee | Y | th-TH - Thai (Thailand) |
+| 55 | 🎵 [Remy](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/845af550721d91bd.wav) | Y | fr-FR - French (France) |
+| 56 | Rosa | Y | en-PH - English (Philippines) |
+| 57 | Sapna | Y | kn-IN - Kannada (India) |
+| 58 | Seda | Y | tr-TR - Turkish (Turkey) |
+| 59 | Selma | Y | fi-FI - Finnish (Finland) |
+| 60 | 🎵 [Seraphina](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2be05baa1a93d733.wav) | Y | de-DE - German (Germany) |
+| 61 | 🎵 [Siennatopaz](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7ca1b390392076cb.wav) | N | en-AU - English (Australia) |
+| 62 | Sofia | Y | pt-PT - Portuguese (Portugal) |
+| 63 | Sofie | Y | sv-SE - Swedish (Sweden) |
+| 64 | 🎵 [Sonia](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/313967fd6dce703a.wav) | Y |  |
+| 65 | Sophie | Y | sr-RS - Serbian (Serbia) |
+| 66 | 🎵 [SunHi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/bf0f9feea4890a67.wav) | Y |  |
+| 67 | 🎵 [Sylvie](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/224d84b1abc2ca72.wav) | Y |  |
+| 68 | Tessa | N | en-US - English (United States) |
+| 69 | 🎵 [Thalita](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c401a47404d465bb.wav) | Y | pt-BR - Portuguese (Brazil) |
+| 70 | 🎵 [Thierry](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/7fd3fe8bb32c6c4d.wav) | Y | fr-CA - French (Canada) |
+| 71 | 🎵 [Tristan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/24c5decabb66554c.wav) | Y |  |
+| 72 | 🎵 [Tyler](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/c5e80be5762456ea.wav) | Y |  |
+| 73 | Valluvar | Y | ta-IN - Tamil (India) |
+| 74 | Viktoria | Y | sk-SK - Slovak (Slovakia) |
+| 75 | 🎵 [Vivienne](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/fc1381f6f4ad5878.wav) | Y |  |
+| 76 | Vlasta | Y | cs-CZ - Czech (Czechia) |
+| 77 | 🎵 [William](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/1a6341780b08d409.wav) | Y |  |
+| 78 | 🎵 [Xiaoqi](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/2557618e5d7ef0fb.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
+| 79 | 🎵 [Xiaoxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5386fbd85fec2a30.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
+| 80 | 🎵 [Ximena](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/5c0ab10bfbdf65f6.wav) | Y | es-ES - Spanish (Spain) |
+| 81 | 🎵 [Yasmin](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/3cd089d65d1d3cab.wav) | Y |  |
+| 82 | 🎵 [Yunfan](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261105.7/ae8a9d8e9887231e.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
+| 83 | 🎵 [Yunxiao](https://res.cdn.office.net/s01-itpro-tac-ui/1.0.261025.2/0d7132d65af0021a.wav) | Y | zh-CN - Chinese (Simplified, PRC) |
 
-1. Ava is the default voice and is recommended for all languages that don't have an optimized voice.
+#### Notes
+
+1. Ava is the default voice and is recommended for all languages that don't have an optimized voice. ↩
 
 ##### Voice inputs
 
