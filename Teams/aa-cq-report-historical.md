@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-12-17T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ms.topic: how-to
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -505,6 +505,8 @@ No known issues.
 3. Callback calls handled by representatives (agents) aren't tracked, so the Call Queue report and Agent Timeline report show different numbers of answered calls.
 
 4. If the user is not authorized to see agent metrics, the Agent Timeline report is blank and no message is displayed.
+
+5. If there are 4900 or more agent call records, a message is displayed about not being authorized and, the agent data is not shown on the report.
 
 ### Cloud Call Flow Details
 
