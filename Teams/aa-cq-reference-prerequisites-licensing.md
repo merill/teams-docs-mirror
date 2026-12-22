@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-21T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -104,7 +104,7 @@ If your Teams Phone Agents, Auto Attendants, or Call Queues perform any of the f
 - Use the Call Queue Callback feature.
 - Use resource accounts for representative on behalf of outbound calling line ID control in call queues.
 
-Then, in addition to the **Teams Phone Resource Account** license, the resource account must also have one of the following assigned:
+Then, in addition to the **Teams Phone Resource Account** license, the resource account performing the external transfer must also have one of the following assigned:
 
 For Microsoft-provided numbers:
 
@@ -119,6 +119,27 @@ For Direct Routing numbers:
 For Operator Connect numbers:
 
 - There are no other requirements when an [Operator Connect](operator-connect-plan) phone number is assigned.
+
+#### Resource account used for outbound calls
+
+The outbound call (External phone number) uses the resource account that first answered the call. That resource account needs the additional licensing described earlier.
+
+Examples:
+
+| # | Call Flow | Resource Account Used For Transfer |
+| --- | --- | --- |
+| 1 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; External phone number | Resource Account 1 |
+| 2 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Resource Account 2 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |
+| 3 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |
+| 4 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Resource Account 2 -&gt; Call Queue 1 -&gt; External phone number | Resource Account 1 |
+| 5 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Call Queue 1 -&gt; External phone number | Resource Account 1 |
+| 6 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Resource Account 2 -&gt; Call Queue 1 -&gt; Resource Account 3 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |
+| 7 | Resource Account 1 -&gt; Auto Atendant 1 -&gt; Call Queue 1 -&gt; Resource Account 3 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |
+| 8 | Resource Account 1 -&gt; Call Queue 1 -&gt; External phone number | Resource Account 1 |
+| 9 | Resource Account 1 -&gt; Call Queue 1 -&gt; Resource Account 2 -&gt; Call Queue 2 -&gt; External phone number | Resource Account 1 |
+| 10 | Resource Account 1 -&gt; Call Queue 1 -&gt; Call Queue 2 -&gt; External phone number | Resource Account 1 |
+| 11 | Resource Account 1 -&gt; Call Queue 1 -&gt; Resource Account 2 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |
+| 12 | Resource Account 1 -&gt; Call Queue 1 -&gt; Auto Attendant 2 -&gt; External phone number | Resource Account 1 |
 
 ### Queues App
 
