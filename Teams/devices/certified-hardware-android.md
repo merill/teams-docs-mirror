@@ -605,6 +605,10 @@ Devices must be updated to newer application releases (when available) to remain
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
+| DTEN Bar | `1.7.91 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | December 19, 2026 |
+| DTEN D7X 75" | `1.7.91 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | December 19, 2026 |
+| DTEN D7X 55" | `1.7.91 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | December 19, 2026 |
+| DTEN Mate Touch Console | `2.4.91 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | December 19, 2026 |
 | DTEN Bar | `1.4.78 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | March 25, 2026 |
 | DTEN D7X 75" | `1.7.78.0 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | March 25, 2026 |
 | DTEN D7X 55" | `1.7.78.0 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025328903` Microsoft Intune: `25.02.1` Authenticator: `6.2509.6046` Admin Agent: `1.0.0.202511230136.product (803)` | March 25, 2026 |
@@ -1168,6 +1172,8 @@ Devices must be updated to newer application releases (when available) to remain
 
 | Device model | Latest firmware version | Minimum version details | Included Microsoft applications | Release date |
 | --- | --- | --- | --- | --- |
+| IntelliMix Bar Pro IMXBP | `1.5.0.37 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026142702` Microsoft Intune: `25.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.034` | December 19, 2026 |
+| IntelliMix Touch Panel IMXTP10 | `1.5.0.22 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026142702` Microsoft Intune: `25.06.0` Authenticator: `6.2606.4246` Admin Agent: `1.0.0.202607160723.product (856)` MDEP: `TPBA.251030.034` | December 19, 2026 |
 | IntelliMix Bar Pro IMXBP | `1.3.1.23 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026087210` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202511230136.product (803)` | August 11, 2026 |
 | IntelliMix Touch Panel IMXTP10 | `1.3.1.26 (AOSP)` | N/A | Teams client: `1449/1.0.96.2026087210` Microsoft Intune: `25.02.1` Authenticator: `6.2605.3066` Admin Agent: `1.0.0.202511230136.product (803)` | August 11, 2026 |
 | IntelliMix Bar Pro IMXBP | `1.3.0.68 (AOSP)` | N/A | Teams client: `1449/1.0.96.2025421910` Microsoft Intune: `25.02.1` Authenticator: `6.2601.0189` Admin Agent: `1.0.0.202511230136.product (803)` | June 25, 2026 |
