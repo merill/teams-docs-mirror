@@ -12,7 +12,7 @@ feedback_system: Standard
 feedback_product_url: https://aka.ms/TeamsFeedback
 recommendations: true
 ms.reviewer: lisma, harinlee, wanqincao, yujin1
-ms.date: 2025-03-19T00:00:00Z
+ms.date: 2026-12-23T00:00:00Z
 ms.topic: article
 ms.author: wlibebe
 author: wlibebe
@@ -64,9 +64,9 @@ As an admin, you can manage convenience recording and transcription for meetings
 
 ## Meeting, events, and calling policies
 
-- **Meeting policies:** These policies control user permissions for recording and transcription in Teams meetings and group calls.
-- **Events policies:** These policies control user permissions for recording and transcription in Teams events. Events have their own separate recording and transcription policies.
-- **Voice calling policies:** These policies control user permissions for 1:1 calls, including both internal and external native Teams calls and Public Switched Telephone Network (PSTN) calls.
+- **Meeting policies**: These policies control user permissions for recording and transcription in Teams meetings and group calls.
+- **Events policies**: These policies control user permissions for recording and transcription in Teams events. Events have their own separate recording and transcription policies.
+- **Voice calling policies**: These policies control user permissions for 1:1 calls, including both internal and external native Teams calls and Public Switched Telephone Network (PSTN) calls.
 
 If your users use Teams meetings, events, and calls, it’s important to align policy settings across these scenarios.
 
@@ -124,7 +124,7 @@ If you have a Teams Premium license, you can use meeting sensitivity labels and 
 
 ## Troubleshooting and diagnostics
 
-If you or your users are having any issues or errors with recordings and transcripts, check out the following troubleshooting and end user articles:
+If you or your users are having any issues or errors with recordings and transcripts, check out the following troubleshooting and end-user articles:
 
 | If users reports | Reference |
 | --- | --- |

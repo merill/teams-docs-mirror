@@ -14,7 +14,7 @@ recommendations: true
 ms.author: odocspr
 author: officedocspr5
 manager: pamgreen
-ms.date: 2024-11-11T00:00:00Z
+ms.date: 2026-12-24T00:00:00Z
 audience: Admin
 ms.topic: concept-article
 ms.service: msteams
@@ -55,7 +55,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Sky
 
 ## Overview
 
-In Microsoft Teams, your users can record calls, meetings, and events to reference later and share with others. Communications can also be automatically preserved for industry compliance reasons. Recordings capture media shared during the session (audio, video, and screen sharing activity), and are stored according to your policies.
+In Microsoft Teams, your users can record calls, meetings, and events to reference later and share with others. Communications can also be automatically preserved for industry compliance reasons. Recordings capture media shared during the session (audio, video, and screen-sharing activity), and they are stored according to your policies.
 
 There are two recording features that can be enabled with policy:
 
@@ -80,7 +80,7 @@ The following table compares convenience and compliance recording.
 - Guests can't initiate convenience recordings.
 - Users in trusted organizations can't initiate convenience recordings when they join meetings in your organization.
 - Users in trusted organizations can initiate convenience recordings of unscheduled, 1:1 calls originated by either party. If they initiate, the recording adheres to the calling policy defined in the trusted organization's tenant.
-- Users assigned with Edu A1 license only, can record manually but can't use meeting options to auto-record.
+- Users assigned with Edu A1 license, only, can record manually but can't use meeting options to auto-record.
 
 Meeting recordings don't capture:
 
@@ -106,11 +106,11 @@ You can configure the policies for your organization or assign custom policies t
 
 ## Managing recording policies
 
-For more specific details on convenience and compliance recording, see the following resources.
+For more specific details on convenience and compliance recording, see the following resources:
 
 | Meeting convenience recording | Call convenience recording | Meeting and call compliance recording |
 | --- | --- | --- |
-| [Manage Teams recording policies for meetings and events](meeting-recording) | [Manage Teams recording policies for calls](call-recording-transcription-captions) | [Third-party compliance recording for Microsoft Teams calls, meetings and, call queues](teams-recording-compliance) |
+| [Manage Teams recording policies for meetings and events](meeting-recording) | [Manage Teams recording policies for calls](call-recording-transcription-captions) | [Third-party compliance recording for Microsoft Teams calls, meetings, and call queues](teams-recording-compliance) |
 
 ### Related articles
 
