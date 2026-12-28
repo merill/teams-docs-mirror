@@ -175,12 +175,12 @@ If you have a 3PIP or SIP device, you must have the following:
 |  | VVX501^2^ | 5.9.5 | 6.4.6.2640 | IP Phone |  |
 |  | VVX600^3^ | 5.9.5 | 5.9.7.3480 | IP Phone |  |
 |  | VVX601^2^ | 5.9.5 | 6.4.6.2640 | IP Phone |  |
-|  | Rove B1^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT-Base |  |
-|  | Rove B2^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT-Base |  |
-|  | Rove B4^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT-Base |  |
-|  | Rove 20^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT-HS |  |
-|  | Rove 30^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT-HS |  |
-|  | Rove 40^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT-HS |  |
+|  | Rove B1^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT Base Station |  |
+|  | Rove B2^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT Base Station |  |
+|  | Rove B4^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT Base Station |  |
+|  | Rove 20^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT Handset |  |
+|  | Rove 30^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT Handset |  |
+|  | Rove 40^1^ | 8.0.11 | Firmware updates are vendor-managed.Adding the /autoupdate/ suffix to the initial provisioning URL will force a firmware update via the SIP Gateway | DECT Handset |  |
 |  | Edge E100^2^ | 8.1.0.12774 | 8.5.1.0508 | IP Phone |  |
 |  | Edge E220^2^ | 8.1.0.12774 | 8.5.1.0508 | IP Phone |  |
 |  | Edge E300^2^ | 8.1.0.12774 | 8.5.1.0508 | IP Phone |  |
@@ -238,23 +238,23 @@ If you have a 3PIP or SIP device, you must have the following:
 |  | SIP-T74U^2^ | 185.87.0.35 | 185.87.0.35 | IP Phone |  |
 |  | SIP-T74W^2^ | 185.87.0.35 | 185.87.0.35 | IP Phone |  |
 |  | SIP-T85W^2^ | 185.87.0.35 | 185.87.0.35 | IP Phone |  |
-|  | W56H^3^ | 61.85.0.56 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W73H^3^ | 116.85.0.38 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W78H^3^ |  | Firmware updates are vendor-managed | IP Phone |  |
-|  | W57R^3^ | 118.85.0.27 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W59R^3^ | 115.85.0.56 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W59R Pro^3^ |  | Firmware updates are vendor-managed | IP Phone |  |
-|  | W70B NOAM^3^ | 146.85.5.4 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W70B EMEA^3^ | 146.85.5.2 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W70B APAC^3^ | 146.85.5.3 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W80 NOAM^3^ | 130.85.5.5 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W80 EMEA^3^ | 130.85.5.6 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W80 APAC^3^ | 130.85.5.4 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W90 NOAM^3^ | 130.85.5.5 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W90 EMEA^3^ | 130.85.5.6 | Firmware updates are vendor-managed | IP Phone |  |
-|  | W90 APAC^3^ | 130.85.5.4 | Firmware updates are vendor-managed | IP Phone |  |
-|  | AX83H^3^ | 180.87.0.5 | 180.87.0.15 | WiFi IP Phone |  |
-|  | AX86R^3^ | 180.87.0.5 | 180.87.0.15 | WiFi IP Phone |  |
+|  | W56H^3^ | 61.85.0.56 | Firmware updates are vendor-managed | DECT Handset |  |
+|  | W73H^3^ | 116.85.0.38 | Firmware updates are vendor-managed | DECT Handset |  |
+|  | W78H^3^ |  | Firmware updates are vendor-managed | DECT Handset |  |
+|  | W57R^3^ | 118.85.0.27 | Firmware updates are vendor-managed | DECT Handset |  |
+|  | W59R^3^ | 115.85.0.56 | Firmware updates are vendor-managed | DECT Handset |  |
+|  | W59R Pro^3^ |  | Firmware updates are vendor-managed | DECT Handset |  |
+|  | W70B NOAM^3^ | 146.85.5.4 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | W70B EMEA^3^ | 146.85.5.2 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | W70B APAC^3^ | 146.85.5.3 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | W80 NOAM^3^ | 130.85.5.5 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | W80 EMEA^3^ | 130.85.5.6 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | W80 APAC^3^ | 130.85.5.4 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | W90 NOAM^3^ | 130.85.5.5 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | W90 EMEA^3^ | 130.85.5.6 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | W90 APAC^3^ | 130.85.5.4 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | AX83H^3^ | 180.87.0.5 | 180.87.0.15 | Wi-Fi Handset |  |
+|  | AX86R^3^ | 180.87.0.5 | 180.87.0.15 | Wi-Fi Handset |  |
 | **AudioCodes** |  |  |  | AudioCodes IP phones are supported for provisioning and management through [OVOC.](https://www.audiocodes.com/products/management-products-solutions/one-voice-operations-center) | Some AudioCodes SIP devices need a provisioning URL setting. [Download and install upgrade files for the affected AudioCodes devices.](https://audiocodes.sharefile.com/share/view/sc9cdf17f9ec45d09/fo7914a2-4f3a-4000-8957-47bd6f35a3a5) |
 |  | 405^1^ | 2.2.8 | 2.2.16.725 | IP Phone |  |
 |  | 405HD^1^ | 3.2.1 | 2.2.16.725 | IP Phone |  |
@@ -296,43 +296,43 @@ If you have a 3PIP or SIP device, you must have the following:
 |  | MP1288-FXS 216 FXS | 7.40A.400.063 | Firmware updates are vendor-managed | ATA | All ports available [AudioCodes ATA Setup Guide](https://www.audiocodes.com/media/pafhki3d/onboarding-audiocodes-ata-to-microsoft-sip-gateway-for-teams.pdf) |
 |  | MP1288-FXS 288 FXS | 7.40A.400.063 | Firmware updates are vendor-managed | ATA | All ports available [AudioCodes ATA Setup Guide](https://www.audiocodes.com/media/pafhki3d/onboarding-audiocodes-ata-to-microsoft-sip-gateway-for-teams.pdf) |
 | **Spectralink** |  |  |  |  | [Spectralink Support](https://support.spectralink.com) |
-|  | 7202^1,2^ | PCS22B | Firmware updates are vendor-managed | Handset |  |
-|  | 7212^1,2^ | PCS22B | Firmware updates are vendor-managed | Handset |  |
-|  | 7502^1,2^ | PCS22B | Firmware updates are vendor-managed | Handset |  |
-|  | 7522^1,2^ | PCS22B | Firmware updates are vendor-managed | Handset |  |
-|  | 7532^1,2^ | PCS22B | Firmware updates are vendor-managed | Handset |  |
-|  | 7622^1,2^ | PCS22B | Firmware updates are vendor-managed | Handset |  |
-|  | 7642^1,2^ | PCS22B | Firmware updates are vendor-managed | Handset |  |
-|  | 7722^1,2^ | PCS22B | Firmware updates are vendor-managed | Handset |  |
-|  | 7742^1,2^ | PCS22B | Firmware updates are vendor-managed | Handset |  |
-|  | S33^1,2^ | PCS25J | Firmware updates are vendor-managed | Handset |  |
-|  | S35^1,2^ | PCS25J | Firmware updates are vendor-managed | Handset |  |
-|  | S37^1,2^ | PCS25J | Firmware updates are vendor-managed | Handset |  |
-|  | S1000^1,2^ | PCS26Aa | Firmware updates are vendor-managed | IP-DECT Base Station |  |
+|  | 7202^1,2^ | PCS22B | Firmware updates are vendor-managed | DECT Handset |  |
+|  | 7212^1,2^ | PCS22B | Firmware updates are vendor-managed | DECT Handset |  |
+|  | 7502^1,2^ | PCS22B | Firmware updates are vendor-managed | DECT Handset |  |
+|  | 7522^1,2^ | PCS22B | Firmware updates are vendor-managed | DECT Handset |  |
+|  | 7532^1,2^ | PCS22B | Firmware updates are vendor-managed | DECT Handset |  |
+|  | 7622^1,2^ | PCS22B | Firmware updates are vendor-managed | DECT Handset |  |
+|  | 7642^1,2^ | PCS22B | Firmware updates are vendor-managed | DECT Handset |  |
+|  | 7722^1,2^ | PCS22B | Firmware updates are vendor-managed | DECT Handset |  |
+|  | 7742^1,2^ | PCS22B | Firmware updates are vendor-managed | DECT Handset |  |
+|  | S33^1,2^ | PCS25J | Firmware updates are vendor-managed | DECT Handset |  |
+|  | S35^1,2^ | PCS25J | Firmware updates are vendor-managed | DECT Handset |  |
+|  | S37^1,2^ | PCS25J | Firmware updates are vendor-managed | DECT Handset |  |
+|  | S1000^1,2^ | PCS26Aa | Firmware updates are vendor-managed | DECT Base Station |  |
 |  | IP-DECT Server 400^1,2^ | PCS26Aa | Firmware updates are vendor-managed | IP-DECT Server |  |
 |  | IP-DECT Server 6500^1,2^ | PCS26Aa | Firmware updates are vendor-managed | IP-DECT Server |  |
 |  | Virtual IP-DECT Server One^1,2^ | PCS26Aa | Firmware updates are vendor-managed | IP-DECT Server |  |
 |  | IP-DECT Base Station^1,2^ | PCS26Aa | Firmware updates are vendor-managed | IP-DECT Base Station |  |
-|  | RFP6 TDM Digital Base Station^1,2^ | Firmware updates are vendor-managed | PCS16E | DECT Base Station |  |
+|  | RFP6 TDM Digital Base Station^1,2^ | PCS16E | Firmware updates are vendor-managed | DECT Base Station |  |
 |  | IP-DECT Gateway^3^ | PCS25B | Firmware updates are vendor-managed | IP-DECT Gateway |  |
 | **Ascom** |  |  |  |  | [Ascom Support](https://www.ascom.com/products-and-services/services/support-and-maintenance/) |
-|  | Ascom d43^3^ | 2.11.4 | Firmware updates are vendor-managed | Handset |  |
-|  | Ascom d63^3^ | 2.11.4 | Firmware updates are vendor-managed | Handset |  |
-|  | Ascom d81^3^ | 4.13.1 | Firmware updates are vendor-managed | Handset |  |
-|  | Ascom d83^3^ | 1.3.2 | Firmware updates are vendor-managed | Handset |  |
-|  | Ascom i63^3^ | 5.0.1 | Firmware updates are vendor-managed | VoWiFi Handset |  |
-|  | Ascom Myco 3 DECT^3^ | 3.4.1 | Firmware updates are vendor-managed | Wireless Handset |  |
-|  | IP-DECT Access Point IPBSx^3^ | 11.8.8 | Firmware updates are vendor-managed | IP-DECT Access Point |  |
+|  | Ascom d43^3^ | 2.11.4 | Firmware updates are vendor-managed | DECT Handset |  |
+|  | Ascom d63^3^ | 2.11.4 | Firmware updates are vendor-managed | DECT Handset |  |
+|  | Ascom d81^3^ | 4.13.1 | Firmware updates are vendor-managed | DECT Handset |  |
+|  | Ascom d83^3^ | 1.3.2 | Firmware updates are vendor-managed | DECT Handset |  |
+|  | Ascom i63^3^ | 5.0.1 | Firmware updates are vendor-managed | Wi-Fi Handset |  |
+|  | Ascom Myco 3 DECT^3^ | 3.4.1 | Firmware updates are vendor-managed | DECT Handset |  |
+|  | IP-DECT Access Point IPBSx^3^ | 11.8.8 | Firmware updates are vendor-managed | DECT Base Station |  |
 |  | IP-DECT Gateway IPBL^3^ | 11.8.8 | Firmware updates are vendor-managed | IP-DECT Gateway |  |
-|  | TDM Base Station^3^ | R3N | Firmware updates are vendor-managed | IP-DECT Base Station |  |
+|  | TDM Base Station^3^ | R3N | Firmware updates are vendor-managed | DECT Base Station |  |
 |  | IP-DECT Virtual Appliance IPVM^3^ | 11.8.8 | Firmware updates are vendor-managed | IP-DECT Server |  |
 | **Gigaset** |  |  |  |  | [Gigaset Support](https://www.gigaset.com/en_en/cms/home/support/support.html) |
-|  | N610 IP PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | Base Station |  |
-|  | N670 IP PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | Base Station |  |
-|  | N770 IP PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | Base Station |  |
-|  | N870 IP PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | Base Station |  |
-|  | N870E IP PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | Base Station |  |
-|  | N870 VI PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | Base Station |  |
+|  | N610 IP PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | N670 IP PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | N770 IP PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | N870 IP PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | N870E IP PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | DECT Base Station |  |
+|  | N870 VI PRO^3^ | 2.52.0 | Firmware updates are vendor-managed | DECT Base Station |  |
 |  | P710 IP PRO^3^ | 10.1.226.16 | Firmware updates are vendor-managed | IP Phone |  |
 |  | P810 IP PRO^3^ | 10.1.226.16 | Firmware updates are vendor-managed | IP Phone |  |
 |  | P82X IP PRO^3^ | 10.1.226.16 | Firmware updates are vendor-managed | IP Phone |  |
@@ -362,14 +362,14 @@ If you have a 3PIP or SIP device, you must have the following:
 |  | 8450^3^ | 5.4 | Firmware updates are vendor-managed | IP Console |  |
 |  | 8507^3^ | 5.4 | Firmware updates are vendor-managed | Speaker |  |
 | **Alcatel-Lucent Enterprise** |  |  |  |  | [Alcatel-Lucent Enterprise Support](https://www.al-enterprise.com) |
-|  | M3^3^ | 2.14.03.000.2345 | 2.14.28.000.2656 |  |  |
-|  | M5^3^ | 2.14.03.000.2345 | 2.14.28.000.2656 |  |  |
-|  | M7^3^ | 2.14.03.000.2345 | 2.14.28.000.2656 |  |  |
-|  | M3s^3^ | 2.16.07.000.3193 | 2.16.07.000.3193 |  |  |
-|  | M5s^3^ | 2.16.07.000.3193 | 2.16.07.000.3193 |  |  |
-|  | M7s^3^ | 2.16.07.000.3193 | 2.16.07.000.3193 |  |  |
-|  | M7s Pro^3^ | 2.16.07.000.3193 | 2.16.07.000.3193 |  |  |
-|  | M8^3^ | 2.14.05.000.2352 | 2.16.07.000.3193 |  |  |
+|  | M3^3^ | 2.14.03.000.2345 | 2.14.28.000.2656 | IP Phone |  |
+|  | M5^3^ | 2.14.03.000.2345 | 2.14.28.000.2656 | IP Phone |  |
+|  | M7^3^ | 2.14.03.000.2345 | 2.14.28.000.2656 | IP Phone |  |
+|  | M3s^3^ | 2.16.07.000.3193 | 2.16.07.000.3193 | IP Phone |  |
+|  | M5s^3^ | 2.16.07.000.3193 | 2.16.07.000.3193 | IP Phone |  |
+|  | M7s^3^ | 2.16.07.000.3193 | 2.16.07.000.3193 | IP Phone |  |
+|  | M7s Pro^3^ | 2.16.07.000.3193 | 2.16.07.000.3193 | IP Phone |  |
+|  | M8^3^ | 2.14.05.000.2352 | 2.16.07.000.3193 | IP Phone |  |
 | **Snom** |  |  |  |  |  |
 |  | D717^3^ | 10.1.141.13 | 10.1.175.20 | IP Phone |  |
 |  | D735^3^ | 10.1.141.13 | 10.1.175.20 | IP Phone |  |
@@ -377,8 +377,8 @@ If you have a 3PIP or SIP device, you must have the following:
 |  | D812^3^ | 10.1.198.23 | 10.1.198.23 | IP Phone |  |
 |  | D815^3^ | 10.1.198.23 | 10.1.198.23 | IP Phone |  |
 | **2N** |  |  |  |  | [2N EMEA Support](https://www.2n.com/en-GB/support/#verticaltabscontainer-do-you-need-support-or-help)[2N NOAM Support](https://www.2n.com/en-US/support/#verticaltabscontainer-do-you-need-support-or-help)[2N APAC Support](https://www.2n.com/en-AU/support/#verticaltabscontainer-do-you-need-support-or-help) |
-|  | SIP Speaker Horn | 2.46.1 | Firmware updates are vendor-managed | SIP Paging Speaker |  |
-|  | SIP Speaker | 2.46.1 | Firmware updates are vendor-managed | SIP Paging Speaker |  |
+|  | SIP Speaker Horn | 2.46.1 | Firmware updates are vendor-managed | Speaker |  |
+|  | SIP Speaker | 2.46.1 | Firmware updates are vendor-managed | Speaker |  |
 |  | Sentrio Cabin | 2.46.1 | Firmware updates are vendor-managed | Elevator Communication |  |
 |  | Lift IP 2.0 | 2.46.1 | Firmware updates are vendor-managed | Elevator Communication |  |
 |  | Indoor View - WiFi | 2.46.1 | Firmware updates are vendor-managed | Indoor Monitor |  |
@@ -397,9 +397,9 @@ If you have a 3PIP or SIP device, you must have the following:
 |  | IP Base | 2.46.1 | Firmware updates are vendor-managed | Intercom Base |  |
 |  | IP Video Kit | 2.46.1 | Firmware updates are vendor-managed | Video Intercom Kit |  |
 |  | IP Audio Kit | 2.46.1 | Firmware updates are vendor-managed | Audio Intercom Kit |  |
-|  | IP Clip2 (WIP) |  | Firmware updates are vendor-managed | Indoor Unit |  |
+|  | IP Clip2 |  | Firmware updates are vendor-managed | Indoor Unit |  |
 |  | IP Force2 |  | Firmware updates are vendor-managed | Rugged Intercom |  |
-|  | IP SIP Speaker2 |  | Firmware updates are vendor-managed | SIP Paging Speaker |  |
+|  | IP SIP Speaker2 |  | Firmware updates are vendor-managed | Speaker |  |
 |  | IP Uni |  | Firmware updates are vendor-managed | Audio Intercom |  |
 |  | IP Sentrica |  | Firmware updates are vendor-managed | Emergency Communication |  |
 |  | IP Sentrilo |  | Firmware updates are vendor-managed | Emergency Communication |  |
@@ -411,73 +411,73 @@ If you have a 3PIP or SIP device, you must have the following:
 |  | J179 | 4.1.11.0 | Firmware updates are vendor-managed | IP Phone |  |
 |  | J189 | 4.1.11.0 | Firmware updates are vendor-managed | IP Phone |  |
 | **Axis** |  |  |  |  | [Axis Support](https://www.axis.com/support) |
-|  | AXIS A8207-VE Mk II Network Video Door Station | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C1110-E Network Cabinet Speaker | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C1111-E Network Cabinet Speaker | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C1210-E Network Ceiling Speaker | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C1211-E Network Ceiling Speaker | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C1310-E Network Horn Speaker Mk II | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C1410 Network Mini Speaker Mk II | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C1510 Network Pendant Speaker | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C1511 Network Pendant Speaker | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C1610-VE Network Sound Projector | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C6110 Network Paging Console | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C8110 Network Audio Bridge | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C8210 Network Audio Amplifier | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C1710 Network Display Speaker | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS C1720 Network Display Speaker | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS D4200-VE Network Strobe Speaker | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS D6310 Air Quality Sensor | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS I7010-VE Network Intercom | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS I7010-VE Network Intercom (Safety) | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS I7020 Network Intercom | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS I8016-LVE Network Video Intercom | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS I8116-E Network Video Intercom | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS I8307-VE Network Video Intercom | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M1075-L Mk II Box Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS XC1311 Explosion-Protected Network Horn Speaker | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M3057-PLR Mk II Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M3077-PLVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M3085-V Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M3086-V Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M3086-V Mic Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M3088-V Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M3215-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M3216-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4215-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4215-V Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4216-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4216-V Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4218-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4218-V Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4308-PLE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4317-PLR Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4317-PLVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4318-PLR Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4318-PLVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4327-P Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS M4328-P Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS P3265-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS P3265-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS P3265-LVE-3 Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS P3265-V Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS P3267-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS P3267-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS P3267-LVE Mic Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS P3268-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS P3268-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS P3268-SLVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS P9117-PV Panoramic Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS Q1715 Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS Q3536-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS Q3538-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS Q3538-SLVE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS Q3626-VE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS Q3628-VE Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS Q9307-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS V5925 PTZ Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | AXIS V5938 PTZ Network Camera | 12.6.69 | Firmware updates are vendor-managed |  |  |
-|  | D4100-E Network Strobe Siren |  | Firmware updates are vendor-managed |  |  |
+|  | AXIS A8207-VE Mk II Network Video Door Station | 12.6.69 | Firmware updates are vendor-managed | Video Intercom |  |
+|  | AXIS C1110-E Network Cabinet Speaker | 12.6.69 | Firmware updates are vendor-managed | Speaker |  |
+|  | AXIS C1111-E Network Cabinet Speaker | 12.6.69 | Firmware updates are vendor-managed | Speaker |  |
+|  | AXIS C1210-E Network Ceiling Speaker | 12.6.69 | Firmware updates are vendor-managed | Speaker |  |
+|  | AXIS C1211-E Network Ceiling Speaker | 12.6.69 | Firmware updates are vendor-managed | Speaker |  |
+|  | AXIS C1310-E Network Horn Speaker Mk II | 12.6.69 | Firmware updates are vendor-managed | Speaker |  |
+|  | AXIS C1410 Network Mini Speaker Mk II | 12.6.69 | Firmware updates are vendor-managed | Speaker |  |
+|  | AXIS C1510 Network Pendant Speaker | 12.6.69 | Firmware updates are vendor-managed | Speaker |  |
+|  | AXIS C1511 Network Pendant Speaker | 12.6.69 | Firmware updates are vendor-managed | Speaker |  |
+|  | AXIS C1610-VE Network Sound Projector | 12.6.69 | Firmware updates are vendor-managed | Speaker |  |
+|  | AXIS C6110 Network Paging Console | 12.6.69 | Firmware updates are vendor-managed | Paging Console |  |
+|  | AXIS C8110 Network Audio Bridge | 12.6.69 | Firmware updates are vendor-managed | Paging Adapter |  |
+|  | AXIS C8210 Network Audio Amplifier | 12.6.69 | Firmware updates are vendor-managed | Paging Adapter |  |
+|  | AXIS C1710 Network Display Speaker | 12.6.69 | Firmware updates are vendor-managed | Display Speaker |  |
+|  | AXIS C1720 Network Display Speaker | 12.6.69 | Firmware updates are vendor-managed | Display Speaker |  |
+|  | AXIS D4200-VE Network Strobe Speaker | 12.6.69 | Firmware updates are vendor-managed | Speaker |  |
+|  | AXIS D6310 Air Quality Sensor | 12.6.69 | Firmware updates are vendor-managed | Sensor |  |
+|  | AXIS I7010-VE Network Intercom | 12.6.69 | Firmware updates are vendor-managed | Audio Intercom |  |
+|  | AXIS I7010-VE Network Intercom (Safety) | 12.6.69 | Firmware updates are vendor-managed | Audio Intercom |  |
+|  | AXIS I7020 Network Intercom | 12.6.69 | Firmware updates are vendor-managed | Audio Intercom |  |
+|  | AXIS I8016-LVE Network Video Intercom | 12.6.69 | Firmware updates are vendor-managed | Video Intercom |  |
+|  | AXIS I8116-E Network Video Intercom | 12.6.69 | Firmware updates are vendor-managed | Video Intercom |  |
+|  | AXIS I8307-VE Network Video Intercom | 12.6.69 | Firmware updates are vendor-managed | Video Intercom |  |
+|  | AXIS M1075-L Mk II Box Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS XC1311 Explosion-Protected Network Horn Speaker | 12.6.69 | Firmware updates are vendor-managed | Speaker |  |
+|  | AXIS M3057-PLR Mk II Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M3077-PLVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M3085-V Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M3086-V Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M3086-V Mic Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M3088-V Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M3215-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M3216-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4215-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4215-V Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4216-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4216-V Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4218-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4218-V Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4308-PLE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4317-PLR Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4317-PLVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4318-PLR Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4318-PLVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4327-P Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS M4328-P Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS P3265-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS P3265-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS P3265-LVE-3 Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS P3265-V Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS P3267-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS P3267-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS P3267-LVE Mic Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS P3268-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS P3268-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS P3268-SLVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS P9117-PV Panoramic Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS Q1715 Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS Q3536-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS Q3538-LVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS Q3538-SLVE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS Q3626-VE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS Q3628-VE Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS Q9307-LV Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS V5925 PTZ Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | AXIS V5938 PTZ Network Camera | 12.6.69 | Firmware updates are vendor-managed | Network Camera |  |
+|  | D4100-E Network Strobe Siren |  | Firmware updates are vendor-managed | Visual Alerter |  |
 |  | F9111 Main Unit |  | Firmware updates are vendor-managed |  |  |
 |  | F9114 Main Unit |  | Firmware updates are vendor-managed |  |  |
 |  | F9114-B Main Unit |  | Firmware updates are vendor-managed |  |  |
