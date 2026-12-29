@@ -18,7 +18,7 @@ ms.topic: article
 ms.service: msteams
 ms.subservice: teams-events
 ms.reviewer: christi.balaki,cmunden
-ms.date: 2024-10-03T00:00:00Z
+ms.date: 2026-12-29T00:00:00Z
 audience: admin
 search.appverid: MET150
 f1.keywords: CSH
@@ -51,7 +51,7 @@ Teams live events retired on June 30, 2026. Events scheduled before June 30, 202
 
 We recommend transitioning to the unified Teams events experience, which provides a centralized way to set up and manage digital and hybrid events at scale. Organizers can use templates to schedule town halls and create events from scratch to tailor the experience. To learn more, see [Plan for Teams events](/en-us/microsoftteams/plan-events).
 
-There are multiple ways for your users to record a Microsoft Teams live event. The recording policies that you, as an admin manage, determine the available recording options for your users. This article explains the different settings.
+There are multiple ways for your users to record a Microsoft Teams live event. The recording policies that you as an admin manage will determine the available recording options for your users. This article explains the different settings.
 
 The recording options are set using the PowerShell command [Set-CsTeamsMeetingBroadcastPolicy](/en-us/powershell/module/teams/set-csteamsmeetingbroadcastpolicy).
 
@@ -64,8 +64,8 @@ There are two organizer options while scheduling a live event recording:
     - Recording file: Provides a recording file that producers and presenters can download after the event is over.
 - **Recording available for attendees**
 
-    - DVR: A digital video recorder (DVR) allows attendees to rewind and pause during the event
-    - VOD: A video on demand (VOD) allows attendees to watch after the event is over
+    - DVR: A digital video recorder (DVR) allows attendees to rewind and pause during the event.
+    - VOD: A video on demand (VOD) allows attendees to watch after the event is over.
 
 ## Broadcast recording policy setting
 

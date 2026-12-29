@@ -18,7 +18,7 @@ ms.topic: concept-article
 ms.service: msteams
 ms.subservice: meetings
 ms.reviewer: idilates
-ms.date: 2024-12-06T00:00:00Z
+ms.date: 2026-12-28T00:00:00Z
 audience: admin
 ms.localizationpriority: medium
 f1.keywords: NOCSH
@@ -47,7 +47,7 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Sky
 
 [Microsoft Teams Premium](enhanced-teams-experience) includes the ability to create custom meeting templates. Meeting templates can be used to control meeting options that the meeting organizer normally controls. With templates, you can create consistent meeting experiences in your organization and help enforce compliance requirements and business rules.
 
-You can use meeting templates to enforce meeting options or to set defaults. Each template option can be locked so the meeting organizer can't change it, or can be left unlocked for the meeting organizer to change if needed. Meeting options can also be hidden so meeting organizers don't see them.
+You can use meeting templates to enforce meeting options or to set defaults. Each template option can be locked so that the meeting organizer can't change it, or can be left unlocked for the meeting organizer to change if needed. Meeting options can also be hidden so that meeting organizers don't see them.
 
 You can also set a custom meeting template as the default so that it's automatically applied when users create new meetings.
 
@@ -64,14 +64,14 @@ The following meeting options can be controlled by using a meeting template:
 | Lobby | Specifies who can bypass the lobby and join the meeting directly. |
 | People dialing in can bypass the lobby | Specifies whether users dialing in can bypass the lobby and join the meeting directly. |
 | End-to-end encryption | Specifies if the meeting is encrypted. |
-| Enable watermark for screenshare | Specifies if watermarks are used for content that is shared on screen in the meeting. |
+| Enable watermark for screenshare | Specifies if watermarks are used for content that's shared on screen in the meeting. |
 | Enable watermark for video | Specifies if watermarks are used for camera feeds in the meeting. |
 | Detect sensitive content during screen sharing | Specifies whether meetings can detect sensitive content during screen sharing. |
 | Restrict participants from copying or forwarding meeting chat messages | Prevents participants from copying or forwarding content in the meeting chat. |
 | **Audio & video** |  |
 | Allow mic and camera for attendees | Specifies if attendees can unmute and use their camera. |
 | **Recording & transcription** |  |
-| Recording | Specifies who can record and if the meeting is recorded automatically. |
+| Recording | Specifies if the meeting is recorded automatically, and, if not, who can record. |
 | Allow Copilot | Specifies how transcripts are used for Microsoft Copilot in Teams meetings and events. |
 | **Roles** |  |
 | Announce when people dialing in join or leave | Specifies if a sound plays when people calling in by phone join or leave the meeting. |
@@ -84,7 +84,7 @@ The following meeting options can be controlled by using a meeting template:
 Some examples of when a template can be useful are:
 
 - Enforcing automatic meeting recording for certain types of meetings.
-- Restricting chat and attendee camera and audio and using the Q&A feature for presentation-style meetings.
+- Restricting chat and attendee camera and audio; and using the Q&A feature for presentation-style meetings.
 - Using a stricter default for who can bypass the lobby, but allowing the meeting organizer to change the option if needed.
 
 To learn how to create a custom meeting template, see [Create a custom meeting template in Microsoft Teams](create-custom-meeting-template).

@@ -19,7 +19,7 @@ ms.service: msteams
 ms.subservice: meetings
 audience: admin
 ms.reviewer: margidesai, nraghavan
-ms.date: 2025-06-16T00:00:00Z
+ms.date: 2026-12-28T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
@@ -68,7 +68,7 @@ To learn more about meeting themes in Microsoft Teams, see [Meeting themes](meet
 
 ### Custom meeting backgrounds
 
-[![Screenshot of custom meeting backgrounds in a Teams meeting.](media/custom-backgrounds-small.png)](media/custom-backgrounds-expand.png#lightbox) Custom meeting backgrounds allow admins to upload custom organizational images for their users to use as virtual backgrounds during meetings and events. This feature helps users maintain privacy, reduce distractions, or add a touch of corporate unity to their meetings. You can use a user or group policy to assign unique corporate backgrounds to specific individuals or departments.
+[![Screenshot of custom meeting backgrounds in a Teams meeting.](media/custom-backgrounds-small.png)](media/custom-backgrounds-expand.png#lightbox) Custom meeting backgrounds allow admins to upload custom organizational images for their users to use as virtual backgrounds during meetings and events. This feature helps users maintain privacy, reduce distractions, or add a touch of corporate unity to their meetings. You can use a user policy or group policy to assign unique corporate backgrounds to specific individuals or departments.
 
 ### Summary
 
@@ -84,7 +84,7 @@ As a Teams admin, there are many reasons why you’d consider using Meeting Temp
 - **Branding**: Meeting themes can be used to apply your brand colors, logo, and images to the pre-join and lobby screens for your meetings. These themes create a consistent and professional look and feel for your brand across all your meetings. Custom meeting backgrounds allow your brand’s logo among other custom images to be used as a background during meetings.
 - **Privacy**: Custom backgrounds allow your users to replace their actual background with a virtual one, which can help them maintain their privacy and confidentiality. You could use meeting templates to choose who can record meetings and allow meeting organizers to preview and approve shared content on screen before other meeting participants can see it.
 - **Engagement**: Custom meeting backgrounds can be used to create a more engaging and interactive experience. For example, you might upload a custom background that reflects the theme of the meeting for members of your organization to use. You could use a specific background image for marketing team meetings and create a user/group policy to assign it to marketing members. After that, you can use a different specified image for engineering meetings and use a policy to assign it to your engineering team.
-- **Professionalism**: When used together, custom backgrounds and meeting themes create consistently polished and professional appearance for your meetings. You can upload various background images that include your org's logo or other branding assets. Users attending a specific meeting or meeting series can agree to use one specific background to show unity and professionalism to attendees outside of the organization. With meeting themes, the custom pre-join or lobby that reflects your brand’s identity greets attendees as they join a meeting.
+- **Professionalism**: When used together, custom backgrounds and meeting themes create consistently polished and professional appearance for your meetings. You can upload various background images that include your org's logo or other branding assets. Users attending a specific meeting or meeting series can agree to use one specific background to show unity and professionalism to attendees outside of the organization. With meeting themes, the custom pre-join or lobby screen that reflects your brand’s identity greets attendees as they join a meeting.
 
 ## Planning Considerations
 
@@ -102,4 +102,4 @@ Start by understanding the unique requirements of each department. To preference
 
 ### Compliance requirements
 
-Consider the compliance implications of your customization features. Establish policies and guidelines to prevent the use of inappropriate or offensive images. I'ts important to ensure compliance with data protection and privacy regulations. Have your compliance team review meeting compliance features to find out which settings need to be on for all users in your org, specific users, or specific groups. Keep in mind that meeting background images are visible to external participants, so you should choose images that you’re okay with anyone viewing.
+Consider the compliance implications of your customization features. Establish policies and guidelines to prevent the use of inappropriate or offensive images. It's important to ensure compliance with data protection and privacy regulations. Have your compliance team review meeting compliance features to find out which settings need to be on for all users in your org, specific users, or specific groups. Keep in mind that meeting background images are visible to external participants; so, you should choose images that you’re okay with anyone viewing.

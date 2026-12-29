@@ -24,7 +24,7 @@ ms.collection:
 - highpri
 - Tier1
 ms.reviewer: ritikag,lisma
-ms.date: 2025-04-02T00:00:00Z
+ms.date: 2026-12-28T00:00:00Z
 search.appverid: MET150
 ms.localizationpriority: medium
 f1.keywords: NOCSH
@@ -47,15 +47,15 @@ github_feedback_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-Sky
 
 # Manage compliance for Teams recordings of meetings and events - Microsoft Teams
 
-End users can modify the expiration date of any recordings they control, so you shouldn't rely on meeting expiration settings for legal protection.
+End users can modify the expiration date of any recordings they control; so, you shouldn't rely on meeting expiration settings for legal protection.
 
 ### Recording expiration settings and Microsoft 365 retention policies in Microsoft Purview
 
 #### File retention vs expiration policies
 
-File retention takes precedence over file deletion. A Teams meeting recording expiration policy can't delete a Teams meeting recording with a Purview retention policy until after the retention period is completed. For example, if you have a Purview retention policy that says a file will be kept for five years and a Teams meeting recording expiration policy set for 60 days, the Teams meeting recording expiration policy permanently deletes the recording after five years.
+File retention takes precedence over file deletion. A Teams meeting recording expiration policy can't delete a Teams meeting recording with a Purview retention policy until after the retention period is completed. For example, if you have a Purview retention policy that says a file will be kept for five years and a Teams meeting recording expiration policy is set for 60 days, the Teams meeting recording expiration policy permanently deletes the recording after five years.
 
-Once the recording reaches the expiration date, it gets deleted from the user's OneDrive, and is copied to the organization's Preservation Hold library. Your users can't see the recording in OneDrive anymore, but as an admin, only you can find the recording in the Preservation Hold library. To learn more about the Preservation Hold library, see [Learn about retention for SharePoint and OneDrive](/en-us/purview/retention-policies-sharepoint#how-retention-works-for-sharepoint-and-onedrive).
+Once the recording reaches the expiration date, it gets deleted from the user's OneDrive and is copied to the organization's Preservation Hold library. Your users can't see the recording in OneDrive anymore, but as an admin, only you can find the recording in the Preservation Hold library. To learn more about the Preservation Hold library, see [Learn about retention for SharePoint and OneDrive](/en-us/purview/retention-policies-sharepoint#how-retention-works-for-sharepoint-and-onedrive).
 
 #### Expiration vs deletion policies
 
@@ -73,4 +73,4 @@ Usually, the recording is deleted within a day after the expiration date but in 
 
 ### Expiration of migrated recordings from Stream (Classic)
 
-Migrated recordings from Stream (Classic) don't come with an expiration set on them. Instead, we encourage you to only migrate recordings that they want to retain.
+Migrated recordings from Stream (Classic) don't come with an expiration set on them. Instead, we encourage migration of only those recordings that are intended to be retained.

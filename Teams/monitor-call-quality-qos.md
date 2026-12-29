@@ -19,7 +19,7 @@ ms.service: msteams
 ms.subservice: meetings
 audience: admin
 ms.reviewer: siunies
-ms.date: 2024-06-17T00:00:00Z
+ms.date: 2026-12-28T00:00:00Z
 ms.localizationpriority: medium
 search.appverid: MET150
 ms.collection:
@@ -64,16 +64,16 @@ Teams admin center and CQD can be used independently or together. For example, i
 
 ## Participant visibility in call quality tools
 
-If an organization's users join a federated meeting but did not organize the meeting, that organization will only see details for their own users in all call quality tools. This includes the troubleshooting experience in Teams admin center and Call quality dashboard. The organization that organized a federated meeting will see all participants.
+If an organization's users join a federated meeting but didn't organize the meeting, that organization will only see details for their own users in all call quality tools. This includes the troubleshooting experience in Teams admin center and Call quality dashboard. The organization that organized a federated meeting will see all participants.
 
 ## Prioritize important network traffic using QoS
 
 As your users start using Teams for calls and meetings, they may experience a caller's voice breaking up or cutting in and out of a call or meeting. Shared video may freeze or pixelate, or fail altogether. This is due to the IP packets that represent voice and video traffic encountering network congestion and arriving out of sequence or not at all. If this happens (or to prevent it from happening in the first place), use **Quality of Service (QoS)**.
 
-With QoS, you prioritize delay-sensitive network traffic (for example, voice or video streams), allowing it to "cut in line" in front of traffic that is less sensitive (like downloading a new app, where an extra second to download isn't a big deal). QoS identifies and marks all packets in real-time streams using Windows Group Policy Objects and a routing feature called Port-based Access Control Lists, which instructs your network to give voice, video, and screen sharing their own dedicated network bandwidth.
+With QoS, you prioritize delay-sensitive network traffic (for example, voice or video streams), allowing it to "cut in line" in front of traffic that's less sensitive (like downloading a new app, where an extra second to download isn't a big deal). QoS identifies and marks all packets in real-time streams using Windows Group Policy Objects (GPOs) and a routing feature called Port-based Access Control Lists, which instructs your network to give voice, video, and screen sharing their own dedicated network bandwidth.
 
 Ideally, you'll implement QoS on your internal network while getting ready to roll out Teams, but you can do it anytime. If you're small enough, you might not need QoS.
 
-When you're ready, read [Implement Quality of Service (QoS) in Microsoft Teams](qos-in-teams).
+When you're ready to implement QoS, read [Implement Quality of Service (QoS) in Microsoft Teams](qos-in-teams) for instructions.
 
 To use QoS to manage meeting traffic, read [Set how you want to handle real-time media traffic for Teams meetings](meeting-settings-in-teams#set-how-you-want-to-handle-real-time-media-traffic-for-teams-meetings).
