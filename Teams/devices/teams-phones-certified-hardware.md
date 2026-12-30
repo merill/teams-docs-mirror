@@ -92,6 +92,7 @@ For updates regarding certification and/or Microsoft support end dates, see [And
 | Yealink MP66 W | `202.15.0.5` | October 15, 2029 | 15 |
 | Yealink EXP50 supported on MP56, MP58 | For each supported device model, see firmware version | August 15, 2027 | N/A |
 | Yealink EXP50 supported on MP56 E2, MP58 E2 | `176.15.0.160` | August 15, 2027 | N/A |
+| Yealink EXP55 supported on MP55 E2 | `176.15.0.200` | October 15, 2029 | N/A |
 
 # [Firmware](#tab/firmware)
 The following are the latest firmware versions released using Microsoft Teams Pro Management Portal for each device and OEM along with the Teams, Authenticator, Intune, and Admin Agent applications bundled into the firmware release.

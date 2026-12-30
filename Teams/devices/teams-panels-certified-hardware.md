@@ -73,7 +73,6 @@ For updates regarding certification and/or Microsoft support end dates, see [And
 | Crestron TSS-1080 | `1.0004.0118` | August 15, 2028 | 13 |
 | Jabra Scheduler | `8.2.0-1` | August 15, 2028 | 13 |
 | Logitech Tap Scheduler 2 (VR0054) | `CollabOS-2.1.178` | October 04,2028 | 14 |
-| Logitech Dock Flex (VR0035) | `1.10.81` | September 3, 2026 (re-certification is pending) | 10 |
 | Logitech TAP Scheduler (VR0028) | `CollabOS-2.0.36` | August 15, 2028 | 12 |
 | MaxHub Panel SP10 | `AVP202.00.20260309.1852` | October 15, 2029 | 15 |
 | Neat Pad Gen 2 Panel (nf25a5) | `NFA5.20260810.1518` | October 15, 2029 | 15 |
@@ -372,6 +371,7 @@ Devices must be updated to newer application releases (when available) to remain
 # [End of certification](#tab/eol)
 | Device Category | Device Model | Android OS Version | Certification End Date | Microsoft Support End Date |
 | --- | --- | --- | --- | --- |
+| Teams Panel | Logitech Dock Flex (VR0035) | 10 | September 3, 2026 | September 3, 2027 |
 | Teams Panel | EPOS Expand Control Panel | 10 | September 3, 2025 | September 3, 2025 |
 | Teams Panel | Yealink RoomPanel Plus | 11 | September 3, 2026 | September 3, 2027 |
 

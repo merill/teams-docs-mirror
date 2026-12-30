@@ -124,7 +124,6 @@ For updates regarding certification and/or Microsoft support end dates, see [And
 | Logitech Rally Bar Mini (VR0020) | `CollabOS-2.0.23` | August 15, 2028 | Small Meeting Room (4.5 m x 4.5 m) | 12 |
 | Logitech Tap IP Touch console (VR0029) | `CollabOS-2.0.21` | August 15, 2028 | Compatible with Logitech Roommate, Rally Bar, Rally Bar Mini, Rally Bar Huddle and Rally Board 65 | 12 |
 | Logitech Roommate (VR0030) | `CollabOS-2.0.30` | August 15, 2028 | Large meeting room (4.5 m x 8.5 m) | 12 |
-| Logitech Rally Bar Huddle (VR0034) | `CollabOS-1.10.53` | September 3, 2026 (re-certification is pending) | Focus room (2.4 m x 2.4 m) | 11 |
 | Logitech Rally Board 65 (VR0039) | `CollabOS-1.13.7` | August 15, 2028 | Medium size room (4.5 m x 6 m) | 13 |
 | Logitech Tap USB Touch Console | `N/A` | August 15, 2028 | Compatible with Logitech Rally Bar, Rally Bar Mini, Roommate and Rally Board 65 | `N/A` |
 | Logitech Scribe Content Camera | `N/A` | August 15, 2028 | Compatible with Logitech Rally Bar, Rally Bar Mini, Roommate and Rally Board 65 | `N/A` |
@@ -1641,6 +1640,7 @@ Remote control functionality is not supported on Teams Rooms on Android. To mana
 
 | Device Category | Device Model | Android OS Version | Certification end date | Microsoft support end date |
 | --- | --- | --- | --- | --- |
+| Teams Rooms for Android | Logitech Rally Bar Huddle (VR0034) | 11 | September 3, 2026 (re-certification is pending) | September 3, 2027 |
 | Teams Rooms for Android | Audiocodes RXV80 | 9 | August 5, 2023 | August 5, 2025 |
 | Teams Rooms for Android | Yealink VC210 | 9 | August 5, 2023 | August 5, 2025 |
 | Teams Rooms for Android | EPOS Expand Vision 3T | 9 | August 5, 2023 | September 3, 2025 |
