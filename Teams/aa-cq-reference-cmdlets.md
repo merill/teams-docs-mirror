@@ -15,7 +15,7 @@ author: CLYVR
 ms.author: colongma
 manager: roykuntz
 ms.reviewer: colongma
-ms.date: 2026-11-30T00:00:00Z
+ms.date: 2026-12-31T00:00:00Z
 ms.topic: reference
 ms.tgt.pltfrm: cloud
 ms.service: msteams
@@ -80,6 +80,7 @@ The following cmdlets are specific to Teams Phone Agent feature configuration. T
 - [Get-CsMainlineAttendantSupportedLanguages](/en-us/powershell/module/microsoftteams/get-csmainlineattendantsupportedlanguages)
 - [Get-CsMainlineAttendantSupportedVoices](/en-us/powershell/module/microsoftteams/get-csmainlineattendantsupportedvoices)
 - [Get-CsMainlineAttendantTenantInformation](/en-us/powershell/module/microsoftteams/get-csmainlineattendanttenantinformation)
+- [Get-CsAutoAttendantSupportedTimeZone](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantSupportedTimeZone)
 
 ## Auto Attendant
 
@@ -105,6 +106,8 @@ The following cmdlets allow you to create and manage an Auto Attendant:
 - [New-CsAutoAttendantCallHandlingAssociation](/en-us/powershell/module/microsoftteams/New-CsAutoAttendantCallHandlingAssociation)
 - [Get-CsAutoAttendantStatus](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantStatus)
 - [Get-CsAutoAttendantTenantInformation](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantTenantInformation)
+- [Get-CsAutoAttendantSupportedLanguage](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantSupportedLanguage)
+- [Get-CsAutoAttendantSupportedTimeZone](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantSupportedTimeZone)
 
 For a step-by-step guide to creating an Auto Attendant with PowerShell, see [Creating Auto attendants with PowerShell cmdlets](aa-cq-setup-auto-attendant-cmdlets)
 
@@ -139,12 +142,16 @@ The following cmdlets allow you to create and manage Compliance Recording for Ca
 
 The following cmdlets are also required to manage common components of Teams Phone Agent, Auto Attendant and Call Queue such as:
 
-- Users
+- Automatic Recording for Teams Phone Agent and Call Queue
+- Users and Teams
 - Resource accounts
-- Licenses
-- Phone numbers
-- Audio files (for Auto Attendant and Call Queue only)
-- Supported languages (for Auto Attendant and Call Queue only. See Teams Phone Agent for equivalent cmdlets.)
+- Teams Phone Resource Account licenses
+- Phone number assignment
+- Audio files (for Auto Attendant and Call Queues only)
+- Supported languages (for Auto Attendant and Call Queue only)
+- Supported languages and voices for Teams Phone Agent
+- Supported time zones
+- Voice applications policies
 
 ### Automatic Recording for Teams Phone Agent and Call Queue
 
@@ -197,7 +204,12 @@ The following cmdlets allow you to create and manage Automatic Recording templat
 
 - [Get-CsAutoAttendantSupportedLanguage](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantSupportedLanguage)
 
-### Supported time zones (for Teams Phone Agent and Auto Attendant only)
+### Supported languages and voices for Teams Phone Agent
+
+- [Get-CsMainlineAttendantSupportedLanguages](/en-us/powershell/module/microsoftteams/get-csmainlineattendantsupportedlanguages)
+- [Get-CsMainlineAttendantSupportedVoices](/en-us/powershell/module/microsoftteams/get-csmainlineattendantsupportedvoices)
+
+### Supported time zones
 
 - [Get-CsAutoAttendantSupportedTimeZone](/en-us/powershell/module/microsoftteams/Get-CsAutoAttendantSupportedTimeZone)
 
